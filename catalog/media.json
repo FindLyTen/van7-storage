@@ -55,6 +55,7 @@
 {"id":"it_1793456580769","name":"OpenCV","url":"https://github.com/opencv/opencv","desc":"Open-source computer vision and image processing library with C++ core, deep learning modules, and bindings.","cat":"media_img"},
 {"id":"it_1794671930221496862","name":"Photopea","url":"https://www.photopea.com","desc":"Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.","cat":"media_img"},
 {"id":61,"name":"SVG","url":"https://github.com/glincker/thesvg","desc":"a huge pack of SVG images","cat":"media_img"},
+{"id":"it_1794698831724161779","name":"7-Zip","url":"https://www.7-zip.org","desc":"File archiver for Windows; high compression, open source.","cat":"media_comp"},
 {"id":342,"name":"compressO","url":"https://github.com/codeforreal1/compressO","desc":"free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss","cat":"media_comp"},
 {"id":"it_1794698792932225480","name":"Compressor.io","url":"https://compressor.io","desc":"Image optimization; JPEG and PNG compressor, web.","cat":"media_comp"},
 {"id":"it_1794698792932225487","name":"gifsicle","url":"https://github.com/kohler/gifsicle","desc":"Create, manipulate and optimize GIF images; GitHub repo.","cat":"media_comp"},

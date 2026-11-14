@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 117**
+**Items in this section: 119**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
@@ -13,7 +13,7 @@
 - [Scraping](#scraping) (24)
 - [Self-hosted Tools](#self-hosted-tools) (49)
 - [Smart Home](#smart-home) (2)
-- [Other](#other) (4)
+- [Other](#other) (6)
 
 ## Accounts & Mail
 - [Auto Gmail Creator](https://github.com/ai-to-ai/Auto-Gmail-Creator) - Automation of Gmail account creation
@@ -148,7 +148,9 @@
 
 ## Other
 - [1C Enterprise Agent Toolkit](https://github.com/Muredsa/1C-Enterprise-Agent-Toolkit) - an AI agent and toolkit for 1C: automation of configuration, customization and data exchange of 1C:Enterprise through agent scenarios
+- [IFTTT](https://ifttt.com) - If This Then That; app and service automation, web.
 - [opencode-notifier](https://www.npmjs.com/package/opencode-notifier) - OpenCode plugin for desktop/sound alerts on permission, completion, errors; free, no key; community.
 - [opencode-scheduler](https://www.npmjs.com/package/opencode-scheduler) - OpenCode plugin for recurring scheduled jobs via systemd/cron: run tasks on schedule; free, no key; active community.
+- [Power Automate](https://powerautomate.microsoft.com) - Microsoft cloud automation; workflows across apps and services, web.
 - [Zapier MCP](https://mcp.zapier.com) - Universal adapter MCP: ~8,000 apps (posting, sheets, mail, etc.); freemium limited free, paid for real volume; very active.
 ↑ [back to top](#)

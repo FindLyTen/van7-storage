@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) ← | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 54**
+**Items in this section: 74**
 
 ## Contents
-- [Bots & API](#bots--api) (4)
-- [Clients](#clients) (8)
+- [Bots & API](#bots--api) (11)
+- [Clients](#clients) (21)
 - [Mailing](#mailing) (10)
 - [Messengers](#messengers) (9)
 - [Temporary Email](#temporary-email) (8)
@@ -17,20 +17,40 @@
 
 ## Bots & API
 - [Android SMS Gateway](https://github.com/capcom6/android-sms-gateway) - An Android app that turns a phone into an SMS gateway: sending/receiving SMS via API directly from the device or through a cloud server if direct access isn't possible.
+- [BotFather](https://t.me/BotFather) - Telegram bot creator; official bot for creating bots, Telegram.
+- [Botpress](https://botpress.com) - Chatbot builder platform; visual flow builder, web and self-hosted.
+- [Chatbase](https://www.chatbase.co) - Customer-facing AI agent for support and sales; web platform.
+- [Dialogflow](https://cloud.google.com/dialogflow) - Customer experience agent studio; Google Cloud, web.
+- [Landbot](https://landbot.io) - AI agent and chatbot builder for WhatsApp and web; web platform.
+- [ManyChat](https://manychat.com) - Chatbot builder for WhatsApp, Instagram and Messenger; web platform.
 - [OpenWA](https://github.com/rmyndharis/OpenWA) - Free self-hosted WhatsApp API gateway: deploy on your own server for full WhatsApp control without paid services or vendor lock-in.
+- [Rasa](https://rasa.com) - AI agent platform for product teams; web.
 - [tiktok to youtube bot](https://github.com/Magerko/tiktok-to-youtube-bot) - Telegram bot that watches specified TikTok accounts and, when new videos appear, can automatically repost them to YouTube
 - [Wiso Tracker](https://t.co/xxB3ElFC6Q) - crypto wallet tracker
 ↑ [back to top](#)
 
 ## Clients
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - AI productivity studio desktop app: smart chat, autonomous agents, 300+ assistants, unified access to frontier LLM providers; AGPL-3.0.
+- [Discord](https://discord.com) - Group chat platform; communities, voice and text, app.
 - [GigaMail](https://github.com/adecubed/gigamail) - MCP email server for AI agents: multi-account Microsoft Graph + IMAP, calendar, local search index, sender memory, permission model, data masking; local data, stdio only; Python; AGPL-3.0.
+- [Google Meet](https://meet.google.com) - Video conferencing; online meetings, Google Workspace.
 - [Inbox Zero](https://github.com/elie222/inbox-zero) - Open-source AI email assistant: auto-drafts replies in your style, bulk archive and unsubscribe, cold-email blocker, analytics and hourly digest; self-host with Docker.
+- [Jami](https://jami.net) - Private and secure messenger; peer-to-peer, app.
+- [Jitsi](https://jitsi.org) - Free video conferencing; open-source meetings, web and app.
 - [Legcord](https://github.com/legcord/legcord) - Modder's Discord client: plugins, themes, privacy
 - [Mailflare for macOS](https://github.com/hieunc229/mailflare-macos) - Fast native macOS mail app for self-hosted Mailflare servers plus Gmail, Outlook, iCloud, Yahoo and more: offline, rich text, AI writer, templates, unsubscribe; Swift; AGPL-3.0.
+- [Microsoft Teams](https://teams.microsoft.com) - Team collaboration and meetings; Microsoft 365 chat, app.
+- [SimpleX](https://simplex.chat) - Private messenger without user IDs; app and web.
+- [Skype](https://www.skype.com) - Free online meetings and video calls; app and web.
+- [Slack](https://slack.com) - Team chat and productivity platform; workspace messaging, app.
 - [Superhuman](https://superhuman.com/) - Fast email client with AI features for inbox and calendar management.
+- [Telegram](https://telegram.org) - Messenger; encrypted chats, app and web.
 - [Vencord](https://vencord.dev/) - a Discord client with cool design and features
+- [Viber](https://www.viber.com) - Messaging and calls; app and web.
+- [WeChat](https://www.wechat.com) - Messaging, calls and services; app, over 1 billion users.
+- [WhatsApp](https://www.whatsapp.com) - Encrypted messaging; app and web.
 - [xMatrix](https://github.com/LambdaLabsHQ/xmatrix) - Group chat for humans and coding agents: mention @claude/@codex etc and the agent starts on your machine in your repo; web, desktop, mobile apps + Rust CLI; FSL-1.1-ALv2.
+- [Zoom](https://zoom.us) - Video conferencing platform; meetings and calls, app and web.
 ↑ [back to top](#)
 
 ## Mailing

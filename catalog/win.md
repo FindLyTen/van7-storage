@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md) ←
 
-**Items in this section: 18**
+**Items in this section: 23**
 
 ## Contents
 - [Activators](#activators) (2)
 - [Cleanup & Files](#cleanup--files) (11)
 - [Tuning](#tuning) (4)
-- [Other](#other) (1)
+- [Other](#other) (6)
 
 ## Activators
 - [KMS Auto ++](https://kmsauto.org/) - key picking and activation
@@ -39,5 +39,10 @@
 ↑ [back to top](#)
 
 ## Other
+- [Balena Etcher](https://etcher.balena.io) - Flashes OS images to SD cards and USB drives, desktop.
 - [Ninite](https://ninite.com/) - Software installer site: pick apps, one Ninite per-app installer updates them without toolbars and bloatware; free tier and Pro for business management; proprietary web service.
+- [PortableApps](https://portableapps.com) - Portable Windows apps store; software for USB and cloud drives.
+- [Rufus](https://rufus.ie) - Bootable USB creator; writes ISO images to USB, Windows.
+- [Ventoy](https://www.ventoy.net) - Bootable USB tool; boots ISOs directly from USB.
+- [Windows Media Creation Tool](https://www.microsoft.com/en-us/software-download/windows11) - Windows 11 installation media creator; download from Microsoft.
 ↑ [back to top](#)

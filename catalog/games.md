@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) ← | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 30**
+**Items in this section: 44**
 
 ## Contents
 - [Claimers](#claimers) (14)
 - [Libraries](#libraries) (5)
 - [Mods](#mods) (8)
-- [Servers](#servers) (2)
-- [Other](#other) (1)
+- [Servers](#servers) (10)
+- [Other](#other) (7)
 
 ## Claimers
 - [Epic Store Free Games](https://store.epicgames.com/en-US/free-games) - Epic Games store free games; free PC games weekly, web.
@@ -50,10 +50,24 @@
 ↑ [back to top](#)
 
 ## Servers
+- [CubeCraft](https://www.cubecraft.net) - Minecraft minigame network; multiplayer server, Java and Bedrock.
+- [Hypixel](https://hypixel.net) - Minecraft minigame server; multiplayer server, Java edition.
+- [MinecraftServers.org](https://minecraftservers.org) - Minecraft server list; server directory and voting, web.
+- [MineMen](https://minemen.club) - Minecraft server network; multiplayer, Java edition.
 - [Mineplex](https://mineplex.com/) - Legendary network of Minecraft servers
+- [Pterodactyl](https://pterodactyl.io) - Game server hosting panel; free open-source management, web.
+- [Purpur](https://purpurmc.org) - Minecraft server fork; optimized Paper fork, Java.
+- [Spigot](https://www.spigotmc.org) - Minecraft server software and plugins; download and community, web.
 - [Steam Headless](https://github.com/Steam-Headless/docker-steam-headless) - Docker container with Steam on a server without a monitor: games + Sunshine/Moonlight streaming to any devices.
+- [Wynncraft](https://wynncraft.com) - Minecraft MMORPG server; custom quests and classes, Java.
 ↑ [back to top](#)
 
 ## Other
+- [EA App](https://www.ea.com/ea-app) - EA app; Electronic Arts games store, library and launcher, Windows.
+- [Heroic Games Launcher](https://heroicgameslauncher.com) - Game launcher for Epic, GOG and Amazon Games; desktop, open source.
+- [itch app](https://itch.io/app) - itch.io desktop client; download and manage games, desktop.
+- [Lutris](https://lutris.net) - Open gaming platform; manage and install games, Linux desktop.
+- [Minecraft Launcher](https://www.minecraft.net/en-us/download) - Minecraft Java and Bedrock launcher; download from minecraft.net.
 - [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) - NVIDIA cloud gaming service for streaming PC games to supported devices; free tier.
+- [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD) - Steam command-line tool; dedicated servers and game downloads.
 ↑ [back to top](#)
