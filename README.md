@@ -6,6 +6,8 @@ Public catalog of **2,101 tools** across **121 categories** for AI agents and au
 
 ![Items](https://img.shields.io/badge/items-2101-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
+Catalog data: CC0-1.0.
+
 ## What is this
 
 A machine-readable, login-free catalog of tools, scripts, skills and templates for AI agents and automation. Fetch any file directly — no connectors, tokens or accounts required. Use it as the "first rule" lookup before writing anything from scratch. Every entry has an `id`, `name`, `desc`, `url` and `cat`.
@@ -29,8 +31,8 @@ Raw URLs to fetch:
 
 ## Catalog
 
-| | Section | About | Items | Subsections | Human page | Machine file |
-|---|---|---|---:|---:|---|---|
+| Section | About | Items | Subsections | Human page | Machine file |
+|---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 651 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 117 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 201 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
@@ -51,7 +53,7 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](#ai-agents) (153) · [API & MCP / AI & Agents](#api-mcp) (135) · [Defense / Hacking](#defense) (115) · [Skills / AI & Agents](#skills) (93) · [Trading / Business](#trading) (78) · [Developer Tools / Development](#developer-tools) (66) · [Marketing & SEO / Business](#marketing-seo) (62) · [Editors / Development](#editors) (60) · [Monitoring / Infrastructure](#monitoring) (58) · [Cloud / Infrastructure](#cloud) (55) · [Self-hosted Tools / Automation](#self-hosted-tools) (49) · [Traffic & Firewall / Networks & Hardware](#traffic-firewall) (47)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (153) · [API & MCP / AI & Agents](catalog/ai.md#api-mcp) (135) · [Defense / Hacking](catalog/hack.md#defense) (115) · [Skills / AI & Agents](catalog/ai.md#skills) (93) · [Trading / Business](catalog/biz.md#trading) (78) · [Developer Tools / Development](catalog/dev.md#developer-tools) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing-seo) (62) · [Editors / Development](catalog/dev.md#editors) (60) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (58) · [Cloud / Infrastructure](catalog/infra.md#cloud) (55) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (49) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic-firewall) (47)
 
 ## Recently added
 
