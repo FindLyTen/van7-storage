@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 651**
+**Items in this section: 658**
 
 ## Contents
 - [Agent Memory](#agent-memory) (41)
@@ -12,12 +12,12 @@
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (5)
 - [AI Video](#ai-video) (42)
-- [API & MCP](#api--mcp) (135)
+- [API & MCP](#api--mcp) (138)
 - [Avatars & Deepfakes](#avatars--deepfakes) (4)
 - [CLI Tools](#cli-tools) (31)
 - [Collections](#collections) (35)
-- [Local Models](#local-models) (47)
-- [Routers & Gateways](#routers--gateways) (16)
+- [Local Models](#local-models) (48)
+- [Routers & Gateways](#routers--gateways) (19)
 - [Skills](#skills) (93)
 - [Voice & Transcription](#voice--transcription) (21)
 
@@ -373,6 +373,7 @@
 - [Linear MCP](https://linear.app/docs/mcp) - Official hosted Linear MCP server: agents read and update issues, projects and cycles.
 - [LinkedIn MCP Server](https://github.com/stickerdaniel/linkedin-mcp-server) - Open-source MCP server for LinkedIn: read profiles, companies, jobs and messages through your own browser session.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source AI gateway calling 100+ LLM APIs in OpenAI format with cost control, routing, budgets and fallbacks; self-host proxy or SDK
+- [Lutheos](https://lutheos.com/docs) - OpenAI/Anthropic-compatible API (lutheos.com/v1) for open models on partner GPUs; lrsk- API key from dashboard, pay per token.
 - [Mapbox MCP Server](https://github.com/mapbox/mcp-server) - Official Mapbox MCP server for geocoding, directions, isochrones, POI search and static maps.
 - [Markitdown MCP](https://github.com/trsdn/markitdown-mcp) - MCP server that converts 29+ file formats to Markdown for Claude Desktop and AI workflows.
 - [MCP Email Server](https://github.com/Wh1isper/mcp-email-server) - Full-featured multi-account MCP email server: read, search, organize and send via IMAP and SMTP on Windows, macOS and Linux; scheduled actions; Python; BSD-3-Clause.
@@ -430,9 +431,11 @@
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - Official HashiCorp MCP server for Terraform: registry docs, provider schemas and workspace operations.
 - [TikTok MCP](https://github.com/seym0n/tiktok-mcp) - MCP server for TikTok video analysis via TikNeuron API: subtitles, post details, search.
 - [Together AI](https://together.ai) - AI platform for inference, fine-tuning and GPU clusters with open models
+- [Token Harbor](https://tokenharbor.ai/docs) - AI model API with chat playground, model catalog and pricing; API key from the Token Harbor dashboard.
 - [ToolHive](https://github.com/stacklok/toolhive) - MCP platform: runs every MCP server in an isolated container, identity and access policy per request, semantic tool search (up to 85% token savings), Kubernetes operator, OTel traces; Go; Apache-2.0.
 - [ToolUniverse](https://github.com/mims-harvard/ToolUniverse) - MCP server ecosystem for AI scientists: 1000+ ML models, datasets, APIs and scientific packages via AI-Tool Interaction Protocol; tool composition, async ops; Harvard MIMS; Python; Apache-2.0.
 - [unbrowse](https://github.com/unbrowse-ai/unbrowse) - tool that lets AI agents access websites directly through hidden APIs
+- [Verboo Code](https://code.verboo.ai/en/docs/getting-started) - AI API provider with OpenAI-compatible router base URL; API key from dashboard for SDKs and coding agents (OpenCode, Cursor, Cline).
 - [Vercel MCP](https://vercel.com/docs/mcp) - Official Vercel MCP server: deploy projects, read build logs and search Vercel documentation.
 - [Vertex AI](https://cloud.google.com/vertex-ai) - Google Cloud platform for running Gemini models and custom models: endpoints, tuning, evaluation, agents.
 - [Weaviate MCP Server](https://github.com/weaviate/mcp-server-weaviate) - Official Weaviate MCP server: hybrid vector search and collection management for agents.
@@ -570,6 +573,7 @@
 - [transformers](https://github.com/huggingface/transformers) - Open-source Python library for defining, training, and running state-of-the-art ML models (text, vision, audio, multimodal) with PyTorch/TensorFlow/JAX.
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - custom engine in Swift/Metal that lets you run the large Gemma 4 model (26 billion parameters) on an ordinary Mac with just 8 GB of memory, using ~2 GB of RAM
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput LLM serving engine with PagedAttention, continuous batching and an OpenAI-compatible API.
+- [Z.ai Chat](https://chat.z.ai) - Free web AI chat and agent by Z.ai (GLM models) at chat.z.ai; no login for basic use, paid plan for heavier workloads.
 ↑ [back to top](#)
 
 ## Routers & Gateways
@@ -581,6 +585,7 @@
 - [Duck.ai](https://duck.ai/) - Private AI chat front-end by DuckDuckGo: free access to ChatGPT, Claude and other models without an account; browser-based.
 - [Groq](https://groq.com/) - the fastest and cheapest possible execution of AI requests
 - [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) - Self-hosted gateway: one OpenAI Responses-compatible API for Codex, Claude Code, OpenCode and 26 agent harnesses; sessions, streaming, files; Docker; Apache-2.0.
+- [kenari](https://kenari.id) - LLM gateway: one API key for hundreds of models with automatic provider fallback; OpenAI/Anthropic-compatible, BYOK and prepaid balance.
 - [Muse2API](https://github.com/www222fff/muse2api) - Unofficial OpenAI-compatible gateway to muse.ai: drives the muse.ai web app via browser automation (CDP) with an account-cookie pool; against muse.ai ToS; MIT.
 - [OminiBridge](https://github.com/AsymAlwali/OminiBridge) - Ultra-lightweight open-source proxy abstraction layer unifying AI models and live search behind one API/SDK for humans and autonomous agents; SSRF-safe; TypeScript and Python; MIT.
 - [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - free AI gateway with a single connection point that unifies 160+ AI model providers and can automatically switch between them when limits run out
@@ -588,7 +593,9 @@
 - [OmniRoute (ChrisCompton)](https://github.com/ChrisCompton/omniroute) - Fork of cheaper-inference/OmniRoute: AI gateway for multi-provider LLMs with OpenAI-compatible endpoint, routing, load balancing, retries, caching and observability.
 - [Open Higgsfield AI](https://github.com/Anil-matcha/Open-Higgsfield-AI) - Open platform for video and image generation (a Higgsfield clone)
 - [OpenCodex](https://github.com/lidge-jun/opencodex) - A universal proxy provider for OpenAI Codex and Claude Code: connect any LLM (Claude, Gemini, Grok, DeepSeek, Ollama) to Codex CLI/App/SDK and Claude Code.
+- [OpenGateway](https://opengateway.ai/api-docs) - LLM API gateway routing chat to OpenAI, Anthropic, Google and other creators via one base URL and Bearer key; public model list.
 - [OpenRouter](https://openrouter.ai/) - Unified API and web chat for 500+ models from 80+ providers: automatic routing and fallbacks, per-model pricing, data policies, ranked models; REST API with own key, paid per token.
+- [ZenMux](https://zenmux.ai/platform/management) - Unified API gateway for 100+ AI models from many providers; OpenAI/Anthropic/Vertex-compatible base URL, one API key after signup, paid plans.
 ↑ [back to top](#)
 
 ## Skills

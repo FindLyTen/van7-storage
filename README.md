@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,101 tools** across **121 categories** for AI agents and automation.
+Public catalog of **2,109 tools** across **121 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2101-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2109-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,12 +33,12 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 651 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 658 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 117 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 201 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 41 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 104 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 171 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 172 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 62 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 17 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 187 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
@@ -53,18 +53,10 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (153) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (135) · [Defense / Hacking](catalog/hack.md#defense) (115) · [Skills / AI & Agents](catalog/ai.md#skills) (93) · [Trading / Business](catalog/biz.md#trading) (78) · [Developer Tools / Development](catalog/dev.md#developer-tools) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (62) · [Editors / Development](catalog/dev.md#editors) (60) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (58) · [Cloud / Infrastructure](catalog/infra.md#cloud) (55) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (49) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (47)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (153) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (138) · [Defense / Hacking](catalog/hack.md#defense) (115) · [Skills / AI & Agents](catalog/ai.md#skills) (93) · [Trading / Business](catalog/biz.md#trading) (78) · [Developer Tools / Development](catalog/dev.md#developer-tools) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (62) · [Editors / Development](catalog/dev.md#editors) (61) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (58) · [Cloud / Infrastructure](catalog/infra.md#cloud) (55) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (49) · [Local Models / AI & Agents](catalog/ai.md#local-models) (48)
 
 ## Recently added
 
-- [PubMed](https://pubmed.ncbi.nlm.nih.gov) - NCBI database of biomedical and life-science literature with an E-utilities API.
-- [Semantic Scholar](https://www.semanticscholar.org) - AI-powered academic search engine with an API for papers, citations and authors.
-- [arXiv](https://arxiv.org) - Open preprint server for physics, mathematics, computer science and related fields.
-- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) - Curated tutorials that teach programming by rebuilding databases, shells and other tools from scratch.
-- [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) - Microsoft's command-line package manager for installing and updating Windows applications.
-- [Stockfish](https://stockfishchess.org) - Strong open-source chess engine used by analysis tools and online platforms.
-- [Apache Superset](https://superset.apache.org) - Open-source BI platform for exploring and visualising data with SQL Lab, dashboards and many chart types.
-- [Restic](https://restic.net) - Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.
 - [GitLab MCP Server](https://github.com/zereight/gitlab-mcp) - MCP server for GitLab: browse projects, manage merge requests, issues and pipelines from an agent.
 - [Mailspring](https://www.getmailspring.com) - Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.
 - [Krita](https://krita.org) - Open-source digital painting application for illustrators, with brush engines and 2D animation support.
@@ -72,6 +64,14 @@ Raw URLs to fetch:
 - [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
 - [npm](https://www.npmjs.com) - The JavaScript package registry and CLI used to install and publish Node packages.
 - [Blender](https://www.blender.org) - Open-source 3D creation suite for modeling, animation, rendering, VFX and video editing.
+- [ZenMux](https://zenmux.ai/platform/management) - Unified API gateway for 100+ AI models from many providers; OpenAI/Anthropic/Vertex-compatible base URL, one API key after signup, paid plans.
+- [OpenGateway](https://opengateway.ai/api-docs) - LLM API gateway routing chat to OpenAI, Anthropic, Google and other creators via one base URL and Bearer key; public model list.
+- [Verboo Code](https://code.verboo.ai/en/docs/getting-started) - AI API provider with OpenAI-compatible router base URL; API key from dashboard for SDKs and coding agents (OpenCode, Cursor, Cline).
+- [Token Harbor](https://tokenharbor.ai/docs) - AI model API with chat playground, model catalog and pricing; API key from the Token Harbor dashboard.
+- [Lutheos](https://lutheos.com/docs) - OpenAI/Anthropic-compatible API (lutheos.com/v1) for open models on partner GPUs; lrsk- API key from dashboard, pay per token.
+- [kenari](https://kenari.id) - LLM gateway: one API key for hundreds of models with automatic provider fallback; OpenAI/Anthropic-compatible, BYOK and prepaid balance.
+- [Qoder](https://qoder.com) - Agentic coding IDE/CLI with autonomous agents, context engineering and MCP; desktop app, JetBrains plugin and terminal CLI; free trial then paid.
+- [Z.ai Chat](https://chat.z.ai) - Free web AI chat and agent by Z.ai (GLM models) at chat.z.ai; no login for basic use, paid plan for heavier workloads.
 
 ## How to read an entry
 

@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 171**
+**Items in this section: 172**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (3)
 - [Developer Tools](#developer-tools) (66)
-- [Editors](#editors) (60)
+- [Editors](#editors) (61)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
 - [Visualization](#visualization) (10)
@@ -146,6 +146,7 @@
 - [PostgreSQL](https://www.postgresql.org/) - Advanced open-source relational database with rich types and extensions; free, PostgreSQL license.
 - [PyCharm](https://www.jetbrains.com/pycharm/) - JetBrains Python IDE: debugger, virtualenv/conda, scientific tools, web frameworks; free Community edition plus paid Professional.
 - [pytest](https://pytest.org) - Python testing framework with fixtures, parametrization and a large plugin ecosystem.
+- [Qoder](https://qoder.com) - Agentic coding IDE/CLI with autonomous agents, context engineering and MCP; desktop app, JetBrains plugin and terminal CLI; free trial then paid.
 - [Redis](https://redis.io/) - In-memory data store used as cache, queue and pub/sub; free self-hosted, paid Redis Cloud.
 - [Replit](https://replit.com/) - Browser IDE and cloud dev platform: run any language, AI agent, deployments, databases; free tier plus paid plans.
 - [Repolyze](https://repolyze.app/) - Rust CLI/TUI for analyzing git repositories: contributor statistics, activity heatmap, size metrics, repo comparison, analysis of GitHub repos without cloning.

@@ -79,6 +79,7 @@
 {"id":"it_1793399126323031","name":"PostgreSQL","url":"https://www.postgresql.org/","desc":"Advanced open-source relational database with rich types and extensions; free, PostgreSQL license.","cat":"dev_edit"},
 {"id":"it_1793399126323003","name":"PyCharm","url":"https://www.jetbrains.com/pycharm/","desc":"JetBrains Python IDE: debugger, virtualenv/conda, scientific tools, web frameworks; free Community edition plus paid Professional.","cat":"dev_edit"},
 {"id":"it_1794671930221496773","name":"pytest","url":"https://pytest.org","desc":"Python testing framework with fixtures, parametrization and a large plugin ecosystem.","cat":"dev_edit"},
+{"id":"it_1794696484466742802","name":"Qoder","url":"https://qoder.com","desc":"Agentic coding IDE/CLI with autonomous agents, context engineering and MCP; desktop app, JetBrains plugin and terminal CLI; free trial then paid.","cat":"dev_edit"},
 {"id":"it_1793399126323034","name":"Redis","url":"https://redis.io/","desc":"In-memory data store used as cache, queue and pub/sub; free self-hosted, paid Redis Cloud.","cat":"dev_edit"},
 {"id":"it_1793399532693002","name":"Replit","url":"https://replit.com/","desc":"Browser IDE and cloud dev platform: run any language, AI agent, deployments, databases; free tier plus paid plans.","cat":"dev_edit"},
 {"id":"it_1790941178332","name":"Repolyze","url":"https://repolyze.app/","desc":"Rust CLI/TUI for analyzing git repositories: contributor statistics, activity heatmap, size metrics, repo comparison, analysis of GitHub repos without cloning.","cat":"dev_edit"},
