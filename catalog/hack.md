@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 187**
+**Items in this section: 188**
 
 ## Contents
-- [Brute Force](#brute-force) (5)
+- [Brute Force](#brute-force) (6)
 - [DDoS](#ddos) (2)
 - [Defense](#defense) (115)
 - [Pentest](#pentest) (39)
@@ -20,6 +20,7 @@
 - [Hydra (THC)](https://github.com/vanhauser-thc/thc-hydra) - Network login brute-forcer over protocols: SSH, FTP, HTTP forms, RDP, SMB, MySQL and dozens of others. Parallel, fast, a pentest standard.
 - [John the Ripper](https://www.openwall.com/john/) - Classic hash brute-forcer: hundreds of Unix/Windows/DB/archive formats, wordlist/rules/GPU modes. Jumbo build.
 - [Medusa](https://github.com/jmk-foofus/medusa) - Parallel modular login brute-forcer for many protocols; free, GPL-2.0; for authorized testing.
+- [Ncrack](https://nmap.org/ncrack/) - High-speed network authentication cracker; CLI tool.
 - [Ophcrack](https://ophcrack.sourceforge.io/) - Windows password cracker using rainbow tables; free, GPL.
 ↑ [back to top](#)
 

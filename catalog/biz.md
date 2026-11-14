@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 228**
+**Items in this section: 238**
 
 ## Contents
 - [CRM](#crm) (13)
@@ -12,8 +12,8 @@
 - [Jobs](#jobs) (18)
 - [Marketing & SEO](#marketing--seo) (62)
 - [Payments](#payments) (16)
-- [Real Estate](#real-estate) (2)
-- [Shops](#shops) (2)
+- [Real Estate](#real-estate) (6)
+- [Shops](#shops) (8)
 - [Startup Funds](#startup-funds) (10)
 - [Tenders & Procurement](#tenders--procurement) (11)
 - [Trading](#trading) (78)
@@ -155,12 +155,22 @@
 
 ## Real Estate
 - [AtHome Japan](https://www.athome.co.jp/) - Japan's largest real estate database
+- [Cian](https://www.cian.ru) - Russian real estate listings; apartments for sale and rent, web.
+- [Idealista](https://www.idealista.com) - Real estate portal for Spain and Southern Europe; sales and rentals, web.
 - [Micro Real Estate](https://github.com/microrealestate/microrealestate) - Free rental property management for landlords: apartments, tenants, agreements from templates, rent tracking, tenant communication docs.
+- [Realtor.com](https://www.realtor.com) - US real estate listings; homes for sale and rent, web.
+- [Rightmove](https://www.rightmove.co.uk) - UK property portal; homes for sale and rent, web.
 ↑ [back to top](#)
 
 ## Shops
+- [eBay](https://www.ebay.com) - eBay marketplace; auctions and fixed-price sales, web.
+- [Gumroad](https://gumroad.com) - Creator commerce platform; sell digital products and memberships.
 - [HStore](https://hstore.site/) - Store of digital goods and keys
+- [OpenCart](https://www.opencart.com) - Open-source shopping cart; online store solution, self-hosted.
+- [PrestaShop](https://www.prestashop.com) - E-commerce platform; online store, self-hosted.
+- [Shopify](https://www.shopify.com) - E-commerce platform; online store builder, web.
 - [TaoBao](https://www.taobao.com/) - Giant Chinese marketplace
+- [WooCommerce](https://woocommerce.com) - WordPress e-commerce plugin; online store, self-hosted.
 ↑ [back to top](#)
 
 ## Startup Funds

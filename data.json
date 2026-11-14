@@ -16432,6 +16432,706 @@
    "desc": "Create, manipulate and optimize GIF images; GitHub repo.",
    "url": "https://github.com/kohler/gifsicle",
    "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698831724161722",
+   "name": "BunnyCDN",
+   "desc": "CDN content delivery network; pay-as-you-go, web.",
+   "url": "https://bunnycdn.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794698831724161723",
+   "name": "Adobe Fonts",
+   "desc": "Adobe font library; web and desktop fonts, subscription.",
+   "url": "https://fonts.adobe.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161724",
+   "name": "Fontsquirrel",
+   "desc": "Free fonts; quality free and commercial fonts, web.",
+   "url": "https://www.fontsquirrel.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161725",
+   "name": "DaFont",
+   "desc": "Fonts to download; categorized free fonts, web.",
+   "url": "https://www.dafont.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161726",
+   "name": "MyFonts",
+   "desc": "Font marketplace; buy and download fonts, web.",
+   "url": "https://www.myfonts.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161727",
+   "name": "Font Library",
+   "desc": "Font library; free and open fonts, web.",
+   "url": "https://fontlibrary.org",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161728",
+   "name": "Typewolf",
+   "desc": "Typography recommendations; font examples in use, web.",
+   "url": "https://www.typewolf.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161729",
+   "name": "1001Fonts",
+   "desc": "Free font downloads; curated font library since 2001.",
+   "url": "https://www.1001fonts.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161730",
+   "name": "CDNFonts",
+   "desc": "Free font downloads; web font library.",
+   "url": "https://fonts.cdnfonts.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161731",
+   "name": "FontMeme",
+   "desc": "Fonts and typography resource; text effects and font generator.",
+   "url": "https://fontmeme.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161732",
+   "name": "FontSpace",
+   "desc": "Free fonts; 170,000 fonts to download, web.",
+   "url": "https://www.fontspace.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161733",
+   "name": "FontsArena",
+   "desc": "Font archive and downloads; free fonts, web.",
+   "url": "https://fontsarena.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794698831724161734",
+   "name": "BorgBackup",
+   "desc": "Deduplicating encrypted backup tool; CLI, local and offsite.",
+   "url": "https://www.borgbackup.org",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161735",
+   "name": "Kopia",
+   "desc": "Encrypted backup tool; desktop and CLI, cloud destinations.",
+   "url": "https://kopia.io",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161736",
+   "name": "Duplicati",
+   "desc": "Backup software; encrypted backups to cloud and local, desktop.",
+   "url": "https://www.duplicati.com",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161737",
+   "name": "Timeshift",
+   "desc": "Linux system restore tool; filesystem snapshots, GitHub repo.",
+   "url": "https://github.com/teejee2008/timeshift",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161738",
+   "name": "Velero",
+   "desc": "Kubernetes backup and restore; cluster migration tool.",
+   "url": "https://velero.io",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161739",
+   "name": "Rclone",
+   "desc": "File synchronization tool; cloud storage CLI, many providers.",
+   "url": "https://rclone.org",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161740",
+   "name": "FreeFileSync",
+   "desc": "File synchronization and backup; folder comparison, desktop.",
+   "url": "https://freefilesync.org",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161741",
+   "name": "Backblaze",
+   "desc": "Cloud backup and storage; B2 storage and computer backup, web.",
+   "url": "https://www.backblaze.com",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161742",
+   "name": "CrashPlan",
+   "desc": "Enterprise backup and recovery; endpoint backup, web.",
+   "url": "https://www.crashplan.com",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161743",
+   "name": "iDrive",
+   "desc": "Cloud backup and storage; home and business plans, web.",
+   "url": "https://www.idrive.com",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161744",
+   "name": "wal-g",
+   "desc": "PostgreSQL backup and restoration; archival for cloud databases.",
+   "url": "https://github.com/wal-g/wal-g",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161745",
+   "name": "Barman",
+   "desc": "PostgreSQL backup and recovery manager; CLI tool.",
+   "url": "https://pgbarman.org",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698831724161746",
+   "name": "Hypixel",
+   "desc": "Minecraft minigame server; multiplayer server, Java edition.",
+   "url": "https://hypixel.net",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698831724161747",
+   "name": "Wynncraft",
+   "desc": "Minecraft MMORPG server; custom quests and classes, Java.",
+   "url": "https://wynncraft.com",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698831724161748",
+   "name": "CubeCraft",
+   "desc": "Minecraft minigame network; multiplayer server, Java and Bedrock.",
+   "url": "https://www.cubecraft.net",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698831724161749",
+   "name": "MineMen",
+   "desc": "Minecraft server network; multiplayer, Java edition.",
+   "url": "https://minemen.club",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698831724161750",
+   "name": "Pterodactyl",
+   "desc": "Game server hosting panel; free open-source management, web.",
+   "url": "https://pterodactyl.io",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698831724161751",
+   "name": "Purpur",
+   "desc": "Minecraft server fork; optimized Paper fork, Java.",
+   "url": "https://purpurmc.org",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698831724161752",
+   "name": "Spigot",
+   "desc": "Minecraft server software and plugins; download and community, web.",
+   "url": "https://www.spigotmc.org",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698831724161753",
+   "name": "MinecraftServers.org",
+   "desc": "Minecraft server list; server directory and voting, web.",
+   "url": "https://minecraftservers.org",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698831724161754",
+   "name": "Shopify",
+   "desc": "E-commerce platform; online store builder, web.",
+   "url": "https://www.shopify.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794698831724161755",
+   "name": "WooCommerce",
+   "desc": "WordPress e-commerce plugin; online store, self-hosted.",
+   "url": "https://woocommerce.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794698831724161756",
+   "name": "OpenCart",
+   "desc": "Open-source shopping cart; online store solution, self-hosted.",
+   "url": "https://www.opencart.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794698831724161757",
+   "name": "PrestaShop",
+   "desc": "E-commerce platform; online store, self-hosted.",
+   "url": "https://www.prestashop.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794698831724161758",
+   "name": "Gumroad",
+   "desc": "Creator commerce platform; sell digital products and memberships.",
+   "url": "https://gumroad.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794698831724161759",
+   "name": "eBay",
+   "desc": "eBay marketplace; auctions and fixed-price sales, web.",
+   "url": "https://www.ebay.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794698831724161760",
+   "name": "Realtor.com",
+   "desc": "US real estate listings; homes for sale and rent, web.",
+   "url": "https://www.realtor.com",
+   "cat": "biz_realty"
+  },
+  {
+   "id": "it_1794698831724161761",
+   "name": "Rightmove",
+   "desc": "UK property portal; homes for sale and rent, web.",
+   "url": "https://www.rightmove.co.uk",
+   "cat": "biz_realty"
+  },
+  {
+   "id": "it_1794698831724161762",
+   "name": "Idealista",
+   "desc": "Real estate portal for Spain and Southern Europe; sales and rentals, web.",
+   "url": "https://www.idealista.com",
+   "cat": "biz_realty"
+  },
+  {
+   "id": "it_1794698831724161763",
+   "name": "Cian",
+   "desc": "Russian real estate listings; apartments for sale and rent, web.",
+   "url": "https://www.cian.ru",
+   "cat": "biz_realty"
+  },
+  {
+   "id": "it_1794698831724161764",
+   "name": "Slack",
+   "desc": "Team chat and productivity platform; workspace messaging, app.",
+   "url": "https://slack.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161765",
+   "name": "Discord",
+   "desc": "Group chat platform; communities, voice and text, app.",
+   "url": "https://discord.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161766",
+   "name": "Zoom",
+   "desc": "Video conferencing platform; meetings and calls, app and web.",
+   "url": "https://zoom.us",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161767",
+   "name": "Microsoft Teams",
+   "desc": "Team collaboration and meetings; Microsoft 365 chat, app.",
+   "url": "https://teams.microsoft.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161768",
+   "name": "Google Meet",
+   "desc": "Video conferencing; online meetings, Google Workspace.",
+   "url": "https://meet.google.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161769",
+   "name": "Jitsi",
+   "desc": "Free video conferencing; open-source meetings, web and app.",
+   "url": "https://jitsi.org",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161770",
+   "name": "Duolingo",
+   "desc": "Language learning app and website; free and subscription.",
+   "url": "https://www.duolingo.com",
+   "cat": "edu_courses"
+  },
+  {
+   "id": "it_1794698831724161771",
+   "name": "Wikipedia",
+   "desc": "Free encyclopedia; wiki articles, web.",
+   "url": "https://www.wikipedia.org",
+   "cat": "edu_res"
+  },
+  {
+   "id": "it_1794698831724161772",
+   "name": "OpenStax",
+   "desc": "Free open textbooks; college and school textbooks, web.",
+   "url": "https://openstax.org",
+   "cat": "edu_lib"
+  },
+  {
+   "id": "it_1794698831724161773",
+   "name": "Cloudflare",
+   "desc": "CDN, DDoS protection and developer platform; free and paid tiers, web.",
+   "url": "https://www.cloudflare.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794698831724161774",
+   "name": "PortableApps",
+   "desc": "Portable Windows apps store; software for USB and cloud drives.",
+   "url": "https://portableapps.com",
+   "cat": "win"
+  },
+  {
+   "id": "it_1794698831724161775",
+   "name": "Rufus",
+   "desc": "Bootable USB creator; writes ISO images to USB, Windows.",
+   "url": "https://rufus.ie",
+   "cat": "win"
+  },
+  {
+   "id": "it_1794698831724161776",
+   "name": "Ventoy",
+   "desc": "Bootable USB tool; boots ISOs directly from USB.",
+   "url": "https://www.ventoy.net",
+   "cat": "win"
+  },
+  {
+   "id": "it_1794698831724161777",
+   "name": "Balena Etcher",
+   "desc": "Flashes OS images to SD cards and USB drives, desktop.",
+   "url": "https://etcher.balena.io",
+   "cat": "win"
+  },
+  {
+   "id": "it_1794698831724161778",
+   "name": "Windows Media Creation Tool",
+   "desc": "Windows 11 installation media creator; download from Microsoft.",
+   "url": "https://www.microsoft.com/en-us/software-download/windows11",
+   "cat": "win"
+  },
+  {
+   "id": "it_1794698831724161779",
+   "name": "7-Zip",
+   "desc": "File archiver for Windows; high compression, open source.",
+   "url": "https://www.7-zip.org",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698831724161780",
+   "name": "EA App",
+   "desc": "EA app; Electronic Arts games store, library and launcher, Windows.",
+   "url": "https://www.ea.com/ea-app",
+   "cat": "games"
+  },
+  {
+   "id": "it_1794698831724161781",
+   "name": "itch app",
+   "desc": "itch.io desktop client; download and manage games, desktop.",
+   "url": "https://itch.io/app",
+   "cat": "games"
+  },
+  {
+   "id": "it_1794698831724161782",
+   "name": "Heroic Games Launcher",
+   "desc": "Game launcher for Epic, GOG and Amazon Games; desktop, open source.",
+   "url": "https://heroicgameslauncher.com",
+   "cat": "games"
+  },
+  {
+   "id": "it_1794698831724161783",
+   "name": "Lutris",
+   "desc": "Open gaming platform; manage and install games, Linux desktop.",
+   "url": "https://lutris.net",
+   "cat": "games"
+  },
+  {
+   "id": "it_1794698831724161784",
+   "name": "SteamCMD",
+   "desc": "Steam command-line tool; dedicated servers and game downloads.",
+   "url": "https://developer.valvesoftware.com/wiki/SteamCMD",
+   "cat": "games"
+  },
+  {
+   "id": "it_1794698831724161785",
+   "name": "Minecraft Launcher",
+   "desc": "Minecraft Java and Bedrock launcher; download from minecraft.net.",
+   "url": "https://www.minecraft.net/en-us/download",
+   "cat": "games"
+  },
+  {
+   "id": "it_1794698831724161786",
+   "name": "VirusTotal",
+   "desc": "URL and file scanner; multi-engine malware analysis, web.",
+   "url": "https://www.virustotal.com",
+   "cat": "osint_web"
+  },
+  {
+   "id": "it_1794698831724161787",
+   "name": "Aleph",
+   "desc": "OCCRP investigative data platform; public records and documents search, web.",
+   "url": "https://aleph.occrp.org",
+   "cat": "osint_leak"
+  },
+  {
+   "id": "it_1794698831724161788",
+   "name": "OpenCorporates",
+   "desc": "Company data registry; corporate records and officers, web.",
+   "url": "https://opencorporates.com",
+   "cat": "osint"
+  },
+  {
+   "id": "it_1794698831724161789",
+   "name": "OpenSanctions",
+   "desc": "Sanctions and PEP watchlists; open regulatory data, web.",
+   "url": "https://www.opensanctions.org",
+   "cat": "osint_leak"
+  },
+  {
+   "id": "it_1794698831724161790",
+   "name": "Sketch",
+   "desc": "Vector design tool for macOS; UI design and prototyping, app.",
+   "url": "https://www.sketch.com",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_1794698831724161791",
+   "name": "Inkscape",
+   "desc": "Vector graphics editor; open-source SVG editor, desktop.",
+   "url": "https://inkscape.org",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_1794698831724161792",
+   "name": "Uizard",
+   "desc": "AI UI design tool; wireframes and prototypes from text, web.",
+   "url": "https://uizard.io",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_1794698831724161793",
+   "name": "IFTTT",
+   "desc": "If This Then That; app and service automation, web.",
+   "url": "https://ifttt.com",
+   "cat": "auto"
+  },
+  {
+   "id": "it_1794698831724161794",
+   "name": "Power Automate",
+   "desc": "Microsoft cloud automation; workflows across apps and services, web.",
+   "url": "https://powerautomate.microsoft.com",
+   "cat": "auto"
+  },
+  {
+   "id": "it_1794698831724161795",
+   "name": "BotFather",
+   "desc": "Telegram bot creator; official bot for creating bots, Telegram.",
+   "url": "https://t.me/BotFather",
+   "cat": "chat_bots"
+  },
+  {
+   "id": "it_1794698831724161796",
+   "name": "Chatbase",
+   "desc": "Customer-facing AI agent for support and sales; web platform.",
+   "url": "https://www.chatbase.co",
+   "cat": "chat_bots"
+  },
+  {
+   "id": "it_1794698831724161797",
+   "name": "ManyChat",
+   "desc": "Chatbot builder for WhatsApp, Instagram and Messenger; web platform.",
+   "url": "https://manychat.com",
+   "cat": "chat_bots"
+  },
+  {
+   "id": "it_1794698831724161798",
+   "name": "Dialogflow",
+   "desc": "Customer experience agent studio; Google Cloud, web.",
+   "url": "https://cloud.google.com/dialogflow",
+   "cat": "chat_bots"
+  },
+  {
+   "id": "it_1794698831724161799",
+   "name": "Rasa",
+   "desc": "AI agent platform for product teams; web.",
+   "url": "https://rasa.com",
+   "cat": "chat_bots"
+  },
+  {
+   "id": "it_1794698831724161800",
+   "name": "Botpress",
+   "desc": "Chatbot builder platform; visual flow builder, web and self-hosted.",
+   "url": "https://botpress.com",
+   "cat": "chat_bots"
+  },
+  {
+   "id": "it_1794698831724161801",
+   "name": "Landbot",
+   "desc": "AI agent and chatbot builder for WhatsApp and web; web platform.",
+   "url": "https://landbot.io",
+   "cat": "chat_bots"
+  },
+  {
+   "id": "it_1794698831724161802",
+   "name": "Skype",
+   "desc": "Free online meetings and video calls; app and web.",
+   "url": "https://www.skype.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161803",
+   "name": "Viber",
+   "desc": "Messaging and calls; app and web.",
+   "url": "https://www.viber.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161804",
+   "name": "WhatsApp",
+   "desc": "Encrypted messaging; app and web.",
+   "url": "https://www.whatsapp.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161805",
+   "name": "SimpleX",
+   "desc": "Private messenger without user IDs; app and web.",
+   "url": "https://simplex.chat",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161806",
+   "name": "Jami",
+   "desc": "Private and secure messenger; peer-to-peer, app.",
+   "url": "https://jami.net",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161807",
+   "name": "WeChat",
+   "desc": "Messaging, calls and services; app, over 1 billion users.",
+   "url": "https://www.wechat.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161808",
+   "name": "Telegram",
+   "desc": "Messenger; encrypted chats, app and web.",
+   "url": "https://telegram.org",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698831724161809",
+   "name": "Helix",
+   "desc": "Helix editor; modal terminal text editor, CLI.",
+   "url": "https://helix-editor.com",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794698831724161810",
+   "name": "Codeberg",
+   "desc": "Git forge based on Forgejo; Git hosting and code review, web.",
+   "url": "https://codeberg.org",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698831724161811",
+   "name": "Forgejo",
+   "desc": "Git forge; self-hosted Git hosting, open source.",
+   "url": "https://forgejo.org",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698831724161812",
+   "name": "Ncrack",
+   "desc": "High-speed network authentication cracker; CLI tool.",
+   "url": "https://nmap.org/ncrack/",
+   "cat": "hack_brute"
+  },
+  {
+   "id": "it_1794698831724161813",
+   "name": "Linode",
+   "desc": "VPS and cloud hosting; Linux virtual servers, web.",
+   "url": "https://www.linode.com",
+   "cat": "infra_vps_rent"
+  },
+  {
+   "id": "it_1794698831724161814",
+   "name": "Hetzner",
+   "desc": "Dedicated servers, cloud and hosting from Germany; web.",
+   "url": "https://www.hetzner.com",
+   "cat": "infra_vps_rent"
+  },
+  {
+   "id": "it_1794698831724161815",
+   "name": "OVHcloud",
+   "desc": "Cloud computing and web hosting; web.",
+   "url": "https://www.ovhcloud.com",
+   "cat": "infra_vps_rent"
+  },
+  {
+   "id": "it_1794698831724161816",
+   "name": "ExifData",
+   "desc": "View, edit and remove image EXIF data; web.",
+   "url": "https://exifdata.com",
+   "cat": "osint_photo"
+  },
+  {
+   "id": "it_1794698831724161817",
+   "name": "FotoForensics",
+   "desc": "Image forensics; photo analysis, web.",
+   "url": "https://fotoforensics.com",
+   "cat": "osint_photo"
+  },
+  {
+   "id": "it_1794698831724161818",
+   "name": "TGStat",
+   "desc": "Telegram channels catalog and analytics; public channel stats, web.",
+   "url": "https://tgstat.com",
+   "cat": "osint_tg"
+  },
+  {
+   "id": "it_1794698831724161819",
+   "name": "TelePulse",
+   "desc": "Telegram channels directory; public TG stats, web.",
+   "url": "https://telepulse.net",
+   "cat": "osint_tg"
+  },
+  {
+   "id": "it_1794698831724161820",
+   "name": "CPU-Z",
+   "desc": "CPU and system information utility; Windows desktop.",
+   "url": "https://www.cpuid.com/softwares/cpu-z.html",
+   "cat": "net_hw"
+  },
+  {
+   "id": "it_1794698831724161821",
+   "name": "GPU-Z",
+   "desc": "Graphics card information utility; Windows desktop.",
+   "url": "https://www.techpowerup.com/gpuz",
+   "cat": "net_hw"
   }
  ]
 }

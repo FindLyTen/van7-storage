@@ -4,16 +4,17 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 64**
+**Items in this section: 65**
 
 ## Contents
-- [Compression](#compression) (11)
+- [Compression](#compression) (12)
 - [Images](#images) (6)
 - [OCR](#ocr) (16)
 - [Torrents & Downloads](#torrents--downloads) (8)
 - [Video Editing](#video-editing) (23)
 
 ## Compression
+- [7-Zip](https://www.7-zip.org) - File archiver for Windows; high compression, open source.
 - [compressO](https://github.com/codeforreal1/compressO) - free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss
 - [Compressor.io](https://compressor.io) - Image optimization; JPEG and PNG compressor, web.
 - [gifsicle](https://github.com/kohler/gifsicle) - Create, manipulate and optimize GIF images; GitHub repo.

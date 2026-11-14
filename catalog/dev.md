@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 172**
+**Items in this section: 187**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
-- [Data Recovery](#data-recovery) (3)
-- [Developer Tools](#developer-tools) (66)
-- [Editors](#editors) (61)
+- [Data Recovery](#data-recovery) (15)
+- [Developer Tools](#developer-tools) (68)
+- [Editors](#editors) (62)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
 - [Visualization](#visualization) (10)
@@ -28,9 +28,21 @@
 ↑ [back to top](#)
 
 ## Data Recovery
+- [Backblaze](https://www.backblaze.com) - Cloud backup and storage; B2 storage and computer backup, web.
+- [Barman](https://pgbarman.org) - PostgreSQL backup and recovery manager; CLI tool.
+- [BorgBackup](https://www.borgbackup.org) - Deduplicating encrypted backup tool; CLI, local and offsite.
+- [CrashPlan](https://www.crashplan.com) - Enterprise backup and recovery; endpoint backup, web.
 - [DataRecover](https://datarecover.ikramov.pro/) - search and recovery of data from flash drives, memory cards, raw volumes and disk images
 - [Duplicacy](https://github.com/gilbertchen/duplicacy) - Cross-platform backup with deduplication: incremental snapshots, encryption, lots of backends (S3, Mega, clouds).
+- [Duplicati](https://www.duplicati.com) - Backup software; encrypted backups to cloud and local, desktop.
+- [FreeFileSync](https://freefilesync.org) - File synchronization and backup; folder comparison, desktop.
+- [iDrive](https://www.idrive.com) - Cloud backup and storage; home and business plans, web.
+- [Kopia](https://kopia.io) - Encrypted backup tool; desktop and CLI, cloud destinations.
+- [Rclone](https://rclone.org) - File synchronization tool; cloud storage CLI, many providers.
 - [Restic](https://restic.net) - Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.
+- [Timeshift](https://github.com/teejee2008/timeshift) - Linux system restore tool; filesystem snapshots, GitHub repo.
+- [Velero](https://velero.io) - Kubernetes backup and restore; cluster migration tool.
+- [wal-g](https://github.com/wal-g/wal-g) - PostgreSQL backup and restoration; archival for cloud databases.
 ↑ [back to top](#)
 
 ## Developer Tools
@@ -46,6 +58,7 @@
 - [Buildkite](https://buildkite.com) - CI/CD platform that runs builds on your own agents with pipelines defined in YAML.
 - [Chapar](https://github.com/chapar-rest/chapar) - Fast native API client for REST, gRPC, WebSocket, and GraphQL; local-first Postman alternative.
 - [CircleCI](https://circleci.com) - Cloud CI/CD service with configurable pipelines, parallelism and Docker support.
+- [Codeberg](https://codeberg.org) - Git forge based on Forgejo; Git hosting and code review, web.
 - [CodeRabbit](https://www.coderabbit.ai/) - Independent AI code review with PR triage, change explanations, and continuous security monitoring.
 - [csp](https://github.com/Point72/csp) - High-performance reactive stream processing library in C++ and Python for event-driven realtime and simulation workloads.
 - [Dagger](https://dagger.io) - Programmable CI/CD engine that builds pipelines as code in containers, locally or in CI.
@@ -57,6 +70,7 @@
 - [E2B](https://e2b.dev/) - Isolated cloud machines for AI agents to run code, browse, and use tools.
 - [ESLint](https://eslint.org) - Pluggable linter for JavaScript and TypeScript with configurable rules and autofix.
 - [Firecracker](https://firecracker-microvm.github.io/) - Open-source microVM virtualization (KVM) for secure, fast serverless workloads; underlies AWS Lambda microVMs. Apache 2.0.
+- [Forgejo](https://forgejo.org) - Git forge; self-hosted Git hosting, open source.
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) - List of free software development services and cloud tiers.
 - [GitLab CI/CD](https://docs.gitlab.com/ci/) - GitLab's built-in pipelines: YAML jobs, runners, environments and deployment controls.
 - [Google Workspace CLI](https://github.com/googleworkspace/cli) - Command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, and Admin, built from Google Discovery Service.
@@ -128,6 +142,7 @@
 - [GNU Make](https://www.gnu.org/software/make/) - Standard build automation tool reading Makefiles; preinstalled almost everywhere; free, GPL.
 - [Google Colab](https://colab.research.google.com/) - Hosted Jupyter notebooks in the browser with free GPUs/TPUs and built-in AI assistance; Google account, free tier plus Pro.
 - [Gradle](https://gradle.org/) - Build automation for JVM, Android and multi-language projects: incremental builds, dependency cache; free, Apache-2.0.
+- [Helix](https://helix-editor.com) - Helix editor; modal terminal text editor, CLI.
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) - JetBrains Java/Kotlin IDE with Maven/Gradle support, refactoring and debugger; free Community edition plus paid Ultimate.
 - [Jest](https://jestjs.io/) - JavaScript testing framework by Meta: unit tests, snapshots, mocking, coverage; free, MIT.
 - [Jira](https://www.atlassian.com/software/jira) - Atlassian issue and project tracking: boards, backlogs, workflows; free tier for small teams plus paid.

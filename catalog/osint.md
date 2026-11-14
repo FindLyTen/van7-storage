@@ -4,22 +4,22 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 111**
+**Items in this section: 119**
 
 ## Contents
 - [By Email](#by-email) (10)
 - [By Phone Number](#by-phone-number) (5)
-- [By Photo](#by-photo) (8)
+- [By Photo](#by-photo) (10)
 - [By Username](#by-username) (7)
 - [By Video](#by-video) (8)
 - [Collections](#collections) (8)
 - [Frameworks](#frameworks) (21)
 - [GEOINT](#geoint) (7)
 - [Instagram](#instagram) (3)
-- [Leaks](#leaks) (8)
-- [Telegram](#telegram) (2)
-- [Website Analysis](#website-analysis) (20)
-- [Other](#other) (4)
+- [Leaks](#leaks) (10)
+- [Telegram](#telegram) (4)
+- [Website Analysis](#website-analysis) (21)
+- [Other](#other) (5)
 
 ## By Email
 - [Email Hunter](https://github.com/tifo234123/email-hunter) - OSINT email reconnaissance: finds password leaks, social profiles, domains, GitHub; gives compromise risk assessment.
@@ -43,6 +43,8 @@
 ↑ [back to top](#)
 
 ## By Photo
+- [ExifData](https://exifdata.com) - View, edit and remove image EXIF data; web.
+- [FotoForensics](https://fotoforensics.com) - Image forensics; photo analysis, web.
 - [Lenso.ai](https://lenso.ai) - AI reverse image search with face match; image lookup, web.
 - [Netryx Astra V2](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool) - AI image geolocation tool matching photos against street-view panorama indexes to find GPS coordinates
 - [PimEyes](https://pimeyes.com/en) - Search for a person by photo across photos from the whole internet
@@ -126,6 +128,7 @@
 ↑ [back to top](#)
 
 ## Leaks
+- [Aleph](https://aleph.occrp.org) - OCCRP investigative data platform; public records and documents search, web.
 - [DeHashed](https://dehashed.com/) - Search engine over huge collections of leaks: email, nickname, phone, IP — shows what has been exposed in leaked databases.
 - [GitGraber](https://github.com/hisxo/gitgraber) - Real-time GitHub monitoring for leaks: credit cards, tokens, API keys — catches secrets in the live data stream.
 - [HaveIBeenPwned](https://haveibeenpwned.com/) - whether an email has appeared in leaks
@@ -133,12 +136,15 @@
 - [LeakCheck](https://leakcheck.io/) - Checking email/username/phone against leak databases
 - [LeakIX](https://leakix.net/) - Search engine for open services and leaks: finds unsecured DBs, admin panels and compromised hosts on the internet.
 - [MailAccess](https://github.com/KatrielMoses/MailAccess) - OSINT email tool: checks 800+ sites for leaks/linked accounts, builds identity graph showing profiles likely belonging to same person.
+- [OpenSanctions](https://www.opensanctions.org) - Sanctions and PEP watchlists; open regulatory data, web.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - tool for finding leaked API keys and passwords in code, repositories and cloud storage, which additionally checks whether the found secret is actually valid
 ↑ [back to top](#)
 
 ## Telegram
 - [FunStat](https://funstat.info/) - Statistics and analytics for Telegram channels and chats
+- [TelePulse](https://telepulse.net) - Telegram channels directory; public TG stats, web.
 - [Telesint](https://telesint.dev/ru/) - OSINT for Telegram: channels, users, activity
+- [TGStat](https://tgstat.com) - Telegram channels catalog and analytics; public channel stats, web.
 ↑ [back to top](#)
 
 ## Website Analysis
@@ -158,6 +164,7 @@
 - [Social Searcher](https://www.social-searcher.com/) - Instant social media search engine: posts, mentions and users by keyword across major networks; free searches, paid dashboard and API.
 - [Sputnik](https://github.com/mitchmoser/sputnik) - Open-source OSINT browser extension: searches associated social accounts, domains, emails and on-site data from the browser menu; free.
 - [ViewDNS](https://viewdns.info/) - DNS toolbox: reverse IP and reverse WHOIS, DNS history, record lookups, trace and port tools on one site; free web UI with API.
+- [VirusTotal](https://www.virustotal.com) - URL and file scanner; multi-engine malware analysis, web.
 - [Web Archives](https://github.com/dessant/web-archives) - Browser extension (Chrome/Edge/Firefox/Safari) that finds archived and cached versions of the current page across 20+ archive services; free.
 - [Web Check](https://github.com/lissy93/web-check) - Full website analysis in one click: technologies, risks, infrastructure
 - [Whoxy](https://www.whoxy.com/) - WHOIS service: domain, historical and reverse WHOIS with cheap API and free web lookups.
@@ -166,6 +173,7 @@
 
 ## Other
 - [httpx](https://github.com/projectdiscovery/httpx) - Fast multi-purpose HTTP toolkit for probing hosts, URLs and CIDRs: titles, status codes, TLS certificates, HTTP2, virtual hosts, CSP, tech detection; Go; MIT.
+- [OpenCorporates](https://opencorporates.com) - Company data registry; corporate records and officers, web.
 - [subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration from curated sources with resolution and wildcard elimination; JSON/file/stdout outputs, stdin pipeline support; Go; MIT.
 - [theHarvester](https://github.com/laramies/theHarvester) - Passive recon from public sources (search engines, cert data, DNS) collecting emails, subdomains and names; Python CLI, for authorized testing.
 - [waybackurls](https://github.com/tomnomnom/waybackurls) - Fetches every URL a domain ever responded to, from the Wayback Machine/CDX index; one domain in, raw URLs out; Go; license not stated.

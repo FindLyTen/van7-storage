@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 73**
+**Items in this section: 75**
 
 ## Contents
-- [Hardware Monitoring](#hardware-monitoring) (10)
+- [Hardware Monitoring](#hardware-monitoring) (12)
 - [Remote Access](#remote-access) (7)
 - [Traffic & Firewall](#traffic--firewall) (47)
 - [Wi-Fi](#wi-fi) (8)
@@ -16,7 +16,9 @@
 ## Hardware Monitoring
 - [Autoruns](https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns) - utility for Windows. Shows everything that starts automatically at system startup: programs, services, browser extensions. Helps find and disable what is unnecessary or malicious
 - [Cores](https://github.com/Levminer/cores) - beautiful hardware monitoring app (CPU, GPU, RAM, temperatures) with an emphasis on visual design. Convenient for those who care about aesthetics, not just numbers
+- [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) - CPU and system information utility; Windows desktop.
 - [Glances](https://github.com/nicolargo/glances) - Cross-platform system monitor in Python: CPU/RAM/disks/network/processes/Docker in one TUI, web UI, API and export to StatsD/CSV; like top, for all OSes.
+- [GPU-Z](https://www.techpowerup.com/gpuz) - Graphics card information utility; Windows desktop.
 - [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - full real-time hardware monitoring
 - [Netscanner](https://github.com/Chleba/netscanner) - A network scanner and diagnostic tool in the terminal with a modern TUI: ARP scan, ping, packet analysis, OUI lookup, Wi-Fi diagnostics. Rust.
 - [NtWarden](https://github.com/mrT4ntr4/NtWarden) - program for Windows that shows what is really going on inside the system "under the hood": which processes are running, which drivers are loaded, which network connections are open, etc.

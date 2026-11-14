@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 200**
+**Items in this section: 205**
 
 ## Contents
-- [Cloud](#cloud) (56)
+- [Cloud](#cloud) (58)
 - [Databases](#databases) (21)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (26)
 - [Monitoring](#monitoring) (58)
-- [VPS](#vps) (26)
+- [VPS](#vps) (29)
 
 ## Cloud
 - [Airbyte](https://airbyte.com) - Open-source data integration platform with connectors for moving data into warehouses.
@@ -29,7 +29,9 @@
 - [AWS Lambda](https://aws.amazon.com/lambda/) - Amazon serverless functions: event-driven code without servers, pay per millisecond of execution. Cheap for small tasks, 15 min limits.
 - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/) - Official Microsoft command-line tool to manage Azure resources; free tool, Azure usage costs apply.
 - [Bitdeer AI](https://bitdeer.ai) - NVIDIA GPU cloud and AI infrastructure platform
+- [BunnyCDN](https://bunnycdn.com) - CDN content delivery network; pay-as-you-go, web.
 - [Clerk](https://clerk.com) - User authentication and user management platform.
+- [Cloudflare](https://www.cloudflare.com) - CDN, DDoS protection and developer platform; free and paid tiers, web.
 - [CloudFlare ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - photo storage on Cloudflare
 - [Cloudflare R2](https://www.cloudflare.com/products/r2/) - S3-compatible object storage with no egress fees (egress = $0). Images, backups, static files — cheap and fast all over the world.
 - [Cloudflare Workers](https://www.cloudflare.com/products/workers/) - Serverless code on Cloudflare edge nodes worldwide: JS/TS/Python/WASM, no cold starts, KV/R2/D1 nearby. 100k requests/day free.
@@ -220,8 +222,11 @@
 - [Contabo](https://contabo.com/en/) - Cheap VPS and dedicated servers in Europe/USA
 - [Detalix.eu](https://datalix.eu/) - German VPS with hourly billing
 - [Euronodes](https://euronodes.com/) - Budget VPS in Europe for personal projects
+- [Hetzner](https://www.hetzner.com) - Dedicated servers, cloud and hosting from Germany; web.
 - [HostingByDesign](https://hostingby.design/) - Dutch VPS hosting for any tasks
+- [Linode](https://www.linode.com) - VPS and cloud hosting; Linux virtual servers, web.
 - [NetCup](https://www.netcup.com/en) - Very cheap German VPS and servers
+- [OVHcloud](https://www.ovhcloud.com) - Cloud computing and web hosting; web.
 - [Servarica](https://servarica.com/) - VPS with DDoS protection and anonymous registration
 - [Strato.nl](https://www.strato.nl/) - German hoster: VPS, servers, domains
 - [Dashy](https://github.com/Lissy93/dashy) - VPS status monitoring

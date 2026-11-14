@@ -2,7 +2,12 @@
 "section": {"id": "win", "name": "Windows", "emoji": "🪟"},
 "cats": [{"color":"#60a5fa","emoji":"🪟","icon":null,"id":"win","name":"Windows","parentId":null},{"color":"#60a5fa","emoji":"🔑","icon":null,"id":"win_act","name":"Activators","parentId":"win"},{"color":"#60a5fa","emoji":"🧹","icon":null,"id":"win_clean","name":"Cleanup & Files","parentId":"win"},{"color":"#60a5fa","emoji":"🔩","icon":null,"id":"win_tune","name":"Tuning","parentId":"win"}],
 "items": [
+{"id":"it_1794698831724161777","name":"Balena Etcher","url":"https://etcher.balena.io","desc":"Flashes OS images to SD cards and USB drives, desktop.","cat":"win"},
 {"id":"it_17926850130851","name":"Ninite","url":"https://ninite.com/","desc":"Software installer site: pick apps, one Ninite per-app installer updates them without toolbars and bloatware; free tier and Pro for business management; proprietary web service.","cat":"win"},
+{"id":"it_1794698831724161774","name":"PortableApps","url":"https://portableapps.com","desc":"Portable Windows apps store; software for USB and cloud drives.","cat":"win"},
+{"id":"it_1794698831724161775","name":"Rufus","url":"https://rufus.ie","desc":"Bootable USB creator; writes ISO images to USB, Windows.","cat":"win"},
+{"id":"it_1794698831724161776","name":"Ventoy","url":"https://www.ventoy.net","desc":"Bootable USB tool; boots ISOs directly from USB.","cat":"win"},
+{"id":"it_1794698831724161778","name":"Windows Media Creation Tool","url":"https://www.microsoft.com/en-us/software-download/windows11","desc":"Windows 11 installation media creator; download from Microsoft.","cat":"win"},
 {"id":154,"name":"Remove Windows AI","url":"https://github.com/zoicware/RemoveWindowsAI","desc":"removing the built-in AI in Windows","cat":"win_tune"},
 {"id":"it_1791217649098","name":"Tron","url":"https://github.com/bmrf/tron","desc":"Automatic repair and cleanup of Windows: kills malware, cleans junk, debloats the system with one script.","cat":"win_tune"},
 {"id":39,"name":"Winhance","url":"https://github.com/memstechtips/Winhance","desc":"similar to WinUtil","cat":"win_tune"},

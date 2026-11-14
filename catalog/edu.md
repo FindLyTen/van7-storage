@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 89**
+**Items in this section: 92**
 
 ## Contents
 - [Collections](#collections) (8)
-- [Courses](#courses) (28)
+- [Courses](#courses) (29)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
-- [Libraries](#libraries) (9)
-- [Research](#research) (22)
+- [Libraries](#libraries) (10)
+- [Research](#research) (23)
 - [Other](#other) (1)
 
 ## Collections
@@ -39,6 +39,7 @@
 - [Coursera](https://www.coursera.org/) - courses and certificates from Stanford, Google, IBM and hundreds of universities
 - [Crash Course](https://thecrashcourse.com/) - dynamic video lectures on history, science, economics and philosophy by John and Hank Green
 - [Digital Defynd](https://digitaldefynd.com/best-free-certification-course-training-online/) - a catalog of the best free courses with certificates from Google, Harvard and others
+- [Duolingo](https://www.duolingo.com) - Language learning app and website; free and subscription.
 - [edX](https://www.edx.org/) - courses from MIT, Harvard and other top universities, free, with certificates for a fee
 - [GitHub Student Developer Pack](https://education.github.com/pack) - GitHub Education program giving students free developer tools, services, and credits from partner companies.
 - [hello-agents](https://github.com/datawhalechina/hello-agents) - Free Chinese open course by Datawhale: build AI agents from scratch — planning, memory, tools, multi-agent patterns with runnable code; 85k stars.
@@ -91,6 +92,7 @@
 - [Logseq](https://logseq.com/) - Local knowledge base with an outliner structure and backlinks (an analog of Roam/later Obsidian). Markdown files, graphs, daily notes, plugins.
 - [Open Library](https://openlibrary.org) - Internet Archive project to catalogue every book, with borrowing and an open API.
 - [OpenCulture](https://openculture.com) - University lectures
+- [OpenStax](https://openstax.org) - Free open textbooks; college and school textbooks, web.
 - [Sci Hub](https://sci-hub.se) - scientific publications
 - [Smithsonian](https://www.si.edu/) - encyclopedias, exhibitions and 5 million educational resources of the Smithsonian Institution
 - [Wikisource](https://wikisource.org) - Free library of source texts transcribed and maintained by volunteers.
@@ -119,6 +121,7 @@
 - [statsmodels](https://www.statsmodels.org/stable/index.html) - Python statistics library: regressions, time series (ARIMA), hypothesis tests, econometrics.
 - [TimesFM](https://github.com/google-research/timesfm) - Google model for time series forecasting (timeseries)
 - [W3Schools](https://www.w3schools.com/) - Web development tutorials with try-it-yourself editors for HTML, CSS, JS, SQL, Python; free with paid certificates.
+- [Wikipedia](https://www.wikipedia.org) - Free encyclopedia; wiki articles, web.
 ↑ [back to top](#)
 
 ## Other

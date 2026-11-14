@@ -188,6 +188,7 @@
 {"id":"it_1791034692206","name":"Hydra (THC)","url":"https://github.com/vanhauser-thc/thc-hydra","desc":"Network login brute-forcer over protocols: SSH, FTP, HTTP forms, RDP, SMB, MySQL and dozens of others. Parallel, fast, a pentest standard.","cat":"hack_brute"},
 {"id":"it_1791034692205","name":"John the Ripper","url":"https://www.openwall.com/john/","desc":"Classic hash brute-forcer: hundreds of Unix/Windows/DB/archive formats, wordlist/rules/GPU modes. Jumbo build.","cat":"hack_brute"},
 {"id":"it_1793399821391011","name":"Medusa","url":"https://github.com/jmk-foofus/medusa","desc":"Parallel modular login brute-forcer for many protocols; free, GPL-2.0; for authorized testing.","cat":"hack_brute"},
+{"id":"it_1794698831724161812","name":"Ncrack","url":"https://nmap.org/ncrack/","desc":"High-speed network authentication cracker; CLI tool.","cat":"hack_brute"},
 {"id":"it_1793399821391010","name":"Ophcrack","url":"https://ophcrack.sourceforge.io/","desc":"Windows password cracker using rainbow tables; free, GPL.","cat":"hack_brute"}
 ]
 }

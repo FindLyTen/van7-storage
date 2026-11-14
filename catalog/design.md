@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 104**
+**Items in this section: 118**
 
 ## Contents
 - [3D](#3d) (10)
 - [Animations](#animations) (15)
-- [Fonts](#fonts) (4)
+- [Fonts](#fonts) (15)
 - [Icons](#icons) (10)
 - [Maps](#maps) (7)
 - [Tools](#tools) (22)
-- [UI Libraries](#ui-libraries) (32)
+- [UI Libraries](#ui-libraries) (35)
 - [Other](#other) (4)
 
 ## 3D
@@ -48,9 +48,20 @@
 ↑ [back to top](#)
 
 ## Fonts
+- [1001Fonts](https://www.1001fonts.com) - Free font downloads; curated font library since 2001.
+- [Adobe Fonts](https://fonts.adobe.com) - Adobe font library; web and desktop fonts, subscription.
+- [CDNFonts](https://fonts.cdnfonts.com) - Free font downloads; web font library.
+- [DaFont](https://www.dafont.com) - Fonts to download; categorized free fonts, web.
+- [Font Library](https://fontlibrary.org) - Font library; free and open fonts, web.
+- [FontMeme](https://fontmeme.com) - Fonts and typography resource; text effects and font generator.
+- [FontsArena](https://fontsarena.com) - Font archive and downloads; free fonts, web.
 - [Fontsource](https://fontsource.org) - Self-hostable open-source fonts packaged as npm and CDN imports.
+- [FontSpace](https://www.fontspace.com) - Free fonts; 170,000 fonts to download, web.
+- [Fontsquirrel](https://www.fontsquirrel.com) - Free fonts; quality free and commercial fonts, web.
 - [FontsShare](https://www.fontshare.com/) - quality fonts
 - [Google Fonts](https://fonts.google.com) - Library of open-source fonts with a CSS API and downloadable font families.
+- [MyFonts](https://www.myfonts.com) - Font marketplace; buy and download fonts, web.
+- [Typewolf](https://www.typewolf.com) - Typography recommendations; font examples in use, web.
 - [Uncut.wtf](https://uncut.wtf/) - fonts for websites
 ↑ [back to top](#)
 
@@ -118,6 +129,7 @@
 - [Framer](https://www.framer.com) - AI website builder for designing and publishing sites visually.
 - [Game UI Database](https://www.gameuidatabase.com/index.php) - Reference gallery of 79000+ game UI screenshots and videos for UI and UX designers
 - [GradientDeck UI](https://ui.gradientdeck.com/) - Design references from real websites: colors, typography, spacing, components and rules your AI agent can follow. Built for Claude Code, Codex and Cursor.
+- [Inkscape](https://inkscape.org) - Vector graphics editor; open-source SVG editor, desktop.
 - [Kokonut UI](https://kokonutui.com/) - Copy-paste UI components for React
 - [Lazyweb](https://www.lazyweb.com/) - research of modern designs and copying them
 - [Liquid Glass Design](https://liquidglassdesign.com/) - Resource on “liquid glass” style design (Apple's glassmorphism 2.0): collection of CSS effects, examples, tools for iOS 26 style.
@@ -126,11 +138,13 @@
 - [QuickLiquid](https://github.com/amarnath3003/quickLiquid) - Apple-style liquid glass for React/vanilla JS: SVG background refraction, rim-lighting, chromatic dispersion, spring gestures, droplet merging. Map caching, CSS fallback for non-Chromium.
 - [React Bits](https://github.com/DavidHDev/react-bits) - extensive collection of animated, interactive and fully customizable React components designed for creating memorable websites
 - [RetroUI](https://retroui.dev/) - Retro-style UI components for the web
+- [Sketch](https://www.sketch.com) - Vector design tool for macOS; UI design and prototyping, app.
 - [Skiper UI](https://skiper-ui.com/) - a library of free UI components for React and Next.js
 - [SmoothUI](https://smoothui.dev/) - Modern smooth UI components
 - [StoryTale](https://storytale.io/browse) - design assets
 - [TweakCN](https://tweakcn.com/) - Theme and CSS customization for Claude Code
 - [UI Unlumen](https://ui.unlumen.com/) - Minimalist UI components
+- [Uizard](https://uizard.io) - AI UI design tool; wireframes and prototypes from text, web.
 - [Universe IO](https://uiverse.io/) - A library of open-source UI components: buttons, cards, toggles
 - [v0](https://v0.dev) - AI web app builder by Vercel that generates React code from prompts.
 - [Waspes](https://waspes.com/) - AI website builder and 3D studio: describe your business in plain English and get a responsive website with live preview, contact form, custom domain and HTML export in about 60 seconds.
