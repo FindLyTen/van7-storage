@@ -5,9 +5,9 @@
 ## Contents
 - [Bots & API](#bots-api) (4)
 - [Clients](#clients) (8)
-- [Mailing](#mailing) (7)
-- [Messengers](#messengers) (4)
-- [Temporary Email](#temporary-email) (6)
+- [Mailing](#mailing) (10)
+- [Messengers](#messengers) (9)
+- [Temporary Email](#temporary-email) (7)
 - [Virtual Numbers](#virtual-numbers) (1)
 - [Other](#other) (1)
 
@@ -29,18 +29,26 @@
 
 ## Mailing
 - [BillionMail](https://github.com/Billionmail/BillionMail) - An open-source platform for email newsletters and marketing: SMTP, campaigns, self-host.
+- [Brevo](https://www.brevo.com) - Email, SMS and marketing automation platform with transactional and campaign APIs.
 - [E2A](https://github.com/tokencanopy/e2a) - Open-source email API for applications and AI agents: inboxes, send, receive and webhooks; managed hosting at e2a.dev or self-host with Docker; Apache-2.0.
 - [Listmonk](https://listmonk.app/) - An open-source mailing engine: lists, templates, campaigns, self-host in Go.
+- [Mailgun](https://www.mailgun.com) - Transactional email API for sending, receiving, routing and validating email at scale.
 - [Plunk](https://www.useplunk.com/) - An open-source email platform: transactional emails, newsletters and workflow automation in one. Self-host via Docker, $0.001 per email, unlimited contacts. A replacement for SendGrid/Mailchimp.
+- [Postmark](https://postmarkapp.com) - Transactional email delivery service with templates, inbound parsing and delivery analytics.
 - [Resend](https://resend.com/) - Email API for developers: sending emails via REST, React Email for templates, 3000 emails/month free. A simple SendGrid analog.
 - [telegram-bot-mcp](https://github.com/aggeentik/telegram-bot-mcp) - Telegram Bot API as MCP tools: publish/edit/search channel posts; bot = channel admin; free, uses existing BotFather token; official API.
 - [useSend](https://github.com/usesend/useSend) - local mass email sender, sending from your own email
 
 ## Messengers
+- [Beeper](https://www.beeper.com) - Universal chat app that unifies WhatsApp, Telegram, Signal, Slack and others in one inbox.
 - [BitChat](https://bitchat.free/) - offline messaging
+- [Element](https://element.io) - Matrix client and collaboration suite for encrypted messaging, calls and rooms.
 - [Mattermost](https://mattermost.com/) - Open-source messenger for teams: a Slack alternative, channels, CI/CD integrations, self-host.
 - [MTProxyMax](https://github.com/SamNet-dev/MTProxyMax) - Script manages Telegram MTProto proxies (telemt Rust in Docker): menu, CLI, admin bot, per-user secrets with IP/quota/expiry, traffic stats, FakeTLS, chaining, bandwidth shaping, backups. Bash 4.2+, root. MIT.
+- [Rocket.Chat](https://rocket.chat) - Open-source team messaging platform with channels, video calls, bots and a REST API.
+- [Signal](https://signal.org) - End-to-end encrypted messenger and calling app with open-source clients and desktop linking.
 - [TG WebSocket Proxy](https://github.com/Flowseal/tg-ws-proxy) - WebSocket proxy for Telegram MTProto: bypassing blocks via ws endpoints, works with tdesktop (Flowseal).
+- [Zulip](https://zulip.com) - Open-source team chat with threaded conversations, self-hosting and a full API.
 
 ## Temporary Email
 - [Boomlify](https://boomlify.com/ru/gmail-temp-mail) - A pack of temporary Gmail addresses for mass registrations
@@ -49,6 +57,7 @@
 - [Cloudflare Temp Email](https://github.com/dreamhunter2333/cloudflare_temp_email) - Temporary email on Cloudflare workers: your own domains, receiving emails, API, free self-host.
 - [Mail Ticking](https://www.mailticking.com/) - temporary gmail
 - [Temp Mail](https://temp-mail.org/en/) - temporary email for receiving SMS
+- [Thunderbird](https://www.thunderbird.net) - Free open-source email, calendar and news client for Windows, macOS and Linux.
 
 ## Virtual Numbers
 - [OnlineSim](https://onlinesim.io/v2/numbers/) - online SMS service

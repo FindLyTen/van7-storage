@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 1910,
+ "items_total": 2010,
  "categories_total": 121,
  "sections": [
   {
@@ -125,7 +125,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 178,
+   "count": 200,
    "subsections": [
     {
      "id": "biz_crm",
@@ -150,7 +150,7 @@
     {
      "id": "biz_pay",
      "name": "Payments",
-     "count": 7
+     "count": 15
     },
     {
      "id": "biz_realty",
@@ -175,7 +175,7 @@
     {
      "id": "biz_trade",
      "name": "Trading",
-     "count": 64
+     "count": 78
     }
    ],
    "json": "catalog/biz.json",
@@ -186,7 +186,7 @@
    "id": "chat",
    "name": "Communications",
    "emoji": "💬",
-   "count": 31,
+   "count": 40,
    "subsections": [
     {
      "id": "chat_bots",
@@ -201,17 +201,17 @@
     {
      "id": "chat_send",
      "name": "Mailing",
-     "count": 7
+     "count": 10
     },
     {
      "id": "chat_msg",
      "name": "Messengers",
-     "count": 4
+     "count": 9
     },
     {
      "id": "chat_mail",
      "name": "Temporary Email",
-     "count": 6
+     "count": 7
     },
     {
      "id": "chat_num",
@@ -273,7 +273,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 121,
+   "count": 167,
    "subsections": [
     {
      "id": "dev_api",
@@ -288,17 +288,17 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 32
+     "count": 66
     },
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 57
+     "count": 60
     },
     {
      "id": "dev_pkg",
      "name": "Package Managers",
-     "count": 0
+     "count": 7
     },
     {
      "id": "dev_term",
@@ -308,7 +308,7 @@
     {
      "id": "dev_viz",
      "name": "Visualization",
-     "count": 7
+     "count": 9
     }
    ],
    "json": "catalog/dev.json",
@@ -422,17 +422,17 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 142,
+   "count": 165,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 35
+     "count": 49
     },
     {
      "id": "infra_db",
      "name": "Databases",
-     "count": 7
+     "count": 16
     },
     {
      "id": "infra_domain",

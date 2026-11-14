@@ -14339,6 +14339,706 @@
    "desc": "Merchant of record for digital products: checkout, subscriptions, license keys and tax handling.",
    "url": "https://www.lemonsqueezy.com",
    "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496699",
+   "name": "Mollie",
+   "desc": "European payment service provider with a REST API for cards, wallets and local payment methods.",
+   "url": "https://www.mollie.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496700",
+   "name": "Paddle",
+   "desc": "Merchant of record for software: payments, subscriptions, invoicing and tax compliance with an API.",
+   "url": "https://www.paddle.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496701",
+   "name": "PayPal Developer",
+   "desc": "PayPal developer portal: Orders, Subscriptions and Payouts REST APIs, SDKs and sandbox.",
+   "url": "https://developer.paypal.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496702",
+   "name": "Plaid",
+   "desc": "Bank data API for account linking, balances, transactions and identity verification.",
+   "url": "https://plaid.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496703",
+   "name": "Razorpay",
+   "desc": "Indian payments platform with APIs for payments, subscriptions, payouts and route.",
+   "url": "https://razorpay.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496704",
+   "name": "Recurly",
+   "desc": "Subscription management and recurring billing platform with a REST API and hosted pages.",
+   "url": "https://recurly.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496705",
+   "name": "Square Developers",
+   "desc": "Square developer platform: Payments, Orders, Catalog and Terminal APIs with SDKs and sandbox.",
+   "url": "https://developer.squareup.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496706",
+   "name": "Lago",
+   "desc": "Open-source usage-based billing engine for metering events, invoices and hybrid pricing.",
+   "url": "https://www.getlago.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496707",
+   "name": "Alpaca",
+   "desc": "Developer-first brokerage API for stocks, options and crypto trading plus market data.",
+   "url": "https://alpaca.markets",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496708",
+   "name": "Alpha Vantage",
+   "desc": "Market data API for stocks, forex, crypto and economic indicators with JSON and CSV output.",
+   "url": "https://www.alphavantage.co",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496709",
+   "name": "Binance API",
+   "desc": "Official Binance developer center: spot, futures and wallet REST/WebSocket APIs and testnet.",
+   "url": "https://developers.binance.com",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496710",
+   "name": "Bybit API",
+   "desc": "Official Bybit v5 API documentation for market data, orders and account management.",
+   "url": "https://bybit-exchange.github.io/docs/v5/intro",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496711",
+   "name": "CoinGecko API",
+   "desc": "Crypto market data API: prices, market caps, volumes, exchanges and historical series.",
+   "url": "https://www.coingecko.com/en/api",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496712",
+   "name": "Coinbase Advanced Trade API",
+   "desc": "Coinbase developer documentation for trading, wallets, onchain and payments APIs.",
+   "url": "https://docs.cdp.coinbase.com/",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496713",
+   "name": "Financial Modeling Prep",
+   "desc": "Financial data API covering statements, ratios, estimates and real-time quotes for public companies.",
+   "url": "https://site.financialmodelingprep.com",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496714",
+   "name": "Finnhub",
+   "desc": "Stock market API for real-time quotes, fundamentals, earnings, news and alternative data.",
+   "url": "https://finnhub.io",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496715",
+   "name": "Kraken API",
+   "desc": "Official Kraken REST and WebSocket API docs for market data, trading and funding.",
+   "url": "https://docs.kraken.com/api/",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496716",
+   "name": "Nasdaq Data Link",
+   "desc": "Nasdaq's data marketplace and API for financial, economic and alternative datasets.",
+   "url": "https://data.nasdaq.com",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496717",
+   "name": "OKX API",
+   "desc": "Official OKX v5 API documentation for spot, derivatives, funding and account endpoints.",
+   "url": "https://www.okx.com/docs-v5/en/",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496718",
+   "name": "Massive (ex-Polygon.io)",
+   "desc": "Stock, options and forex market data API with REST and WebSocket access, formerly Polygon.io.",
+   "url": "https://massive.com",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496719",
+   "name": "QuantConnect",
+   "desc": "Algorithmic trading platform with backtesting, data library and live trading in Python and C#.",
+   "url": "https://www.quantconnect.com",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496720",
+   "name": "Twelve Data",
+   "desc": "Market data API for stocks, ETFs, forex, crypto and technical indicators.",
+   "url": "https://twelvedata.com",
+   "cat": "biz_trade"
+  },
+  {
+   "id": "it_1794671930221496721",
+   "name": "Thunderbird",
+   "desc": "Free open-source email, calendar and news client for Windows, macOS and Linux.",
+   "url": "https://www.thunderbird.net",
+   "cat": "chat_mail"
+  },
+  {
+   "id": "it_1794671930221496722",
+   "name": "Beeper",
+   "desc": "Universal chat app that unifies WhatsApp, Telegram, Signal, Slack and others in one inbox.",
+   "url": "https://www.beeper.com",
+   "cat": "chat_msg"
+  },
+  {
+   "id": "it_1794671930221496723",
+   "name": "Element",
+   "desc": "Matrix client and collaboration suite for encrypted messaging, calls and rooms.",
+   "url": "https://element.io",
+   "cat": "chat_msg"
+  },
+  {
+   "id": "it_1794671930221496724",
+   "name": "Rocket.Chat",
+   "desc": "Open-source team messaging platform with channels, video calls, bots and a REST API.",
+   "url": "https://rocket.chat",
+   "cat": "chat_msg"
+  },
+  {
+   "id": "it_1794671930221496725",
+   "name": "Signal",
+   "desc": "End-to-end encrypted messenger and calling app with open-source clients and desktop linking.",
+   "url": "https://signal.org",
+   "cat": "chat_msg"
+  },
+  {
+   "id": "it_1794671930221496726",
+   "name": "Zulip",
+   "desc": "Open-source team chat with threaded conversations, self-hosting and a full API.",
+   "url": "https://zulip.com",
+   "cat": "chat_msg"
+  },
+  {
+   "id": "it_1794671930221496727",
+   "name": "Brevo",
+   "desc": "Email, SMS and marketing automation platform with transactional and campaign APIs.",
+   "url": "https://www.brevo.com",
+   "cat": "chat_send"
+  },
+  {
+   "id": "it_1794671930221496728",
+   "name": "Mailgun",
+   "desc": "Transactional email API for sending, receiving, routing and validating email at scale.",
+   "url": "https://www.mailgun.com",
+   "cat": "chat_send"
+  },
+  {
+   "id": "it_1794671930221496729",
+   "name": "Postmark",
+   "desc": "Transactional email delivery service with templates, inbound parsing and delivery analytics.",
+   "url": "https://postmarkapp.com",
+   "cat": "chat_send"
+  },
+  {
+   "id": "it_1794671930221496730",
+   "name": "Apache JMeter",
+   "desc": "Apache load testing tool for web, API and database performance tests with GUI and CLI modes.",
+   "url": "https://jmeter.apache.org",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496731",
+   "name": "Bazel",
+   "desc": "Google's open-source build and test system for large multi-language monorepos with caching.",
+   "url": "https://bazel.build",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496732",
+   "name": "Biome",
+   "desc": "Rust-based formatter and linter for JavaScript, TypeScript, JSON and CSS.",
+   "url": "https://biomejs.dev",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496733",
+   "name": "BrowserStack",
+   "desc": "Cloud testing platform for real browsers and mobile devices with automation APIs.",
+   "url": "https://www.browserstack.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496734",
+   "name": "Bruno",
+   "desc": "Git-friendly API client for REST, GraphQL, gRPC and WebSocket with local collections.",
+   "url": "https://www.usebruno.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496735",
+   "name": "Buildkite",
+   "desc": "CI/CD platform that runs builds on your own agents with pipelines defined in YAML.",
+   "url": "https://buildkite.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496736",
+   "name": "Chocolatey",
+   "desc": "Package manager for Windows that wraps installers and scripts into installable packages.",
+   "url": "https://chocolatey.org",
+   "cat": "dev_pkg"
+  },
+  {
+   "id": "it_1794671930221496737",
+   "name": "CircleCI",
+   "desc": "Cloud CI/CD service with configurable pipelines, parallelism and Docker support.",
+   "url": "https://circleci.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496738",
+   "name": "Conda",
+   "desc": "Cross-language package and environment manager for Python, R and native data-science libraries.",
+   "url": "https://conda.io",
+   "cat": "dev_pkg"
+  },
+  {
+   "id": "it_1794671930221496739",
+   "name": "Dagger",
+   "desc": "Programmable CI/CD engine that builds pipelines as code in containers, locally or in CI.",
+   "url": "https://dagger.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496740",
+   "name": "Deno",
+   "desc": "JavaScript/TypeScript runtime with permissions, built-in tooling and npm compatibility.",
+   "url": "https://deno.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496741",
+   "name": "Dependabot",
+   "desc": "GitHub's dependency update and security alert service that opens automated pull requests.",
+   "url": "https://docs.github.com/en/code-security/dependabot",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496742",
+   "name": "Docusaurus",
+   "desc": "React-based documentation site generator with versioning, search and i18n.",
+   "url": "https://docusaurus.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496743",
+   "name": "ESLint",
+   "desc": "Pluggable linter for JavaScript and TypeScript with configurable rules and autofix.",
+   "url": "https://eslint.org",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496744",
+   "name": "GitLab CI/CD",
+   "desc": "GitLab's built-in pipelines: YAML jobs, runners, environments and deployment controls.",
+   "url": "https://docs.gitlab.com/ci/",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496745",
+   "name": "Grafana k6",
+   "desc": "Open-source load testing tool where test scenarios are written in JavaScript.",
+   "url": "https://k6.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496746",
+   "name": "HTTPie",
+   "desc": "Command-line and desktop HTTP client with readable output for testing APIs.",
+   "url": "https://httpie.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496747",
+   "name": "Homebrew",
+   "desc": "Package manager for macOS and Linux that installs CLI tools and apps from formulas.",
+   "url": "https://brew.sh",
+   "cat": "dev_pkg"
+  },
+  {
+   "id": "it_1794671930221496748",
+   "name": "Hoppscotch",
+   "desc": "Open-source web and desktop API client for REST, GraphQL, WebSocket and SSE.",
+   "url": "https://hoppscotch.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496749",
+   "name": "Lens",
+   "desc": "Kubernetes IDE for managing clusters, workloads and logs, now with AI agent controls.",
+   "url": "https://lenshq.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496750",
+   "name": "Maven Central",
+   "desc": "Central repository for Java and JVM artifacts with search and publishing via Sonatype.",
+   "url": "https://central.sonatype.com",
+   "cat": "dev_pkg"
+  },
+  {
+   "id": "it_1794671930221496751",
+   "name": "MkDocs Material",
+   "desc": "Material Design theme for MkDocs documentation sites with search, tabs and plugins.",
+   "url": "https://squidfunk.github.io/mkdocs-material/",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496752",
+   "name": "Nix",
+   "desc": "Purely functional package manager and reproducible build system behind NixOS.",
+   "url": "https://nixos.org",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496753",
+   "name": "Nx",
+   "desc": "Monorepo build system with task graph caching, generators and affected-project runs.",
+   "url": "https://nx.dev",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496754",
+   "name": "Poetry",
+   "desc": "Python dependency management and packaging tool with lock files and virtualenv handling.",
+   "url": "https://python-poetry.org",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496755",
+   "name": "Prettier",
+   "desc": "Opinionated code formatter for JavaScript, TypeScript, CSS, Markdown and more.",
+   "url": "https://prettier.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496756",
+   "name": "PyPI",
+   "desc": "The Python Package Index: official repository for publishing and installing Python packages.",
+   "url": "https://pypi.org",
+   "cat": "dev_pkg"
+  },
+  {
+   "id": "it_1794671930221496757",
+   "name": "Redis Insight",
+   "desc": "Free GUI and CLI for browsing Redis keys, running queries and inspecting memory usage.",
+   "url": "https://redis.io/insight/",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496758",
+   "name": "Renovate",
+   "desc": "Automated dependency update bot that opens pull requests across many package managers.",
+   "url": "https://docs.renovatebot.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496759",
+   "name": "Ruff",
+   "desc": "Python linter and formatter written in Rust, with autofix and a large rule set.",
+   "url": "https://docs.astral.sh/ruff/",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496760",
+   "name": "Sauce Labs",
+   "desc": "Cloud platform for cross-browser and mobile app testing with CI integrations.",
+   "url": "https://saucelabs.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496761",
+   "name": "Sourcegraph",
+   "desc": "Code search and navigation across repositories, with an API for agents and editors.",
+   "url": "https://sourcegraph.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496762",
+   "name": "Testcontainers",
+   "desc": "Library that spins up throwaway Docker containers for databases and services in tests.",
+   "url": "https://testcontainers.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496763",
+   "name": "Turborepo",
+   "desc": "High-performance build system for JavaScript monorepos with remote caching.",
+   "url": "https://turborepo.dev",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496764",
+   "name": "Unleash",
+   "desc": "Feature flag service with an open-source core, gradual rollouts and A/B experimentation.",
+   "url": "https://www.getunleash.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496765",
+   "name": "Yarn",
+   "desc": "JavaScript package manager with workspaces, offline cache and deterministic installs.",
+   "url": "https://yarnpkg.com",
+   "cat": "dev_pkg"
+  },
+  {
+   "id": "it_1794671930221496766",
+   "name": "k9s",
+   "desc": "Terminal UI to browse and manage Kubernetes clusters, pods, logs and events.",
+   "url": "https://k9scli.io",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496767",
+   "name": "pnpm",
+   "desc": "Fast, disk-efficient package manager for JavaScript with strict node_modules layout.",
+   "url": "https://pnpm.io",
+   "cat": "dev_pkg"
+  },
+  {
+   "id": "it_1794671930221496768",
+   "name": "pre-commit",
+   "desc": "Framework for managing and running git hooks defined in a YAML config.",
+   "url": "https://pre-commit.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496769",
+   "name": "release-please",
+   "desc": "Google tool that automates release pull requests and changelogs from conventional commits.",
+   "url": "https://github.com/googleapis/release-please",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496770",
+   "name": "uv",
+   "desc": "Rust-based Python package and project manager that replaces pip, venv and pip-tools.",
+   "url": "https://docs.astral.sh/uv/",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794671930221496771",
+   "name": "DuckDB",
+   "desc": "In-process analytical SQL database for querying Parquet, CSV and JSON files without a server.",
+   "url": "https://duckdb.org",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794671930221496772",
+   "name": "Vitest",
+   "desc": "Vite-powered JavaScript test runner with Jest-compatible API, coverage and snapshots.",
+   "url": "https://vitest.dev",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794671930221496773",
+   "name": "pytest",
+   "desc": "Python testing framework with fixtures, parametrization and a large plugin ecosystem.",
+   "url": "https://pytest.org",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794671930221496774",
+   "name": "Metabase",
+   "desc": "Open-source BI tool for building dashboards and questions over SQL databases without code.",
+   "url": "https://www.metabase.com",
+   "cat": "dev_viz"
+  },
+  {
+   "id": "it_1794671930221496775",
+   "name": "TradingView Lightweight Charts",
+   "desc": "Open-source library for fast financial charts in the browser with a small footprint.",
+   "url": "https://www.tradingview.com/lightweight-charts/",
+   "cat": "dev_viz"
+  },
+  {
+   "id": "it_1794671930221496776",
+   "name": "Airbyte",
+   "desc": "Open-source data integration platform with connectors for moving data into warehouses.",
+   "url": "https://airbyte.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496777",
+   "name": "Aiven",
+   "desc": "Managed open-source data services: PostgreSQL, Kafka, Redis, OpenSearch and ClickHouse.",
+   "url": "https://aiven.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496778",
+   "name": "Algolia",
+   "desc": "Hosted search and retrieval API with typo tolerance, faceting and vector search.",
+   "url": "https://www.algolia.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496779",
+   "name": "Amazon S3",
+   "desc": "AWS object storage with lifecycle policies, versioning and SDKs for every language.",
+   "url": "https://aws.amazon.com/s3",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496780",
+   "name": "Apache Airflow",
+   "desc": "Workflow scheduler for data pipelines defined as Python DAGs, with a rich operator ecosystem.",
+   "url": "https://airflow.apache.org",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496781",
+   "name": "Apache Iceberg",
+   "desc": "Open table format for huge analytic datasets with schema evolution and time travel.",
+   "url": "https://iceberg.apache.org",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496782",
+   "name": "Apache Kafka",
+   "desc": "Distributed event streaming platform for high-throughput publish-subscribe and stream processing.",
+   "url": "https://kafka.apache.org",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496783",
+   "name": "Argo CD",
+   "desc": "Declarative GitOps continuous delivery controller for Kubernetes applications.",
+   "url": "https://argo-cd.readthedocs.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496784",
+   "name": "Argo Workflows",
+   "desc": "Container-native workflow engine for orchestrating parallel jobs on Kubernetes.",
+   "url": "https://argo-workflows.readthedocs.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496785",
+   "name": "Backblaze B2",
+   "desc": "S3-compatible object storage with a CDN and predictable pricing for backups and media.",
+   "url": "https://www.backblaze.com/cloud-storage",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496786",
+   "name": "Cloudflare D1",
+   "desc": "Serverless SQLite database on Cloudflare's edge, readable from Workers.",
+   "url": "https://developers.cloudflare.com/d1/",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496787",
+   "name": "CockroachDB",
+   "desc": "Distributed SQL database with PostgreSQL compatibility, serializable transactions and multi-region survival.",
+   "url": "https://www.cockroachlabs.com",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496788",
+   "name": "Dagster",
+   "desc": "Data orchestrator for building, scheduling and observing asset-based pipelines.",
+   "url": "https://dagster.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496789",
+   "name": "Flux CD",
+   "desc": "GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.",
+   "url": "https://fluxcd.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496790",
+   "name": "K3s",
+   "desc": "Lightweight certified Kubernetes distribution packaged as a single binary for edge and small servers.",
+   "url": "https://k3s.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496791",
+   "name": "Meilisearch",
+   "desc": "Open-source search engine with instant, typo-tolerant results, run as a single binary.",
+   "url": "https://www.meilisearch.com",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496792",
+   "name": "NATS",
+   "desc": "Cloud-native messaging system with pub-sub, request-reply and JetStream persistence.",
+   "url": "https://nats.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496793",
+   "name": "Neo4j",
+   "desc": "Graph database with Cypher query language, vector indexes and graph analytics.",
+   "url": "https://neo4j.com",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496794",
+   "name": "OpenTofu",
+   "desc": "Open-source Terraform fork for infrastructure as code, under the Linux Foundation.",
+   "url": "https://opentofu.org",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496795",
+   "name": "Oracle OCI AI Services",
+   "desc": "Oracle Cloud AI services and GPU infrastructure: model training, inference and AI agents.",
+   "url": "https://www.oracle.com/artificial-intelligence/",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496796",
+   "name": "PlanetScale",
+   "desc": "Managed MySQL-compatible database with branching, schema change workflows and zero-downtime migrations.",
+   "url": "https://planetscale.com",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496797",
+   "name": "Prefect",
+   "desc": "Python workflow orchestration platform for data pipelines and AI agents with observability.",
+   "url": "https://www.prefect.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496798",
+   "name": "Prisma Postgres",
+   "desc": "Serverless PostgreSQL with type-safe ORM access, connection pooling and query caching.",
+   "url": "https://www.prisma.io/postgres",
+   "cat": "infra_db"
   }
  ]
 }
