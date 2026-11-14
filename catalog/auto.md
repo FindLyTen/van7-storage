@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 122**
+**Items in this section: 125**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (27)
-- [PC Control](#pc-control) (6)
+- [PC Control](#pc-control) (9)
 - [Scraping](#scraping) (24)
 - [Self-hosted Tools](#self-hosted-tools) (50)
 - [Smart Home](#smart-home) (2)
@@ -56,10 +56,13 @@
 
 ## PC Control
 - [ClickClickClick](https://github.com/instavm/clickclickclick) - Autonomous control of Android and a computer through any LLM (local or cloud): the agent clicks, types and works with the UI by itself.
+- [Listary](https://www.listary.com) - File search and app launcher; Windows desktop.
 - [Muxin](https://github.com/LumaryLabsLLC/muxin) - Hub for all your machines: agent sessions, live desktops, file/clipboard sync, GitHub, self-hosted runners, health; MCP server for agents; GPUI app; Apache-2.0.
 - [Open Interprener](https://github.com/OpenInterpreter/open-interpreter) - Local AI that executes code and commands on your computer
 - [Pocket Paw](https://github.com/pocketpaw/pocketpaw) - A personal AI assistant that lives right on the device
+- [PowerToys](https://github.com/microsoft/PowerToys) - Windows utilities; Microsoft PowerToys, GitHub repo.
 - [Screen Pipe](https://github.com/screenpipe/screenpipe) - Continuous screen recording with AI search across everything seen
+- [ShareX](https://getsharex.com) - Screenshot and file sharing tool; open source, Windows.
 - [UI Tars Desktop](https://github.com/bytedance/UI-TARS-desktop) - GUI agent from ByteDance: AI controls the computer with eyes and a mouse
 ↑ [back to top](#)
 

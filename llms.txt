@@ -1,6 +1,6 @@
 # VAN7 Storage
 
-Public catalog of 2409 tools across 121 categories for AI agents and automation.
+Public catalog of 2412 tools across 121 categories for AI agents and automation.
 No login or API key required — fetch any file directly.
 
 ## Links
@@ -8,7 +8,7 @@ No login or API key required — fetch any file directly.
 - Full catalog: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 
 - AI & Agents (679 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
-- Automation (122 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
+- Automation (125 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
 - Business (246 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
 - Communications (79 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json
 - Design (123 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json
