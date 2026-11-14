@@ -3,23 +3,25 @@
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
 ## Contents
-- [3D](#3d) (7)
+- [3D](#3d) (9)
 - [Animations](#animations) (15)
-- [Fonts](#fonts) (2)
+- [Fonts](#fonts) (4)
 - [Icons](#icons) (10)
-- [Maps](#maps) (4)
-- [Tools](#tools) (21)
+- [Maps](#maps) (7)
+- [Tools](#tools) (22)
 - [UI Libraries](#ui-libraries) (32)
 - [Other](#other) (4)
 
 ## 3D
 - [3DIcon](https://github.com/samyost1/3dicon) - Generator of 3D icons/illustrations from a prompt — a quick way to make visuals for landing pages and UI.
 - [Dioramas](https://github.com/blendi-remade/dioramas) - Free open-source framework for cinematic interactive 3D websites: the 3D scene is the page, AI-generated hero assets (image-to-3D), real lighting, choreographed camera; 20 example sites; JavaScript.
+- [FreeCAD](https://www.freecad.org) - Open-source parametric 3D CAD modeler for mechanical design and engineering.
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Community MCP plugin to control Blender 3D with any LLM: modeling, materials, assets, AI model generation. Not affiliated with Blender Foundation.
 - [Pacdora](https://www.pacdora.com/) - design of covers for packages, bottles, packaging, etc.
 - [Sand3D](https://sandflow.ai/sand3d/) - 3D library of 100K open-source objects written as code (Sand3D); dataset on Hugging Face, GitHub library, meshes for Blender, three.js and glTF.
 - [Spline Design](https://spline.design/) - A set of 3D designs
 - [three.js](https://github.com/mrdoob/three.js) - JavaScript 3D library for WebGL/WebGPU rendering, supporting AR/VR, canvas, SVG, and WebAudio in browsers.
+- [TRELLIS](https://github.com/microsoft/TRELLIS) - Microsoft's model and code for generating 3D assets from text or images.
 
 ## Animations
 - [60fps Design](https://60fps.design/) - Collection of sites with smooth 60fps animations: examples of award-winning motion, scroll and hover effect patterns.
@@ -39,7 +41,9 @@
 - [UIBall](https://uiball.com/ldrs/) - loading animations, etc.
 
 ## Fonts
+- [Fontsource](https://fontsource.org) - Self-hostable open-source fonts packaged as npm and CDN imports.
 - [FontsShare](https://www.fontshare.com/) - quality fonts
+- [Google Fonts](https://fonts.google.com) - Library of open-source fonts with a CSS API and downloadable font families.
 - [Uncut.wtf](https://uncut.wtf/) - fonts for websites
 
 ## Icons
@@ -56,7 +60,10 @@
 
 ## Maps
 - [Google Maps Platform](https://mapsplatform.google.com/) - Google APIs and SDKs for maps, routing, places, geocoding, and geospatial analytics.
+- [Leaflet](https://leafletjs.com) - Lightweight open-source JavaScript library for interactive maps.
+- [Mapbox](https://www.mapbox.com) - Mapping platform with vector tiles, geocoding, directions and static map APIs.
 - [Mapcn](https://www.mapcn.dev/) - Beautiful stylish maps
+- [MapLibre](https://maplibre.org) - Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.
 - [OpenFreeMap](https://openfreemap.org/) - Free maps for the web with no limits or API keys: open-source stack, your own hosting or their CDN, MapLibre styles. A Mapbox alternative.
 - [Terrascope](https://github.com/a-shygun/Terrascope) - Interactive world map for the terminal: countries, place names, live aircraft, city weather, radar overlay, earthquakes and day/night bands; Python curses with Unicode Braille; pip or brew.
 
@@ -65,6 +72,7 @@
 - [ArtCraft](https://getartcraft.com/apps) - Creative studio: 13 free Rust apps (image, vector, video, raw, PDF, motion, layout, UI, word, audio, presentations, CAD, sheets). Local, no Electron; CLI/JSON/MCP; 12 to WASM. Permissive; some alpha.
 - [Canva AI](https://www.canva.com/) - Design suite with AI features: Magic Design generation, background remover, AI image and text tools; free tier.
 - [Designs AI](https://designs.ai/) - A suite of AI tools: logos, banners, video, texts
+- [Figma](https://www.figma.com) - Collaborative design and prototyping platform with a REST API and dev mode handoff.
 - [Freepik AI Art Generator](https://www.freepik.com/ai) - Freepik's AI tools: image and video generation plus stock/design integration; free tier with limits, paid plans.
 - [GIMP](https://www.gimp.org/) - Free raster graphics editor — a Photoshop analog: layers, masks, filters, scripts, plugins.
 - [Landdding](https://landdding.com) - Daily-curated gallery of website designs and landing pages from Webflow, Framer, WordPress, Wix and Squarespace, with upvotes and designer profiles; free.

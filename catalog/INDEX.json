@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2010,
+ "items_total": 2097,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 649,
+   "count": 650,
    "subsections": [
     {
      "id": "ai_memory",
@@ -38,7 +38,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 134
+     "count": 135
     },
     {
      "id": "ai_avatar",
@@ -186,7 +186,7 @@
    "id": "chat",
    "name": "Communications",
    "emoji": "💬",
-   "count": 40,
+   "count": 41,
    "subsections": [
     {
      "id": "chat_bots",
@@ -211,7 +211,7 @@
     {
      "id": "chat_mail",
      "name": "Temporary Email",
-     "count": 7
+     "count": 8
     },
     {
      "id": "chat_num",
@@ -227,12 +227,12 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 95,
+   "count": 103,
    "subsections": [
     {
      "id": "design_3d",
      "name": "3D",
-     "count": 7
+     "count": 9
     },
     {
      "id": "design_anim",
@@ -242,7 +242,7 @@
     {
      "id": "design_fonts",
      "name": "Fonts",
-     "count": 2
+     "count": 4
     },
     {
      "id": "design_icons",
@@ -252,12 +252,12 @@
     {
      "id": "design_maps",
      "name": "Maps",
-     "count": 4
+     "count": 7
     },
     {
      "id": "design_tools",
      "name": "Tools",
-     "count": 21
+     "count": 22
     },
     {
      "id": "design_ui",
@@ -273,7 +273,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 167,
+   "count": 169,
    "subsections": [
     {
      "id": "dev_api",
@@ -283,7 +283,7 @@
     {
      "id": "dev_backup",
      "name": "Data Recovery",
-     "count": 2
+     "count": 3
     },
     {
      "id": "dev_tools",
@@ -308,7 +308,7 @@
     {
      "id": "dev_viz",
      "name": "Visualization",
-     "count": 9
+     "count": 10
     }
    ],
    "json": "catalog/dev.json",
@@ -319,7 +319,7 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 60,
+   "count": 62,
    "subsections": [
     {
      "id": "devices_android",
@@ -334,7 +334,7 @@
     {
      "id": "devices_os",
      "name": "Operating Systems",
-     "count": 2
+     "count": 4
     },
     {
      "id": "devices_vm",
@@ -350,7 +350,7 @@
    "id": "games",
    "name": "Games",
    "emoji": "🎮",
-   "count": 16,
+   "count": 17,
    "subsections": [
     {
      "id": "games_claim",
@@ -360,7 +360,7 @@
     {
      "id": "games_lib",
      "name": "Libraries",
-     "count": 4
+     "count": 5
     },
     {
      "id": "games_mods",
@@ -381,7 +381,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 172,
+   "count": 187,
    "subsections": [
     {
      "id": "hack_brute",
@@ -396,7 +396,7 @@
     {
      "id": "hack_def",
      "name": "Defense",
-     "count": 100
+     "count": 115
     },
     {
      "id": "hack_pentest",
@@ -422,17 +422,17 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 165,
+   "count": 199,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 49
+     "count": 55
     },
     {
      "id": "infra_db",
      "name": "Databases",
-     "count": 16
+     "count": 21
     },
     {
      "id": "infra_domain",
@@ -442,17 +442,17 @@
     {
      "id": "infra_host",
      "name": "Hosting",
-     "count": 14
+     "count": 26
     },
     {
      "id": "infra_mon",
      "name": "Monitoring",
-     "count": 48
+     "count": 58
     },
     {
      "id": "infra_vps",
      "name": "VPS",
-     "count": 25
+     "count": 26
     }
    ],
    "json": "catalog/infra.json",
@@ -463,17 +463,17 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 81,
+   "count": 89,
    "subsections": [
     {
      "id": "edu_lists",
      "name": "Collections",
-     "count": 7
+     "count": 8
     },
     {
      "id": "edu_courses",
      "name": "Courses",
-     "count": 27
+     "count": 28
     },
     {
      "id": "edu_arch",
@@ -488,12 +488,12 @@
     {
      "id": "edu_lib",
      "name": "Libraries",
-     "count": 7
+     "count": 9
     },
     {
      "id": "edu_res",
      "name": "Research",
-     "count": 18
+     "count": 22
     }
    ],
    "json": "catalog/edu.json",
@@ -530,7 +530,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 46,
+   "count": 55,
    "subsections": [
     {
      "id": "media_comp",
@@ -540,12 +540,12 @@
     {
      "id": "media_img",
      "name": "Images",
-     "count": 4
+     "count": 6
     },
     {
      "id": "media_ocr",
      "name": "OCR",
-     "count": 13
+     "count": 16
     },
     {
      "id": "media_down",
@@ -555,7 +555,7 @@
     {
      "id": "media_video",
      "name": "Video Editing",
-     "count": 19
+     "count": 23
     }
    ],
    "json": "catalog/media.json",
@@ -566,7 +566,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 68,
+   "count": 73,
    "subsections": [
     {
      "id": "net_hw",
@@ -576,12 +576,12 @@
     {
      "id": "net_remote",
      "name": "Remote Access",
-     "count": 3
+     "count": 7
     },
     {
      "id": "net_traffic",
      "name": "Traffic & Firewall",
-     "count": 46
+     "count": 47
     },
     {
      "id": "net_wifi",
@@ -668,7 +668,7 @@
    "id": "win",
    "name": "Windows",
    "emoji": "🪟",
-   "count": 18,
+   "count": 19,
    "subsections": [
     {
      "id": "win_act",
@@ -683,7 +683,7 @@
     {
      "id": "win_tune",
      "name": "Tuning",
-     "count": 4
+     "count": 5
     }
    ],
    "json": "catalog/win.json",

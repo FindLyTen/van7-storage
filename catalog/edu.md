@@ -3,18 +3,19 @@
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
 ## Contents
-- [Collections](#collections) (7)
-- [Courses](#courses) (27)
+- [Collections](#collections) (8)
+- [Courses](#courses) (28)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
-- [Libraries](#libraries) (7)
-- [Research](#research) (18)
+- [Libraries](#libraries) (9)
+- [Research](#research) (22)
 - [Other](#other) (1)
 
 ## Collections
 - [Awesome Free Apps](https://github.com/Axorax/awesome-free-apps#) - A catalog of free apps and services for every occasion in life
 - [Awesome Reverse-Engineered](https://github.com/alexgaoth/awesome-reverse-engineered) - Curated index of 12,865 open-source reverse-engineered projects across apps, APIs, devices, protocols and formats; searchable site, agent skill, nightly refresh; MIT + CC0.
 - [Awesome Reversing](https://github.com/tylerha97/awesome-reversing) - Curated list of awesome reversing resources: books, courses, YouTube channels, practice sites, hex editors, disassemblers, binary analysis, debugging and Android tooling.
+- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) - Curated tutorials that teach programming by rebuilding databases, shells and other tools from scratch.
 - [Definitive Open Source](https://github.com/mustbeperfect/definitive-opensource) - Curated list of 840+ of the best open-source applications (desktop, CLI, selfhosted) with platform tags, development status and stars. Has a web client.
 - [KnowledgeFXG](https://en.knowledgefxg.com/) - Mega-catalog of resources for learning English: podcasts, series, YouTube, books, games — all by level.
 - [Remade](https://remade.wiki/) - Independent software directory of open-source reimplementations: discover projects that replace commercial software (Photoshop, Fusion, Animate), plus community project requests; catalog JSON export.
@@ -41,6 +42,7 @@
 - [Kurzgesagt](https://kurzgesagt.org/) - popular science animation: space, biology, existential questions
 - [Machine Learning Projects](https://github.com/shsarv/machine-learning-Projects) - Collection of ML projects with code and videos: computer vision, NLP, regressions — with step-by-step explanations for practice.
 - [Made With ML](https://github.com/GokuMohandas/Made-With-ML) - Practical course on production ML/MLOps: design, development, deployment and iteration of ML systems in production. Teaches you to write like in a company.
+- [MIT OpenCourseWare](https://ocw.mit.edu) - MIT's free archive of course materials: lecture notes, videos, assignments and exams.
 - [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) - Classic open machine learning course from Open Data Science: articles, assignments, Kaggle inboxes. Russian/English.
 - [Open Culture](https://www.openculture.com/freeonlinecourses) - giant catalog of educational programs from Harvard, MIT, Oxford and other elite universities
 - [OSSU Computer Science](https://github.com/ossu/computer-science) - Free self taught computer science curriculum using online courses from leading universities
@@ -79,12 +81,16 @@
 - [Gutenberg](https://gutenberg.org) - 70,000+ freely available books, including Russian ones
 - [LibGen](https://libgen.is) - Shadow library: books, articles, magazines
 - [Logseq](https://logseq.com/) - Local knowledge base with an outliner structure and backlinks (an analog of Roam/later Obsidian). Markdown files, graphs, daily notes, plugins.
+- [Open Library](https://openlibrary.org) - Internet Archive project to catalogue every book, with borrowing and an open API.
 - [OpenCulture](https://openculture.com) - University lectures
 - [Sci Hub](https://sci-hub.se) - scientific publications
 - [Smithsonian](https://www.si.edu/) - encyclopedias, exhibitions and 5 million educational resources of the Smithsonian Institution
+- [Wikisource](https://wikisource.org) - Free library of source texts transcribed and maintained by volunteers.
 
 ## Research
+- [arXiv](https://arxiv.org) - Open preprint server for physics, mathematics, computer science and related fields.
 - [Consensus](https://consensus.app/) - AI academic search engine for finding and analyzing peer reviewed scientific papers
+- [Crossref](https://www.crossref.org) - Open scholarly infrastructure providing DOIs and metadata for research publications.
 - [DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) - Deep AI research: autonomous search and analysis from Alibaba NLP
 - [DevDocs](https://devdocs.io/) - Fast searchable interface combining API documentation for many languages and frameworks in one place; free, MIT.
 - [Elicit](https://elicit.org) - AI assistant for finding and analyzing scientific papers
@@ -97,7 +103,9 @@
 - [OpenResearch](https://github.com/alphaXiv/OpenResearch) - Local-first research agent workspace (alphaXiv): turns Claude Code/Codex/OpenCode/Cursor into research agents; lit review, hypotheses, experiments in isolated worktrees, git experiment tree.
 - [OpenScholar](https://openscholar.ai/) - AI assistant for scientific literature from AI2: search across 300M+ papers, synthesis, citations with verification. Open models and dataset.
 - [pandas](https://pandas.pydata.org/) - The main Python library for tabular data: DataFrame, reading CSV/Excel, cleaning, grouping, merge — the foundation of data science.
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov) - NCBI database of biomedical and life-science literature with an E-utilities API.
 - [SciPy](https://scipy.org/) - Fundamental Python library for scientific computing: optimization, integration, statistics, signals, sparse matrices.
+- [Semantic Scholar](https://www.semanticscholar.org) - AI-powered academic search engine with an API for papers, citations and authors.
 - [Stack Overflow](https://stackoverflow.com/) - Largest Q&A site for programmers: searchable answers with voting and tags; free, public archive.
 - [statsmodels](https://www.statsmodels.org/stable/index.html) - Python statistics library: regressions, time series (ARIMA), hypothesis tests, econometrics.
 - [TimesFM](https://github.com/google-research/timesfm) - Google model for time series forecasting (timeseries)

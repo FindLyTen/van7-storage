@@ -7,7 +7,7 @@
 - [Clients](#clients) (8)
 - [Mailing](#mailing) (10)
 - [Messengers](#messengers) (9)
-- [Temporary Email](#temporary-email) (7)
+- [Temporary Email](#temporary-email) (8)
 - [Virtual Numbers](#virtual-numbers) (1)
 - [Other](#other) (1)
 
@@ -56,6 +56,7 @@
 - [BurnMail](https://burnermail.io/) - Disposable emails for sign-ups without spam
 - [Cloudflare Temp Email](https://github.com/dreamhunter2333/cloudflare_temp_email) - Temporary email on Cloudflare workers: your own domains, receiving emails, API, free self-host.
 - [Mail Ticking](https://www.mailticking.com/) - temporary gmail
+- [Mailspring](https://www.getmailspring.com) - Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.
 - [Temp Mail](https://temp-mail.org/en/) - temporary email for receiving SMS
 - [Thunderbird](https://www.thunderbird.net) - Free open-source email, calendar and news client for Windows, macOS and Linux.
 

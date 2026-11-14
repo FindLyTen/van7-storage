@@ -4,7 +4,7 @@
 
 ## Contents
 - [Claimers](#claimers) (1)
-- [Libraries](#libraries) (4)
+- [Libraries](#libraries) (5)
 - [Mods](#mods) (8)
 - [Servers](#servers) (2)
 - [Other](#other) (1)
@@ -17,6 +17,7 @@
 - [Odyc.js](https://odyc.dev/) - Small JavaScript library for creating video games without programming experience.
 - [PlayNite](https://playnite.link/) - program that collects all your games from different platforms in one library
 - [ScummVM](https://www.scummvm.org/) - Engine for classic LucasArts/Sierra quests: running old adventures on modern systems.
+- [Stockfish](https://stockfishchess.org) - Strong open-source chess engine used by analysis tools and online platforms.
 
 ## Mods
 - [Cisco's Fantasy Medieval RPG](https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate) - RPG Minecraft modpack in a medieval fantasy setting
