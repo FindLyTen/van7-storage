@@ -9,6 +9,7 @@
 {"id":210,"name":"BurnMail","url":"https://burnermail.io/","desc":"Disposable emails for sign-ups without spam","cat":"chat_mail"},
 {"id":"it_179025798087814","name":"Cloudflare Temp Email","url":"https://github.com/dreamhunter2333/cloudflare_temp_email","desc":"Temporary email on Cloudflare workers: your own domains, receiving emails, API, free self-host.","cat":"chat_mail"},
 {"id":137,"name":"Mail Ticking","url":"https://www.mailticking.com/","desc":"temporary gmail","cat":"chat_mail"},
+{"id":"it_1794671930221496884","name":"Mailspring","url":"https://www.getmailspring.com","desc":"Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.","cat":"chat_mail"},
 {"id":14,"name":"Temp Mail","url":"https://temp-mail.org/en/","desc":"temporary email for receiving SMS","cat":"chat_mail"},
 {"id":"it_1794671930221496721","name":"Thunderbird","url":"https://www.thunderbird.net","desc":"Free open-source email, calendar and news client for Windows, macOS and Linux.","cat":"chat_mail"},
 {"id":"it_1794671930221496722","name":"Beeper","url":"https://www.beeper.com","desc":"Universal chat app that unifies WhatsApp, Telegram, Signal, Slack and others in one inbox.","cat":"chat_msg"},

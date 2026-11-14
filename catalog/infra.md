@@ -3,12 +3,12 @@
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
 ## Contents
-- [Cloud](#cloud) (49)
-- [Databases](#databases) (16)
+- [Cloud](#cloud) (55)
+- [Databases](#databases) (21)
 - [Domains](#domains) (13)
-- [Hosting](#hosting) (14)
-- [Monitoring](#monitoring) (48)
-- [VPS](#vps) (25)
+- [Hosting](#hosting) (26)
+- [Monitoring](#monitoring) (58)
+- [VPS](#vps) (26)
 
 ## Cloud
 - [Airbyte](https://airbyte.com) - Open-source data integration platform with connectors for moving data into warehouses.
@@ -32,6 +32,7 @@
 - [CloudFront](https://aws.amazon.com/cloudfront/) - Amazon CDN: caching static files/video across 600+ points of presence, lambda@edge for logic at the edge. The basis of content delivery in AWS.
 - [CoreWeave](https://coreweave.com) - AI cloud platform with NVIDIA GPU infrastructure for training and inference
 - [Dagster](https://dagster.io) - Data orchestrator for building, scheduling and observing asset-based pipelines.
+- [dbt](https://www.getdbt.com) - SQL transformation framework for analytics engineering with tests, docs and lineage.
 - [DCDATA](https://www.dcdata.ai/) - Decentralized decarbonized compute cloud built from solar plus battery compute nodes
 - [DigitalOcean](https://digitalocean.com) - Cloud platform with compute, GPU instances and managed services
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
@@ -55,8 +56,13 @@
 - [Oracle Cloud Free Tier](https://www.oracle.com/cloud/free/) - Oracle program with always-free cloud services and starting credits for compute, storage, and databases.
 - [Oracle OCI AI Services](https://www.oracle.com/artificial-intelligence/) - Oracle Cloud AI services and GPU infrastructure: model training, inference and AI agents.
 - [Prefect](https://www.prefect.io) - Python workflow orchestration platform for data pipelines and AI agents with observability.
+- [Pulumi](https://www.pulumi.com) - Infrastructure as code in TypeScript, Python, Go and C# with real programming constructs.
+- [RabbitMQ](https://www.rabbitmq.com) - Message broker supporting AMQP, MQTT and STOMP with queues, routing and clustering.
+- [Rancher](https://www.rancher.com) - Kubernetes management platform for provisioning and operating clusters across providers.
 - [Ray](https://github.com/ray-project/ray) - Distributed AI compute engine: core distributed runtime plus libraries for training, serving, tuning and RL workloads, scales Python from laptop to cluster; Apache-2.0.
+- [Redpanda](https://www.redpanda.com) - Kafka-compatible streaming platform in C++ with no JVM or ZooKeeper dependency.
 - [SAP BTP Trial](https://www.sap.com/products/technology-platform/trial.html) - Free trial of SAP Business Technology Platform for building and testing enterprise applications and integrations.
+- [Temporal](https://temporal.io) - Durable execution platform for long-running workflows with retries, timers and state.
 - [TeraBox](https://www.terabox.com/russian) - free terabyte
 - [Terraform](https://developer.hashicorp.com/terraform) - HashiCorp infrastructure-as-code: declarative resources for clouds and services; free core, paid cloud.
 - [Vultr](https://vultr.com) - Cloud platform with compute, GPU instances and managed services
@@ -77,7 +83,12 @@
 - [Neon](https://neon.com/) - Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.
 - [PlanetScale](https://planetscale.com) - Managed MySQL-compatible database with branching, schema change workflows and zero-downtime migrations.
 - [Prisma Postgres](https://www.prisma.io/postgres) - Serverless PostgreSQL with type-safe ORM access, connection pooling and query caching.
+- [QuestDB](https://questdb.com) - Open-source time-series database with SQL, high ingest throughput and low-latency queries.
 - [Supabase](https://supabase.com/) - Open-source Firebase alternative: Postgres, realtime subscriptions, auth, storage, edge functions, auto-generated API. Has a generous free tier.
+- [Tiger Data (TimescaleDB)](https://www.tigerdata.com) - Time-series database built on PostgreSQL for high-ingest metrics and analytics.
+- [Turso](https://turso.tech) - Managed SQLite database platform with embedded replicas and per-tenant databases.
+- [Typesense](https://typesense.org) - Open-source typo-tolerant search engine and vector store, self-hostable or cloud.
+- [Valkey](https://valkey.io) - Open-source Redis fork under the Linux Foundation, in-memory key-value store.
 
 ## Domains
 - [Cloudflare Registrar](https://domains.cloudflare.com/) - Domains at cost + free WHOIS privacy
@@ -95,18 +106,30 @@
 - [Tldes](https://tldes.com/cheapest-domains) - price comparer for specific domains
 
 ## Hosting
+- [Azure Static Web Apps](https://azure.microsoft.com/en-us/products/app-service/static) - Azure hosting for static frontends with integrated APIs, auth and global distribution.
+- [Caddy](https://caddyserver.com) - Web server and reverse proxy with automatic HTTPS and a Caddyfile configuration format.
 - [Cloudflare Pages](https://pages.cloudflare.com/) - also static html css
 - [Cockpit](https://cockpit-project.org/) - Web console for Linux servers: services, storage, networking, terminal, monitoring; free, LGPL.
 - [Coolify](https://github.com/coollabsio/coolify) - Self-host PaaS: deploy apps and databases on your own server with one button — an open-source alternative to Vercel/Heroku/Netlify.
+- [Deno Deploy](https://deno.com/deploy) - Edge hosting for JavaScript and TypeScript with global distribution and zero config.
 - [DevPush](https://github.com/hunvreus/devpush) - local self-hosted hosting
+- [Fly.io](https://fly.io) - Platform for running apps and databases as hardware-isolated VMs close to users.
 - [GitHub Actions](https://github.com/features/actions) - CI/CD right in GitHub: build/test/deploy on push and on a schedule, thousands of ready-made actions, 2000 min/month free in private repos.
 - [Github Pages](https://pages.github.com/) - html css lightweight hosting
 - [GitHub Pages (docs)](https://docs.github.com/en/pages) - Official GitHub Pages documentation: setting up Jekyll, custom domains, HTTPS and deploying via Actions.
+- [Google Cloud Run](https://cloud.google.com/run) - Google's serverless container platform that scales to zero and supports any language.
+- [Heroku](https://www.heroku.com) - Managed application platform with buildpacks, add-ons and git-based deploys.
 - [Hugging Face Spaces](https://huggingface.co/spaces) - Free hosting platform for ML and AI demos (Spaces): run community apps like image generators; CPU free, GPU paid.
+- [Koyeb](https://www.koyeb.com) - Deployment platform for containers, GPU workloads and databases with global edge routing.
 - [Netlify](https://www.netlify.com/) - static html css
+- [NGINX](https://nginx.org) - High-performance web server, reverse proxy and load balancer with a module ecosystem.
 - [NGrok](https://ngrok.com/) - Tunnel a local port to a public URL in a second
+- [Railway](https://railway.com) - Cloud platform for deploying apps and databases from a repo or Docker image.
 - [Rathole](https://github.com/rathole-org/rathole) - A lightweight and very fast reverse proxy for bypassing NAT, written in Rust; an open alternative to frp and ngrok. Minimal resources, encryption via the Noise protocol.
+- [Render](https://render.com) - Unified cloud for web services, static sites, cron jobs and managed databases.
+- [Traefik](https://traefik.io) - Cloud-native reverse proxy and ingress controller with automatic service discovery.
 - [tunnl.gg](https://tunnl.gg/) - Free localhost tunnel exposing a local port over HTTPS via SSH, with stable URLs tied to an SSH key.
+- [Val Town](https://www.val.town) - Platform for writing and deploying small TypeScript or Python functions with cron and HTTP triggers.
 - [Vercel](https://vercel.com/) - Hosting for frontend and serverless functions with auto-deploy from Git
 - [Wispbyte](https://wispbyte.com/client/) - Free game server hosting: Minecraft, Rust, etc.
 
@@ -114,6 +137,7 @@
 - [AKIPS](https://www.akips.com/) - Network monitoring at scale: 1-second polling, traps, syslog, no-charge for small networks; paid tiers.
 - [AppDynamics](https://www.appdynamics.com/) - Application performance monitoring, now part of Cisco; paid enterprise with free trial.
 - [Argus](https://github.com/release-argus/Argus) - Software release monitoring: tracks new versions on GitHub/Docker/GitLab and notifies via Apprise/webhooks. Self-hosted.
+- [Better Stack](https://betterstack.com) - Uptime monitoring, on-call alerting and log management platform with status pages.
 - [Cacti](https://www.cacti.net/) - RRDtool-based network graphing and monitoring with templates and polling; free, GPL.
 - [Checkmate](https://github.com/bluewave-labs/Checkmate) - server hardware monitoring
 - [Checkmk](https://checkmk.com/) - Comprehensive IT monitoring: agents, auto-discovery, dashboards; free Raw edition plus paid tiers.
@@ -125,23 +149,31 @@
 - [Globalping MCP](https://github.com/jsdelivr/globalping-mcp-server) - Ping/traceroute/DNS from global probes: free, no key; official jsDelivr, active.
 - [Grafana](https://grafana.com/) - monitoring of applications and servers
 - [Grafana Loki](https://grafana.com/oss/loki/) - Horizontally scalable log aggregation system designed for Grafana, indexes labels only; free, AGPL.
+- [Grafana Mimir](https://grafana.com/oss/mimir/) - Horizontally scalable Prometheus-compatible long-term metrics storage.
+- [Grafana Tempo](https://grafana.com/oss/tempo/) - Distributed tracing backend that stores traces in object storage and integrates with Grafana.
 - [Healthchecks MCP](https://github.com/ni-c/healthchecks-mcp) - Cron/heartbeat liveness monitoring MCP: agent sees when a bot stops reporting; free, self-hostable; community, active.
 - [HomeDashboard](https://github.com/demencia89/HomeDashboard) - Web dashboard for monitoring Linux devices via ssh
 - [Homelable](https://github.com/Pouzor/homelable) - Homelab visualizer: network diagram, live status (ping, HTTP, TCP, SSH, Prometheus), nmap, Zigbee2MQTT, Z-Wave JS UI, Proxmox imports, canvas, Live View + MCP. Docker/LXC. MIT.
+- [Honeycomb](https://www.honeycomb.io) - Observability platform for high-cardinality traces, metrics and logs with query-driven debugging.
 - [Icinga](https://icinga.com/) - Open-source monitoring system: checks, notifications, Icinga DB, director config; free, GPL.
+- [InfluxDB](https://www.influxdata.com) - Time-series database and platform for metrics, events and sensor data with Flux queries.
+- [Jaeger](https://www.jaegertracing.io) - Open-source distributed tracing system with a UI for inspecting request flows.
 - [LibreNMS](https://www.librenms.org/) - Auto-discovering network monitoring: SNMP, alerts, billing, API; free, GPL-3.0.
 - [LogicMonitor](https://www.logicmonitor.com/) - SaaS observability for infrastructure and apps: dashboards, alerts, AIOps; paid.
 - [Monitorix](https://www.monitorix.org/) - Lightweight system monitoring with per-service graphs, alerts, web UI; free, GPL-2.0.
 - [Nagios](https://www.nagios.com/) - Industry-standard monitoring of hosts/services with alerts and plugins; Nagios Core free, XI paid.
 - [netcheck](https://github.com/m1/netcheck) - Checks availability of a list of network targets and exports Prometheus metrics for Alertmanager; Docker container and Helm chart for Kubernetes, pingdom alternative; Rust; GPL-3.0.
 - [NetCrunch](https://www.adremsoft.com/netcrunch/) - Adrem network monitoring: maps, SNMP, packet analysis, monitoring packs; paid with trial.
+- [Netdata](https://www.netdata.cloud) - Real-time infrastructure monitoring agent with per-second metrics and anomaly alerts.
 - [NetXMS](https://www.netxms.org/) - Open-source network monitoring and management: agent-based/agentless, maps, reporting; free, GPL/Commons.
 - [New Relic](https://newrelic.com/) - Observability platform: APM, logs, metrics and dashboards; free tier plus usage-based paid plans.
 - [ntfy MCP](https://github.com/ni-c/ntfy-mcp) - Push notifications to phone via self-hosted ntfy: pairs with Healthchecks; free, self-hostable; community, active.
 - [Observium](https://www.observium.org/) - Network monitoring platform with auto-discovery and clean graphs; free Community edition plus paid Professional.
 - [openITCOCKPIT](https://openitcockpit.io/) - Nagios-based monitoring with web GUI, maps, reporting, Grafana integration; free open edition plus paid.
 - [OpenNMS](https://www.opennms.com/) - Enterprise-grade open network management: discovery, polling, flows, Meridian/Horizon streams; free, AGPL.
+- [OpenObserve](https://openobserve.ai) - Open-source observability platform for logs, metrics and traces with S3-based storage.
 - [OpenPanel](https://github.com/Openpanel-dev/openpanel) - Open-source product/web analytics, an alternative to Mixpanel: funnels, cohorts, user profiles, session replay, A/B tests, real-time dashboards. Cookieless and GDPR-friendly, can be self-hosted (Docker).
+- [OpenTelemetry](https://opentelemetry.io) - Vendor-neutral standard and SDKs for traces, metrics and logs across languages.
 - [Pingdom](https://www.pingdom.com/) - Website uptime and speed monitoring with alerts and root-cause pages; paid with free trial.
 - [Plausible](https://plausible.io/) - website analytics
 - [PostHog](https://posthog.com/) - Product analytics in one project: event analytics, feature flags, A/B tests, session recordings, surveys, warehouse. Open-source, can be self-hosted.
@@ -157,12 +189,14 @@
 - [TrailBase](https://github.com/trailbaseio/trailbase) - self-hosted monitoring of databases, authorizations and APIs of my own projects, an alternative to Google Firebase
 - [Umami](https://github.com/umami-software/umami) - Simple private self-hosted web analytics: a Google Analytics alternative without cookies and tracking. Lightweight, open-source, has a cloud plan.
 - [UpTime Kuma](https://github.com/louislam/uptime-kuma) - Website monitoring and alerts
+- [VictoriaMetrics](https://victoriametrics.com) - Fast, cost-efficient Prometheus-compatible time-series database and monitoring stack.
 - [Zabbix](https://www.zabbix.com/) - powerful IT infrastructure monitoring
 - [Zenoss](https://www.zenoss.com/) - Enterprise IT monitoring with application-aware analytics; paid SaaS (service moved to Virtana).
 
 ## VPS
 - [Agent Vault](https://github.com/Infisical/agent-vault) - Credential broker by Infisical: agents route HTTP through it and never hold real secrets; placeholders swapped on outbound requests, egress filtering, request logging, pluggable stores; Go.
 - [Apache Casbin](https://github.com/apache/casbin) - Access control library: enforces authorization across ACL, RBAC, ABAC models via a model+policy config; production-ready ports for Go, Java, Node, PHP, Python, .NET, C++, Rust; Apache-2.0.
+- [Authentik](https://goauthentik.io) - Open-source identity provider with SSO, LDAP/SCIM sync and proxy auth for self-hosted apps.
 - [Better Auth](https://github.com/better-auth/better-auth) - Framework-agnostic TypeScript authentication framework: email/social auth, 2FA, multi-tenant, sessions, plugin ecosystem; npm; MIT.
 - [Bitwarden](https://github.com/bitwarden) - Open-source password manager: clients for web, browser, desktop, CLI (GPL-3.0) and self-hostable server (AGPL-3.0), secrets manager, passkeys, Docker image, SDKs.
 - [Cerbos](https://github.com/cerbos/cerbos) - Authorization layer (PDP): context-aware access rules in YAML policies, gitops deployment, RBAC/ABAC, CheckResources and PlanResources APIs, SDKs; Go, self-hosted; Apache-2.0.

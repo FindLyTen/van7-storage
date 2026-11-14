@@ -4,12 +4,12 @@
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
-- [Data Recovery](#data-recovery) (2)
+- [Data Recovery](#data-recovery) (3)
 - [Developer Tools](#developer-tools) (66)
 - [Editors](#editors) (60)
 - [Package Managers](#package-managers) (7)
 - [Terminals](#terminals) (5)
-- [Visualization](#visualization) (9)
+- [Visualization](#visualization) (10)
 - [Other](#other) (10)
 
 ## API Catalogs
@@ -25,6 +25,7 @@
 ## Data Recovery
 - [DataRecover](https://datarecover.ikramov.pro/) - search and recovery of data from flash drives, memory cards, raw volumes and disk images
 - [Duplicacy](https://github.com/gilbertchen/duplicacy) - Cross-platform backup with deduplication: incremental snapshots, encryption, lots of backends (S3, Mega, clouds).
+- [Restic](https://restic.net) - Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.
 
 ## Developer Tools
 - [Apache JMeter](https://jmeter.apache.org) - Apache load testing tool for web, API and database performance tests with GUI and CLI modes.
@@ -173,6 +174,7 @@
 - [Wave Terminal](https://www.waveterm.dev/) - Open source AI-native terminal with file previews, remote file editing and built-in browser
 
 ## Visualization
+- [Apache Superset](https://superset.apache.org) - Open-source BI platform for exploring and visualising data with SQL Lab, dashboards and many chart types.
 - [APITable](https://github.com/apitable/apitable) - Open-source Airtable alternative: a visual database table with an API interface, dashboards, automations. Can be self-hosted.
 - [chartli](https://github.com/ahmadawais/chartli) - CLI by Ahmad Awais: terminal charts from numeric text (file/stdin): ASCII lines, sparklines, bars, columns, heatmaps, Unicode/Braille, SVG. TypeScript; npx chartli/npm; agent skill. Apache-2.0.
 - [Flint Chart](https://github.com/microsoft/flint-chart) - Microsoft library for ASCII/Unicode diagrams: draws graphs and charts right in the terminal.

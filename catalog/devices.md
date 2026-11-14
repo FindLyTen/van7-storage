@@ -5,7 +5,7 @@
 ## Contents
 - [Android](#android) (47)
 - [Emulators](#emulators) (9)
-- [Operating Systems](#operating-systems) (2)
+- [Operating Systems](#operating-systems) (4)
 - [Virtual Machines](#virtual-machines) (2)
 
 ## Android
@@ -71,6 +71,8 @@
 ## Operating Systems
 - [Lineage OS](https://lineageos.org/) - a very light and convenient Linux OS for smartphones
 - [Lingmo OS](https://lingmo.org/) - a light Linux OS similar to macOS
+- [Qubes OS](https://www.qubes-os.org) - Security-oriented desktop OS that isolates workloads in separate virtual machines.
+- [Tails](https://tails.net) - Amnesic live Linux system that routes traffic through Tor and leaves no trace on disk.
 
 ## Virtual Machines
 - [Dockur Windows](https://hub.docker.com/r/dockurr/windows/tags) - Windows in Docker: a KVM virtual machine image, it picks the ISO edition and license itself, web interface. Self-host on any VPS.

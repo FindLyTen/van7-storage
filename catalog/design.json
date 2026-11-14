@@ -42,6 +42,7 @@
 {"id":"it_1792239605968","name":"ArtCraft","url":"https://getartcraft.com/apps","desc":"Creative studio: 13 free Rust apps (image, vector, video, raw, PDF, motion, layout, UI, word, audio, presentations, CAD, sheets). Local, no Electron; CLI/JSON/MCP; 12 to WASM. Permissive; some alpha.","cat":"design_tools"},
 {"id":"it_1793376156675005","name":"Canva AI","url":"https://www.canva.com/","desc":"Design suite with AI features: Magic Design generation, background remover, AI image and text tools; free tier.","cat":"design_tools"},
 {"id":87,"name":"Designs AI","url":"https://designs.ai/","desc":"A suite of AI tools: logos, banners, video, texts","cat":"design_tools"},
+{"id":"it_1794671930221496870","name":"Figma","url":"https://www.figma.com","desc":"Collaborative design and prototyping platform with a REST API and dev mode handoff.","cat":"design_tools"},
 {"id":"it_1793376156675022","name":"Freepik AI Art Generator","url":"https://www.freepik.com/ai","desc":"Freepik's AI tools: image and video generation plus stock/design integration; free tier with limits, paid plans.","cat":"design_tools"},
 {"id":"it_17903396165561","name":"GIMP","url":"https://www.gimp.org/","desc":"Free raster graphics editor — a Photoshop analog: layers, masks, filters, scripts, plugins.","cat":"design_tools"},
 {"id":"it_179313299559643","name":"Landdding","url":"https://landdding.com","desc":"Daily-curated gallery of website designs and landing pages from Webflow, Framer, WordPress, Wix and Squarespace, with upvotes and designer profiles; free.","cat":"design_tools"},
@@ -60,7 +61,10 @@
 {"id":"it_179313299559644","name":"The Internet Designs","url":"https://theinternetdesigns.com","desc":"Curated UI design inspiration from X and Pinterest: landing pages, interfaces, motion, branding, typography and product design; free.","cat":"design_tools"},
 {"id":"it_1791895568047","name":"Webstudio","url":"https://webstudio.is/","desc":"Open-source visual website builder: full CSS control, headless CMS (Ghost/Strapi/Notion/Airtable), auto WebP/AVIF, CLI/MCP. Publish to Webstudio Cloud or export/self-host (Pages, Netlify, Vercel).","cat":"design_tools"},
 {"id":"it_1793733331825079832","name":"Google Maps Platform","url":"https://mapsplatform.google.com/","desc":"Google APIs and SDKs for maps, routing, places, geocoding, and geospatial analytics.","cat":"design_maps"},
+{"id":"it_1794671930221496867","name":"Leaflet","url":"https://leafletjs.com","desc":"Lightweight open-source JavaScript library for interactive maps.","cat":"design_maps"},
+{"id":"it_1794671930221496868","name":"Mapbox","url":"https://www.mapbox.com","desc":"Mapping platform with vector tiles, geocoding, directions and static map APIs.","cat":"design_maps"},
 {"id":68,"name":"Mapcn","url":"https://www.mapcn.dev/","desc":"Beautiful stylish maps","cat":"design_maps"},
+{"id":"it_1794671930221496869","name":"MapLibre","url":"https://maplibre.org","desc":"Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.","cat":"design_maps"},
 {"id":"it_1790793363861","name":"OpenFreeMap","url":"https://openfreemap.org/","desc":"Free maps for the web with no limits or API keys: open-source stack, your own hosting or their CDN, MapLibre styles. A Mapbox alternative.","cat":"design_maps"},
 {"id":"it_17929462201871","name":"Terrascope","url":"https://github.com/a-shygun/Terrascope","desc":"Interactive world map for the terminal: countries, place names, live aircraft, city weather, radar overlay, earthquakes and day/night bands; Python curses with Unicode Braille; pip or brew.","cat":"design_maps"},
 {"id":"it_1790941178331","name":"Aria Icons","url":"https://icons.leularia.com/","desc":"Search engine for 400k+ icons from dozens of libraries (Line/Filled/Animated): stroke/color/size customization, SVG export, MCP server, favorites.","cat":"design_icons"},
@@ -73,7 +77,9 @@
 {"id":"it_1790793363857","name":"Moving Icons","url":"https://www.movingicons.dev/","desc":"Library of animated icons: 1400+ icons with Lottie/SVG/RIV animations, search by style, drag into Figma.","cat":"design_icons"},
 {"id":526,"name":"Rune Icons","url":"https://github.com/Nexvyn/runeicons","desc":"900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.","cat":"design_icons"},
 {"id":149,"name":"Tabler Icons","url":"https://tabler.io/icons","desc":"5000+ SVG icons in a consistent style, free","cat":"design_icons"},
+{"id":"it_1794671930221496866","name":"Fontsource","url":"https://fontsource.org","desc":"Self-hostable open-source fonts packaged as npm and CDN imports.","cat":"design_fonts"},
 {"id":16,"name":"FontsShare","url":"https://www.fontshare.com/","desc":"quality fonts","cat":"design_fonts"},
+{"id":"it_1794671930221496865","name":"Google Fonts","url":"https://fonts.google.com","desc":"Library of open-source fonts with a CSS API and downloadable font families.","cat":"design_fonts"},
 {"id":207,"name":"Uncut.wtf","url":"https://uncut.wtf/","desc":"fonts for websites","cat":"design_fonts"},
 {"id":"it_1790793363868","name":"60fps Design","url":"https://60fps.design/","desc":"Collection of sites with smooth 60fps animations: examples of award-winning motion, scroll and hover effect patterns.","cat":"design_anim"},
 {"id":499,"name":"Amicro","url":"https://github.com/Subhan-code/Amicro--Micro-transitions-","desc":"A collection of premium React micro-interactions: transitions and card components on Motion. Installed via CLI (npx add) as in shadcn.","cat":"design_anim"},
@@ -92,10 +98,12 @@
 {"id":206,"name":"UIBall","url":"https://uiball.com/ldrs/","desc":"loading animations, etc.","cat":"design_anim"},
 {"id":"it_17902579808782","name":"3DIcon","url":"https://github.com/samyost1/3dicon","desc":"Generator of 3D icons/illustrations from a prompt — a quick way to make visuals for landing pages and UI.","cat":"design_3d"},
 {"id":"it_17929462201873","name":"Dioramas","url":"https://github.com/blendi-remade/dioramas","desc":"Free open-source framework for cinematic interactive 3D websites: the 3D scene is the page, AI-generated hero assets (image-to-3D), real lighting, choreographed camera; 20 example sites; JavaScript.","cat":"design_3d"},
+{"id":"it_1794671930221496863","name":"FreeCAD","url":"https://www.freecad.org","desc":"Open-source parametric 3D CAD modeler for mechanical design and engineering.","cat":"design_3d"},
 {"id":"it_17939144453265","name":"MCP for Blender","url":"https://github.com/ahujasid/mcp-for-blender","desc":"Community MCP plugin to control Blender 3D with any LLM: modeling, materials, assets, AI model generation. Not affiliated with Blender Foundation.","cat":"design_3d"},
 {"id":214,"name":"Pacdora","url":"https://www.pacdora.com/","desc":"design of covers for packages, bottles, packaging, etc.","cat":"design_3d"},
 {"id":"it_17939144453262","name":"Sand3D","url":"https://sandflow.ai/sand3d/","desc":"3D library of 100K open-source objects written as code (Sand3D); dataset on Hugging Face, GitHub library, meshes for Blender, three.js and glTF.","cat":"design_3d"},
 {"id":17,"name":"Spline Design","url":"https://spline.design/","desc":"A set of 3D designs","cat":"design_3d"},
-{"id":"it_1793456580765","name":"three.js","url":"https://github.com/mrdoob/three.js","desc":"JavaScript 3D library for WebGL/WebGPU rendering, supporting AR/VR, canvas, SVG, and WebAudio in browsers.","cat":"design_3d"}
+{"id":"it_1793456580765","name":"three.js","url":"https://github.com/mrdoob/three.js","desc":"JavaScript 3D library for WebGL/WebGPU rendering, supporting AR/VR, canvas, SVG, and WebAudio in browsers.","cat":"design_3d"},
+{"id":"it_1794671930221496864","name":"TRELLIS","url":"https://github.com/microsoft/TRELLIS","desc":"Microsoft's model and code for generating 3D assets from text or images.","cat":"design_3d"}
 ]
 }

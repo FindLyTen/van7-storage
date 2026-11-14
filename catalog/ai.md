@@ -8,7 +8,7 @@
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (5)
 - [AI Video](#ai-video) (41)
-- [API & MCP](#api-mcp) (134)
+- [API & MCP](#api-mcp) (135)
 - [Avatars & Deepfakes](#avatars-deepfakes) (4)
 - [CLI Tools](#cli-tools) (31)
 - [Collections](#collections) (35)
@@ -338,6 +338,7 @@
 - [freellmapi setup](https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/clients/02-supported-agents.md) - One-command config generator pointing Claude Code, Codex, Cursor, OpenCode and other agents at a FreeLLMAPI router instance
 - [g-search + fetcher](https://github.com/jae-jae/g-search-mcp) - API-key-free Google search + JS-rendered page fetch pair: lightweight, no browser needed; free, no key; well-regarded community.
 - [GitHub MCP](https://github.com/github/github-mcp-server) - Official GitHub MCP server: repos, issues, PRs, Actions, code search from inside AI agents; free, requires GitHub OAuth/PAT; very active official maintenance.
+- [GitLab MCP Server](https://github.com/zereight/gitlab-mcp) - MCP server for GitLab: browse projects, manage merge requests, issues and pipelines from an agent.
 - [GLM-5.3 Uncensored (Experiential)](https://platform.experientiallabs.ai/models/glm-5.3-uncensored) - Uncensored GLM-5.3 listing on the Experiential gateway: 1.05M token context, $1.40 input / $4.40 output per 1M tokens, one API key for every model; OpenAI-compatible API.
 - [Google AI Studio API Keys](https://aistudio.google.com/api-keys) - Google AI Studio API keys page: create and manage keys for Gemini generative AI (chat, code, image, speech) and restrict them by app; keys work with Google Gen AI SDKs; web console.
 - [Google Analytics MCP](https://github.com/googleanalytics/google-analytics-mcp) - Official Google Analytics MCP: ask questions about site traffic, visitors, sources, events; read-only; Google Cloud OAuth; official Google, active 2026.

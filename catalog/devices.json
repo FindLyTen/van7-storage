@@ -6,6 +6,8 @@
 {"id":31,"name":"Virtual Box","url":"https://www.virtualbox.org/","desc":"Virtualization classic: run any OS on your own computer","cat":"devices_vm"},
 {"id":160,"name":"Lineage OS","url":"https://lineageos.org/","desc":"a very light and convenient Linux OS for smartphones","cat":"devices_os"},
 {"id":162,"name":"Lingmo OS","url":"https://lingmo.org/","desc":"a light Linux OS similar to macOS","cat":"devices_os"},
+{"id":"it_1794671930221496854","name":"Qubes OS","url":"https://www.qubes-os.org","desc":"Security-oriented desktop OS that isolates workloads in separate virtual machines.","cat":"devices_os"},
+{"id":"it_1794671930221496853","name":"Tails","url":"https://tails.net","desc":"Amnesic live Linux system that routes traffic through Tor and leaves no trace on disk.","cat":"devices_os"},
 {"id":473,"name":"Another","url":"https://github.com/Zfinix/another","desc":"A desktop app for mirroring and controlling Android over USB. Tauri + Rust + React, light and snappy; an analog of scrcpy with a modern UI.","cat":"devices_emu"},
 {"id":"it_1791895567998","name":"AnyPS5","url":"https://github.com/boykopovar/AnyPS5","desc":"GPL-2.0 C++ PS5toLinux/Windows port (no emulation): relinker converts executables, reimplements PRX libs, shader recompiler outputs SPIR-V. No copyrighted software/keys shipped.","cat":"devices_emu"},
 {"id":"it_1791217649104","name":"Cemu","url":"https://cemu.info/","desc":"Wii U emulator for Windows: runs most of the library, upscaling to 4K.","cat":"devices_emu"},

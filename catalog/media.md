@@ -4,10 +4,10 @@
 
 ## Contents
 - [Compression](#compression) (2)
-- [Images](#images) (4)
-- [OCR](#ocr) (13)
+- [Images](#images) (6)
+- [OCR](#ocr) (16)
 - [Torrents & Downloads](#torrents-downloads) (8)
-- [Video Editing](#video-editing) (19)
+- [Video Editing](#video-editing) (23)
 
 ## Compression
 - [compressO](https://github.com/codeforreal1/compressO) - free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss
@@ -16,14 +16,18 @@
 ## Images
 - [Devault ASCII](https://devault-ascii.pages.dev/ascii-generator/) - Browser ASCII art generator: converts images and videos into ASCII, braille, halftone dots, dither or brick mosaics; runs client-side, free account to export without watermark.
 - [Exif](https://github.com/AryanVBW/Exif) - Metadata extraction, editing and removal tool for images, video, audio and documents
+- [Krita](https://krita.org) - Open-source digital painting application for illustrators, with brush engines and 2D animation support.
 - [OpenCV](https://github.com/opencv/opencv) - Open-source computer vision and image processing library with C++ core, deep learning modules, and bindings.
+- [Photopea](https://www.photopea.com) - Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.
 - [SVG](https://github.com/glincker/thesvg) - a huge pack of SVG images
 
 ## OCR
 - [AnyDoc](https://github.com/firecrawl/anydoc) - Open-source document parser from Firecrawl: PDF, DOCX, PPTX, images → markdown/structure via LLM. A replacement for proprietary parsers.
+- [DINOv2](https://github.com/facebookresearch/dinov2) - Meta's self-supervised vision backbone providing general-purpose image features for detection and segmentation.
 - [Docling](https://github.com/docling-project/docling) - Document parsing library: PDF, DOCX, PPTX, XLSX, HTML, EPUB and images to Markdown/JSON with layout, tables and formulas; Python, pip; MIT.
 - [ExifTool](https://exiftool.org/) - A legendary command-line utility for reading/writing/editing metadata (EXIF, IPTC, XMP) in photo, video and document files. A MUST-HAVE for photo OSINT.
 - [ExtractThinker](https://github.com/enoch3712/ExtractThinker) - Document intelligence library for LLMs: structured extraction from PDFs and scans using Pydantic models and multiple LLM backends.
+- [Florence-2](https://huggingface.co/microsoft/Florence-2-large) - Microsoft vision-language model for captioning, detection, OCR and region grounding.
 - [Google LENS](https://lens.google/) - visual search tool: point your phone camera (or upload a photo) at anything
 - [LiteParse](https://github.com/run-llama/liteparse) - Fast lightweight PDF parser: spatial text with bounding boxes via PDFium, pluggable OCR (bundled Tesseract or HTTP OCR servers), local run; pip install liteparse; Rust core; Apache-2.0.
 - [LlamaParse](https://www.llamaindex.ai/llamaparse) - LlamaIndex's AI document parser for complex PDFs, tables, charts, and handwriting into structured data.
@@ -32,6 +36,7 @@
 - [MegaParse](https://github.com/The-Vibe-Company/megaparse) - File parser for LLM ingestion that converts PDFs, DOCX, and PPTX into structured text without losing content.
 - [olmOCR](https://github.com/allenai/olmocr) - PDF and image documents converted to clean Markdown with a 7B vision-language model: equations, tables, handwriting, reading order, header/footer cleanup; GPU needed; Python; Apache-2.0.
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - OCR toolkit and document AI engine: PDF and image pages to LLM-ready JSON/Markdown, PaddleOCR-VL 0.9B model, tables, formulas, layout models; pip install paddleocr; Python; Apache-2.0.
+- [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) - Open-source OCR engine with training tools and bindings for many languages.
 - [Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) - Baidu open vision-language OCR model for one-shot long-horizon parsing of long documents, images and PDFs, multilingual; weights on Hugging Face and GitHub; MIT.
 
 ## Torrents & Downloads
@@ -49,10 +54,14 @@
 - [BlitzRecorder](https://blitzrecorder.com/) - Open-source Mac app to record screen and face, cut pauses, and export in 4K for YouTube or Shorts.
 - [BridgeClip](https://github.com/bridge-mind/bridgeclip) - Open-source desktop app that turns long videos into captioned short clips using your own AI key
 - [Clipchamp](https://app.clipchamp.com/) - Free video editor and video maker from Microsoft with a web app: edit video, audio and images from scratch or start from templates.
+- [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Professional video editing, color grading, VFX and audio post-production suite with a free edition.
 - [Descript](https://descript.com/) - AI video and podcast editor.
 - [Donkey](https://github.com/DonkeyCut/Donkey) - An open-source analog of CapCut: a fast video editor for short videos with similar UX; tracks, effects, export without a watermark.
+- [FFmpeg](https://ffmpeg.org) - Command-line toolkit to record, convert, stream and filter audio and video in any format.
 - [ffmpeg-webCLI](https://github.com/tejaswigowda/ffmpeg-webCLI) - A video editor right in the browser on ffmpeg.wasm: trimming, encoding and video processing without uploading to a server; everything is computed locally on WebAssembly.
 - [FunClip](https://github.com/modelscope/FunClip) - Open-source local video clipping tool: FunASR/Paraformer speech recognition with timestamps and speaker labels, LLM-assisted clip selection, SRT subtitles, Gradio UI; Python; MIT.
+- [HandBrake](https://handbrake.fr) - Open-source video transcoder with presets for converting media to modern codecs.
+- [OBS Studio](https://obsproject.com) - Open-source software for live streaming and screen recording with scenes and filters.
 - [OpenChatCut](https://github.com/0xsline/OpenChatCut) - Local-first open-source AI video editor: multitrack timeline, Remotion render, Agent Skills and MCP so Codex or Claude Code edits and exports real projects; Electron, React; AGPL-3.0.
 - [OpenMontage](https://github.com/calesthio/OpenMontage) - open-source system that turns your AI coding assistant (Claude Code, Cursor, etc.) into a whole video production studio
 - [Openreel](https://github.com/Augani/openreel-video) - free open-source video editor that works right in the browser, with no program installation and without uploading video to the cloud

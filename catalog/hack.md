@@ -5,7 +5,7 @@
 ## Contents
 - [Brute Force](#brute-force) (5)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (100)
+- [Defense](#defense) (115)
 - [Pentest](#pentest) (39)
 - [Phishing](#phishing) (4)
 - [Tools](#tools) (9)
@@ -23,6 +23,7 @@
 - [Hping](https://github.com/antirez/hping) - Console TCP/UDP packet generator for testing networks
 
 ## Defense
+- [1Password](https://1password.com) - Password and secrets manager for teams with CLI, SSH agent and developer integrations.
 - [AI-Infra-Guard](https://github.com/tencent/AI-Infra-Guard) - Full-stack AI red teaming platform scanning AI ecosystems and evaluating LLM jailbreaks.
 - [AIDE](https://aide.github.io/) - Advanced Intrusion Detection Environment: file and directory integrity checker via db of hashes; free, GPL.
 - [Anchore Engine](https://github.com/anchore/anchore-engine) - Service scanning container images against vulnerability and policy checks; free, Apache-2.0; successor Anchore Enterprise.
@@ -45,6 +46,7 @@
 - [Clair](https://github.com/quay/clair) - Static analysis of container vulnerabilities against CVE databases; Quay project; free, Apache-2.0.
 - [ClamAV](https://www.clamav.net/) - Open-source antivirus engine for mail gateways and file scanning with signature database; free, GPL.
 - [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - AI-powered GitHub Action using Claude to analyze code changes for security vulnerabilities.
+- [CodeQL](https://codeql.github.com) - GitHub's semantic code analysis engine that finds security bugs with queryable databases.
 - [Coraza](https://www.coraza.io/) - Web application firewall written in Go, compatible with OWASP Coraza CoreRuleSet and Caddy; free, Apache-2.0.
 - [CrowdSec](https://www.crowdsec.net/) - Collaborative IPS: behavior detection with agent plus community blocklist; free plus paid tiers.
 - [CryFS](https://www.cryfs.org/) - Encrypted filesystem for cloud folders: chunks, hides file sizes and directory structure; free, BSD.
@@ -60,14 +62,17 @@
 - [Foremost](https://sourceforge.net/projects/foremost/) - Carves files (images, docs) from disk images or data streams by headers/footers; free, GPL.
 - [fscrypt](https://github.com/google/fscrypt) - Tool for native Linux filesystem encryption (ext4/f2fs) per-directory with keys; Google; free, Apache-2.0.
 - [gitleaks](https://github.com/gitleaks/gitleaks) - Tool for detecting secrets (passwords, API keys, tokens) in git repos, files and stdin with rules and entropy scanning; git/cron integration; Docker, Homebrew, Go installs; MIT.
+- [GnuPG](https://gnupg.org) - OpenPGP implementation for encrypting files and email and signing commits.
 - [gocryptfs](https://nuetzlich.net/gocryptfs/) - Encrypted overlay filesystem in Go, built on FUSE: file-based encryption like EncFS but faster; free, MIT.
 - [Grafeas](https://grafeas.io/) - Open artifact metadata API to audit and govern builds and deployments; free, Apache-2.0.
 - [Graylog](https://graylog.org/) - Central log management: ingestion, search, dashboards, alerting; free open edition plus paid.
 - [GRR Rapid Response](https://github.com/google/grr) - Google incident response framework: remote live forensics, artifact collection, hunt across fleets; free, Apache-2.0.
 - [Grsecurity](https://grsecurity.net/) - Hardened Linux kernel patches and RBAC system; commercial subscriptions for stable patches; free test patches historically.
+- [Grype](https://github.com/anchore/grype) - Vulnerability scanner for container images, filesystems and SBOMs.
 - [Guymager](https://sourceforge.net/projects/guymager/) - Forensic imager for Linux: fast EWF/dd image acquisition with verification; free, GPL.
 - [HashiCorp Vault](https://developer.hashicorp.com/vault) - Secrets management: dynamic credentials, encryption as a service, PKI; free self-hosted core, paid cloud.
 - [HCL AppScan](https://www.hcl-software.com/appscan) - Application security testing suite: SAST, DAST, IAST for web and mobile; paid commercial.
+- [Infisical](https://infisical.com) - Secrets management platform for apps, CI and AI agents with CLI and SDKs.
 - [Katello](https://katello.org/) - Foreman-based content and lifecycle management: RPM repos, errata, provisioning; free, GPL.
 - [KeePass](https://keepass.info/) - Windows password manager with kdbx database, plugins, TOTP; free, GPL.
 - [KeePassXC](https://keepassxc.org/) - Cross-platform KeePass client: encrypted database, browser integration, TOTP; free, GPL-3.0.
@@ -88,10 +93,16 @@
 - [OSS Scanner](https://github.com/anthropics/oss-scanner) - Anthropic model-driven vuln scanning for critical OSS: PR adds project.yaml+Dockerfile, built/scanned in VM, findings with reproducers/patches emailed. Not human-reviewed. Apache-2.0.
 - [OSSEC](https://www.ossec.net/) - Open-source host intrusion detection: log analysis, rootkit detection, file integrity, active response; free, GPL.
 - [OSSIM](https://cybersecurity.att.com/products/ossim) - Open Source SIM by AT&T AlienVault: asset discovery, vulnerability and event correlation in one server; free.
+- [OSV](https://osv.dev) - Google-run open vulnerability database with an API for matching dependencies to advisories.
+- [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) - Application security verification standard: a checklist of requirements for testing web apps.
 - [OWASP Cheatsheets](https://github.com/OWASP/CheatSheetSeries) - OWASP Cheat Sheet Series — proven application security checklists: authentication, sessions, SQLi, XSS, cryptography and dozens of other topics.
+- [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) - Software composition analysis tool that flags known vulnerable dependencies.
+- [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) - Deliberately insecure web app for practising web security and CTF-style challenges.
 - [Passbolt](https://www.passbolt.com/) - Open-source password manager for teams: browser extension, shared folders, self-hosted; free CE plus paid.
 - [PhoneHackScan](https://github.com/UCYBERS/PhoneHackScan) - Android/iPhone spyware check: USB quick scan, androidqf + MVT full scan, iOS backup analysis, optional VirusTotal hashes; Python 3.10+; GPL-3.0.
+- [Privacy Guides](https://www.privacyguides.org) - Non-profit site with recommendations for privacy-respecting tools, browsers and services.
 - [PrivacyTools.io](https://privacytools.io/apps) - Curated privacy app directory: 350+ reviewed tools and services with filters, ratings and alternatives for encryption, VPN, browsers and self-hosting; web directory.
+- [Proton Pass](https://proton.me/pass) - End-to-end encrypted password manager from Proton with email aliases and browser extensions.
 - [pwgen](https://pwgen.sourceforge.io/) - CLI password generator with configurable character policies and pronounceable mode; free, GPL.
 - [Retina](https://www.beyondtrust.com/products/retina-network-security-scanner) - Beyondtrust network vulnerability scanner for on-prem Windows environments; paid with free trial.
 - [rkhunter](https://sourceforge.net/projects/rkhunter/) - Rootkit Hunter: scans for rootkits, backdoors and local exploits via signatures; free, GPL.
@@ -104,11 +115,15 @@
 - [Sherloq](https://github.com/GuidoBartoli/sherloq) - Open-source image forensic toolset: noise analysis, EXIF, shadows, tamper detection research; free, GPL.
 - [Shufflecake](https://shufflecake.net/) - Plausible-deniability hidden-volume encryption for Linux: multiple hidden volumes in one free-space pool; free, GPL-3.0.
 - [SIFT Workstation](https://www.sans.org/tools/sift-workstation/) - SANS forensic Ubuntu VM: 70+ free tools (Sleuth Kit, log2timeline) evidence collection; free download.
+- [Sigstore](https://www.sigstore.dev) - Keyless signing and verification for software artifacts with transparency logs.
+- [SLSA](https://slsa.dev) - Supply-chain security framework and provenance spec for build artifacts.
 - [Smack](https://github.com/smack-team/smack) - Simplified Mandatory Access Control Kernel for Linux (labels on processes/files); free, LGPL.
 - [Snort](https://www.snort.org/) - Open-source intrusion prevention system: signature rules, packet logging; free, GPL; for authorized use.
+- [Socket](https://socket.dev) - Dependency security tool that detects malicious packages and risky supply-chain behaviour.
 - [SOPS](https://github.com/getsops/sops) - Secrets management for encrypted files: encrypt values in YAML/JSON/ENV with KMS or age keys; free, MPL-2.0.
 - [SSHGuard](https://www.sshguard.net/) - Brute-force blocker monitoring logs and firewalling offending addresses; free, BSD.
 - [Suricata](https://suricata.io/) - High-performance IDS/IPS with protocol parsing, file extraction, Lua; OISF; free, GPL.
+- [Syft](https://github.com/anchore/syft) - SBOM generator that inventories packages in container images and directories.
 - [Teleport](https://goteleport.com/) - Access plane for infrastructure: SSH, Kubernetes, DB, web with SSO and session recording; free core plus paid.
 - [Tetragon](https://tetragon.io/) - eBPF security and observability runtime: real-time policy enforcement and process monitoring; CNCF; free, Apache-2.0.
 - [The Sleuth Kit](https://sleuthkit.org/) - Library and CLI tools to investigate disk images and file systems (NTFS, ext, FAT); free, IBM/IPL.

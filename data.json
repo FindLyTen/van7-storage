@@ -15039,6 +15039,615 @@
    "desc": "Serverless PostgreSQL with type-safe ORM access, connection pooling and query caching.",
    "url": "https://www.prisma.io/postgres",
    "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496799",
+   "name": "Pulumi",
+   "desc": "Infrastructure as code in TypeScript, Python, Go and C# with real programming constructs.",
+   "url": "https://www.pulumi.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496800",
+   "name": "RabbitMQ",
+   "desc": "Message broker supporting AMQP, MQTT and STOMP with queues, routing and clustering.",
+   "url": "https://www.rabbitmq.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496801",
+   "name": "Rancher",
+   "desc": "Kubernetes management platform for provisioning and operating clusters across providers.",
+   "url": "https://www.rancher.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496802",
+   "name": "Redpanda",
+   "desc": "Kafka-compatible streaming platform in C++ with no JVM or ZooKeeper dependency.",
+   "url": "https://www.redpanda.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496803",
+   "name": "Temporal",
+   "desc": "Durable execution platform for long-running workflows with retries, timers and state.",
+   "url": "https://temporal.io",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496804",
+   "name": "Tiger Data (TimescaleDB)",
+   "desc": "Time-series database built on PostgreSQL for high-ingest metrics and analytics.",
+   "url": "https://www.tigerdata.com",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496805",
+   "name": "Turso",
+   "desc": "Managed SQLite database platform with embedded replicas and per-tenant databases.",
+   "url": "https://turso.tech",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496806",
+   "name": "Typesense",
+   "desc": "Open-source typo-tolerant search engine and vector store, self-hostable or cloud.",
+   "url": "https://typesense.org",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496807",
+   "name": "Valkey",
+   "desc": "Open-source Redis fork under the Linux Foundation, in-memory key-value store.",
+   "url": "https://valkey.io",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496808",
+   "name": "dbt",
+   "desc": "SQL transformation framework for analytics engineering with tests, docs and lineage.",
+   "url": "https://www.getdbt.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794671930221496809",
+   "name": "QuestDB",
+   "desc": "Open-source time-series database with SQL, high ingest throughput and low-latency queries.",
+   "url": "https://questdb.com",
+   "cat": "infra_db"
+  },
+  {
+   "id": "it_1794671930221496810",
+   "name": "Azure Static Web Apps",
+   "desc": "Azure hosting for static frontends with integrated APIs, auth and global distribution.",
+   "url": "https://azure.microsoft.com/en-us/products/app-service/static",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496811",
+   "name": "Caddy",
+   "desc": "Web server and reverse proxy with automatic HTTPS and a Caddyfile configuration format.",
+   "url": "https://caddyserver.com",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496812",
+   "name": "Deno Deploy",
+   "desc": "Edge hosting for JavaScript and TypeScript with global distribution and zero config.",
+   "url": "https://deno.com/deploy",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496813",
+   "name": "Fly.io",
+   "desc": "Platform for running apps and databases as hardware-isolated VMs close to users.",
+   "url": "https://fly.io",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496814",
+   "name": "Google Cloud Run",
+   "desc": "Google's serverless container platform that scales to zero and supports any language.",
+   "url": "https://cloud.google.com/run",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496815",
+   "name": "Heroku",
+   "desc": "Managed application platform with buildpacks, add-ons and git-based deploys.",
+   "url": "https://www.heroku.com",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496816",
+   "name": "Koyeb",
+   "desc": "Deployment platform for containers, GPU workloads and databases with global edge routing.",
+   "url": "https://www.koyeb.com",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496817",
+   "name": "NGINX",
+   "desc": "High-performance web server, reverse proxy and load balancer with a module ecosystem.",
+   "url": "https://nginx.org",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496818",
+   "name": "Railway",
+   "desc": "Cloud platform for deploying apps and databases from a repo or Docker image.",
+   "url": "https://railway.com",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496819",
+   "name": "Render",
+   "desc": "Unified cloud for web services, static sites, cron jobs and managed databases.",
+   "url": "https://render.com",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496820",
+   "name": "Traefik",
+   "desc": "Cloud-native reverse proxy and ingress controller with automatic service discovery.",
+   "url": "https://traefik.io",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496821",
+   "name": "Val Town",
+   "desc": "Platform for writing and deploying small TypeScript or Python functions with cron and HTTP triggers.",
+   "url": "https://www.val.town",
+   "cat": "infra_host"
+  },
+  {
+   "id": "it_1794671930221496822",
+   "name": "Better Stack",
+   "desc": "Uptime monitoring, on-call alerting and log management platform with status pages.",
+   "url": "https://betterstack.com",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496823",
+   "name": "Grafana Mimir",
+   "desc": "Horizontally scalable Prometheus-compatible long-term metrics storage.",
+   "url": "https://grafana.com/oss/mimir/",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496824",
+   "name": "Grafana Tempo",
+   "desc": "Distributed tracing backend that stores traces in object storage and integrates with Grafana.",
+   "url": "https://grafana.com/oss/tempo/",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496825",
+   "name": "Honeycomb",
+   "desc": "Observability platform for high-cardinality traces, metrics and logs with query-driven debugging.",
+   "url": "https://www.honeycomb.io",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496826",
+   "name": "InfluxDB",
+   "desc": "Time-series database and platform for metrics, events and sensor data with Flux queries.",
+   "url": "https://www.influxdata.com",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496827",
+   "name": "Jaeger",
+   "desc": "Open-source distributed tracing system with a UI for inspecting request flows.",
+   "url": "https://www.jaegertracing.io",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496828",
+   "name": "Netdata",
+   "desc": "Real-time infrastructure monitoring agent with per-second metrics and anomaly alerts.",
+   "url": "https://www.netdata.cloud",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496829",
+   "name": "OpenTelemetry",
+   "desc": "Vendor-neutral standard and SDKs for traces, metrics and logs across languages.",
+   "url": "https://opentelemetry.io",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496830",
+   "name": "VictoriaMetrics",
+   "desc": "Fast, cost-efficient Prometheus-compatible time-series database and monitoring stack.",
+   "url": "https://victoriametrics.com",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496831",
+   "name": "OpenObserve",
+   "desc": "Open-source observability platform for logs, metrics and traces with S3-based storage.",
+   "url": "https://openobserve.ai",
+   "cat": "infra_mon"
+  },
+  {
+   "id": "it_1794671930221496832",
+   "name": "Authentik",
+   "desc": "Open-source identity provider with SSO, LDAP/SCIM sync and proxy auth for self-hosted apps.",
+   "url": "https://goauthentik.io",
+   "cat": "infra_vps_sec"
+  },
+  {
+   "id": "it_1794671930221496833",
+   "name": "1Password",
+   "desc": "Password and secrets manager for teams with CLI, SSH agent and developer integrations.",
+   "url": "https://1password.com",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496834",
+   "name": "CodeQL",
+   "desc": "GitHub's semantic code analysis engine that finds security bugs with queryable databases.",
+   "url": "https://codeql.github.com",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496835",
+   "name": "GnuPG",
+   "desc": "OpenPGP implementation for encrypting files and email and signing commits.",
+   "url": "https://gnupg.org",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496836",
+   "name": "Infisical",
+   "desc": "Secrets management platform for apps, CI and AI agents with CLI and SDKs.",
+   "url": "https://infisical.com",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496837",
+   "name": "OSV",
+   "desc": "Google-run open vulnerability database with an API for matching dependencies to advisories.",
+   "url": "https://osv.dev",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496838",
+   "name": "OWASP ASVS",
+   "desc": "Application security verification standard: a checklist of requirements for testing web apps.",
+   "url": "https://owasp.org/www-project-application-security-verification-standard/",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496839",
+   "name": "OWASP Dependency-Check",
+   "desc": "Software composition analysis tool that flags known vulnerable dependencies.",
+   "url": "https://owasp.org/www-project-dependency-check/",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496840",
+   "name": "OWASP Juice Shop",
+   "desc": "Deliberately insecure web app for practising web security and CTF-style challenges.",
+   "url": "https://owasp.org/www-project-juice-shop/",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496841",
+   "name": "Privacy Guides",
+   "desc": "Non-profit site with recommendations for privacy-respecting tools, browsers and services.",
+   "url": "https://www.privacyguides.org",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496842",
+   "name": "Proton Pass",
+   "desc": "End-to-end encrypted password manager from Proton with email aliases and browser extensions.",
+   "url": "https://proton.me/pass",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496843",
+   "name": "SLSA",
+   "desc": "Supply-chain security framework and provenance spec for build artifacts.",
+   "url": "https://slsa.dev",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496844",
+   "name": "Sigstore",
+   "desc": "Keyless signing and verification for software artifacts with transparency logs.",
+   "url": "https://www.sigstore.dev",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496845",
+   "name": "Socket",
+   "desc": "Dependency security tool that detects malicious packages and risky supply-chain behaviour.",
+   "url": "https://socket.dev",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496846",
+   "name": "Grype",
+   "desc": "Vulnerability scanner for container images, filesystems and SBOMs.",
+   "url": "https://github.com/anchore/grype",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496847",
+   "name": "Syft",
+   "desc": "SBOM generator that inventories packages in container images and directories.",
+   "url": "https://github.com/anchore/syft",
+   "cat": "hack_def"
+  },
+  {
+   "id": "it_1794671930221496848",
+   "name": "Cloudflare Tunnel",
+   "desc": "Creates outbound-only tunnels that expose local services without opening ports.",
+   "url": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
+   "cat": "net_remote"
+  },
+  {
+   "id": "it_1794671930221496849",
+   "name": "Tailscale",
+   "desc": "WireGuard-based mesh VPN for connecting devices and servers with identity-based access.",
+   "url": "https://tailscale.com",
+   "cat": "net_remote"
+  },
+  {
+   "id": "it_1794671930221496850",
+   "name": "Tor Browser",
+   "desc": "Privacy-focused browser that routes traffic through the Tor network.",
+   "url": "https://www.torproject.org",
+   "cat": "net_remote"
+  },
+  {
+   "id": "it_1794671930221496851",
+   "name": "ZeroTier",
+   "desc": "Software-defined networking that creates virtual Layer 2 networks between devices.",
+   "url": "https://www.zerotier.com",
+   "cat": "net_remote"
+  },
+  {
+   "id": "it_1794671930221496852",
+   "name": "NextDNS",
+   "desc": "Cloud DNS resolver with ad and tracker blocking, parental controls and query logs.",
+   "url": "https://nextdns.io",
+   "cat": "net_traffic"
+  },
+  {
+   "id": "it_1794671930221496853",
+   "name": "Tails",
+   "desc": "Amnesic live Linux system that routes traffic through Tor and leaves no trace on disk.",
+   "url": "https://tails.net",
+   "cat": "devices_os"
+  },
+  {
+   "id": "it_1794671930221496854",
+   "name": "Qubes OS",
+   "desc": "Security-oriented desktop OS that isolates workloads in separate virtual machines.",
+   "url": "https://www.qubes-os.org",
+   "cat": "devices_os"
+  },
+  {
+   "id": "it_1794671930221496855",
+   "name": "DaVinci Resolve",
+   "desc": "Professional video editing, color grading, VFX and audio post-production suite with a free edition.",
+   "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_1794671930221496856",
+   "name": "FFmpeg",
+   "desc": "Command-line toolkit to record, convert, stream and filter audio and video in any format.",
+   "url": "https://ffmpeg.org",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_1794671930221496857",
+   "name": "HandBrake",
+   "desc": "Open-source video transcoder with presets for converting media to modern codecs.",
+   "url": "https://handbrake.fr",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_1794671930221496858",
+   "name": "OBS Studio",
+   "desc": "Open-source software for live streaming and screen recording with scenes and filters.",
+   "url": "https://obsproject.com",
+   "cat": "media_video"
+  },
+  {
+   "id": "it_1794671930221496859",
+   "name": "DINOv2",
+   "desc": "Meta's self-supervised vision backbone providing general-purpose image features for detection and segmentation.",
+   "url": "https://github.com/facebookresearch/dinov2",
+   "cat": "media_ocr"
+  },
+  {
+   "id": "it_1794671930221496860",
+   "name": "Florence-2",
+   "desc": "Microsoft vision-language model for captioning, detection, OCR and region grounding.",
+   "url": "https://huggingface.co/microsoft/Florence-2-large",
+   "cat": "media_ocr"
+  },
+  {
+   "id": "it_1794671930221496861",
+   "name": "Tesseract OCR",
+   "desc": "Open-source OCR engine with training tools and bindings for many languages.",
+   "url": "https://github.com/tesseract-ocr/tesseract",
+   "cat": "media_ocr"
+  },
+  {
+   "id": "it_1794671930221496862",
+   "name": "Photopea",
+   "desc": "Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.",
+   "url": "https://www.photopea.com",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_1794671930221496863",
+   "name": "FreeCAD",
+   "desc": "Open-source parametric 3D CAD modeler for mechanical design and engineering.",
+   "url": "https://www.freecad.org",
+   "cat": "design_3d"
+  },
+  {
+   "id": "it_1794671930221496864",
+   "name": "TRELLIS",
+   "desc": "Microsoft's model and code for generating 3D assets from text or images.",
+   "url": "https://github.com/microsoft/TRELLIS",
+   "cat": "design_3d"
+  },
+  {
+   "id": "it_1794671930221496865",
+   "name": "Google Fonts",
+   "desc": "Library of open-source fonts with a CSS API and downloadable font families.",
+   "url": "https://fonts.google.com",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794671930221496866",
+   "name": "Fontsource",
+   "desc": "Self-hostable open-source fonts packaged as npm and CDN imports.",
+   "url": "https://fontsource.org",
+   "cat": "design_fonts"
+  },
+  {
+   "id": "it_1794671930221496867",
+   "name": "Leaflet",
+   "desc": "Lightweight open-source JavaScript library for interactive maps.",
+   "url": "https://leafletjs.com",
+   "cat": "design_maps"
+  },
+  {
+   "id": "it_1794671930221496868",
+   "name": "Mapbox",
+   "desc": "Mapping platform with vector tiles, geocoding, directions and static map APIs.",
+   "url": "https://www.mapbox.com",
+   "cat": "design_maps"
+  },
+  {
+   "id": "it_1794671930221496869",
+   "name": "MapLibre",
+   "desc": "Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.",
+   "url": "https://maplibre.org",
+   "cat": "design_maps"
+  },
+  {
+   "id": "it_1794671930221496870",
+   "name": "Figma",
+   "desc": "Collaborative design and prototyping platform with a REST API and dev mode handoff.",
+   "url": "https://www.figma.com",
+   "cat": "design_tools"
+  },
+  {
+   "id": "it_1794671930221496871",
+   "name": "MIT OpenCourseWare",
+   "desc": "MIT's free archive of course materials: lecture notes, videos, assignments and exams.",
+   "url": "https://ocw.mit.edu",
+   "cat": "edu_courses"
+  },
+  {
+   "id": "it_1794671930221496872",
+   "name": "Open Library",
+   "desc": "Internet Archive project to catalogue every book, with borrowing and an open API.",
+   "url": "https://openlibrary.org",
+   "cat": "edu_lib"
+  },
+  {
+   "id": "it_1794671930221496873",
+   "name": "Wikisource",
+   "desc": "Free library of source texts transcribed and maintained by volunteers.",
+   "url": "https://wikisource.org",
+   "cat": "edu_lib"
+  },
+  {
+   "id": "it_1794671930221496874",
+   "name": "Crossref",
+   "desc": "Open scholarly infrastructure providing DOIs and metadata for research publications.",
+   "url": "https://www.crossref.org",
+   "cat": "edu_res"
+  },
+  {
+   "id": "it_1794671930221496875",
+   "name": "PubMed",
+   "desc": "NCBI database of biomedical and life-science literature with an E-utilities API.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov",
+   "cat": "edu_res"
+  },
+  {
+   "id": "it_1794671930221496876",
+   "name": "Semantic Scholar",
+   "desc": "AI-powered academic search engine with an API for papers, citations and authors.",
+   "url": "https://www.semanticscholar.org",
+   "cat": "edu_res"
+  },
+  {
+   "id": "it_1794671930221496877",
+   "name": "arXiv",
+   "desc": "Open preprint server for physics, mathematics, computer science and related fields.",
+   "url": "https://arxiv.org",
+   "cat": "edu_res"
+  },
+  {
+   "id": "it_1794671930221496878",
+   "name": "Build Your Own X",
+   "desc": "Curated tutorials that teach programming by rebuilding databases, shells and other tools from scratch.",
+   "url": "https://github.com/codecrafters-io/build-your-own-x",
+   "cat": "edu_lists"
+  },
+  {
+   "id": "it_1794671930221496879",
+   "name": "winget",
+   "desc": "Microsoft's command-line package manager for installing and updating Windows applications.",
+   "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+   "cat": "win_tune"
+  },
+  {
+   "id": "it_1794671930221496880",
+   "name": "Stockfish",
+   "desc": "Strong open-source chess engine used by analysis tools and online platforms.",
+   "url": "https://stockfishchess.org",
+   "cat": "games_lib"
+  },
+  {
+   "id": "it_1794671930221496881",
+   "name": "Apache Superset",
+   "desc": "Open-source BI platform for exploring and visualising data with SQL Lab, dashboards and many chart types.",
+   "url": "https://superset.apache.org",
+   "cat": "dev_viz"
+  },
+  {
+   "id": "it_1794671930221496882",
+   "name": "Restic",
+   "desc": "Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.",
+   "url": "https://restic.net",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794671930221496883",
+   "name": "GitLab MCP Server",
+   "desc": "MCP server for GitLab: browse projects, manage merge requests, issues and pipelines from an agent.",
+   "url": "https://github.com/zereight/gitlab-mcp",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496884",
+   "name": "Mailspring",
+   "desc": "Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.",
+   "url": "https://www.getmailspring.com",
+   "cat": "chat_mail"
+  },
+  {
+   "id": "it_1794671930221496885",
+   "name": "Krita",
+   "desc": "Open-source digital painting application for illustrators, with brush engines and 2D animation support.",
+   "url": "https://krita.org",
+   "cat": "media_img"
   }
  ]
 }
