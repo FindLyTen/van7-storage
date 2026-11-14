@@ -24,4 +24,4 @@ No login or API key required — fetch any file directly.
 - OSINT (101 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/osint.json
 - Windows (18 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/win.json
 
-Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-14.
+Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-15.
