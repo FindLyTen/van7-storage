@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) ← | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 15**
+**Items in this section: 30**
 
 ## Contents
 - [Moldova](#moldova) (11)
-- [Sports](#sports) (1)
+- [Sports](#sports) (16)
 - [Travel · World](#travel--world) (3)
 
 ## Moldova
@@ -26,7 +26,22 @@
 ↑ [back to top](#)
 
 ## Sports
+- [AllTrails](https://www.alltrails.com) - Trail guides for hiking, camping and running; app and web.
+- [Couch to 5K](https://www.nhs.uk/live-well/exercise/couch-to-5k-week-by-week) - NHS beginner running plan; website and app.
+- [Fitbit](https://www.fitbit.com) - Health and fitness tracking; Fitbit devices and app, web.
+- [Garmin Connect](https://connect.garmin.com) - Garmin device sync and health tracking; app and web.
+- [Hevy](https://hevy.com) - Workout tracker and gym log; app, free and paid.
+- [Komoot](https://www.komoot.com) - Outdoor adventure planning; hiking and cycling routes, app.
+- [MapMyFitness](https://www.mapmyfitness.com) - Workout tracking and route mapping; app and web.
 - [MuscleWiki](https://musclewiki.com/ru-ru) - picking exercises based on your info
+- [MyFitnessPal](https://www.myfitnesspal.com) - Food diary and calorie tracking; app and web, free and paid.
+- [Nike Training Club](https://www.nike.com/ntc-app) - Nike workouts and training plans; app, free.
+- [Peloton](https://www.onepeloton.com) - Exercise equipment and workout plans; app and subscription.
+- [Strava](https://www.strava.com) - Fitness tracking and social network for athletes; app and web.
+- [TrainingPeaks](https://www.trainingpeaks.com) - Training platform for endurance athletes; app and web.
+- [Whoop](https://www.whoop.com) - Fitness tracker and coaching; wearable with subscription, app.
+- [Wikiloc](https://www.wikiloc.com) - Trail platform; hiking, cycling and running routes, web and app.
+- [Zwift](https://www.zwift.com) - Indoor cycling and running app; virtual worlds, subscription.
 ↑ [back to top](#)
 
 ## Travel · World

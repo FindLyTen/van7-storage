@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 658**
+**Items in this section: 670**
 
 ## Contents
 - [Agent Memory](#agent-memory) (41)
 - [AI Agents](#ai-agents) (153)
 - [AI Images](#ai-images) (28)
-- [AI Search](#ai-search) (5)
+- [AI Search](#ai-search) (17)
 - [AI Video](#ai-video) (42)
 - [API & MCP](#api--mcp) (138)
 - [Avatars & Deepfakes](#avatars--deepfakes) (4)
@@ -253,11 +253,23 @@
 ↑ [back to top](#)
 
 ## AI Search
+- [Brave Search](https://search.brave.com) - Private search engine with its own index; free web search, API available.
+- [DuckDuckGo](https://duckduckgo.com) - Private search engine; no tracking, web and app.
 - [Exa](https://exa.ai) - Neural search API for AI agents: web search, research, similar-link and content extraction endpoints.
 - [Firecrawl Alexandria People](https://alexandria.firecrawl.dev/categories/people) - Firecrawl Alexandria: indexed directory of people-data providers for AI agents; person/company enrichment and work-email lookup.
+- [Flowith](https://flowith.io) - Agentic AI workspace; canvas-based AI work, web.
+- [iAsk](https://iask.ai) - AI question-answering engine; web search and homework help.
+- [Jina AI](https://jina.ai) - AI search foundation; embeddings, rerankers and search API, web.
+- [Kagi](https://kagi.com) - Paid AI search with fast answers and Orion browser; subscription, AI assistant included.
+- [Lexica](https://lexica.art) - AI image search and gallery; Stable Diffusion images, web.
 - [Perplexity](https://www.perplexity.ai/) - AI answer engine that searches the web and replies with cited sources
+- [SearchAPI.io](https://www.searchapi.io) - Google Search API for real-time SERP scraping.
 - [SerpApi](https://serpapi.com) - API that returns structured search engine results pages for many engines and locales.
+- [Serper](https://serper.dev) - Google Search API for real-time SERP scraping.
+- [Startpage](https://www.startpage.com) - Private search engine; Google results without tracking, web.
 - [Tavily](https://www.tavily.com) - Search and extraction API built for AI agents, with optional domain filtering and answer summaries.
+- [WolframAlpha](https://www.wolframalpha.com) - Computational answer engine; knowledge computation, web and app.
+- [You.com](https://you.com) - AI search engine with assistant and AI models; web, free and Pro.
 ↑ [back to top](#)
 
 ## AI Video

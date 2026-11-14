@@ -15732,6 +15732,706 @@
    "desc": "Free web AI chat and agent by Z.ai (GLM models) at chat.z.ai; no login for basic use, paid plan for heavier workloads.",
    "url": "https://chat.z.ai",
    "cat": "ai_local"
+  },
+  {
+   "id": "it_1794698792932225388",
+   "name": "Kagi",
+   "desc": "Paid AI search with fast answers and Orion browser; subscription, AI assistant included.",
+   "url": "https://kagi.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225389",
+   "name": "You.com",
+   "desc": "AI search engine with assistant and AI models; web, free and Pro.",
+   "url": "https://you.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225390",
+   "name": "Jina AI",
+   "desc": "AI search foundation; embeddings, rerankers and search API, web.",
+   "url": "https://jina.ai",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225391",
+   "name": "Brave Search",
+   "desc": "Private search engine with its own index; free web search, API available.",
+   "url": "https://search.brave.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225392",
+   "name": "Serper",
+   "desc": "Google Search API for real-time SERP scraping.",
+   "url": "https://serper.dev",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225393",
+   "name": "SearchAPI.io",
+   "desc": "Google Search API for real-time SERP scraping.",
+   "url": "https://www.searchapi.io",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225394",
+   "name": "DuckDuckGo",
+   "desc": "Private search engine; no tracking, web and app.",
+   "url": "https://duckduckgo.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225395",
+   "name": "Lexica",
+   "desc": "AI image search and gallery; Stable Diffusion images, web.",
+   "url": "https://lexica.art",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225396",
+   "name": "WolframAlpha",
+   "desc": "Computational answer engine; knowledge computation, web and app.",
+   "url": "https://www.wolframalpha.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225397",
+   "name": "Flowith",
+   "desc": "Agentic AI workspace; canvas-based AI work, web.",
+   "url": "https://flowith.io",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225398",
+   "name": "iAsk",
+   "desc": "AI question-answering engine; web search and homework help.",
+   "url": "https://iask.ai",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225399",
+   "name": "Startpage",
+   "desc": "Private search engine; Google results without tracking, web.",
+   "url": "https://www.startpage.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698792932225400",
+   "name": "Indeed",
+   "desc": "Job search aggregator; employer and candidate job postings, web.",
+   "url": "https://www.indeed.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225401",
+   "name": "LinkedIn Jobs",
+   "desc": "Professional job board; job postings and applications via LinkedIn.",
+   "url": "https://www.linkedin.com/jobs",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225402",
+   "name": "Upwork",
+   "desc": "Freelance marketplace; clients and freelancers connect via web platform.",
+   "url": "https://www.upwork.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225403",
+   "name": "Fiverr",
+   "desc": "Freelance services marketplace; fixed-price gigs, web platform.",
+   "url": "https://www.fiverr.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225404",
+   "name": "RemoteOK",
+   "desc": "Remote job board; programming, design and sales roles.",
+   "url": "https://remoteok.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225405",
+   "name": "We Work Remotely",
+   "desc": "Remote job board; remote role listings.",
+   "url": "https://weworkremotely.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225406",
+   "name": "Glassdoor",
+   "desc": "Employer reviews and job listings; salaries and interviews, web.",
+   "url": "https://www.glassdoor.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225407",
+   "name": "ZipRecruiter",
+   "desc": "Job search marketplace; job postings distribution and applications.",
+   "url": "https://www.ziprecruiter.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225408",
+   "name": "Toptal",
+   "desc": "Freelance talent marketplace; top freelancers and developers, web.",
+   "url": "https://www.toptal.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225409",
+   "name": "Dice",
+   "desc": "Tech job board; IT and engineering job listings.",
+   "url": "https://dice.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225410",
+   "name": "SimplyHired",
+   "desc": "Job search aggregator; listings from job boards and company sites.",
+   "url": "https://www.simplyhired.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225411",
+   "name": "Jooble",
+   "desc": "Job search engine; aggregator of job postings.",
+   "url": "https://jooble.org",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225412",
+   "name": "CareerBuilder",
+   "desc": "Job board and career site; job postings and applications, web.",
+   "url": "https://www.careerbuilder.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225413",
+   "name": "Monster",
+   "desc": "Job board; job postings and career resources, web.",
+   "url": "https://www.monster.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225414",
+   "name": "Workana",
+   "desc": "Latin American freelance marketplace; hourly and fixed-price projects.",
+   "url": "https://www.workana.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225415",
+   "name": "PeoplePerHour",
+   "desc": "Freelance marketplace; hourly and fixed-price projects.",
+   "url": "https://www.peopleperhour.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225416",
+   "name": "Contra",
+   "desc": "Professional network for independent work; freelance hiring platform.",
+   "url": "https://contra.com",
+   "cat": "biz_jobs"
+  },
+  {
+   "id": "it_1794698792932225417",
+   "name": "TED",
+   "desc": "EU public procurement journal; tender notices, web.",
+   "url": "https://ted.europa.eu",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225418",
+   "name": "SAM.gov",
+   "desc": "US federal procurement; government tenders and registrations, web.",
+   "url": "https://sam.gov",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225419",
+   "name": "Contracts Finder",
+   "desc": "UK public sector tender finder; government contracts, web.",
+   "url": "https://www.contractsfinder.service.gov.uk",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225420",
+   "name": "EBRD Procurement",
+   "desc": "EBRD procurement; tender notices and contracts, web.",
+   "url": "https://www.ebrd.com/work-with-us/procurement.html",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225421",
+   "name": "UNGM",
+   "desc": "UN Global Marketplace; UN tenders and vendor registration, web.",
+   "url": "https://www.ungm.org",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225422",
+   "name": "PROZorro",
+   "desc": "Ukrainian public procurement system; tender notices, web.",
+   "url": "https://prozorro.gov.ua",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225423",
+   "name": "EU Funding and Tenders",
+   "desc": "EU funding and tender portal; grants and procurements, web.",
+   "url": "https://ec.europa.eu/info/funding-and-tenders_en",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225424",
+   "name": "AusTender",
+   "desc": "Australian government procurement; tenders and contracts, web.",
+   "url": "https://www.tenders.gov.au",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225425",
+   "name": "GeBIZ Singapore",
+   "desc": "Singapore government e-procurement; tenders and quotes, web.",
+   "url": "https://www.gebiz.gov.sg",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225426",
+   "name": "India CPPP",
+   "desc": "India central public procurement portal; government tenders, web.",
+   "url": "https://eprocure.gov.in",
+   "cat": "biz_tender"
+  },
+  {
+   "id": "it_1794698792932225427",
+   "name": "Twilio",
+   "desc": "SMS, voice, email and WhatsApp messaging API; REST API, pay per use.",
+   "url": "https://www.twilio.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225428",
+   "name": "Vonage",
+   "desc": "Business communications API; voice, SMS, verification, web.",
+   "url": "https://www.vonage.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225429",
+   "name": "Telnyx",
+   "desc": "Communications API platform; voice, SMS, messaging, private network.",
+   "url": "https://telnyx.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225430",
+   "name": "5SIM",
+   "desc": "Online SMS verification service; virtual numbers for SMS, web.",
+   "url": "https://5sim.net",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225431",
+   "name": "SMS-Activate",
+   "desc": "SMS activation service; virtual numbers for account verification.",
+   "url": "https://sms-activate.guru",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225432",
+   "name": "Grizzly SMS",
+   "desc": "Virtual phone numbers for SMS reception; web shop.",
+   "url": "https://grizzlysms.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225433",
+   "name": "SMS-Man",
+   "desc": "SMS verification service; virtual numbers for OTP, web.",
+   "url": "https://sms-man.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225434",
+   "name": "SMSPool",
+   "desc": "SMS verification pool; virtual numbers for verification codes.",
+   "url": "https://sms-pool.net",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225435",
+   "name": "Hushed",
+   "desc": "Temporary and second phone numbers; app for calls and texting.",
+   "url": "https://hushed.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225436",
+   "name": "Burner",
+   "desc": "Temporary phone numbers for privacy; calls and texts, app.",
+   "url": "https://www.burnerapp.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225437",
+   "name": "Google Voice",
+   "desc": "Google VoIP service; phone number, calls and SMS, Google account.",
+   "url": "https://voice.google.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225438",
+   "name": "TextNow",
+   "desc": "Free phone number for calls and texts; app and web, ad-supported.",
+   "url": "https://www.textnow.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225439",
+   "name": "DIDLogic",
+   "desc": "SIP trunk and DID number provider; telephony API, web.",
+   "url": "https://www.didlogic.com",
+   "cat": "chat_num"
+  },
+  {
+   "id": "it_1794698792932225440",
+   "name": "Strava",
+   "desc": "Fitness tracking and social network for athletes; app and web.",
+   "url": "https://www.strava.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225441",
+   "name": "MyFitnessPal",
+   "desc": "Food diary and calorie tracking; app and web, free and paid.",
+   "url": "https://www.myfitnesspal.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225442",
+   "name": "Komoot",
+   "desc": "Outdoor adventure planning; hiking and cycling routes, app.",
+   "url": "https://www.komoot.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225443",
+   "name": "AllTrails",
+   "desc": "Trail guides for hiking, camping and running; app and web.",
+   "url": "https://www.alltrails.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225444",
+   "name": "TrainingPeaks",
+   "desc": "Training platform for endurance athletes; app and web.",
+   "url": "https://www.trainingpeaks.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225445",
+   "name": "Garmin Connect",
+   "desc": "Garmin device sync and health tracking; app and web.",
+   "url": "https://connect.garmin.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225446",
+   "name": "Whoop",
+   "desc": "Fitness tracker and coaching; wearable with subscription, app.",
+   "url": "https://www.whoop.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225447",
+   "name": "Fitbit",
+   "desc": "Health and fitness tracking; Fitbit devices and app, web.",
+   "url": "https://www.fitbit.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225448",
+   "name": "Nike Training Club",
+   "desc": "Nike workouts and training plans; app, free.",
+   "url": "https://www.nike.com/ntc-app",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225449",
+   "name": "Peloton",
+   "desc": "Exercise equipment and workout plans; app and subscription.",
+   "url": "https://www.onepeloton.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225450",
+   "name": "Zwift",
+   "desc": "Indoor cycling and running app; virtual worlds, subscription.",
+   "url": "https://www.zwift.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225451",
+   "name": "Hevy",
+   "desc": "Workout tracker and gym log; app, free and paid.",
+   "url": "https://hevy.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225452",
+   "name": "Couch to 5K",
+   "desc": "NHS beginner running plan; website and app.",
+   "url": "https://www.nhs.uk/live-well/exercise/couch-to-5k-week-by-week",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225453",
+   "name": "Wikiloc",
+   "desc": "Trail platform; hiking, cycling and running routes, web and app.",
+   "url": "https://www.wikiloc.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225454",
+   "name": "MapMyFitness",
+   "desc": "Workout tracking and route mapping; app and web.",
+   "url": "https://www.mapmyfitness.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698792932225455",
+   "name": "Trace.moe",
+   "desc": "Anime scene search from screenshot; video frame lookup, web.",
+   "url": "https://trace.moe",
+   "cat": "osint_video"
+  },
+  {
+   "id": "it_1794698792932225456",
+   "name": "SauceNAO",
+   "desc": "Reverse image search; artwork and image source lookup, web.",
+   "url": "https://saucenao.com",
+   "cat": "osint_photo"
+  },
+  {
+   "id": "it_1794698792932225457",
+   "name": "Yandex Images",
+   "desc": "Yandex image search; reverse image search, web.",
+   "url": "https://yandex.com/images/search",
+   "cat": "osint_photo"
+  },
+  {
+   "id": "it_1794698792932225458",
+   "name": "Baidu Graph",
+   "desc": "Baidu web search; Chinese search engine, web.",
+   "url": "https://graph.baidu.com",
+   "cat": "osint_video"
+  },
+  {
+   "id": "it_1794698792932225459",
+   "name": "Lenso.ai",
+   "desc": "AI reverse image search with face match; image lookup, web.",
+   "url": "https://lenso.ai",
+   "cat": "osint_photo"
+  },
+  {
+   "id": "it_1794698792932225460",
+   "name": "Filmot",
+   "desc": "YouTube subtitle search; find videos by spoken words, web.",
+   "url": "https://filmot.com",
+   "cat": "osint_video"
+  },
+  {
+   "id": "it_1794698792932225461",
+   "name": "HIVE Moderation",
+   "desc": "AI content moderation and deepfake detection; API and dashboard.",
+   "url": "https://hivemoderation.com",
+   "cat": "osint_video"
+  },
+  {
+   "id": "it_1794698792932225462",
+   "name": "Reality Defender",
+   "desc": "Deepfake and AI-generated media detection; enterprise platform.",
+   "url": "https://realitydefender.ai",
+   "cat": "osint_video"
+  },
+  {
+   "id": "it_1794698792932225463",
+   "name": "Yandex Video Search",
+   "desc": "Yandex video search; video search engine, web.",
+   "url": "https://yandex.com/video/search",
+   "cat": "osint_video"
+  },
+  {
+   "id": "it_1794698792932225464",
+   "name": "Bing Visual Search",
+   "desc": "Bing visual search; reverse image and visual search, web.",
+   "url": "https://www.bing.com/images/searchbyimage",
+   "cat": "osint_video"
+  },
+  {
+   "id": "it_1794698792932225465",
+   "name": "Epic Store Free Games",
+   "desc": "Epic Games store free games; free PC games weekly, web.",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225466",
+   "name": "Prime Gaming",
+   "desc": "Amazon Prime Gaming; free games and in-game loot with Prime, web.",
+   "url": "https://gaming.amazon.com",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225467",
+   "name": "GOG",
+   "desc": "GOG store; DRM-free PC games, web.",
+   "url": "https://www.gog.com",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225468",
+   "name": "Steam",
+   "desc": "Steam store; PC games, downloads and community, web.",
+   "url": "https://store.steampowered.com",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225469",
+   "name": "Humble Bundle",
+   "desc": "Game, book and software bundles; store and subscriptions, web.",
+   "url": "https://www.humblebundle.com",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225470",
+   "name": "itch.io",
+   "desc": "Indie game store and platform; games and game jams, web.",
+   "url": "https://itch.io",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225471",
+   "name": "GameJolt",
+   "desc": "Game sharing platform; indie games and community, web.",
+   "url": "https://gamejolt.com",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225472",
+   "name": "GG.deals",
+   "desc": "Game deals comparator; PC game prices and keys, web.",
+   "url": "https://gg.deals",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225473",
+   "name": "SteamDB",
+   "desc": "Steam database and price tracker; depot and price history, web.",
+   "url": "https://steamdb.info",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225474",
+   "name": "IndieGala",
+   "desc": "Indie game store; game bundles and Steam keys, web.",
+   "url": "https://www.indiegala.com",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225475",
+   "name": "Fanatical",
+   "desc": "Game key store; bundles and Steam keys, web.",
+   "url": "https://www.fanatical.com",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225476",
+   "name": "FreeToPlay",
+   "desc": "Free-to-play games tracker; list of free PC games, web.",
+   "url": "https://www.freetoplay.com",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225477",
+   "name": "Microsoft Store Games",
+   "desc": "Microsoft Store games section; Windows PC games, web.",
+   "url": "https://www.microsoft.com/en-us/store/games",
+   "cat": "games_claim"
+  },
+  {
+   "id": "it_1794698792932225478",
+   "name": "TinyPNG",
+   "desc": "Image compression; AVIF, JPEG XL, WebP, PNG and JPEG, web.",
+   "url": "https://tinypng.com",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698792932225479",
+   "name": "Squoosh",
+   "desc": "Image compression web app; browser-based image optimizer.",
+   "url": "https://squoosh.app",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698792932225480",
+   "name": "Compressor.io",
+   "desc": "Image optimization; JPEG and PNG compressor, web.",
+   "url": "https://compressor.io",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698792932225481",
+   "name": "Shutter Encoder",
+   "desc": "Video encoder and converter; free desktop app, multiplatform.",
+   "url": "https://www.shutterencoder.com",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698792932225482",
+   "name": "ImageOptim",
+   "desc": "Image optimization HTTP API; for web servers.",
+   "url": "https://imageoptim.com",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698792932225483",
+   "name": "Kraken.io",
+   "desc": "Image optimizer; JPG, PNG, WebP, GIF, SVG, AVIF, HEIC, PDF.",
+   "url": "https://kraken.io",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698792932225484",
+   "name": "SVGO",
+   "desc": "SVG optimizer for Node.js and CLI; GitHub repo.",
+   "url": "https://github.com/svg/svgo",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698792932225485",
+   "name": "pngquant",
+   "desc": "Lossy PNG compressor; command-line tool.",
+   "url": "https://pngquant.org",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698792932225486",
+   "name": "Cloudinary",
+   "desc": "Cloud image and video management and delivery; API and web platform.",
+   "url": "https://cloudinary.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794698792932225487",
+   "name": "gifsicle",
+   "desc": "Create, manipulate and optimize GIF images; GitHub repo.",
+   "url": "https://github.com/kohler/gifsicle",
+   "cat": "media_comp"
   }
  ]
 }

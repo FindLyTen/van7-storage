@@ -4,18 +4,18 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 201**
+**Items in this section: 228**
 
 ## Contents
 - [CRM](#crm) (13)
 - [Crypto & Wallets](#crypto--wallets) (10)
-- [Jobs](#jobs) (1)
+- [Jobs](#jobs) (18)
 - [Marketing & SEO](#marketing--seo) (62)
 - [Payments](#payments) (16)
 - [Real Estate](#real-estate) (2)
 - [Shops](#shops) (2)
 - [Startup Funds](#startup-funds) (10)
-- [Tenders & Procurement](#tenders--procurement) (1)
+- [Tenders & Procurement](#tenders--procurement) (11)
 - [Trading](#trading) (78)
 - [Other](#other) (6)
 
@@ -49,7 +49,24 @@
 ↑ [back to top](#)
 
 ## Jobs
+- [CareerBuilder](https://www.careerbuilder.com) - Job board and career site; job postings and applications, web.
+- [Contra](https://contra.com) - Professional network for independent work; freelance hiring platform.
+- [Dice](https://dice.com) - Tech job board; IT and engineering job listings.
+- [Fiverr](https://www.fiverr.com) - Freelance services marketplace; fixed-price gigs, web platform.
+- [Glassdoor](https://www.glassdoor.com) - Employer reviews and job listings; salaries and interviews, web.
+- [Indeed](https://www.indeed.com) - Job search aggregator; employer and candidate job postings, web.
+- [Jooble](https://jooble.org) - Job search engine; aggregator of job postings.
+- [LinkedIn Jobs](https://www.linkedin.com/jobs) - Professional job board; job postings and applications via LinkedIn.
+- [Monster](https://www.monster.com) - Job board; job postings and career resources, web.
 - [openradar](https://github.com/MikhailSagalaev/openradar) - Open base of job vacancies and freelance orders from boards, RSS and Telegram; self-hosted shared hub with browser extension, MCP server and Python SDK.
+- [PeoplePerHour](https://www.peopleperhour.com) - Freelance marketplace; hourly and fixed-price projects.
+- [RemoteOK](https://remoteok.com) - Remote job board; programming, design and sales roles.
+- [SimplyHired](https://www.simplyhired.com) - Job search aggregator; listings from job boards and company sites.
+- [Toptal](https://www.toptal.com) - Freelance talent marketplace; top freelancers and developers, web.
+- [Upwork](https://www.upwork.com) - Freelance marketplace; clients and freelancers connect via web platform.
+- [We Work Remotely](https://weworkremotely.com) - Remote job board; remote role listings.
+- [Workana](https://www.workana.com) - Latin American freelance marketplace; hourly and fixed-price projects.
+- [ZipRecruiter](https://www.ziprecruiter.com) - Job search marketplace; job postings distribution and applications.
 ↑ [back to top](#)
 
 ## Marketing & SEO
@@ -160,7 +177,17 @@
 ↑ [back to top](#)
 
 ## Tenders & Procurement
+- [AusTender](https://www.tenders.gov.au) - Australian government procurement; tenders and contracts, web.
+- [Contracts Finder](https://www.contractsfinder.service.gov.uk) - UK public sector tender finder; government contracts, web.
+- [EBRD Procurement](https://www.ebrd.com/work-with-us/procurement.html) - EBRD procurement; tender notices and contracts, web.
+- [EU Funding and Tenders](https://ec.europa.eu/info/funding-and-tenders_en) - EU funding and tender portal; grants and procurements, web.
+- [GeBIZ Singapore](https://www.gebiz.gov.sg) - Singapore government e-procurement; tenders and quotes, web.
+- [India CPPP](https://eprocure.gov.in) - India central public procurement portal; government tenders, web.
 - [MTender](https://mtender.gov.md/ru/tenders) - Moldova's public procurement: tenders, auctions and contracts in open access
+- [PROZorro](https://prozorro.gov.ua) - Ukrainian public procurement system; tender notices, web.
+- [SAM.gov](https://sam.gov) - US federal procurement; government tenders and registrations, web.
+- [TED](https://ted.europa.eu) - EU public procurement journal; tender notices, web.
+- [UNGM](https://www.ungm.org) - UN Global Marketplace; UN tenders and vendor registration, web.
 ↑ [back to top](#)
 
 ## Trading

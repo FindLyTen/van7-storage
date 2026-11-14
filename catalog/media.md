@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 55**
+**Items in this section: 64**
 
 ## Contents
-- [Compression](#compression) (2)
+- [Compression](#compression) (11)
 - [Images](#images) (6)
 - [OCR](#ocr) (16)
 - [Torrents & Downloads](#torrents--downloads) (8)
@@ -15,7 +15,16 @@
 
 ## Compression
 - [compressO](https://github.com/codeforreal1/compressO) - free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss
+- [Compressor.io](https://compressor.io) - Image optimization; JPEG and PNG compressor, web.
+- [gifsicle](https://github.com/kohler/gifsicle) - Create, manipulate and optimize GIF images; GitHub repo.
 - [HatchZip](https://github.com/xevrion/hatchzip) - Archive extractor that unpacks huge zip/rar/7z/tar archives in place, shrinking the archive as files hatch, so only free space for the output is needed; CLI hz with right-click menu; MIT/Apache-2.0.
+- [ImageOptim](https://imageoptim.com) - Image optimization HTTP API; for web servers.
+- [Kraken.io](https://kraken.io) - Image optimizer; JPG, PNG, WebP, GIF, SVG, AVIF, HEIC, PDF.
+- [pngquant](https://pngquant.org) - Lossy PNG compressor; command-line tool.
+- [Shutter Encoder](https://www.shutterencoder.com) - Video encoder and converter; free desktop app, multiplatform.
+- [Squoosh](https://squoosh.app) - Image compression web app; browser-based image optimizer.
+- [SVGO](https://github.com/svg/svgo) - SVG optimizer for Node.js and CLI; GitHub repo.
+- [TinyPNG](https://tinypng.com) - Image compression; AVIF, JPEG XL, WebP, PNG and JPEG, web.
 ↑ [back to top](#)
 
 ## Images

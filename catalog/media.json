@@ -56,6 +56,15 @@
 {"id":"it_1794671930221496862","name":"Photopea","url":"https://www.photopea.com","desc":"Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.","cat":"media_img"},
 {"id":61,"name":"SVG","url":"https://github.com/glincker/thesvg","desc":"a huge pack of SVG images","cat":"media_img"},
 {"id":342,"name":"compressO","url":"https://github.com/codeforreal1/compressO","desc":"free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss","cat":"media_comp"},
-{"id":"it_17929462201872","name":"HatchZip","url":"https://github.com/xevrion/hatchzip","desc":"Archive extractor that unpacks huge zip/rar/7z/tar archives in place, shrinking the archive as files hatch, so only free space for the output is needed; CLI hz with right-click menu; MIT/Apache-2.0.","cat":"media_comp"}
+{"id":"it_1794698792932225480","name":"Compressor.io","url":"https://compressor.io","desc":"Image optimization; JPEG and PNG compressor, web.","cat":"media_comp"},
+{"id":"it_1794698792932225487","name":"gifsicle","url":"https://github.com/kohler/gifsicle","desc":"Create, manipulate and optimize GIF images; GitHub repo.","cat":"media_comp"},
+{"id":"it_17929462201872","name":"HatchZip","url":"https://github.com/xevrion/hatchzip","desc":"Archive extractor that unpacks huge zip/rar/7z/tar archives in place, shrinking the archive as files hatch, so only free space for the output is needed; CLI hz with right-click menu; MIT/Apache-2.0.","cat":"media_comp"},
+{"id":"it_1794698792932225482","name":"ImageOptim","url":"https://imageoptim.com","desc":"Image optimization HTTP API; for web servers.","cat":"media_comp"},
+{"id":"it_1794698792932225483","name":"Kraken.io","url":"https://kraken.io","desc":"Image optimizer; JPG, PNG, WebP, GIF, SVG, AVIF, HEIC, PDF.","cat":"media_comp"},
+{"id":"it_1794698792932225485","name":"pngquant","url":"https://pngquant.org","desc":"Lossy PNG compressor; command-line tool.","cat":"media_comp"},
+{"id":"it_1794698792932225481","name":"Shutter Encoder","url":"https://www.shutterencoder.com","desc":"Video encoder and converter; free desktop app, multiplatform.","cat":"media_comp"},
+{"id":"it_1794698792932225479","name":"Squoosh","url":"https://squoosh.app","desc":"Image compression web app; browser-based image optimizer.","cat":"media_comp"},
+{"id":"it_1794698792932225484","name":"SVGO","url":"https://github.com/svg/svgo","desc":"SVG optimizer for Node.js and CLI; GitHub repo.","cat":"media_comp"},
+{"id":"it_1794698792932225478","name":"TinyPNG","url":"https://tinypng.com","desc":"Image compression; AVIF, JPEG XL, WebP, PNG and JPEG, web.","cat":"media_comp"}
 ]
 }
