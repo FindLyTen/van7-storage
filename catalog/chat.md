@@ -7,7 +7,7 @@
 **Items in this section: 41**
 
 ## Contents
-- [Bots & API](#bots-api) (4)
+- [Bots & API](#bots--api) (4)
 - [Clients](#clients) (8)
 - [Mailing](#mailing) (10)
 - [Messengers](#messengers) (9)

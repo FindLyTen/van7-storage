@@ -9,7 +9,7 @@
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (10)
 - [Remote Access](#remote-access) (7)
-- [Traffic & Firewall](#traffic-firewall) (47)
+- [Traffic & Firewall](#traffic--firewall) (47)
 - [Wi-Fi](#wi-fi) (8)
 - [Other](#other) (1)
 

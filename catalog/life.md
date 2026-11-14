@@ -9,7 +9,7 @@
 ## Contents
 - [Moldova](#moldova) (11)
 - [Sports](#sports) (1)
-- [Travel · World](#travel-world) (3)
+- [Travel · World](#travel--world) (3)
 
 ## Moldova
 - [Admiral Tur](https://admiral.travel/ru/search/tours) - Moldovan tour operator: tours, visas, tickets

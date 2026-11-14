@@ -12,14 +12,14 @@
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (5)
 - [AI Video](#ai-video) (42)
-- [API & MCP](#api-mcp) (135)
-- [Avatars & Deepfakes](#avatars-deepfakes) (4)
+- [API & MCP](#api--mcp) (135)
+- [Avatars & Deepfakes](#avatars--deepfakes) (4)
 - [CLI Tools](#cli-tools) (31)
 - [Collections](#collections) (35)
 - [Local Models](#local-models) (47)
-- [Routers & Gateways](#routers-gateways) (16)
+- [Routers & Gateways](#routers--gateways) (16)
 - [Skills](#skills) (93)
-- [Voice & Transcription](#voice-transcription) (21)
+- [Voice & Transcription](#voice--transcription) (21)
 
 ## Agent Memory
 - [Agent Memory](https://github.com/rohitg00/agentmemory) - Memory for AI agents: saves and recalls context

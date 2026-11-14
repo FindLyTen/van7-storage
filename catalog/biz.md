@@ -8,14 +8,14 @@
 
 ## Contents
 - [CRM](#crm) (13)
-- [Crypto & Wallets](#crypto-wallets) (10)
+- [Crypto & Wallets](#crypto--wallets) (10)
 - [Jobs](#jobs) (1)
-- [Marketing & SEO](#marketing-seo) (62)
+- [Marketing & SEO](#marketing--seo) (62)
 - [Payments](#payments) (16)
 - [Real Estate](#real-estate) (2)
 - [Shops](#shops) (2)
 - [Startup Funds](#startup-funds) (10)
-- [Tenders & Procurement](#tenders-procurement) (1)
+- [Tenders & Procurement](#tenders--procurement) (1)
 - [Trading](#trading) (78)
 - [Other](#other) (6)
 
