@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) ← | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 117**
+
 ## Contents
 - [Accounts & Mail](#accounts-mail) (6)
 - [Browser](#browser) (26)
@@ -18,6 +22,7 @@
 - [HStora](https://hstora.com/) - Digital-goods marketplace: social media accounts, software keys, gift cards, subscriptions and AI accounts from verified sellers with secure checkout and buyer protection.
 - [Proton Mail](https://proton.me/mail) - Encrypted email service by Proton: end-to-end encryption on web/iOS/Android, paid plans add custom domains and storage.
 - [SimpleLogin](https://simplelogin.io/) - Email alias service by Proton: random aliases forwarding to your inbox with blocking rules; open source, free plan, paid unlimited.
+↑ [back to top](#)
 
 ## Browser
 - [AIPex](https://github.com/AIPexStudio/AIPex) - Open-source AI browser automation agent as an extension: lives in your Chrome without separate browsers and subscriptions, BYOK keys, MCP bridge for Claude Code/Cursor. An alternative to Claude Chrome/Atlas.
@@ -46,6 +51,7 @@
 - [Tandem Browser](https://github.com/hydro13/tandem-browser) - An AI-Human symbiotic browser: the human and the agent (Claude Code/Codex) surf the web as one entity; the agent sees the same page and helps in real time. Electron, local.
 - [Vivaldi](https://vivaldi.com/) - Highly customizable Chromium browser: tabs, notes, built-in ad blocker and mail; free on desktop, Android.
 - [Zen Browser](https://zen-browser.app/) - Firefox-based privacy browser with vertical tabs, workspaces and compact mode; free, MPL-2.0.
+↑ [back to top](#)
 
 ## PC Control
 - [ClickClickClick](https://github.com/instavm/clickclickclick) - Autonomous control of Android and a computer through any LLM (local or cloud): the agent clicks, types and works with the UI by itself.
@@ -54,6 +60,7 @@
 - [Pocket Paw](https://github.com/pocketpaw/pocketpaw) - A personal AI assistant that lives right on the device
 - [Screen Pipe](https://github.com/screenpipe/screenpipe) - Continuous screen recording with AI search across everything seen
 - [UI Tars Desktop](https://github.com/bytedance/UI-TARS-desktop) - GUI agent from ByteDance: AI controls the computer with eyes and a mouse
+↑ [back to top](#)
 
 ## Scraping
 - [Apify](https://fluyeporlaweb.com/herramientas/apify/) - Web scraping and browser automation platform: Actors store, cloud runs, residential/datacenter proxies, API; free plan with $5 usage, paid from $19/month; hosted.
@@ -80,6 +87,7 @@
 - [TrendShift](https://trendshift.io/) - The site tracks trending repositories in real time
 - [Twikit](https://github.com/d60/twikit) - Twitter/X scraper in Python without the official API: tweets, profiles, search — via internal endpoints.
 - [Video Scraping APIs](https://github.com/cporter202/video-scraping-apis) - A set of APIs for video scraping: metadata, engagement stats and public data from YouTube, TikTok, Instagram and other platforms.
+↑ [back to top](#)
 
 ## Self-hosted Tools
 - [Activepieces](https://github.com/activepieces/activepieces) - Open source no-code automation, Zapier replacement: flow builder, 280+ integrations, pieces in TypeScript, MCP support, self-host or cloud; MIT core.
@@ -131,13 +139,16 @@
 - [Trigger.dev](https://trigger.dev) - Open-source platform for long-running background jobs and durable AI agent workflows in TypeScript.
 - [VFlow](https://vflow.live/) - Visual workflows without code: automations, integrations, dashboards.
 - [Windmill](https://www.windmill.dev) - Code-first platform to turn scripts into workflows, internal apps and scheduled jobs.
+↑ [back to top](#)
 
 ## Smart Home
 - [Home assistant](https://github.com/home-assistant) - self-hosted smart home software with a ton of integrations
 - [Mealie](https://github.com/mealie-recipes/mealie) - a convenient recipe manager
+↑ [back to top](#)
 
 ## Other
 - [1C Enterprise Agent Toolkit](https://github.com/Muredsa/1C-Enterprise-Agent-Toolkit) - an AI agent and toolkit for 1C: automation of configuration, customization and data exchange of 1C:Enterprise through agent scenarios
 - [opencode-notifier](https://www.npmjs.com/package/opencode-notifier) - OpenCode plugin for desktop/sound alerts on permission, completion, errors; free, no key; community.
 - [opencode-scheduler](https://www.npmjs.com/package/opencode-scheduler) - OpenCode plugin for recurring scheduled jobs via systemd/cron: run tasks on schedule; free, no key; active community.
 - [Zapier MCP](https://mcp.zapier.com) - Universal adapter MCP: ~8,000 apps (posting, sheets, mail, etc.); freemium limited free, paid for real volume; very active.
+↑ [back to top](#)

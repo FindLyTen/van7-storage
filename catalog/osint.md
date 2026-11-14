@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) ← | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 101**
+
 ## Contents
 - [By Email](#by-email) (10)
 - [By Phone Number](#by-phone-number) (5)
@@ -28,6 +32,7 @@
 - [SignalHire](https://www.signalhire.com/) - Contact finder: verified emails and phone numbers for professionals by name, company or LinkedIn URL; small free tier, paid credits.
 - [Skymem](https://www.skymem.info/) - Searches email addresses of companies and people by domain or company name; web UI, limited free results.
 - [user-scanner](https://github.com/kaifcodec/user-scanner) - OSINT tool that checks registration on 285+ sites by email or username
+↑ [back to top](#)
 
 ## By Phone Number
 - [GhostTrack](https://github.com/HunxByts/GhostTrack) - OSINT by number: carrier, geo, linked accounts
@@ -35,6 +40,7 @@
 - [PhoneInfoga](https://github.com/sundowndev/phoneinfoga) - Open-source Go phone OSINT: country, carrier, line type; scanners query APIs, directories, search engines (VoIP, reputation, social). Web UI, REST API, Docker. GPL-3.0. Unmaintained; no tracking.
 - [PhoneNumber-OSINT](https://github.com/spider863644/PhoneNumber-OSINT) - An OSINT tool for gathering information by phone number: carrier, region, leaks and linked accounts.
 - [Search Phone](https://github.com/HackUnderway/SearchPhone) - A simple terminal script: you enter a phone number, and through a third-party service (RapidAPI) it returns all the available information about it (carrier, region, etc.).
+↑ [back to top](#)
 
 ## By Photo
 - [Netryx Astra V2](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool) - AI image geolocation tool matching photos against street-view panorama indexes to find GPS coordinates
@@ -42,6 +48,7 @@
 - [RevEye](https://github.com/steven2358/reveye) - Reverse image search extension for Chrome: sends the image or URL to Google, Bing, Yandex and TinEye from the context menu; free.
 - [Search by Image](https://github.com/dessant/search-by-image) - Reverse image search extension (Chrome/Edge/Firefox/Safari): right-click or capture part of a page to query several engines; free.
 - [TinEye](https://tineye.com/) - Reverse image search: find the source and copies of an image
+↑ [back to top](#)
 
 ## By Username
 - [Maigret](https://github.com/soxoj/maigret) - Powerful OSINT by nickname: checks an account on 3000+ sites and pulls extra info from the profiles found. From the Sherlock maintainer.
@@ -51,9 +58,11 @@
 - [Tookie OSINT](https://github.com/Alfredredbird/tookie-osint) - you enter a username (nickname), and the tool checks a bunch of sites and finds all accounts with that name, an analog of the well-known Sherlock.
 - [Userrecon](https://github.com/wishihab/userrecon) - a simple script that checks the same nickname on 75+ sites at once; the repository is now abandoned (archived, no longer updated).
 - [WhatsMyName](https://whatsmyname.app/) - Username lookup across 700+ websites powered by the open WhatsMyName dataset, web UI of the community project; free, no account.
+↑ [back to top](#)
 
 ## By Video
 - [trace My Clip](https://www.tracemyclip.com/#) - Tool for reverse video search
+↑ [back to top](#)
 
 ## Collections
 - [Awesome OSINT](https://github.com/jivoi/awesome-osint) - General knowledge about OSINT and services
@@ -64,6 +73,7 @@
 - [OSINT Observer](https://osint.juanmathewsrebellosantos.com/) - Interactive map of OSINT services by category
 - [OSINT Stuff Tool Collection](https://github.com/cipher387/osint_stuff_tool_collection) - Cipher387's collection of several hundred online OSINT tools with a searchable categorized database (username, email, GEOINT and more); GPL-3.0; active.
 - [The OSINT Rack](https://osintrack.com/) - Curated directory of 500+ OSINT tools with categories (breach data, scraping, crypto, dark web) and filters; successor of closed osint.rocks; free.
+↑ [back to top](#)
 
 ## Frameworks
 - [Ahmia](https://ahmia.fi/) - Search engine for the Tor network, accessible from the regular internet: an index of onion sites without the Tor browser.
@@ -87,6 +97,7 @@
 - [Torch](https://torchsearchengine.com/) - Classic darknet search engine: an index of Tor onion sites, the simplest interface with nothing extra.
 - [Uncover](https://github.com/projectdiscovery/uncover) - Search for exposed devices and services via Shodan, Censys, Fofa
 - [VoidAccess](https://github.com/KatrielMoses/voidaccess) - Self-hosted dark web OSINT platform for threat intelligence and attack surface discovery
+↑ [back to top](#)
 
 ## GEOINT
 - [Creepy](https://github.com/ilektrojohn/creepy) - Geolocating a person from social network and photo metadata
@@ -96,11 +107,13 @@
 - [Sentinel Axonia](https://sentinel.axonia.us/) - a map of events and structures happening in the world
 - [WiGLE](https://wigle.net/) - Global Wi-Fi network database with GPS coordinates, searchable by BSSID/SSID; maps, export and API; free with account.
 - [Yandex Maps](https://yandex.com/maps/) - Yandex web maps: satellite imagery, panoramas, business info and photos; used for location verification in research.
+↑ [back to top](#)
 
 ## Instagram
 - [OsintGram](https://github.com/Datalux/Osintgram) - Dump of data from any Instagram account: followers, stories
 - [TracGram](https://github.com/initzerCreations/Tracgram) - Instagram profile analysis: audience, engagement
 - [Yes Its Me](https://github.com/0x0be/yesitsme) - Checking whether an email is registered on Instagram
+↑ [back to top](#)
 
 ## Leaks
 - [DeHashed](https://dehashed.com/) - Search engine over huge collections of leaks: email, nickname, phone, IP — shows what has been exposed in leaked databases.
@@ -111,10 +124,12 @@
 - [LeakIX](https://leakix.net/) - Search engine for open services and leaks: finds unsecured DBs, admin panels and compromised hosts on the internet.
 - [MailAccess](https://github.com/KatrielMoses/MailAccess) - OSINT email tool: checks 800+ sites for leaks/linked accounts, builds identity graph showing profiles likely belonging to same person.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - tool for finding leaked API keys and passwords in code, repositories and cloud storage, which additionally checks whether the found secret is actually valid
+↑ [back to top](#)
 
 ## Telegram
 - [FunStat](https://funstat.info/) - Statistics and analytics for Telegram channels and chats
 - [Telesint](https://telesint.dev/ru/) - OSINT for Telegram: channels, users, activity
+↑ [back to top](#)
 
 ## Website Analysis
 - [Birdbrain](https://github.com/thebristolsound/birdbrain) - OSINT evidence-capture desktop app and Chromium extension: MHTML, screenshot and text per case, SHA-256 hash chain, RFC 3161 timestamps, export; Windows/Ubuntu; MIT.
@@ -137,9 +152,11 @@
 - [Web Check](https://github.com/lissy93/web-check) - Full website analysis in one click: technologies, risks, infrastructure
 - [Whoxy](https://www.whoxy.com/) - WHOIS service: domain, historical and reverse WHOIS with cheap API and free web lookups.
 - [ZoomEye](https://www.zoomeye.org/) - Shodan-like search engine for internet-facing hosts, services and devices by IP, port and fingerprint; free with account, paid API.
+↑ [back to top](#)
 
 ## Other
 - [httpx](https://github.com/projectdiscovery/httpx) - Fast multi-purpose HTTP toolkit for probing hosts, URLs and CIDRs: titles, status codes, TLS certificates, HTTP2, virtual hosts, CSP, tech detection; Go; MIT.
 - [subfinder](https://github.com/projectdiscovery/subfinder) - Fast passive subdomain enumeration from curated sources with resolution and wildcard elimination; JSON/file/stdout outputs, stdin pipeline support; Go; MIT.
 - [theHarvester](https://github.com/laramies/theHarvester) - Passive recon from public sources (search engines, cert data, DNS) collecting emails, subdomains and names; Python CLI, for authorized testing.
 - [waybackurls](https://github.com/tomnomnom/waybackurls) - Fetches every URL a domain ever responded to, from the Wayback Machine/CDX index; one domain in, raw URLs out; Go; license not stated.
+↑ [back to top](#)

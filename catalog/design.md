@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) ← | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 104**
+
 ## Contents
 - [3D](#3d) (10)
 - [Animations](#animations) (15)
@@ -23,6 +27,7 @@
 - [Spline Design](https://spline.design/) - A set of 3D designs
 - [three.js](https://github.com/mrdoob/three.js) - JavaScript 3D library for WebGL/WebGPU rendering, supporting AR/VR, canvas, SVG, and WebAudio in browsers.
 - [TRELLIS](https://github.com/microsoft/TRELLIS) - Microsoft's model and code for generating 3D assets from text or images.
+↑ [back to top](#)
 
 ## Animations
 - [60fps Design](https://60fps.design/) - Collection of sites with smooth 60fps animations: examples of award-winning motion, scroll and hover effect patterns.
@@ -40,12 +45,14 @@
 - [Rive](https://rive.app/) - Real time 2D and 3D design and animation engine with editor, CLI and open source runtimes
 - [Transition Dev](https://transitions.dev) - beautiful animations and motion for websites
 - [UIBall](https://uiball.com/ldrs/) - loading animations, etc.
+↑ [back to top](#)
 
 ## Fonts
 - [Fontsource](https://fontsource.org) - Self-hostable open-source fonts packaged as npm and CDN imports.
 - [FontsShare](https://www.fontshare.com/) - quality fonts
 - [Google Fonts](https://fonts.google.com) - Library of open-source fonts with a CSS API and downloadable font families.
 - [Uncut.wtf](https://uncut.wtf/) - fonts for websites
+↑ [back to top](#)
 
 ## Icons
 - [Aria Icons](https://icons.leularia.com/) - Search engine for 400k+ icons from dozens of libraries (Line/Filled/Animated): stroke/color/size customization, SVG export, MCP server, favorites.
@@ -58,6 +65,7 @@
 - [Moving Icons](https://www.movingicons.dev/) - Library of animated icons: 1400+ icons with Lottie/SVG/RIV animations, search by style, drag into Figma.
 - [Rune Icons](https://github.com/Nexvyn/runeicons) - 900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.
 - [Tabler Icons](https://tabler.io/icons) - 5000+ SVG icons in a consistent style, free
+↑ [back to top](#)
 
 ## Maps
 - [Google Maps Platform](https://mapsplatform.google.com/) - Google APIs and SDKs for maps, routing, places, geocoding, and geospatial analytics.
@@ -67,6 +75,7 @@
 - [MapLibre](https://maplibre.org) - Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.
 - [OpenFreeMap](https://openfreemap.org/) - Free maps for the web with no limits or API keys: open-source stack, your own hosting or their CDN, MapLibre styles. A Mapbox alternative.
 - [Terrascope](https://github.com/a-shygun/Terrascope) - Interactive world map for the terminal: countries, place names, live aircraft, city weather, radar overlay, earthquakes and day/night bands; Python curses with Unicode Braille; pip or brew.
+↑ [back to top](#)
 
 ## Tools
 - [Adobe Express](https://www.adobe.com/express/) - Adobe Express design tool with templates for graphics, social posts, photos, and short videos; free tier.
@@ -91,6 +100,7 @@
 - [ScreenCoder](https://github.com/leigest519/ScreenCoder) - Turns any UI screenshot into clean editable HTML/CSS: fast, accurate, with full control over the result.
 - [The Internet Designs](https://theinternetdesigns.com) - Curated UI design inspiration from X and Pinterest: landing pages, interfaces, motion, branding, typography and product design; free.
 - [Webstudio](https://webstudio.is/) - Open-source visual website builder: full CSS control, headless CMS (Ghost/Strapi/Notion/Airtable), auto WebP/AVIF, CLI/MCP. Publish to Webstudio Cloud or export/self-host (Pages, Netlify, Vercel).
+↑ [back to top](#)
 
 ## UI Libraries
 - [A2UI](https://github.com/a2ui-project/a2ui) - Open standard letting agents generate rich user interfaces: agent sends declarative JSON describing UI intent, client renders with native Flutter, Angular or Lit components; Apache-2.0.
@@ -125,9 +135,11 @@
 - [v0](https://v0.dev) - AI web app builder by Vercel that generates React code from prompts.
 - [Waspes](https://waspes.com/) - AI website builder and 3D studio: describe your business in plain English and get a responsive website with live preview, contact form, custom domain and HTML export in about 60 seconds.
 - [Webflow](https://webflow.com) - Visual website builder with AI features for professional sites.
+↑ [back to top](#)
 
 ## Other
 - [draw.io (diagrams.net)](https://www.drawio.com/) - Free online and desktop diagramming tool: flowcharts, network and architecture diagrams; XML/drawio format, many integrations
 - [Excalidraw](https://excalidraw.com/) - Open-source virtual whiteboard with hand-drawn style diagrams; self-host, embeds, real-time collab; JSON scene format
 - [Miro](https://miro.com/) - AI-powered online whiteboard and visual collaboration workspace; Intelligent Canvas, diagrams, wireframes, roadmaps; MCP server for AI agents; web SaaS; 100M+ users.
 - [tldraw](https://tldraw.com/) - Open-source infinite canvas SDK and whiteboard in TypeScript; build custom collaborative diagram apps; self-host
+↑ [back to top](#)

@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) ← | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 187**
+
 ## Contents
 - [Brute Force](#brute-force) (5)
 - [DDoS](#ddos) (2)
@@ -17,10 +21,12 @@
 - [John the Ripper](https://www.openwall.com/john/) - Classic hash brute-forcer: hundreds of Unix/Windows/DB/archive formats, wordlist/rules/GPU modes. Jumbo build.
 - [Medusa](https://github.com/jmk-foofus/medusa) - Parallel modular login brute-forcer for many protocols; free, GPL-2.0; for authorized testing.
 - [Ophcrack](https://ophcrack.sourceforge.io/) - Windows password cracker using rainbow tables; free, GPL.
+↑ [back to top](#)
 
 ## DDoS
 - [DDOS Ripper](https://github.com/palahsu/DDoS-Ripper) - Server stress-testing tool
 - [Hping](https://github.com/antirez/hping) - Console TCP/UDP packet generator for testing networks
+↑ [back to top](#)
 
 ## Defense
 - [1Password](https://1password.com) - Password and secrets manager for teams with CLI, SSH agent and developer integrations.
@@ -138,6 +144,7 @@
 - [Wazuh](https://wazuh.com/) - Open-source XDR/SIEM: endpoint agents, log analysis, FIM, vulnerability detection; free self-hosted plus cloud.
 - [Yama](https://kernel.org/doc/html/latest/admin-guide/LSM/Yama.html) - Linux security module restricting ptrace and scoped process relationships; free, GPL.
 - [Zeek](https://zeek.org/) - Network analysis framework: protocol analyzers produce structured connection logs; free, BSD.
+↑ [back to top](#)
 
 ## Pentest
 - [AIMap](https://github.com/BishopFox/aimap) - Bishop Fox platform for discovering and security testing exposed AI agent infrastructure such as MCP servers and Ollama instances
@@ -179,12 +186,14 @@
 - [VirusTotal MCP](https://github.com/w0h1v/mcp-virustotal) - URL/hash/domain maliciousness scans via VirusTotal API: freemium with rate-limited free tier; community.
 - [Vulnerator AI](https://github.com/irraz/vulnerator-ai) - Autonomous agent for authorized penetration testing: OODA-loop reasoning, Kali and Playwright browser tools over MCP, ATT&CK-style orientation; MIT.
 - [WPScan](https://wpscan.com/) - WordPress security scanner: plugins, themes, version and known issues; CLI free, API paid tiers; for authorized testing.
+↑ [back to top](#)
 
 ## Phishing
 - [CamFish](https://github.com/firidon/CamFish) - phishing for camera shots
 - [DockDroid](https://github.com/sickcodes/dock-droid) - Android in Docker: an isolated sandbox for testing
 - [GoPhish](https://getgophish.com/) - Open-source phishing simulation framework: campaigns, landing pages, tracking; for authorized security awareness testing only; free, MIT.
 - [ZPhisher](https://github.com/htr-tech/zphisher) - A set of phishing pages of popular services for testing on people
+↑ [back to top](#)
 
 ## Tools
 - [APK Reverse](https://github.com/newliver666/apk-reverse) - Tool for reverse engineering Android apps: APK unpacking, decompilation, code and resource analysis.
@@ -196,6 +205,7 @@
 - [REA](https://github.com/morluto/rea) - AI agent for reverse engineering: connects to Hopper/Ghidra via MCP and analyzes apps without source code — native binaries, Electron, .NET, websites. Shows evidence and helps rebuild a feature for your own project.
 - [StegoForge](https://github.com/Nour833/StegoForge) - A steganography and digital forensics toolkit: hiding and extracting data in images, audio, video, documents and network packets + 11 engines for detecting hidden payloads.
 - [x64dbg MCP Server](https://github.com/duty1g/x64dbg-mcp-server) - Native MCP plugin for x64dbg: exposes debugger over HTTP; AI sets breakpoints, steps code, reads memory, dumps registers. Reversing/malware analysis with Claude.
+↑ [back to top](#)
 
 ## Other
 - [angr](https://github.com/angr/angr) - Platform-agnostic binary analysis framework: symbolic execution, decompilation, control-flow and data-dependency analysis, value-set analysis, program instrumentation; Python 3; BSD-2-Clause.
@@ -211,3 +221,4 @@
 - [radare2](https://github.com/radareorg/radare2) - Libre reversing framework: disassemble, debug, edit and emulate any binary on any architecture; embedded JS interpreter and r2pipe; pip-style install script; C; LGPL-3.0.
 - [rizin](https://github.com/rizinorg/rizin) - Reversing framework born as a fork of radare2 focused on usability and cleanliness: analyze binaries, disassemble, debug, forensics, scriptable hex editor; C, meson build; LGPL-3.0.
 - [x64dbg](https://github.com/x64dbg/x64dbg) - Open-source Windows user-mode debugger for x86/x64 aimed at malware analysis: CPU tracing graph, memory map, plugin system; C++; freeware.
+↑ [back to top](#)

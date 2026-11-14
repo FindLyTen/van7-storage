@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) ← | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 62**
+
 ## Contents
 - [Android](#android) (47)
 - [Emulators](#emulators) (9)
@@ -56,6 +60,7 @@
 - [Warpinator (Android)](https://github.com/slowscript/warpinator-android) - Unofficial Android port of Linux Mint Warpinator: send files over local network between devices; GPL-3.0; on F-Droid.
 - [WPSApp](https://play.google.com/store/apps/details?id=com.themausoft.wpsapp&hl=en) - checks whether WiFi can be hacked via known/computed WPS pins
 - [Zorin Connect](https://f-droid.org/packages/com.zorinos.zorin_connect/) - Companion app for Zorin OS based on KDE Connect: notifications sync, file share, remote input; GPL-2.0.
+↑ [back to top](#)
 
 ## Emulators
 - [Another](https://github.com/Zfinix/another) - A desktop app for mirroring and controlling Android over USB. Tauri + Rust + React, light and snappy; an analog of scrcpy with a modern UI.
@@ -67,13 +72,16 @@
 - [Lamda](https://github.com/firerpa/lamda) - Android emulator for automation
 - [LD Player](https://www.ldplayer.net/) - phone emulator
 - [RetroArch](https://www.retroarch.com/) - Multi-emulator of retro consoles: one interface for dozens of platforms (NES, SNES, PS1...), shaders, netplay.
+↑ [back to top](#)
 
 ## Operating Systems
 - [Lineage OS](https://lineageos.org/) - a very light and convenient Linux OS for smartphones
 - [Lingmo OS](https://lingmo.org/) - a light Linux OS similar to macOS
 - [Qubes OS](https://www.qubes-os.org) - Security-oriented desktop OS that isolates workloads in separate virtual machines.
 - [Tails](https://tails.net) - Amnesic live Linux system that routes traffic through Tor and leaves no trace on disk.
+↑ [back to top](#)
 
 ## Virtual Machines
 - [Dockur Windows](https://hub.docker.com/r/dockurr/windows/tags) - Windows in Docker: a KVM virtual machine image, it picks the ISO edition and license itself, web interface. Self-host on any VPS.
 - [Virtual Box](https://www.virtualbox.org/) - Virtualization classic: run any OS on your own computer
+↑ [back to top](#)

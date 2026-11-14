@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) ← | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 41**
+
 ## Contents
 - [Bots & API](#bots-api) (4)
 - [Clients](#clients) (8)
@@ -16,6 +20,7 @@
 - [OpenWA](https://github.com/rmyndharis/OpenWA) - Free self-hosted WhatsApp API gateway: deploy on your own server for full WhatsApp control without paid services or vendor lock-in.
 - [tiktok to youtube bot](https://github.com/Magerko/tiktok-to-youtube-bot) - Telegram bot that watches specified TikTok accounts and, when new videos appear, can automatically repost them to YouTube
 - [Wiso Tracker](https://t.co/xxB3ElFC6Q) - crypto wallet tracker
+↑ [back to top](#)
 
 ## Clients
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - AI productivity studio desktop app: smart chat, autonomous agents, 300+ assistants, unified access to frontier LLM providers; AGPL-3.0.
@@ -26,6 +31,7 @@
 - [Superhuman](https://superhuman.com/) - Fast email client with AI features for inbox and calendar management.
 - [Vencord](https://vencord.dev/) - a Discord client with cool design and features
 - [xMatrix](https://github.com/LambdaLabsHQ/xmatrix) - Group chat for humans and coding agents: mention @claude/@codex etc and the agent starts on your machine in your repo; web, desktop, mobile apps + Rust CLI; FSL-1.1-ALv2.
+↑ [back to top](#)
 
 ## Mailing
 - [BillionMail](https://github.com/Billionmail/BillionMail) - An open-source platform for email newsletters and marketing: SMTP, campaigns, self-host.
@@ -38,6 +44,7 @@
 - [Resend](https://resend.com/) - Email API for developers: sending emails via REST, React Email for templates, 3000 emails/month free. A simple SendGrid analog.
 - [telegram-bot-mcp](https://github.com/aggeentik/telegram-bot-mcp) - Telegram Bot API as MCP tools: publish/edit/search channel posts; bot = channel admin; free, uses existing BotFather token; official API.
 - [useSend](https://github.com/usesend/useSend) - local mass email sender, sending from your own email
+↑ [back to top](#)
 
 ## Messengers
 - [Beeper](https://www.beeper.com) - Universal chat app that unifies WhatsApp, Telegram, Signal, Slack and others in one inbox.
@@ -49,6 +56,7 @@
 - [Signal](https://signal.org) - End-to-end encrypted messenger and calling app with open-source clients and desktop linking.
 - [TG WebSocket Proxy](https://github.com/Flowseal/tg-ws-proxy) - WebSocket proxy for Telegram MTProto: bypassing blocks via ws endpoints, works with tdesktop (Flowseal).
 - [Zulip](https://zulip.com) - Open-source team chat with threaded conversations, self-hosting and a full API.
+↑ [back to top](#)
 
 ## Temporary Email
 - [Boomlify](https://boomlify.com/ru/gmail-temp-mail) - A pack of temporary Gmail addresses for mass registrations
@@ -59,9 +67,12 @@
 - [Mailspring](https://www.getmailspring.com) - Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.
 - [Temp Mail](https://temp-mail.org/en/) - temporary email for receiving SMS
 - [Thunderbird](https://www.thunderbird.net) - Free open-source email, calendar and news client for Windows, macOS and Linux.
+↑ [back to top](#)
 
 ## Virtual Numbers
 - [OnlineSim](https://onlinesim.io/v2/numbers/) - online SMS service
+↑ [back to top](#)
 
 ## Other
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - Anonymous announcements/notifications without registration.
+↑ [back to top](#)

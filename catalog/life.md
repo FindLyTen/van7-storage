@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) ← | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 15**
+
 ## Contents
 - [Moldova](#moldova) (11)
 - [Sports](#sports) (1)
@@ -19,11 +23,14 @@
 - [Top100 TravelTur](https://md.top100.travel/ru/) - Ranking and selection of travel agencies in Moldova
 - [Turistic.md](https://turistic.md/) - Moldovan travel agency: domestic and outbound tourism
 - [WowLife](https://wowlife.travel/) - Moldovan travel agency: tour selection
+↑ [back to top](#)
 
 ## Sports
 - [MuscleWiki](https://musclewiki.com/ru-ru) - picking exercises based on your info
+↑ [back to top](#)
 
 ## Travel · World
 - [FlixBus](https://global.flixbus.com/) - cheap buses across all of Europe
 - [Kiwi](https://www.kiwi.com/en/) - cheap flights
 - [TrypCom](https://www.tryp.com/en) - Search for tours and trips worldwide
+↑ [back to top](#)

@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) ← | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 17**
+
 ## Contents
 - [Claimers](#claimers) (1)
 - [Libraries](#libraries) (5)
@@ -11,6 +15,7 @@
 
 ## Claimers
 - [Free Games Claimer](https://github.com/vogler/free-games-claimer) - Auto-claims free games/DLC from Epic, Prime Gaming, GOG, Unreal Engine assets; experimental Xbox support. Launches Firefox, logs in, claims without user input.
+↑ [back to top](#)
 
 ## Libraries
 - [Ludusavi](https://github.com/mtkennerly/ludusavi) - Game save backup: finds saves of thousands of games (Steam/GOG/emulators) and syncs them to the cloud.
@@ -18,6 +23,7 @@
 - [PlayNite](https://playnite.link/) - program that collects all your games from different platforms in one library
 - [ScummVM](https://www.scummvm.org/) - Engine for classic LucasArts/Sierra quests: running old adventures on modern systems.
 - [Stockfish](https://stockfishchess.org) - Strong open-source chess engine used by analysis tools and online platforms.
+↑ [back to top](#)
 
 ## Mods
 - [Cisco's Fantasy Medieval RPG](https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate) - RPG Minecraft modpack in a medieval fantasy setting
@@ -28,10 +34,13 @@
 - [Prominence 2: Hasturian Era](https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era) - One of the best RPG Minecraft modpacks
 - [Stalker Anomaly](https://anomalymod.com/) - Hardcore Stalker mod with full survival
 - [Stalker Gamma](https://www.stalkergamma.com/) - A more detailed and difficult Stalker, available over the network
+↑ [back to top](#)
 
 ## Servers
 - [Mineplex](https://mineplex.com/) - Legendary network of Minecraft servers
 - [Steam Headless](https://github.com/Steam-Headless/docker-steam-headless) - Docker container with Steam on a server without a monitor: games + Sunshine/Moonlight streaming to any devices.
+↑ [back to top](#)
 
 ## Other
 - [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) - NVIDIA cloud gaming service for streaming PC games to supported devices; free tier.
+↑ [back to top](#)

@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) ← | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 651**
+
 ## Contents
 - [Agent Memory](#agent-memory) (41)
 - [AI Agents](#ai-agents) (153)
@@ -59,6 +63,7 @@
 - [Voyage AI](https://www.voyageai.com/) - Embedding and reranking models API for search, retrieval, and RAG applications.
 - [Weaviate](https://weaviate.io/) - Open-source AI-native vector database with hybrid search, built-in modules, and a GraphQL API.
 - [Zilliz Cloud](https://zilliz.com) - Managed vector database service built on Milvus for semantic search and RAG workloads.
+↑ [back to top](#)
 
 ## AI Agents
 - [Abtop](https://github.com/graykode/abtop) - terminal program that shows in real time what your AI assistants are doing
@@ -214,6 +219,7 @@
 - [Uniichat](https://github.com/VictorTaelin/uniichat) - Multimodal design agent that turns designs and sketches into production-ready code via CLI, API or webhook; works headless in pipelines; TypeScript; Apache-2.0.
 - [Video Use](https://github.com/browser-use/video-use) - Computer control through video: a browser-use agent watches the screen and clicks — a demo of a new approach to GUI agents.
 - [Zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) - Fast, small and fully autonomous AI personal assistant infrastructure in Rust: any OS and platform, deploy anywhere, swap models and channels; Apache-2.0.
+↑ [back to top](#)
 
 ## AI Images
 - [Adobe Firefly](https://firefly.adobe.com/) - Adobe's AI creative studio: images, video, vectors, text effects, trained on licensed content; free generative credits monthly.
@@ -244,6 +250,7 @@
 - [Raphael AI](https://raphael.app/) - Free unlimited AI image generator on FLUX engine, no signup; web app with ads-supported limits.
 - [Stability AI Platform](https://platform.stability.ai) - Stability AI's API for Stable Image and Stable Audio generation, editing and upscaling.
 - [Stable Diffusion Online](https://stablediffusionweb.com/) - Web portal around Stable Diffusion: free text-to-image and image-to-image demos, model gallery and prompt tools.
+↑ [back to top](#)
 
 ## AI Search
 - [Exa](https://exa.ai) - Neural search API for AI agents: web search, research, similar-link and content extraction endpoints.
@@ -251,6 +258,7 @@
 - [Perplexity](https://www.perplexity.ai/) - AI answer engine that searches the web and replies with cited sources
 - [SerpApi](https://serpapi.com) - API that returns structured search engine results pages for many engines and locales.
 - [Tavily](https://www.tavily.com) - Search and extraction API built for AI agents, with optional domain filtering and answer summaries.
+↑ [back to top](#)
 
 ## AI Video
 - [AI Short Video Factory](https://github.com/YILS-LIN/short-video-factory) - Desktop app that turns a text prompt plus clips into product marketing shorts: AI script, TTS voice, batch auto editing, subtitle effects; Electron and TypeScript, Windows/macOS/Linux; AGPL-3.0.
@@ -295,6 +303,7 @@
 - [Wan2.1](https://github.com/Wan-Video/Wan2.1) - Open large-scale video generative models: text-to-video and image-to-video in 14B and 1.3B sizes, 480p and 720p, multilingual text rendering, ComfyUI support; Apache-2.0.
 - [Wan2GP](https://github.com/deepbeepmeep/Wan2GP) - A fast AI video generator for the "GPU-poor": Wan 2.1/2.2, LTX-2, Hunyuan Video, Flux and Qwen Image on weak graphics cards with little VRAM.
 - [YTSurf](https://github.com/Stan-breaks/ytsurf) - surfing and smart search on YouTube: finding the moments you need in videos via AI
+↑ [back to top](#)
 
 ## API & MCP
 - [AgentGateway](https://github.com/agentgateway/agentgateway) - Open source proxy for agent traffic on MCP and A2A protocols: security, observability and governance for agent-to-LLM, agent-to-tool and agent-to-agent communication; Rust; Apache-2.0.
@@ -432,12 +441,14 @@
 - [xAI API](https://docs.x.ai) - Official xAI documentation for the Grok API: chat, image and video generation endpoints.
 - [Z.ai API Docs](https://docs.z.ai) - Z.ai (Zhipu) developer documentation for GLM models: chat, embeddings, vision and tool calling.
 - [Zotero MCP](https://github.com/54yyyu/zotero-mcp) - Connects a Zotero research library to Claude and AI assistants via MCP for paper discussion, summaries, and citations.
+↑ [back to top](#)
 
 ## Avatars & Deepfakes
 - [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam) - real-time face swap
 - [Duix Avatar](https://github.com/duixcom/Duix-Avatar) - This is a digital human builder: you upload a person's video and voice, and the program clones their appearance and voice and makes them speak any text, all offline, without sending data to the internet.
 - [LatentSync](https://github.com/bytedance/LatentSync) - Lip sync from ByteDance based on Stable Diffusion: syncs lips in a video with any audio track; quality dubbing and talking avatars.
 - [LongCat Video](https://github.com/meituan-longcat/LongCat-Video) - text-to-video, image-to-video and video continuation
+↑ [back to top](#)
 
 ## CLI Tools
 - [APInex CLI](https://github.com/Apinex-AI/APInex-CLI) - Zero-config autonomous terminal coding assistant for APInex: full-screen TUI, native tools (write_file, shell, package managers), animated pixel mascot; npm apinex-cli, Node >=20; MIT.
@@ -471,6 +482,7 @@
 - [Playwright CLI](https://github.com/microsoft/playwright-cli) - CLI tool from Microsoft for controlling a browser (Playwright) from the terminal: open a page, click, fill in a form, take a screenshot, run a test. Built for AI agents
 - [RTK](https://github.com/rtk-ai/rtk) - Agent-agnostic token optimization: Rust binary filters and compresses command output before it reaches LLM context; 100+ supported commands, up to 90% smaller bash output, under 10ms; brew/winget.
 - [Token Dashboard](https://github.com/nateherkai/token-dashboard) - local dashboard for tracking Claude Code token usage and spending
+↑ [back to top](#)
 
 ## Collections
 - [AI Directory](https://aidirectori.es/) - AI tool directory submission to 100+ directories; for AI tool makers; paid submission; backlinks and SEO
@@ -508,6 +520,7 @@
 - [PulseMCP](https://pulsemcp.com/servers) - Daily-updated directory of 21600+ MCP servers with search, filters and trending; each listing has install info, client compatibility and provider details; free web directory.
 - [System Prompts and Models of AI Tools](https://github.com/x1xhlol/system-prompts-and-models-of-AI-tools) - Collection: full verbatim system prompts and prompt chains of popular AI tools and apps (leaked/extracted), plus monetization context; GPL-3.0.
 - [System Prompts Leaks (asgeirtj)](https://github.com/asgeirtj/system_prompts_leaks) - Collection: full verbatim system prompts of the most popular chatbots, curated and complete; CC0.
+↑ [back to top](#)
 
 ## Local Models
 - [AirLLM](https://github.com/0xSojalSec/airllm) - library that lets you run huge language models (even the 405-billion Llama 3.1) on weak graphics cards down to 8 GB of video memory, without loss of accuracy through quantization/distillation
@@ -557,6 +570,7 @@
 - [transformers](https://github.com/huggingface/transformers) - Open-source Python library for defining, training, and running state-of-the-art ML models (text, vision, audio, multimodal) with PyTorch/TensorFlow/JAX.
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - custom engine in Swift/Metal that lets you run the large Gemma 4 model (26 billion parameters) on an ordinary Mac with just 8 GB of memory, using ~2 GB of RAM
 - [vLLM](https://github.com/vllm-project/vllm) - High-throughput LLM serving engine with PagedAttention, continuous batching and an OpenAI-compatible API.
+↑ [back to top](#)
 
 ## Routers & Gateways
 - [9router](https://9router.com/) - AI gateway: one API key for dozens of models (GPT, Claude, Gemini)
@@ -575,6 +589,7 @@
 - [Open Higgsfield AI](https://github.com/Anil-matcha/Open-Higgsfield-AI) - Open platform for video and image generation (a Higgsfield clone)
 - [OpenCodex](https://github.com/lidge-jun/opencodex) - A universal proxy provider for OpenAI Codex and Claude Code: connect any LLM (Claude, Gemini, Grok, DeepSeek, Ollama) to Codex CLI/App/SDK and Claude Code.
 - [OpenRouter](https://openrouter.ai/) - Unified API and web chat for 500+ models from 80+ providers: automatic routing and fallbacks, per-model pricing, data policies, ranked models; REST API with own key, paid per token.
+↑ [back to top](#)
 
 ## Skills
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md) - tool for AI agents (Claude, Cursor, etc.). Gives the agent access to the whole internet: read Twitter, Reddit, YouTube, GitHub, Bilibili with one command, without paid APIs
@@ -670,6 +685,7 @@
 - [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) - An AI skill for Claude Code and Codex: cinematic product videos on Remotion; 152 shot recipe cards, 209 motion previews, a ready production-grade template.
 - [YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill) - Eleven Claude skills for running a YouTube channel: scripts from 21 hook formulas with scored hook, title and thumbnail pairing lint, edit decision list, retention reader, Shorts cutter; MIT.
 - [YouTube Skills](https://github.com/ZeroPointRepo/youtube-skills) - 12 skills for AI agents for YouTube: video transcripts with timestamps, search, channels, playlists — via TranscriptAPI without yt-dlp. Works with Claude Code, OpenClaw, Hermes and any Agent Skills runtime.
+↑ [back to top](#)
 
 ## Voice & Transcription
 - [AI Telephony Demo](https://github.com/videosdk-community/ai-telephony-demo) - A demo of an AI phone agent from VideoSDK: receiving and making calls with a voice AI; real-time conversations, Twilio-style on an open-source stack.
@@ -693,3 +709,4 @@
 - [Voicebox](https://github.com/jamiepine/voicebox) - An open-source AI voice studio: cloning, dictation, speech generation. Whisper + Qwen3-TTS, runs on CUDA and MLX (Mac).
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) - a voice cloning studio: speech synthesis, conversion and dubbing in one app
 - [Whisper](https://github.com/openai/whisper) - OpenAI's open-source speech recognition model and CLI for transcribing and translating audio.
+↑ [back to top](#)

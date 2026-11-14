@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) ← | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 89**
+
 ## Contents
 - [Collections](#collections) (8)
 - [Courses](#courses) (28)
@@ -20,6 +24,7 @@
 - [KnowledgeFXG](https://en.knowledgefxg.com/) - Mega-catalog of resources for learning English: podcasts, series, YouTube, books, games — all by level.
 - [Remade](https://remade.wiki/) - Independent software directory of open-source reimplementations: discover projects that replace commercial software (Photoshop, Fusion, Animate), plus community project requests; catalog JSON export.
 - [Start.me](https://start.me/) - a builder of personal start pages: bookmarks, widgets, RSS in one place
+↑ [back to top](#)
 
 ## Courses
 - [30 Days of Python](https://github.com/asabeneh/30-days-of-python) - Step-by-step open Python course in 30 days: from installation to web, data science and automation. Over 40k stars on GitHub.
@@ -50,6 +55,7 @@
 - [roadmap.sh](https://roadmap.sh/) - interactive developer roadmaps: frontend, backend, DevOps, AI and 50+ more paths
 - [The School of Life](https://www.theschooloflife.com/) - emotional literacy: relationships, work, everyday philosophy
 - [Udemy](https://www.udemy.com/) - the largest online course platform: from programming to design, frequent sales
+↑ [back to top](#)
 
 ## Data Archives
 - [Apache Doris](https://github.com/apache/doris) - Real-time MPP analytical DBMS: sub-second queries on billions of rows, joins, ANSI SQL, for dashboards and ad-hoc analytics.
@@ -58,6 +64,7 @@
 - [GDELT Project](https://www.gdeltproject.org/) - Global database of events from world news in real time
 - [Open Alex](https://openalex.org/) - Open index of scholarly works and citations
 - [Our World in Data](https://ourworldindata.org/) - Interactive charts of data on the world's global problems
+↑ [back to top](#)
 
 ## Interviews
 - [AIHawk](https://github.com/pillow34/aihawk) - AI bot for auto-applying on LinkedIn: fills out forms itself, tailors the resume to each listing and sends out applications. Python + LLM.
@@ -75,6 +82,7 @@
 - [Sobes Tech](https://sobes.tech/) - Technical interview prep: questions, tasks, mock interviews
 - [Talkaside](https://app.talkaside.workers.dev/) - Paid Windows 10/11 app: live call translation + answer hints (interview, language practice, general modes). Bring own speech/AI providers; no bot joins. 5-day demo per computer.
 - [Team Blind](https://www.teamblind.com/) - An anonymous community of IT people: salaries, interviews, interview experience, company culture, layoff chats.
+↑ [back to top](#)
 
 ## Libraries
 - [Booklist](https://basecase.vc/booklist) - more than 11 thousand books that are most often recommended around the world
@@ -86,6 +94,7 @@
 - [Sci Hub](https://sci-hub.se) - scientific publications
 - [Smithsonian](https://www.si.edu/) - encyclopedias, exhibitions and 5 million educational resources of the Smithsonian Institution
 - [Wikisource](https://wikisource.org) - Free library of source texts transcribed and maintained by volunteers.
+↑ [back to top](#)
 
 ## Research
 - [arXiv](https://arxiv.org) - Open preprint server for physics, mathematics, computer science and related fields.
@@ -110,6 +119,8 @@
 - [statsmodels](https://www.statsmodels.org/stable/index.html) - Python statistics library: regressions, time series (ARIMA), hypothesis tests, econometrics.
 - [TimesFM](https://github.com/google-research/timesfm) - Google model for time series forecasting (timeseries)
 - [W3Schools](https://www.w3schools.com/) - Web development tutorials with try-it-yourself editors for HTML, CSS, JS, SQL, Python; free with paid certificates.
+↑ [back to top](#)
 
 ## Other
 - [SpeakoFlow](https://github.com/AbhishekBarali/SpeakoFlow) - An AI speaking trainer: conversation practice with feedback.
+↑ [back to top](#)
