@@ -12,7 +12,7 @@ No login or API key required — fetch any file directly.
 - Business (201 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
 - Communications (41 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json
 - Design (104 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json
-- Development (170 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
+- Development (171 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
 - Devices (62 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/devices.json
 - Games (17 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/games.json
 - Hacking (187 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json
@@ -22,6 +22,6 @@ No login or API key required — fetch any file directly.
 - Media (55 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/media.json
 - Networks & Hardware (73 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/net.json
 - OSINT (101 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/osint.json
-- Windows (19 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/win.json
+- Windows (18 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/win.json
 
 Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-14.

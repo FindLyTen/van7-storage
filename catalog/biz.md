@@ -11,9 +11,9 @@
 - [Crypto & Wallets](#crypto-wallets) (10)
 - [Jobs](#jobs) (1)
 - [Marketing & SEO](#marketing-seo) (62)
-- [Payments](#payments) (15)
+- [Payments](#payments) (16)
 - [Real Estate](#real-estate) (2)
-- [Shops](#shops) (3)
+- [Shops](#shops) (2)
 - [Startup Funds](#startup-funds) (10)
 - [Tenders & Procurement](#tenders-procurement) (1)
 - [Trading](#trading) (78)
@@ -128,6 +128,7 @@
 - [Mollie](https://www.mollie.com) - European payment service provider with a REST API for cards, wallets and local payment methods.
 - [Paddle](https://www.paddle.com) - Merchant of record for software: payments, subscriptions, invoicing and tax compliance with an API.
 - [PayPal Developer](https://developer.paypal.com) - PayPal developer portal: Orders, Subscriptions and Payouts REST APIs, SDKs and sandbox.
+- [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
 - [Plaid](https://plaid.com) - Bank data API for account linking, balances, transactions and identity verification.
 - [Razorpay](https://razorpay.com) - Indian payments platform with APIs for payments, subscriptions, payouts and route.
 - [Recurly](https://recurly.com) - Subscription management and recurring billing platform with a REST API and hosted pages.
@@ -142,7 +143,6 @@
 
 ## Shops
 - [HStore](https://hstore.site/) - Store of digital goods and keys
-- [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
 - [TaoBao](https://www.taobao.com/) - Giant Chinese marketplace
 ↑ [back to top](#)
 

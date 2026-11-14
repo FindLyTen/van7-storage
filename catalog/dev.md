@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 170**
+**Items in this section: 171**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (3)
 - [Developer Tools](#developer-tools) (66)
 - [Editors](#editors) (60)
-- [Package Managers](#package-managers) (8)
+- [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
 - [Visualization](#visualization) (10)
 - [Other](#other) (10)
@@ -173,6 +173,7 @@
 - [npm](https://www.npmjs.com) - The JavaScript package registry and CLI used to install and publish Node packages.
 - [pnpm](https://pnpm.io) - Fast, disk-efficient package manager for JavaScript with strict node_modules layout.
 - [PyPI](https://pypi.org) - The Python Package Index: official repository for publishing and installing Python packages.
+- [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) - Microsoft's command-line package manager for installing and updating Windows applications.
 - [Yarn](https://yarnpkg.com) - JavaScript package manager with workspaces, offline cache and deterministic installs.
 ↑ [back to top](#)
 

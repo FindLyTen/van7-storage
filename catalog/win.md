@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md) ←
 
-**Items in this section: 19**
+**Items in this section: 18**
 
 ## Contents
 - [Activators](#activators) (2)
 - [Cleanup & Files](#cleanup-files) (11)
-- [Tuning](#tuning) (5)
+- [Tuning](#tuning) (4)
 - [Other](#other) (1)
 
 ## Activators
@@ -34,7 +34,6 @@
 ## Tuning
 - [Remove Windows AI](https://github.com/zoicware/RemoveWindowsAI) - removing the built-in AI in Windows
 - [Tron](https://github.com/bmrf/tron) - Automatic repair and cleanup of Windows: kills malware, cleans junk, debloats the system with one script.
-- [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) - Microsoft's command-line package manager for installing and updating Windows applications.
 - [Winhance](https://github.com/memstechtips/Winhance) - similar to WinUtil
 - [WinUtil](https://github.com/christitustech/winutil) - lets you customize Windows to your liking, remove unneeded features and enable the Windows features you need
 ↑ [back to top](#)

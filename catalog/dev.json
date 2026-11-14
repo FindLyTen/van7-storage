@@ -34,6 +34,7 @@
 {"id":"it_1794671930221496888","name":"npm","url":"https://www.npmjs.com","desc":"The JavaScript package registry and CLI used to install and publish Node packages.","cat":"dev_pkg"},
 {"id":"it_1794671930221496767","name":"pnpm","url":"https://pnpm.io","desc":"Fast, disk-efficient package manager for JavaScript with strict node_modules layout.","cat":"dev_pkg"},
 {"id":"it_1794671930221496756","name":"PyPI","url":"https://pypi.org","desc":"The Python Package Index: official repository for publishing and installing Python packages.","cat":"dev_pkg"},
+{"id":"it_1794671930221496879","name":"winget","url":"https://learn.microsoft.com/en-us/windows/package-manager/winget/","desc":"Microsoft's command-line package manager for installing and updating Windows applications.","cat":"dev_pkg"},
 {"id":"it_1794671930221496765","name":"Yarn","url":"https://yarnpkg.com","desc":"JavaScript package manager with workspaces, offline cache and deterministic installs.","cat":"dev_pkg"},
 {"id":"it_17926863966995","name":"ADCode","url":"https://adcode.bluethenics.com/versions","desc":"Free AI code editor: chat, helper agents, tools, preview, automations, AGENTS.md support; Windows/Linux deb/AppImage/Store; Apache-2.0.","cat":"dev_edit"},
 {"id":"it_1793399532693007","name":"Antigravity","url":"https://antigravity.google/","desc":"Google agentic IDE (VS Code fork) with Gemini 3: agent-first dev across editor and browser, task lists, artifacts; free preview.","cat":"dev_edit"},

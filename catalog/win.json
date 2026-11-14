@@ -5,7 +5,6 @@
 {"id":"it_17926850130851","name":"Ninite","url":"https://ninite.com/","desc":"Software installer site: pick apps, one Ninite per-app installer updates them without toolbars and bloatware; free tier and Pro for business management; proprietary web service.","cat":"win"},
 {"id":154,"name":"Remove Windows AI","url":"https://github.com/zoicware/RemoveWindowsAI","desc":"removing the built-in AI in Windows","cat":"win_tune"},
 {"id":"it_1791217649098","name":"Tron","url":"https://github.com/bmrf/tron","desc":"Automatic repair and cleanup of Windows: kills malware, cleans junk, debloats the system with one script.","cat":"win_tune"},
-{"id":"it_1794671930221496879","name":"winget","url":"https://learn.microsoft.com/en-us/windows/package-manager/winget/","desc":"Microsoft's command-line package manager for installing and updating Windows applications.","cat":"win_tune"},
 {"id":39,"name":"Winhance","url":"https://github.com/memstechtips/Winhance","desc":"similar to WinUtil","cat":"win_tune"},
 {"id":25,"name":"WinUtil","url":"https://github.com/christitustech/winutil","desc":"lets you customize Windows to your liking, remove unneeded features and enable the Windows features you need","cat":"win_tune"},
 {"id":193,"name":"BleachBit","url":"https://www.bleachbit.org/","desc":"open-source program for cleaning disks on a PC","cat":"win_clean"},
