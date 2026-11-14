@@ -10,7 +10,7 @@
 - [Compression](#compression) (2)
 - [Images](#images) (6)
 - [OCR](#ocr) (16)
-- [Torrents & Downloads](#torrents-downloads) (8)
+- [Torrents & Downloads](#torrents--downloads) (8)
 - [Video Editing](#video-editing) (23)
 
 ## Compression

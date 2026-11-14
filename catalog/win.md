@@ -8,7 +8,7 @@
 
 ## Contents
 - [Activators](#activators) (2)
-- [Cleanup & Files](#cleanup-files) (11)
+- [Cleanup & Files](#cleanup--files) (11)
 - [Tuning](#tuning) (4)
 - [Other](#other) (1)
 

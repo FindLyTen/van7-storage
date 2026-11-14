@@ -53,7 +53,7 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (153) · [API & MCP / AI & Agents](catalog/ai.md#api-mcp) (135) · [Defense / Hacking](catalog/hack.md#defense) (115) · [Skills / AI & Agents](catalog/ai.md#skills) (93) · [Trading / Business](catalog/biz.md#trading) (78) · [Developer Tools / Development](catalog/dev.md#developer-tools) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing-seo) (62) · [Editors / Development](catalog/dev.md#editors) (60) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (58) · [Cloud / Infrastructure](catalog/infra.md#cloud) (55) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (49) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic-firewall) (47)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (153) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (135) · [Defense / Hacking](catalog/hack.md#defense) (115) · [Skills / AI & Agents](catalog/ai.md#skills) (93) · [Trading / Business](catalog/biz.md#trading) (78) · [Developer Tools / Development](catalog/dev.md#developer-tools) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (62) · [Editors / Development](catalog/dev.md#editors) (60) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (58) · [Cloud / Infrastructure](catalog/infra.md#cloud) (55) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (49) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (47)
 
 ## Recently added
 

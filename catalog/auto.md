@@ -7,7 +7,7 @@
 **Items in this section: 117**
 
 ## Contents
-- [Accounts & Mail](#accounts-mail) (6)
+- [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (26)
 - [PC Control](#pc-control) (6)
 - [Scraping](#scraping) (24)
