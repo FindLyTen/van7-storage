@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,309 tools** across **121 categories** for AI agents and automation.
+Public catalog of **2,409 tools** across **121 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2309-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2409-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,45 +33,45 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 670 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 119 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 238 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
-| 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 74 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 118 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 187 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
-| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 62 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
-| 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 44 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 679 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 122 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 246 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 79 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 123 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 199 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 73 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
+| 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 52 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 188 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
-| 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 205 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
-| 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 92 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
-| 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 30 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
-| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 65 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
-| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 75 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
-| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 119 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
-| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 23 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
+| 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 211 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
+| 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 99 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
+| 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
+| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 73 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
+| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 83 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
+| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 121 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
+| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 26 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (153) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (138) · [Defense / Hacking](catalog/hack.md#defense) (115) · [Skills / AI & Agents](catalog/ai.md#skills) (93) · [Trading / Business](catalog/biz.md#trading) (78) · [Developer Tools / Development](catalog/dev.md#developer-tools) (68) · [Editors / Development](catalog/dev.md#editors) (62) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (62) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (58) · [Cloud / Infrastructure](catalog/infra.md#cloud) (58) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (49) · [Local Models / AI & Agents](catalog/ai.md#local-models) (48)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (153) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (138) · [Defense / Hacking](catalog/hack.md#defense) (115) · [Skills / AI & Agents](catalog/ai.md#skills) (93) · [Trading / Business](catalog/biz.md#trading) (78) · [Developer Tools / Development](catalog/dev.md#developer-tools) (75) · [Editors / Development](catalog/dev.md#editors) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (62) · [Cloud / Infrastructure](catalog/infra.md#cloud) (60) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (58) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (52) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (50)
 
 ## Recently added
 
-- [WeChat](https://www.wechat.com) - Messaging, calls and services; app, over 1 billion users.
-- [Telegram](https://telegram.org) - Messenger; encrypted chats, app and web.
-- [Helix](https://helix-editor.com) - Helix editor; modal terminal text editor, CLI.
-- [Codeberg](https://codeberg.org) - Git forge based on Forgejo; Git hosting and code review, web.
-- [Forgejo](https://forgejo.org) - Git forge; self-hosted Git hosting, open source.
-- [Ncrack](https://nmap.org/ncrack/) - High-speed network authentication cracker; CLI tool.
-- [Linode](https://www.linode.com) - VPS and cloud hosting; Linux virtual servers, web.
-- [Hetzner](https://www.hetzner.com) - Dedicated servers, cloud and hosting from Germany; web.
-- [OVHcloud](https://www.ovhcloud.com) - Cloud computing and web hosting; web.
-- [ExifData](https://exifdata.com) - View, edit and remove image EXIF data; web.
-- [FotoForensics](https://fotoforensics.com) - Image forensics; photo analysis, web.
-- [TGStat](https://tgstat.com) - Telegram channels catalog and analytics; public channel stats, web.
-- [TelePulse](https://telepulse.net) - Telegram channels directory; public TG stats, web.
-- [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) - CPU and system information utility; Windows desktop.
-- [GPU-Z](https://www.techpowerup.com/gpuz) - Graphics card information utility; Windows desktop.
+- [Openverse](https://openverse.org) - Open-licensed images and audio search; CC media, web.
+- [Gmail](https://www.google.com/gmail/) - Email service; web mail, Google account.
+- [Outlook.com](https://outlook.live.com) - Outlook email; web mail, Microsoft account.
+- [Tutanota](https://tutanota.com) - Secure email, calendar and contacts; encrypted, web.
+- [Lucide](https://lucide.dev) - Lucide; clean consistent icon set, web.
+- [Feather Icons](https://feathericons.com) - Minimal vector icons; open-source icon set, web.
+- [Bootstrap Icons](https://icons.getbootstrap.com) - Bootstrap Icons; free icon toolkit, web.
+- [Font Awesome](https://fontawesome.com) - Font Awesome; icon toolkit, web.
+- [Nexus Mods](https://www.nexusmods.com) - Game mods community; mods and downloads, web.
+- [ModDB](https://www.moddb.com) - Game mods community; mods and downloads, web.
+- [CurseForge](https://www.curseforge.com) - Game mods platform; mods and addons, web.
+- [PCGamingWiki](https://www.pcgamingwiki.com) - PC game fixes encyclopedia; fixes and guides, web.
+- [AnyDesk](https://anydesk.com) - Remote desktop software; cross-platform remote access, app.
+- [TeamViewer](https://www.teamviewer.com) - Remote access and support platform; app and web.
+- [RustDesk](https://rustdesk.com) - Open-source remote desktop; self-hosted server option.
 
 ## How to read an entry
 

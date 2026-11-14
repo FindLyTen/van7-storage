@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 119**
+**Items in this section: 122**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
-- [Browser](#browser) (26)
+- [Browser](#browser) (27)
 - [PC Control](#pc-control) (6)
 - [Scraping](#scraping) (24)
-- [Self-hosted Tools](#self-hosted-tools) (49)
+- [Self-hosted Tools](#self-hosted-tools) (50)
 - [Smart Home](#smart-home) (2)
-- [Other](#other) (6)
+- [Other](#other) (7)
 
 ## Accounts & Mail
 - [Auto Gmail Creator](https://github.com/ai-to-ai/Auto-Gmail-Creator) - Automation of Gmail account creation
@@ -27,6 +27,7 @@
 ## Browser
 - [AIPex](https://github.com/AIPexStudio/AIPex) - Open-source AI browser automation agent as an extension: lives in your Chrome without separate browsers and subscriptions, BYOK keys, MCP bridge for Claude Code/Cursor. An alternative to Claude Chrome/Atlas.
 - [Archify](https://github.com/tt-a1i/archify) - An archive of browser history and open tabs into a local database, search through the past.
+- [Bardeen](https://www.bardeen.com) - Browser automation for workflows; extension and web.
 - [Brave](https://brave.com/) - Privacy browser with Shields ad/tracker blocking and optional Brave Rewards; free, Chromium-based.
 - [Browser Use](https://github.com/browser-use/browser-use) - This is a tool that gives AI hands to control a browser: it opens sites, clicks, fills in forms and extracts data on its own, just from a text command.
 - [Browserbase](https://www.browserbase.com) - Cloud browser infrastructure for agents: headless Chrome sessions, proxies, stealth and session replay.
@@ -108,6 +109,7 @@
 - [FreshRSS](https://freshrss.org/index.html) - Free self hosted RSS and Atom feed aggregator
 - [Gitea](https://github.com/go-gitea/gitea) - Painless self-hosted all-in-one software development service: Git hosting, code review, team collaboration, package registry and CI/CD in one lightweight Go binary; MIT.
 - [Haraka](https://haraka.github.io/) - High-performance extensible SMTP server written in Node.js with plugin architecture; free, MIT.
+- [Huginn](https://github.com/huginn/huginn) - Agents that monitor and act on your behalf; self-hosted, GitHub repo.
 - [Immich](https://immich.app/) - Self-hosted photo hosting — a Google Photos replacement: auto-upload from the phone, face recognition, search, ML.
 - [Inngest](https://www.inngest.com) - Durable execution platform for background jobs, workflows and step functions with retries and scheduling.
 - [iRedMail](https://iredmail.org/) - Shell script installing a full mail server (Postfix, Dovecot, SOGo, Rspamd) on major distros; free core plus paid Pro.
@@ -152,5 +154,6 @@
 - [opencode-notifier](https://www.npmjs.com/package/opencode-notifier) - OpenCode plugin for desktop/sound alerts on permission, completion, errors; free, no key; community.
 - [opencode-scheduler](https://www.npmjs.com/package/opencode-scheduler) - OpenCode plugin for recurring scheduled jobs via systemd/cron: run tasks on schedule; free, no key; active community.
 - [Power Automate](https://powerautomate.microsoft.com) - Microsoft cloud automation; workflows across apps and services, web.
+- [Zapier](https://zapier.com) - App automation platform; workflows and integrations, web.
 - [Zapier MCP](https://mcp.zapier.com) - Universal adapter MCP: ~8,000 apps (posting, sheets, mail, etc.); freemium limited free, paid for real volume; very active.
 ↑ [back to top](#)

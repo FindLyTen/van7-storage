@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 118**
+**Items in this section: 123**
 
 ## Contents
 - [3D](#3d) (10)
 - [Animations](#animations) (15)
 - [Fonts](#fonts) (15)
-- [Icons](#icons) (10)
+- [Icons](#icons) (14)
 - [Maps](#maps) (7)
 - [Tools](#tools) (22)
-- [UI Libraries](#ui-libraries) (35)
+- [UI Libraries](#ui-libraries) (36)
 - [Other](#other) (4)
 
 ## 3D
@@ -67,12 +67,16 @@
 
 ## Icons
 - [Aria Icons](https://icons.leularia.com/) - Search engine for 400k+ icons from dozens of libraries (Line/Filled/Animated): stroke/color/size customization, SVG export, MCP server, favorites.
+- [Bootstrap Icons](https://icons.getbootstrap.com) - Bootstrap Icons; free icon toolkit, web.
 - [Developer Icons](https://github.com/xandemon/developer-icons) - A set of brand/technology icons for dev projects and landing pages (React package).
 - [DiceBear](https://www.dicebear.com/) - An avatar generator: hundreds of styles, API and local use, HTTP + libraries.
+- [Feather Icons](https://feathericons.com) - Minimal vector icons; open-source icon set, web.
+- [Font Awesome](https://fontawesome.com) - Font Awesome; icon toolkit, web.
 - [Heroicons Animated](https://www.heroicons-animated.com/) - Animated Heroicons by Steve Schoger: CSS/Lottie animations for the classic icons of the Tailwind ecosystem.
 - [Huge Icons](https://hugeicons.com/) - a big icon pack
 - [Its Hover](https://www.itshover.com/icons) - animated icons
 - [Kitbitz](https://kitbitz.art/) - A library of 2000+ free hand-drawn illustrations for websites and presentations.
+- [Lucide](https://lucide.dev) - Lucide; clean consistent icon set, web.
 - [Moving Icons](https://www.movingicons.dev/) - Library of animated icons: 1400+ icons with Lottie/SVG/RIV animations, search by style, drag into Figma.
 - [Rune Icons](https://github.com/Nexvyn/runeicons) - 900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.
 - [Tabler Icons](https://tabler.io/icons) - 5000+ SVG icons in a consistent style, free
@@ -147,6 +151,7 @@
 - [Uizard](https://uizard.io) - AI UI design tool; wireframes and prototypes from text, web.
 - [Universe IO](https://uiverse.io/) - A library of open-source UI components: buttons, cards, toggles
 - [v0](https://v0.dev) - AI web app builder by Vercel that generates React code from prompts.
+- [Vectr](https://vectr.com) - AI vector graphics editor; SVG and logo maker, web.
 - [Waspes](https://waspes.com/) - AI website builder and 3D studio: describe your business in plain English and get a responsive website with live preview, contact form, custom domain and HTML export in about 60 seconds.
 - [Webflow](https://webflow.com) - Visual website builder with AI features for professional sites.
 ↑ [back to top](#)

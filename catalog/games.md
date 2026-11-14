@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) ← | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 44**
+**Items in this section: 52**
 
 ## Contents
 - [Claimers](#claimers) (14)
-- [Libraries](#libraries) (5)
-- [Mods](#mods) (8)
-- [Servers](#servers) (10)
+- [Libraries](#libraries) (7)
+- [Mods](#mods) (12)
+- [Servers](#servers) (12)
 - [Other](#other) (7)
 
 ## Claimers
@@ -31,7 +31,9 @@
 ↑ [back to top](#)
 
 ## Libraries
+- [IGDB](https://www.igdb.com) - Video game database; game data and API, web.
 - [Ludusavi](https://github.com/mtkennerly/ludusavi) - Game save backup: finds saves of thousands of games (Steam/GOG/emulators) and syncs them to the cloud.
+- [MobyGames](https://www.mobygames.com) - Video game database and wiki; credits and game data, web.
 - [Odyc.js](https://odyc.dev/) - Small JavaScript library for creating video games without programming experience.
 - [PlayNite](https://playnite.link/) - program that collects all your games from different platforms in one library
 - [ScummVM](https://www.scummvm.org/) - Engine for classic LucasArts/Sierra quests: running old adventures on modern systems.
@@ -40,9 +42,13 @@
 
 ## Mods
 - [Cisco's Fantasy Medieval RPG](https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate) - RPG Minecraft modpack in a medieval fantasy setting
+- [CurseForge](https://www.curseforge.com) - Game mods platform; mods and addons, web.
 - [GTA SA High Traffic Mode](https://www.gta-modding.com/area/file-1004-high-traffic-mod.html) - Mod for realistic dense traffic for GTA SA
 - [Industrial Village Modpack](https://www.curseforge.com/minecraft/modpacks/industrial-village) - Industrial Minecraft modpack with technologies
 - [Liberty-city.ru](https://libertycity.ru/files/) - Mods and files for Rockstar projects, mostly GTA
+- [ModDB](https://www.moddb.com) - Game mods community; mods and downloads, web.
+- [Nexus Mods](https://www.nexusmods.com) - Game mods community; mods and downloads, web.
+- [PCGamingWiki](https://www.pcgamingwiki.com) - PC game fixes encyclopedia; fixes and guides, web.
 - [Project Eagle Mod](https://www.projecteaglemod.games/) - GTA SA mod for an enlarged map and global improvements
 - [Prominence 2: Hasturian Era](https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era) - One of the best RPG Minecraft modpacks
 - [Stalker Anomaly](https://anomalymod.com/) - Hardcore Stalker mod with full survival
@@ -51,11 +57,13 @@
 
 ## Servers
 - [CubeCraft](https://www.cubecraft.net) - Minecraft minigame network; multiplayer server, Java and Bedrock.
+- [GameAP](https://github.com/GameAP/GameAP) - High-performance game server management panel; GitHub repo.
 - [Hypixel](https://hypixel.net) - Minecraft minigame server; multiplayer server, Java edition.
 - [MinecraftServers.org](https://minecraftservers.org) - Minecraft server list; server directory and voting, web.
 - [MineMen](https://minemen.club) - Minecraft server network; multiplayer, Java edition.
 - [Mineplex](https://mineplex.com/) - Legendary network of Minecraft servers
 - [Pterodactyl](https://pterodactyl.io) - Game server hosting panel; free open-source management, web.
+- [PufferPanel](https://github.com/pufferpanel/pufferpanel) - Game server management panel; GitHub repo.
 - [Purpur](https://purpurmc.org) - Minecraft server fork; optimized Paper fork, Java.
 - [Spigot](https://www.spigotmc.org) - Minecraft server software and plugins; download and community, web.
 - [Steam Headless](https://github.com/Steam-Headless/docker-steam-headless) - Docker container with Steam on a server without a monitor: games + Sunshine/Moonlight streaming to any devices.

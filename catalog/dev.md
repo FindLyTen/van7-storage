@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 187**
+**Items in this section: 199**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
-- [Data Recovery](#data-recovery) (15)
-- [Developer Tools](#developer-tools) (68)
-- [Editors](#editors) (62)
+- [Data Recovery](#data-recovery) (16)
+- [Developer Tools](#developer-tools) (75)
+- [Editors](#editors) (66)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
 - [Visualization](#visualization) (10)
@@ -41,6 +41,7 @@
 - [Rclone](https://rclone.org) - File synchronization tool; cloud storage CLI, many providers.
 - [Restic](https://restic.net) - Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.
 - [Timeshift](https://github.com/teejee2008/timeshift) - Linux system restore tool; filesystem snapshots, GitHub repo.
+- [UrBackup](https://www.urbackup.org) - Client/server network backup for Windows and Linux; open source.
 - [Velero](https://velero.io) - Kubernetes backup and restore; cluster migration tool.
 - [wal-g](https://github.com/wal-g/wal-g) - PostgreSQL backup and restoration; archival for cloud databases.
 ↑ [back to top](#)
@@ -48,6 +49,7 @@
 ## Developer Tools
 - [Apache JMeter](https://jmeter.apache.org) - Apache load testing tool for web, API and database performance tests with GUI and CLI modes.
 - [ArcticDB](https://github.com/man-group/ArcticDB) - High-performance serverless DataFrame database for the Python data science ecosystem.
+- [asdf](https://asdf-vm.com) - Version manager for runtimes; CLI tool, many languages.
 - [Auth.js](https://authjs.dev) - Authentication library for web frameworks.
 - [AWS Emulator](https://github.com/aws/aws-emulator) - Local emulator of AWS APIs for offline development and testing without calling AWS.
 - [Bazel](https://bazel.build) - Google's open-source build and test system for large multi-language monorepos with caching.
@@ -64,6 +66,7 @@
 - [Dagger](https://dagger.io) - Programmable CI/CD engine that builds pipelines as code in containers, locally or in CI.
 - [Deno](https://deno.com) - JavaScript/TypeScript runtime with permissions, built-in tooling and npm compatibility.
 - [Dependabot](https://docs.github.com/en/code-security/dependabot) - GitHub's dependency update and security alert service that opens automated pull requests.
+- [direnv](https://direnv.net) - Environment variable switcher per directory; shell tool.
 - [Docusaurus](https://docusaurus.io) - React-based documentation site generator with versioning, search and i18n.
 - [Drizzle ORM](https://drizzle.team) - TypeScript ORM for SQL databases.
 - [dsh-go-usage](https://github.com/shsr07/dsh-go-usage) - dsh-go-usage: DeepSeek Harness web plugin showing OpenCode GO subscription usage (rolling, weekly, monthly) as a corner widget. MIT.
@@ -72,7 +75,10 @@
 - [Firecracker](https://firecracker-microvm.github.io/) - Open-source microVM virtualization (KVM) for secure, fast serverless workloads; underlies AWS Lambda microVMs. Apache 2.0.
 - [Forgejo](https://forgejo.org) - Git forge; self-hosted Git hosting, open source.
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) - List of free software development services and cloud tiers.
+- [GitHub CLI](https://cli.github.com) - GitHub CLI; GitHub from the command line.
+- [GitKraken](https://www.gitkraken.com) - Git client for desktop; Git GUI, cross-platform.
 - [GitLab CI/CD](https://docs.gitlab.com/ci/) - GitLab's built-in pipelines: YAML jobs, runners, environments and deployment controls.
+- [GitLens](https://www.gitlens.com) - Git extension for VS Code; blame, history, file explorer, web.
 - [Google Workspace CLI](https://github.com/googleworkspace/cli) - Command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, and Admin, built from Google Discovery Service.
 - [Grafana k6](https://k6.io) - Open-source load testing tool where test scenarios are written in JavaScript.
 - [Hoppscotch](https://hoppscotch.io) - Open-source web and desktop API client for REST, GraphQL, WebSocket and SSE.
@@ -83,6 +89,7 @@
 - [Jam Dev Utilities](https://jam.dev/utilities) - Free ad-free developer utilities for format and conversion tasks such as JSON, JWT, Base64, and CSS.
 - [jq](https://jqlang.org/) - Lightweight command line JSON processor for slicing, filtering and mapping JSON data
 - [k9s](https://k9scli.io) - Terminal UI to browse and manage Kubernetes clusters, pods, logs and events.
+- [LazyGit](https://github.com/jesseduffield/lazygit) - Simple terminal UI for git commands; GitHub repo.
 - [Lens](https://lenshq.io) - Kubernetes IDE for managing clusters, workloads and logs, now with AI agent controls.
 - [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) - Material Design theme for MkDocs documentation sites with search, tabs and plugins.
 - [Next.js](https://nextjs.org) - React framework for building production web applications.
@@ -107,6 +114,7 @@
 - [Sauce Labs](https://saucelabs.com) - Cloud platform for cross-browser and mobile app testing with CI integrations.
 - [shadcn/ui](https://ui.shadcn.com) - Reusable React components built with Tailwind CSS.
 - [Sourcegraph](https://sourcegraph.com) - Code search and navigation across repositories, with an API for agents and editors.
+- [Sourcetree](https://www.sourcetreeapp.com) - Git desktop client; Git and Mercurial GUI, Windows and Mac.
 - [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework for rapid UI development.
 - [Testcontainers](https://testcontainers.com) - Library that spins up throwaway Docker containers for databases and services in tests.
 - [Turborepo](https://turborepo.dev) - High-performance build system for JavaScript monorepos with remote caching.
@@ -135,11 +143,13 @@
 - [Eclipse IDE](https://www.eclipse.org/ide/) - Open-source Java and polyglot IDE platform with plugin ecosystem; free, Eclipse Foundation.
 - [Flutter](https://flutter.dev/) - Google UI framework for cross-platform apps (iOS/Android/web/desktop) with a single codebase in Dart, hot reload and a rich set of widgets.
 - [GDB](https://www.sourceware.org/gdb/) - GNU debugger for C/C++ and other languages: breakpoints, stepping, inspection; free, GPL.
+- [Gedit](https://wiki.gnome.org/Apps/Gedit) - GNOME text editor; desktop editor for Linux.
 - [Git](https://git-scm.com/) - Distributed version control system: branches, remotes, tagging; CLI plus GUI clients; free, GPL.
 - [GitHub Copilot](https://github.com/features/copilot) - AI coding assistant in VS Code/JetBrains/neovim: completions, chat, agent mode; free tier with limited completions plus paid plans.
 - [GitLab](https://about.gitlab.com/) - DevOps platform: Git hosting, CI/CD pipelines, issues, container registry; free tier plus paid plans and self-hosted CE.
 - [GNU Emacs](https://www.gnu.org/software/emacs/) - Extensible, customizable real-time editor with Lisp core and thousands of packages; free, GPL.
 - [GNU Make](https://www.gnu.org/software/make/) - Standard build automation tool reading Makefiles; preinstalled almost everywhere; free, GPL.
+- [GNU nano](https://www.nano-editor.org) - nano text editor; CLI editor.
 - [Google Colab](https://colab.research.google.com/) - Hosted Jupyter notebooks in the browser with free GPUs/TPUs and built-in AI assistance; Google account, free tier plus Pro.
 - [Gradle](https://gradle.org/) - Build automation for JVM, Android and multi-language projects: incremental builds, dependency cache; free, Apache-2.0.
 - [Helix](https://helix-editor.com) - Helix editor; modal terminal text editor, CLI.
@@ -153,6 +163,7 @@
 - [Mocha](https://mochajs.org/) - Flexible JavaScript test framework for Node and browser with reporter ecosystem; free, MIT.
 - [MongoDB](https://www.mongodb.com/) - Document database with JSON-like storage, aggregation pipeline, Atlas cloud; free self-hosted, paid Atlas.
 - [MySQL](https://www.mysql.com/) - Widely used open-source relational database; Community edition free, paid Enterprise.
+- [Neovim](https://neovim.io) - Neovim; Vim-based code editor, CLI.
 - [Notepad++](https://notepad-plus-plus.org/) - Windows text and source code editor with tabs, macros and plugin library; free, GPL.
 - [Octotree](https://www.octotree.io/) - Browser extension: a file tree of a GitHub repository on the side — navigate someone else's code without cloning.
 - [Onlook](https://www.onlook.com/) - Free local-first editor where designers craft experiences in code.
@@ -173,6 +184,7 @@
 - [Sublime Text](https://www.sublimetext.com/) - Instant text editor with plugins and multi-cursors
 - [TablePlus](https://tableplus.com/) - Native desktop database GUI for MySQL, Postgres, SQLite, Redis and more; free tier plus paid license.
 - [TestNG](https://testng.org/) - Java testing framework inspired by JUnit with groups, parallel runs and data providers; free, Apache-2.0.
+- [Textastic](https://www.textasticapp.com) - Text and code editor for iPad and iPhone; app.
 - [Thinkrail](https://github.com/JetBrains/thinkrail) - JetBrains lightweight IDE that customizes itself around how you work for vibe coding.
 - [Trello](https://trello.com/) - Visual kanban boards for task management with checklists and automation; free tier plus paid plans.
 - [Vim](https://www.vim.org/) - Modal terminal text editor, ubiquitous on servers; huge plugin ecosystem; free, charityware license.

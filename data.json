@@ -17132,6 +17132,706 @@
    "desc": "Graphics card information utility; Windows desktop.",
    "url": "https://www.techpowerup.com/gpuz",
    "cat": "net_hw"
+  },
+  {
+   "id": "it_1794698839498295348",
+   "name": "999.md",
+   "desc": "Moldova classifieds; jobs, goods, real estate, web.",
+   "url": "https://999.md",
+   "cat": "life_md"
+  },
+  {
+   "id": "it_1794698839498295349",
+   "name": "Point.md",
+   "desc": "Moldova news portal; news and articles, web.",
+   "url": "https://point.md",
+   "cat": "life_md"
+  },
+  {
+   "id": "it_1794698839498295350",
+   "name": "Moldova.org",
+   "desc": "Moldova news and information; web.",
+   "url": "https://www.moldova.org",
+   "cat": "life_md"
+  },
+  {
+   "id": "it_1794698839498295351",
+   "name": "urlscan.io",
+   "desc": "URL and website scanner; security analysis, web.",
+   "url": "https://urlscan.io",
+   "cat": "osint_web"
+  },
+  {
+   "id": "it_1794698839498295352",
+   "name": "Hybrid Analysis",
+   "desc": "Malware analysis sandbox; file and URL analysis, web.",
+   "url": "https://www.hybrid-analysis.com",
+   "cat": "osint_fw"
+  },
+  {
+   "id": "it_1794698839498295353",
+   "name": "PitchBook",
+   "desc": "Private market data; research and tools, web.",
+   "url": "https://pitchbook.com",
+   "cat": "biz_fund"
+  },
+  {
+   "id": "it_1794698839498295354",
+   "name": "HeyGen",
+   "desc": "AI videos with personal avatar; web platform.",
+   "url": "https://www.heygen.com",
+   "cat": "ai_avatar"
+  },
+  {
+   "id": "it_1794698839498295355",
+   "name": "D-ID",
+   "desc": "AI avatar video platform; talking-head video generation, web.",
+   "url": "https://www.d-id.com",
+   "cat": "ai_avatar"
+  },
+  {
+   "id": "it_1794698839498295356",
+   "name": "Colossyan",
+   "desc": "AI video generator; Colossyan Creator, web.",
+   "url": "https://www.colossyan.com",
+   "cat": "ai_avatar"
+  },
+  {
+   "id": "it_1794698839498295357",
+   "name": "Fliki",
+   "desc": "AI video creation with 2,000+ voices; web.",
+   "url": "https://fliki.ai",
+   "cat": "ai_avatar"
+  },
+  {
+   "id": "it_1794698839498295358",
+   "name": "BlueStacks",
+   "desc": "Android emulator for PC; games and apps on Windows and Mac.",
+   "url": "https://www.bluestacks.com",
+   "cat": "devices_emu"
+  },
+  {
+   "id": "it_1794698839498295359",
+   "name": "NoxPlayer",
+   "desc": "Android emulator for PC; games, fast and smooth.",
+   "url": "https://www.bignox.com",
+   "cat": "devices_emu"
+  },
+  {
+   "id": "it_1794698839498295360",
+   "name": "MEmu",
+   "desc": "Android emulator for PC; games and apps on Windows and Mac.",
+   "url": "https://www.memuplay.com",
+   "cat": "devices_emu"
+  },
+  {
+   "id": "it_1794698839498295361",
+   "name": "Ubuntu",
+   "desc": "Enterprise Linux for open source innovation; OS download.",
+   "url": "https://ubuntu.com",
+   "cat": "devices_os"
+  },
+  {
+   "id": "it_1794698839498295362",
+   "name": "Debian",
+   "desc": "The universal operating system; free OS, many architectures.",
+   "url": "https://www.debian.org",
+   "cat": "devices_os"
+  },
+  {
+   "id": "it_1794698839498295363",
+   "name": "Arch Linux",
+   "desc": "Arch Linux; simple lightweight Linux distribution.",
+   "url": "https://archlinux.org",
+   "cat": "devices_os"
+  },
+  {
+   "id": "it_1794698839498295364",
+   "name": "Fedora",
+   "desc": "Fedora Linux; community Linux distribution, web.",
+   "url": "https://fedoraproject.org",
+   "cat": "devices_os"
+  },
+  {
+   "id": "it_1794698839498295365",
+   "name": "VMware",
+   "desc": "VMware by Broadcom; enterprise cloud and virtualization, web.",
+   "url": "https://www.vmware.com",
+   "cat": "devices_vm"
+  },
+  {
+   "id": "it_1794698839498295366",
+   "name": "QEMU",
+   "desc": "QEMU; open-source machine emulator and virtualizer.",
+   "url": "https://www.qemu.org",
+   "cat": "devices_vm"
+  },
+  {
+   "id": "it_1794698839498295367",
+   "name": "Proxmox",
+   "desc": "Open-source server virtualization platform; VE and backup.",
+   "url": "https://www.proxmox.com",
+   "cat": "devices_vm"
+  },
+  {
+   "id": "it_1794698839498295368",
+   "name": "Libvirt",
+   "desc": "Virtualization API; toolkit for managing virtualization.",
+   "url": "https://libvirt.org",
+   "cat": "devices_vm"
+  },
+  {
+   "id": "it_1794698839498295369",
+   "name": "GameAP",
+   "desc": "High-performance game server management panel; GitHub repo.",
+   "url": "https://github.com/GameAP/GameAP",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698839498295370",
+   "name": "ResizeImage",
+   "desc": "Online image resizer; resize images, web.",
+   "url": "https://resize-image.net",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698839498295371",
+   "name": "SparkNotes",
+   "desc": "Study guides and literature summaries; book notes, web.",
+   "url": "https://www.sparknotes.com",
+   "cat": "edu_res"
+  },
+  {
+   "id": "it_1794698839498295372",
+   "name": "CliffsNotes",
+   "desc": "Study guides and book summaries; test preparation, web.",
+   "url": "https://www.cliffsnotes.com",
+   "cat": "edu_res"
+  },
+  {
+   "id": "it_1794698839498295373",
+   "name": "Quizlet",
+   "desc": "Flashcards and study tools; learning modes, web and app.",
+   "url": "https://quizlet.com",
+   "cat": "edu_courses"
+  },
+  {
+   "id": "it_1794698839498295374",
+   "name": "Grammarly",
+   "desc": "Writing assistant; grammar and style checking, web and app.",
+   "url": "https://www.grammarly.com",
+   "cat": "edu_courses"
+  },
+  {
+   "id": "it_1794698839498295375",
+   "name": "DeepL",
+   "desc": "Translator; text and document translation, web and API.",
+   "url": "https://www.deepl.com",
+   "cat": "edu_res"
+  },
+  {
+   "id": "it_1794698839498295376",
+   "name": "Kahoot",
+   "desc": "Quiz and game-based learning platform; web and app.",
+   "url": "https://kahoot.com",
+   "cat": "edu_courses"
+  },
+  {
+   "id": "it_1794698839498295377",
+   "name": "Memrise",
+   "desc": "Language learning; authentic practice, app and web.",
+   "url": "https://www.memrise.com",
+   "cat": "edu_courses"
+  },
+  {
+   "id": "it_1794698839498295378",
+   "name": "Akamai",
+   "desc": "CDN and cloud security; content delivery and edge computing, web.",
+   "url": "https://www.akamai.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794698839498295379",
+   "name": "Fastly",
+   "desc": "Edge cloud platform; content delivery and security, web.",
+   "url": "https://www.fastly.com",
+   "cat": "infra_cloud"
+  },
+  {
+   "id": "it_1794698839498295380",
+   "name": "Surfshark",
+   "desc": "VPN service; VPN and antivirus, subscription.",
+   "url": "https://surfshark.com",
+   "cat": "net_traffic"
+  },
+  {
+   "id": "it_1794698839498295381",
+   "name": "Private Internet Access",
+   "desc": "VPN service; privacy VPN, subscription.",
+   "url": "https://www.privateinternetaccess.com",
+   "cat": "net_traffic"
+  },
+  {
+   "id": "it_1794698839498295382",
+   "name": "Windscribe",
+   "desc": "VPN and ad blocker; free and paid tiers, web.",
+   "url": "https://windscribe.com",
+   "cat": "net_traffic"
+  },
+  {
+   "id": "it_1794698839498295383",
+   "name": "Vectr",
+   "desc": "AI vector graphics editor; SVG and logo maker, web.",
+   "url": "https://vectr.com",
+   "cat": "design_ui"
+  },
+  {
+   "id": "it_1794698839498295384",
+   "name": "Zapier",
+   "desc": "App automation platform; workflows and integrations, web.",
+   "url": "https://zapier.com",
+   "cat": "auto"
+  },
+  {
+   "id": "it_1794698839498295385",
+   "name": "Bardeen",
+   "desc": "Browser automation for workflows; extension and web.",
+   "url": "https://www.bardeen.com",
+   "cat": "auto_browser"
+  },
+  {
+   "id": "it_1794698839498295386",
+   "name": "Huginn",
+   "desc": "Agents that monitor and act on your behalf; self-hosted, GitHub repo.",
+   "url": "https://github.com/huginn/huginn",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794698839498295387",
+   "name": "Neovim",
+   "desc": "Neovim; Vim-based code editor, CLI.",
+   "url": "https://neovim.io",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794698839498295388",
+   "name": "Gedit",
+   "desc": "GNOME text editor; desktop editor for Linux.",
+   "url": "https://wiki.gnome.org/Apps/Gedit",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794698839498295389",
+   "name": "Textastic",
+   "desc": "Text and code editor for iPad and iPhone; app.",
+   "url": "https://www.textasticapp.com",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794698839498295390",
+   "name": "GitKraken",
+   "desc": "Git client for desktop; Git GUI, cross-platform.",
+   "url": "https://www.gitkraken.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698839498295391",
+   "name": "Sourcetree",
+   "desc": "Git desktop client; Git and Mercurial GUI, Windows and Mac.",
+   "url": "https://www.sourcetreeapp.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698839498295392",
+   "name": "LazyGit",
+   "desc": "Simple terminal UI for git commands; GitHub repo.",
+   "url": "https://github.com/jesseduffield/lazygit",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698839498295393",
+   "name": "GitLens",
+   "desc": "Git extension for VS Code; blame, history, file explorer, web.",
+   "url": "https://www.gitlens.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698839498295394",
+   "name": "GitHub CLI",
+   "desc": "GitHub CLI; GitHub from the command line.",
+   "url": "https://cli.github.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698839498295395",
+   "name": "Kamatera",
+   "desc": "VPS cloud provider; cloud servers, web.",
+   "url": "https://www.kamatera.com",
+   "cat": "infra_vps_rent"
+  },
+  {
+   "id": "it_1794698839498295396",
+   "name": "UpCloud",
+   "desc": "Cloud hosting provider; VPS and managed databases, web.",
+   "url": "https://upcloud.com",
+   "cat": "infra_vps_rent"
+  },
+  {
+   "id": "it_1794698839498295397",
+   "name": "Kimi",
+   "desc": "Kimi AI chat and search; Moonshot AI assistant, web.",
+   "url": "https://www.kimi.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698839498295398",
+   "name": "Glean",
+   "desc": "Enterprise AI search and knowledge; workplace search, web.",
+   "url": "https://www.glean.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698839498295399",
+   "name": "Coveo",
+   "desc": "Enterprise search and relevance platform; AI search for workplaces, web.",
+   "url": "https://www.coveo.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794698839498295400",
+   "name": "HousingAnywhere",
+   "desc": "Student and mid-term rental platform; housing listings, web.",
+   "url": "https://housinganywhere.com",
+   "cat": "biz_realty"
+  },
+  {
+   "id": "it_1794698839498295401",
+   "name": "Immowelt",
+   "desc": "German real estate portal; properties for sale and rent, web.",
+   "url": "https://www.immowelt.de",
+   "cat": "biz_realty"
+  },
+  {
+   "id": "it_1794698839498295402",
+   "name": "UrBackup",
+   "desc": "Client/server network backup for Windows and Linux; open source.",
+   "url": "https://www.urbackup.org",
+   "cat": "dev_backup"
+  },
+  {
+   "id": "it_1794698839498295403",
+   "name": "PufferPanel",
+   "desc": "Game server management panel; GitHub repo.",
+   "url": "https://github.com/pufferpanel/pufferpanel",
+   "cat": "games_srv"
+  },
+  {
+   "id": "it_1794698839498295404",
+   "name": "Google Chat",
+   "desc": "Team messaging; Google Workspace chat, app and web.",
+   "url": "https://www.google.com/chat",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698839498295405",
+   "name": "IRCCloud",
+   "desc": "IRCCloud; IRC client, web and app.",
+   "url": "https://www.irccloud.com",
+   "cat": "chat_clients"
+  },
+  {
+   "id": "it_1794698839498295406",
+   "name": "Winaero",
+   "desc": "Windows tweaking and customization; software and tweaks, web.",
+   "url": "https://winaero.com",
+   "cat": "win_tune"
+  },
+  {
+   "id": "it_1794698839498295407",
+   "name": "OO ShutUp10",
+   "desc": "Windows antispy tool; disables telemetry and tracking, desktop.",
+   "url": "https://www.oo-software.com/en/shutup10",
+   "cat": "win_tune"
+  },
+  {
+   "id": "it_1794698839498295408",
+   "name": "Windows Sandbox",
+   "desc": "Isolated desktop environment for testing; built into Windows.",
+   "url": "https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-sandbox/windows-sandbox-overview",
+   "cat": "win"
+  },
+  {
+   "id": "it_1794698839498295409",
+   "name": "IGDB",
+   "desc": "Video game database; game data and API, web.",
+   "url": "https://www.igdb.com",
+   "cat": "games_lib"
+  },
+  {
+   "id": "it_1794698839498295410",
+   "name": "MobyGames",
+   "desc": "Video game database and wiki; credits and game data, web.",
+   "url": "https://www.mobygames.com",
+   "cat": "games_lib"
+  },
+  {
+   "id": "it_1794698839498295411",
+   "name": "IPVanish",
+   "desc": "VPN service; privacy and antivirus, subscription.",
+   "url": "https://www.ipvanish.com",
+   "cat": "net_traffic"
+  },
+  {
+   "id": "it_1794698839498295412",
+   "name": "ExpressVPN",
+   "desc": "VPN service; privacy VPN, speed-focused, subscription.",
+   "url": "https://www.expressvpn.com",
+   "cat": "net_traffic"
+  },
+  {
+   "id": "it_1794698839498295413",
+   "name": "direnv",
+   "desc": "Environment variable switcher per directory; shell tool.",
+   "url": "https://direnv.net",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698839498295414",
+   "name": "asdf",
+   "desc": "Version manager for runtimes; CLI tool, many languages.",
+   "url": "https://asdf-vm.com",
+   "cat": "dev_tools"
+  },
+  {
+   "id": "it_1794698839498295415",
+   "name": "IONOS",
+   "desc": "Hosting provider; websites, domains and servers, web.",
+   "url": "https://www.ionos.com",
+   "cat": "infra_vps_rent"
+  },
+  {
+   "id": "it_1794698839498295416",
+   "name": "Hostinger",
+   "desc": "Website builder and hosting; bring your idea online, web.",
+   "url": "https://www.hostinger.com",
+   "cat": "infra_vps_rent"
+  },
+  {
+   "id": "it_1794698839498295417",
+   "name": "Wix",
+   "desc": "Website builder for businesses; web.",
+   "url": "https://www.wix.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794698839498295418",
+   "name": "Squarespace",
+   "desc": "Website builder; create websites, web.",
+   "url": "https://www.squarespace.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794698839498295419",
+   "name": "Synthesia",
+   "desc": "AI video platform for business; avatar videos from text, web.",
+   "url": "https://www.synthesia.io",
+   "cat": "ai_avatar"
+  },
+  {
+   "id": "it_1794698839498295420",
+   "name": "Captions",
+   "desc": "AI video editor and captioning; mobile and web app.",
+   "url": "https://www.captions.ai",
+   "cat": "ai_avatar"
+  },
+  {
+   "id": "it_1794698839498295421",
+   "name": "GNU nano",
+   "desc": "nano text editor; CLI editor.",
+   "url": "https://www.nano-editor.org",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794698839498295422",
+   "name": "Convertio",
+   "desc": "File converter; online file conversion, web.",
+   "url": "https://convertio.co",
+   "cat": "media_comp"
+  },
+  {
+   "id": "it_1794698839498295423",
+   "name": "Adidas Running",
+   "desc": "Running and fitness tracking app; Runtastic by adidas, app.",
+   "url": "https://www.runtastic.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698839498295424",
+   "name": "FitnessBlender",
+   "desc": "Free workout videos; fitness routines, web.",
+   "url": "https://www.fitnessblender.com",
+   "cat": "life_sport"
+  },
+  {
+   "id": "it_1794698839498295425",
+   "name": "PayPal",
+   "desc": "Online payments; personal and business payment service, web.",
+   "url": "https://www.paypal.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794698839498295426",
+   "name": "Revolut",
+   "desc": "Banking and finance app; accounts, cards, transfers, app.",
+   "url": "https://www.revolut.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794698839498295427",
+   "name": "Wise",
+   "desc": "International money transfer; multi-currency account, web.",
+   "url": "https://wise.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794698839498295428",
+   "name": "yt-dlp",
+   "desc": "Command-line audio/video downloader; feature-rich, GitHub repo.",
+   "url": "https://github.com/yt-dlp/yt-dlp",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_1794698839498295429",
+   "name": "JDownloader",
+   "desc": "Desktop download manager; file-hosting sites, open source.",
+   "url": "https://jdownloader.org",
+   "cat": "media_down"
+  },
+  {
+   "id": "it_1794698839498295430",
+   "name": "Pexels",
+   "desc": "Free stock photos and videos; CC0 media, web.",
+   "url": "https://www.pexels.com",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_1794698839498295431",
+   "name": "Unsplash",
+   "desc": "Free stock photography; high-resolution photos, web.",
+   "url": "https://unsplash.com",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_1794698839498295432",
+   "name": "Pixabay",
+   "desc": "Free stock images, vectors and music; web.",
+   "url": "https://pixabay.com",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_1794698839498295433",
+   "name": "Openverse",
+   "desc": "Open-licensed images and audio search; CC media, web.",
+   "url": "https://openverse.org",
+   "cat": "media_img"
+  },
+  {
+   "id": "it_1794698839498295434",
+   "name": "Gmail",
+   "desc": "Email service; web mail, Google account.",
+   "url": "https://www.google.com/gmail/",
+   "cat": "chat_mail"
+  },
+  {
+   "id": "it_1794698839498295435",
+   "name": "Outlook.com",
+   "desc": "Outlook email; web mail, Microsoft account.",
+   "url": "https://outlook.live.com",
+   "cat": "chat_mail"
+  },
+  {
+   "id": "it_1794698839498295436",
+   "name": "Tutanota",
+   "desc": "Secure email, calendar and contacts; encrypted, web.",
+   "url": "https://tutanota.com",
+   "cat": "chat_mail"
+  },
+  {
+   "id": "it_1794698839498295437",
+   "name": "Lucide",
+   "desc": "Lucide; clean consistent icon set, web.",
+   "url": "https://lucide.dev",
+   "cat": "design_icons"
+  },
+  {
+   "id": "it_1794698839498295438",
+   "name": "Feather Icons",
+   "desc": "Minimal vector icons; open-source icon set, web.",
+   "url": "https://feathericons.com",
+   "cat": "design_icons"
+  },
+  {
+   "id": "it_1794698839498295439",
+   "name": "Bootstrap Icons",
+   "desc": "Bootstrap Icons; free icon toolkit, web.",
+   "url": "https://icons.getbootstrap.com",
+   "cat": "design_icons"
+  },
+  {
+   "id": "it_1794698839498295440",
+   "name": "Font Awesome",
+   "desc": "Font Awesome; icon toolkit, web.",
+   "url": "https://fontawesome.com",
+   "cat": "design_icons"
+  },
+  {
+   "id": "it_1794698839498295441",
+   "name": "Nexus Mods",
+   "desc": "Game mods community; mods and downloads, web.",
+   "url": "https://www.nexusmods.com",
+   "cat": "games_mods"
+  },
+  {
+   "id": "it_1794698839498295442",
+   "name": "ModDB",
+   "desc": "Game mods community; mods and downloads, web.",
+   "url": "https://www.moddb.com",
+   "cat": "games_mods"
+  },
+  {
+   "id": "it_1794698839498295443",
+   "name": "CurseForge",
+   "desc": "Game mods platform; mods and addons, web.",
+   "url": "https://www.curseforge.com",
+   "cat": "games_mods"
+  },
+  {
+   "id": "it_1794698839498295444",
+   "name": "PCGamingWiki",
+   "desc": "PC game fixes encyclopedia; fixes and guides, web.",
+   "url": "https://www.pcgamingwiki.com",
+   "cat": "games_mods"
+  },
+  {
+   "id": "it_1794698839498295445",
+   "name": "AnyDesk",
+   "desc": "Remote desktop software; cross-platform remote access, app.",
+   "url": "https://anydesk.com",
+   "cat": "net_remote"
+  },
+  {
+   "id": "it_1794698839498295446",
+   "name": "TeamViewer",
+   "desc": "Remote access and support platform; app and web.",
+   "url": "https://www.teamviewer.com",
+   "cat": "net_remote"
+  },
+  {
+   "id": "it_1794698839498295447",
+   "name": "RustDesk",
+   "desc": "Open-source remote desktop; self-hosted server option.",
+   "url": "https://rustdesk.com",
+   "cat": "net_remote"
   }
  ]
 }

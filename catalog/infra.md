@@ -4,19 +4,20 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 205**
+**Items in this section: 211**
 
 ## Contents
-- [Cloud](#cloud) (58)
+- [Cloud](#cloud) (60)
 - [Databases](#databases) (21)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (26)
 - [Monitoring](#monitoring) (58)
-- [VPS](#vps) (29)
+- [VPS](#vps) (33)
 
 ## Cloud
 - [Airbyte](https://airbyte.com) - Open-source data integration platform with connectors for moving data into warehouses.
 - [Aiven](https://aiven.io) - Managed open-source data services: PostgreSQL, Kafka, Redis, OpenSearch and ClickHouse.
+- [Akamai](https://www.akamai.com) - CDN and cloud security; content delivery and edge computing, web.
 - [Algolia](https://www.algolia.com) - Hosted search and retrieval API with typo tolerance, faceting and vector search.
 - [Alibaba Cloud Free](https://www.alibabacloud.com/en/free) - Alibaba Cloud free trial program with trial credits and free usage of selected cloud products.
 - [Ansible](https://www.ansible.com/) - Red Hat agentless automation: playbooks for config management and deployments over SSH; free, GPL.
@@ -44,6 +45,7 @@
 - [DigitalOcean](https://digitalocean.com) - Cloud platform with compute, GPU instances and managed services
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
 - [DriveBase](https://github.com/drivebase/drivebase) - all my clouds managed in one place
+- [Fastly](https://www.fastly.com) - Edge cloud platform; content delivery and security, web.
 - [Flux CD](https://fluxcd.io) - GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.
 - [GMI Cloud](https://gmicloud.ai) - AI cloud for GPU compute, inference and agents on NVIDIA infrastructure
 - [Google Cloud Free](https://cloud.google.com/free) - Google Cloud free trial and always-free tier with credits and limited usage of core products.
@@ -224,11 +226,15 @@
 - [Euronodes](https://euronodes.com/) - Budget VPS in Europe for personal projects
 - [Hetzner](https://www.hetzner.com) - Dedicated servers, cloud and hosting from Germany; web.
 - [HostingByDesign](https://hostingby.design/) - Dutch VPS hosting for any tasks
+- [Hostinger](https://www.hostinger.com) - Website builder and hosting; bring your idea online, web.
+- [IONOS](https://www.ionos.com) - Hosting provider; websites, domains and servers, web.
+- [Kamatera](https://www.kamatera.com) - VPS cloud provider; cloud servers, web.
 - [Linode](https://www.linode.com) - VPS and cloud hosting; Linux virtual servers, web.
 - [NetCup](https://www.netcup.com/en) - Very cheap German VPS and servers
 - [OVHcloud](https://www.ovhcloud.com) - Cloud computing and web hosting; web.
 - [Servarica](https://servarica.com/) - VPS with DDoS protection and anonymous registration
 - [Strato.nl](https://www.strato.nl/) - German hoster: VPS, servers, domains
+- [UpCloud](https://upcloud.com) - Cloud hosting provider; VPS and managed databases, web.
 - [Dashy](https://github.com/Lissy93/dashy) - VPS status monitoring
 - [Foreman](https://github.com/theforeman/foreman) - Open-source server lifecycle management platform: configuration, orchestration, provisioning (Puppet), auditing. A classic for fleets of Linux machines.
 - [Homelab Hub](https://github.com/RaidOwl/homelab-hub) - Self-hosted homelab tracker: hardware, VMs, services, storage, networks, shares (NFS/SMB/iSCSI) with auto paths. Interactive graph (Cytoscape.js), tree, markdown docs, JSON export/import.

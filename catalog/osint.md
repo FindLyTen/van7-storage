@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 119**
+**Items in this section: 121**
 
 ## Contents
 - [By Email](#by-email) (10)
@@ -13,12 +13,12 @@
 - [By Username](#by-username) (7)
 - [By Video](#by-video) (8)
 - [Collections](#collections) (8)
-- [Frameworks](#frameworks) (21)
+- [Frameworks](#frameworks) (22)
 - [GEOINT](#geoint) (7)
 - [Instagram](#instagram) (3)
 - [Leaks](#leaks) (10)
 - [Telegram](#telegram) (4)
-- [Website Analysis](#website-analysis) (21)
+- [Website Analysis](#website-analysis) (22)
 - [Other](#other) (5)
 
 ## By Email
@@ -96,6 +96,7 @@
 - [GHunt](https://github.com/mxrch/ghunt) - An offensive Google framework: pulls out info about Google accounts: email, photo, Google Maps reviews, service IDs, linked documents.
 - [Hacking Tool](https://github.com/Z4nzu/hackingtool) - A mega collection of hacking tools in one console
 - [Hippie OSINT Toolkit](https://github.com/hippiiee/Hippie-OSINT-Toolkit) - a repository of tools and resources for OSINT research
+- [Hybrid Analysis](https://www.hybrid-analysis.com) - Malware analysis sandbox; file and URL analysis, web.
 - [IntelTrace](https://github.com/Gowtham-Darkseid/IntelTrace) - OSINT doxxing tool: input email/phone/username, collects leaks/social/location from open sources, outputs risk-assessed report.
 - [Maltego](https://www.maltego.com/) - Graph-based OSINT: visualizing connections between people, domains, companies
 - [Mimik](https://github.com/westpoint-io/mimik) - An OSINT tool: collection and analysis of public data on a target, modular structure.
@@ -163,6 +164,7 @@
 - [Shodan](https://www.shodan.io/) - Search engine for internet-connected devices: cameras, servers, DBs, IoT — with filters by country/port/banner.
 - [Social Searcher](https://www.social-searcher.com/) - Instant social media search engine: posts, mentions and users by keyword across major networks; free searches, paid dashboard and API.
 - [Sputnik](https://github.com/mitchmoser/sputnik) - Open-source OSINT browser extension: searches associated social accounts, domains, emails and on-site data from the browser menu; free.
+- [urlscan.io](https://urlscan.io) - URL and website scanner; security analysis, web.
 - [ViewDNS](https://viewdns.info/) - DNS toolbox: reverse IP and reverse WHOIS, DNS history, record lookups, trace and port tools on one site; free web UI with API.
 - [VirusTotal](https://www.virustotal.com) - URL and file scanner; multi-engine malware analysis, web.
 - [Web Archives](https://github.com/dessant/web-archives) - Browser extension (Chrome/Edge/Firefox/Safari) that finds archived and cached versions of the current page across 20+ archive services; free.

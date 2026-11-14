@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 670**
+**Items in this section: 679**
 
 ## Contents
 - [Agent Memory](#agent-memory) (41)
 - [AI Agents](#ai-agents) (153)
 - [AI Images](#ai-images) (28)
-- [AI Search](#ai-search) (17)
+- [AI Search](#ai-search) (20)
 - [AI Video](#ai-video) (42)
 - [API & MCP](#api--mcp) (138)
-- [Avatars & Deepfakes](#avatars--deepfakes) (4)
+- [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (31)
 - [Collections](#collections) (35)
 - [Local Models](#local-models) (48)
@@ -254,13 +254,16 @@
 
 ## AI Search
 - [Brave Search](https://search.brave.com) - Private search engine with its own index; free web search, API available.
+- [Coveo](https://www.coveo.com) - Enterprise search and relevance platform; AI search for workplaces, web.
 - [DuckDuckGo](https://duckduckgo.com) - Private search engine; no tracking, web and app.
 - [Exa](https://exa.ai) - Neural search API for AI agents: web search, research, similar-link and content extraction endpoints.
 - [Firecrawl Alexandria People](https://alexandria.firecrawl.dev/categories/people) - Firecrawl Alexandria: indexed directory of people-data providers for AI agents; person/company enrichment and work-email lookup.
 - [Flowith](https://flowith.io) - Agentic AI workspace; canvas-based AI work, web.
+- [Glean](https://www.glean.com) - Enterprise AI search and knowledge; workplace search, web.
 - [iAsk](https://iask.ai) - AI question-answering engine; web search and homework help.
 - [Jina AI](https://jina.ai) - AI search foundation; embeddings, rerankers and search API, web.
 - [Kagi](https://kagi.com) - Paid AI search with fast answers and Orion browser; subscription, AI assistant included.
+- [Kimi](https://www.kimi.com) - Kimi AI chat and search; Moonshot AI assistant, web.
 - [Lexica](https://lexica.art) - AI image search and gallery; Stable Diffusion images, web.
 - [Perplexity](https://www.perplexity.ai/) - AI answer engine that searches the web and replies with cited sources
 - [SearchAPI.io](https://www.searchapi.io) - Google Search API for real-time SERP scraping.
@@ -459,10 +462,16 @@
 ↑ [back to top](#)
 
 ## Avatars & Deepfakes
+- [Captions](https://www.captions.ai) - AI video editor and captioning; mobile and web app.
+- [Colossyan](https://www.colossyan.com) - AI video generator; Colossyan Creator, web.
+- [D-ID](https://www.d-id.com) - AI avatar video platform; talking-head video generation, web.
 - [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam) - real-time face swap
 - [Duix Avatar](https://github.com/duixcom/Duix-Avatar) - This is a digital human builder: you upload a person's video and voice, and the program clones their appearance and voice and makes them speak any text, all offline, without sending data to the internet.
+- [Fliki](https://fliki.ai) - AI video creation with 2,000+ voices; web.
+- [HeyGen](https://www.heygen.com) - AI videos with personal avatar; web platform.
 - [LatentSync](https://github.com/bytedance/LatentSync) - Lip sync from ByteDance based on Stable Diffusion: syncs lips in a video with any audio track; quality dubbing and talking avatars.
 - [LongCat Video](https://github.com/meituan-longcat/LongCat-Video) - text-to-video, image-to-video and video continuation
+- [Synthesia](https://www.synthesia.io) - AI video platform for business; avatar videos from text, web.
 ↑ [back to top](#)
 
 ## CLI Tools
