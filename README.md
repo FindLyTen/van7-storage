@@ -38,7 +38,7 @@ Raw URLs to fetch:
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 201 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 41 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 104 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 170 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 171 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 62 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 17 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 187 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
@@ -48,7 +48,7 @@ Raw URLs to fetch:
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 55 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 73 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 101 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
-| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 19 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
+| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 18 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories

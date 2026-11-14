@@ -15605,7 +15605,7 @@
    "name": "winget",
    "desc": "Microsoft's command-line package manager for installing and updating Windows applications.",
    "url": "https://learn.microsoft.com/en-us/windows/package-manager/winget/",
-   "cat": "win_tune"
+   "cat": "dev_pkg"
   },
   {
    "id": "it_1794671930221496880",
@@ -15661,7 +15661,7 @@
    "name": "Paystack",
    "desc": "African payments API for cards, transfers, subscriptions and virtual accounts.",
    "url": "https://paystack.com",
-   "cat": "biz_shop"
+   "cat": "biz_pay"
   },
   {
    "id": "it_1794671930221496888",
