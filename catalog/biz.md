@@ -4,17 +4,17 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 238**
+**Items in this section: 246**
 
 ## Contents
 - [CRM](#crm) (13)
 - [Crypto & Wallets](#crypto--wallets) (10)
 - [Jobs](#jobs) (18)
 - [Marketing & SEO](#marketing--seo) (62)
-- [Payments](#payments) (16)
-- [Real Estate](#real-estate) (6)
-- [Shops](#shops) (8)
-- [Startup Funds](#startup-funds) (10)
+- [Payments](#payments) (19)
+- [Real Estate](#real-estate) (8)
+- [Shops](#shops) (10)
+- [Startup Funds](#startup-funds) (11)
 - [Tenders & Procurement](#tenders--procurement) (11)
 - [Trading](#trading) (78)
 - [Other](#other) (6)
@@ -144,19 +144,24 @@
 - [Lemon Squeezy](https://www.lemonsqueezy.com) - Merchant of record for digital products: checkout, subscriptions, license keys and tax handling.
 - [Mollie](https://www.mollie.com) - European payment service provider with a REST API for cards, wallets and local payment methods.
 - [Paddle](https://www.paddle.com) - Merchant of record for software: payments, subscriptions, invoicing and tax compliance with an API.
+- [PayPal](https://www.paypal.com) - Online payments; personal and business payment service, web.
 - [PayPal Developer](https://developer.paypal.com) - PayPal developer portal: Orders, Subscriptions and Payouts REST APIs, SDKs and sandbox.
 - [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
 - [Plaid](https://plaid.com) - Bank data API for account linking, balances, transactions and identity verification.
 - [Razorpay](https://razorpay.com) - Indian payments platform with APIs for payments, subscriptions, payouts and route.
 - [Recurly](https://recurly.com) - Subscription management and recurring billing platform with a REST API and hosted pages.
+- [Revolut](https://www.revolut.com) - Banking and finance app; accounts, cards, transfers, app.
 - [Square Developers](https://developer.squareup.com) - Square developer platform: Payments, Orders, Catalog and Terminal APIs with SDKs and sandbox.
 - [Stripe](https://stripe.com) - Online payment processing platform for internet businesses.
+- [Wise](https://wise.com) - International money transfer; multi-currency account, web.
 ↑ [back to top](#)
 
 ## Real Estate
 - [AtHome Japan](https://www.athome.co.jp/) - Japan's largest real estate database
 - [Cian](https://www.cian.ru) - Russian real estate listings; apartments for sale and rent, web.
+- [HousingAnywhere](https://housinganywhere.com) - Student and mid-term rental platform; housing listings, web.
 - [Idealista](https://www.idealista.com) - Real estate portal for Spain and Southern Europe; sales and rentals, web.
+- [Immowelt](https://www.immowelt.de) - German real estate portal; properties for sale and rent, web.
 - [Micro Real Estate](https://github.com/microrealestate/microrealestate) - Free rental property management for landlords: apartments, tenants, agreements from templates, rent tracking, tenant communication docs.
 - [Realtor.com](https://www.realtor.com) - US real estate listings; homes for sale and rent, web.
 - [Rightmove](https://www.rightmove.co.uk) - UK property portal; homes for sale and rent, web.
@@ -169,7 +174,9 @@
 - [OpenCart](https://www.opencart.com) - Open-source shopping cart; online store solution, self-hosted.
 - [PrestaShop](https://www.prestashop.com) - E-commerce platform; online store, self-hosted.
 - [Shopify](https://www.shopify.com) - E-commerce platform; online store builder, web.
+- [Squarespace](https://www.squarespace.com) - Website builder; create websites, web.
 - [TaoBao](https://www.taobao.com/) - Giant Chinese marketplace
+- [Wix](https://www.wix.com) - Website builder for businesses; web.
 - [WooCommerce](https://woocommerce.com) - WordPress e-commerce plugin; online store, self-hosted.
 ↑ [back to top](#)
 
@@ -180,6 +187,7 @@
 - [Crunchbase](https://crunchbase.com/) - private company data and funding insights; for investors and founders; free and paid; AI-powered predictions
 - [Joinef](https://www.joinef.com/) - European fund for early-stage founders
 - [Microsoft for Startups](https://www.microsoft.com/en-us/startups) - Microsoft program for startups with Azure credits, AI tools, and go-to-market support.
+- [PitchBook](https://pitchbook.com) - Private market data; research and tools, web.
 - [Seed Camp](https://seedcamp.com/) - London early-stage investment fund for European startups
 - [SMERGERS](https://www.smergers.com/) - online platform that connects owners of small and medium-sized businesses with investors, buyers and M&A advisors around the world
 - [Wellfound](https://wellfound.com/) - startup jobs and AI recruiting platform; post jobs and hire talent; for startups and job seekers; free and paid

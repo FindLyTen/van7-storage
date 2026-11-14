@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 62**
+**Items in this section: 73**
 
 ## Contents
 - [Android](#android) (47)
-- [Emulators](#emulators) (9)
-- [Operating Systems](#operating-systems) (4)
-- [Virtual Machines](#virtual-machines) (2)
+- [Emulators](#emulators) (12)
+- [Operating Systems](#operating-systems) (8)
+- [Virtual Machines](#virtual-machines) (6)
 
 ## Android
 - [Aegis](https://f-droid.org/packages/com.beemdevelopment.aegis/) - FOSS two-factor app for Android: TOTP/HOTP, encrypted vault, backups; GPL-3.0.
@@ -65,23 +65,34 @@
 ## Emulators
 - [Another](https://github.com/Zfinix/another) - A desktop app for mirroring and controlling Android over USB. Tauri + Rust + React, light and snappy; an analog of scrcpy with a modern UI.
 - [AnyPS5](https://github.com/boykopovar/AnyPS5) - GPL-2.0 C++ PS5toLinux/Windows port (no emulation): relinker converts executables, reimplements PRX libs, shader recompiler outputs SPIR-V. No copyrighted software/keys shipped.
+- [BlueStacks](https://www.bluestacks.com) - Android emulator for PC; games and apps on Windows and Mac.
 - [Cemu](https://cemu.info/) - Wii U emulator for Windows: runs most of the library, upscaling to 4K.
 - [Docker Android](https://github.com/budtmo/docker-android) - Android emulator in Docker: a full Android with VNC/noVNC access, video stream, ADB. For testing apps, bots and automation in the cloud.
 - [Escrpy](https://github.com/viarotel-org/escrcpy) - control a phone from a computer
 - [KytyPS5](https://github.com/KytyPS5/KytyPS5) - Open-source PS5 translation layer (Windows/Linux/macOS), Kyty fork. Vulkan 1.3, shader recompiler, Qt 6 launcher. GPL-2.0, active; boots Unreal/Unity/custom titles.
 - [Lamda](https://github.com/firerpa/lamda) - Android emulator for automation
 - [LD Player](https://www.ldplayer.net/) - phone emulator
+- [MEmu](https://www.memuplay.com) - Android emulator for PC; games and apps on Windows and Mac.
+- [NoxPlayer](https://www.bignox.com) - Android emulator for PC; games, fast and smooth.
 - [RetroArch](https://www.retroarch.com/) - Multi-emulator of retro consoles: one interface for dozens of platforms (NES, SNES, PS1...), shaders, netplay.
 ↑ [back to top](#)
 
 ## Operating Systems
+- [Arch Linux](https://archlinux.org) - Arch Linux; simple lightweight Linux distribution.
+- [Debian](https://www.debian.org) - The universal operating system; free OS, many architectures.
+- [Fedora](https://fedoraproject.org) - Fedora Linux; community Linux distribution, web.
 - [Lineage OS](https://lineageos.org/) - a very light and convenient Linux OS for smartphones
 - [Lingmo OS](https://lingmo.org/) - a light Linux OS similar to macOS
 - [Qubes OS](https://www.qubes-os.org) - Security-oriented desktop OS that isolates workloads in separate virtual machines.
 - [Tails](https://tails.net) - Amnesic live Linux system that routes traffic through Tor and leaves no trace on disk.
+- [Ubuntu](https://ubuntu.com) - Enterprise Linux for open source innovation; OS download.
 ↑ [back to top](#)
 
 ## Virtual Machines
 - [Dockur Windows](https://hub.docker.com/r/dockurr/windows/tags) - Windows in Docker: a KVM virtual machine image, it picks the ISO edition and license itself, web interface. Self-host on any VPS.
+- [Libvirt](https://libvirt.org) - Virtualization API; toolkit for managing virtualization.
+- [Proxmox](https://www.proxmox.com) - Open-source server virtualization platform; VE and backup.
+- [QEMU](https://www.qemu.org) - QEMU; open-source machine emulator and virtualizer.
 - [Virtual Box](https://www.virtualbox.org/) - Virtualization classic: run any OS on your own computer
+- [VMware](https://www.vmware.com) - VMware by Broadcom; enterprise cloud and virtualization, web.
 ↑ [back to top](#)

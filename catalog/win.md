@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md) ←
 
-**Items in this section: 23**
+**Items in this section: 26**
 
 ## Contents
 - [Activators](#activators) (2)
 - [Cleanup & Files](#cleanup--files) (11)
-- [Tuning](#tuning) (4)
-- [Other](#other) (6)
+- [Tuning](#tuning) (6)
+- [Other](#other) (7)
 
 ## Activators
 - [KMS Auto ++](https://kmsauto.org/) - key picking and activation
@@ -32,8 +32,10 @@
 ↑ [back to top](#)
 
 ## Tuning
+- [OO ShutUp10](https://www.oo-software.com/en/shutup10) - Windows antispy tool; disables telemetry and tracking, desktop.
 - [Remove Windows AI](https://github.com/zoicware/RemoveWindowsAI) - removing the built-in AI in Windows
 - [Tron](https://github.com/bmrf/tron) - Automatic repair and cleanup of Windows: kills malware, cleans junk, debloats the system with one script.
+- [Winaero](https://winaero.com) - Windows tweaking and customization; software and tweaks, web.
 - [Winhance](https://github.com/memstechtips/Winhance) - similar to WinUtil
 - [WinUtil](https://github.com/christitustech/winutil) - lets you customize Windows to your liking, remove unneeded features and enable the Windows features you need
 ↑ [back to top](#)
@@ -45,4 +47,5 @@
 - [Rufus](https://rufus.ie) - Bootable USB creator; writes ISO images to USB, Windows.
 - [Ventoy](https://www.ventoy.net) - Bootable USB tool; boots ISOs directly from USB.
 - [Windows Media Creation Tool](https://www.microsoft.com/en-us/software-download/windows11) - Windows 11 installation media creator; download from Microsoft.
+- [Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-sandbox/windows-sandbox-overview) - Isolated desktop environment for testing; built into Windows.
 ↑ [back to top](#)

@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 92**
+**Items in this section: 99**
 
 ## Contents
 - [Collections](#collections) (8)
-- [Courses](#courses) (29)
+- [Courses](#courses) (33)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
 - [Libraries](#libraries) (10)
-- [Research](#research) (23)
+- [Research](#research) (26)
 - [Other](#other) (1)
 
 ## Collections
@@ -42,17 +42,21 @@
 - [Duolingo](https://www.duolingo.com) - Language learning app and website; free and subscription.
 - [edX](https://www.edx.org/) - courses from MIT, Harvard and other top universities, free, with certificates for a fee
 - [GitHub Student Developer Pack](https://education.github.com/pack) - GitHub Education program giving students free developer tools, services, and credits from partner companies.
+- [Grammarly](https://www.grammarly.com) - Writing assistant; grammar and style checking, web and app.
 - [hello-agents](https://github.com/datawhalechina/hello-agents) - Free Chinese open course by Datawhale: build AI agents from scratch — planning, memory, tools, multi-agent patterns with runnable code; 85k stars.
 - [HowStuffWorks](https://www.howstuffworks.com/) - explanations of how everything in the world works: from engines to economics
+- [Kahoot](https://kahoot.com) - Quiz and game-based learning platform; web and app.
 - [Khan Academy](https://www.khanacademy.org/) - free lessons in math, programming and natural sciences with exercises
 - [Kurzgesagt](https://kurzgesagt.org/) - popular science animation: space, biology, existential questions
 - [Machine Learning Projects](https://github.com/shsarv/machine-learning-Projects) - Collection of ML projects with code and videos: computer vision, NLP, regressions — with step-by-step explanations for practice.
 - [Made With ML](https://github.com/GokuMohandas/Made-With-ML) - Practical course on production ML/MLOps: design, development, deployment and iteration of ML systems in production. Teaches you to write like in a company.
+- [Memrise](https://www.memrise.com) - Language learning; authentic practice, app and web.
 - [MIT OpenCourseWare](https://ocw.mit.edu) - MIT's free archive of course materials: lecture notes, videos, assignments and exams.
 - [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) - Classic open machine learning course from Open Data Science: articles, assignments, Kaggle inboxes. Russian/English.
 - [Open Culture](https://www.openculture.com/freeonlinecourses) - giant catalog of educational programs from Harvard, MIT, Oxford and other elite universities
 - [OSSU Computer Science](https://github.com/ossu/computer-science) - Free self taught computer science curriculum using online courses from leading universities
 - [PostNauka](https://postnauka.org/) - Russian-language lectures and articles by scientists: science, society, philosophy
+- [Quizlet](https://quizlet.com) - Flashcards and study tools; learning modes, web and app.
 - [roadmap.sh](https://roadmap.sh/) - interactive developer roadmaps: frontend, backend, DevOps, AI and 50+ more paths
 - [The School of Life](https://www.theschooloflife.com/) - emotional literacy: relationships, work, everyday philosophy
 - [Udemy](https://www.udemy.com/) - the largest online course platform: from programming to design, frequent sales
@@ -100,8 +104,10 @@
 
 ## Research
 - [arXiv](https://arxiv.org) - Open preprint server for physics, mathematics, computer science and related fields.
+- [CliffsNotes](https://www.cliffsnotes.com) - Study guides and book summaries; test preparation, web.
 - [Consensus](https://consensus.app/) - AI academic search engine for finding and analyzing peer reviewed scientific papers
 - [Crossref](https://www.crossref.org) - Open scholarly infrastructure providing DOIs and metadata for research publications.
+- [DeepL](https://www.deepl.com) - Translator; text and document translation, web and API.
 - [DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) - Deep AI research: autonomous search and analysis from Alibaba NLP
 - [DevDocs](https://devdocs.io/) - Fast searchable interface combining API documentation for many languages and frameworks in one place; free, MIT.
 - [Elicit](https://elicit.org) - AI assistant for finding and analyzing scientific papers
@@ -117,6 +123,7 @@
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov) - NCBI database of biomedical and life-science literature with an E-utilities API.
 - [SciPy](https://scipy.org/) - Fundamental Python library for scientific computing: optimization, integration, statistics, signals, sparse matrices.
 - [Semantic Scholar](https://www.semanticscholar.org) - AI-powered academic search engine with an API for papers, citations and authors.
+- [SparkNotes](https://www.sparknotes.com) - Study guides and literature summaries; book notes, web.
 - [Stack Overflow](https://stackoverflow.com/) - Largest Q&A site for programmers: searchable answers with voting and tags; free, public archive.
 - [statsmodels](https://www.statsmodels.org/stable/index.html) - Python statistics library: regressions, time series (ARIMA), hypothesis tests, econometrics.
 - [TimesFM](https://github.com/google-research/timesfm) - Google model for time series forecasting (timeseries)

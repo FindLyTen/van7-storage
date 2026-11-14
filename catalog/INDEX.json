@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2309,
+ "items_total": 2409,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 670,
+   "count": 679,
    "subsections": [
     {
      "id": "ai_memory",
@@ -28,7 +28,7 @@
     {
      "id": "ai_search",
      "name": "AI Search",
-     "count": 17
+     "count": 20
     },
     {
      "id": "ai_video",
@@ -43,7 +43,7 @@
     {
      "id": "ai_avatar",
      "name": "Avatars & Deepfakes",
-     "count": 4
+     "count": 10
     },
     {
      "id": "ai_cli",
@@ -84,7 +84,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 119,
+   "count": 122,
    "subsections": [
     {
      "id": "auto_acc",
@@ -94,7 +94,7 @@
     {
      "id": "auto_browser",
      "name": "Browser",
-     "count": 26
+     "count": 27
     },
     {
      "id": "auto_pc",
@@ -109,7 +109,7 @@
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 49
+     "count": 50
     },
     {
      "id": "auto_home",
@@ -125,7 +125,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 238,
+   "count": 246,
    "subsections": [
     {
      "id": "biz_crm",
@@ -150,22 +150,22 @@
     {
      "id": "biz_pay",
      "name": "Payments",
-     "count": 16
+     "count": 19
     },
     {
      "id": "biz_realty",
      "name": "Real Estate",
-     "count": 6
+     "count": 8
     },
     {
      "id": "biz_shop",
      "name": "Shops",
-     "count": 8
+     "count": 10
     },
     {
      "id": "biz_fund",
      "name": "Startup Funds",
-     "count": 10
+     "count": 11
     },
     {
      "id": "biz_tender",
@@ -186,7 +186,7 @@
    "id": "chat",
    "name": "Communications",
    "emoji": "💬",
-   "count": 74,
+   "count": 79,
    "subsections": [
     {
      "id": "chat_bots",
@@ -196,7 +196,7 @@
     {
      "id": "chat_clients",
      "name": "Clients",
-     "count": 21
+     "count": 23
     },
     {
      "id": "chat_send",
@@ -211,7 +211,7 @@
     {
      "id": "chat_mail",
      "name": "Temporary Email",
-     "count": 8
+     "count": 11
     },
     {
      "id": "chat_num",
@@ -227,7 +227,7 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 118,
+   "count": 123,
    "subsections": [
     {
      "id": "design_3d",
@@ -247,7 +247,7 @@
     {
      "id": "design_icons",
      "name": "Icons",
-     "count": 10
+     "count": 14
     },
     {
      "id": "design_maps",
@@ -262,7 +262,7 @@
     {
      "id": "design_ui",
      "name": "UI Libraries",
-     "count": 35
+     "count": 36
     }
    ],
    "json": "catalog/design.json",
@@ -273,7 +273,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 187,
+   "count": 199,
    "subsections": [
     {
      "id": "dev_api",
@@ -283,17 +283,17 @@
     {
      "id": "dev_backup",
      "name": "Data Recovery",
-     "count": 15
+     "count": 16
     },
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 68
+     "count": 75
     },
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 62
+     "count": 66
     },
     {
      "id": "dev_pkg",
@@ -319,7 +319,7 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 62,
+   "count": 73,
    "subsections": [
     {
      "id": "devices_android",
@@ -329,17 +329,17 @@
     {
      "id": "devices_emu",
      "name": "Emulators",
-     "count": 9
+     "count": 12
     },
     {
      "id": "devices_os",
      "name": "Operating Systems",
-     "count": 4
+     "count": 8
     },
     {
      "id": "devices_vm",
      "name": "Virtual Machines",
-     "count": 2
+     "count": 6
     }
    ],
    "json": "catalog/devices.json",
@@ -350,7 +350,7 @@
    "id": "games",
    "name": "Games",
    "emoji": "🎮",
-   "count": 44,
+   "count": 52,
    "subsections": [
     {
      "id": "games_claim",
@@ -360,17 +360,17 @@
     {
      "id": "games_lib",
      "name": "Libraries",
-     "count": 5
+     "count": 7
     },
     {
      "id": "games_mods",
      "name": "Mods",
-     "count": 8
+     "count": 12
     },
     {
      "id": "games_srv",
      "name": "Servers",
-     "count": 10
+     "count": 12
     }
    ],
    "json": "catalog/games.json",
@@ -422,12 +422,12 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 205,
+   "count": 211,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 58
+     "count": 60
     },
     {
      "id": "infra_db",
@@ -452,7 +452,7 @@
     {
      "id": "infra_vps",
      "name": "VPS",
-     "count": 29
+     "count": 33
     }
    ],
    "json": "catalog/infra.json",
@@ -463,7 +463,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 92,
+   "count": 99,
    "subsections": [
     {
      "id": "edu_lists",
@@ -473,7 +473,7 @@
     {
      "id": "edu_courses",
      "name": "Courses",
-     "count": 29
+     "count": 33
     },
     {
      "id": "edu_arch",
@@ -493,7 +493,7 @@
     {
      "id": "edu_res",
      "name": "Research",
-     "count": 23
+     "count": 26
     }
    ],
    "json": "catalog/edu.json",
@@ -504,17 +504,17 @@
    "id": "life",
    "name": "Life",
    "emoji": "🌍",
-   "count": 30,
+   "count": 35,
    "subsections": [
     {
      "id": "life_md",
      "name": "Moldova",
-     "count": 11
+     "count": 14
     },
     {
      "id": "life_sport",
      "name": "Sports",
-     "count": 16
+     "count": 18
     },
     {
      "id": "life_travel_w",
@@ -530,17 +530,17 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 65,
+   "count": 73,
    "subsections": [
     {
      "id": "media_comp",
      "name": "Compression",
-     "count": 12
+     "count": 14
     },
     {
      "id": "media_img",
      "name": "Images",
-     "count": 6
+     "count": 10
     },
     {
      "id": "media_ocr",
@@ -550,7 +550,7 @@
     {
      "id": "media_down",
      "name": "Torrents & Downloads",
-     "count": 8
+     "count": 10
     },
     {
      "id": "media_video",
@@ -566,7 +566,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 75,
+   "count": 83,
    "subsections": [
     {
      "id": "net_hw",
@@ -576,12 +576,12 @@
     {
      "id": "net_remote",
      "name": "Remote Access",
-     "count": 7
+     "count": 10
     },
     {
      "id": "net_traffic",
      "name": "Traffic & Firewall",
-     "count": 47
+     "count": 52
     },
     {
      "id": "net_wifi",
@@ -597,7 +597,7 @@
    "id": "osint",
    "name": "OSINT",
    "emoji": "🕵️",
-   "count": 119,
+   "count": 121,
    "subsections": [
     {
      "id": "osint_mail",
@@ -632,7 +632,7 @@
     {
      "id": "osint_fw",
      "name": "Frameworks",
-     "count": 21
+     "count": 22
     },
     {
      "id": "osint_geo",
@@ -657,7 +657,7 @@
     {
      "id": "osint_web",
      "name": "Website Analysis",
-     "count": 21
+     "count": 22
     }
    ],
    "json": "catalog/osint.json",
@@ -668,7 +668,7 @@
    "id": "win",
    "name": "Windows",
    "emoji": "🪟",
-   "count": 23,
+   "count": 26,
    "subsections": [
     {
      "id": "win_act",
@@ -683,7 +683,7 @@
     {
      "id": "win_tune",
      "name": "Tuning",
-     "count": 4
+     "count": 6
     }
    ],
    "json": "catalog/win.json",

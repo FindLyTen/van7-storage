@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) ← | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 74**
+**Items in this section: 79**
 
 ## Contents
 - [Bots & API](#bots--api) (11)
-- [Clients](#clients) (21)
+- [Clients](#clients) (23)
 - [Mailing](#mailing) (10)
 - [Messengers](#messengers) (9)
-- [Temporary Email](#temporary-email) (8)
+- [Temporary Email](#temporary-email) (11)
 - [Virtual Numbers](#virtual-numbers) (14)
 - [Other](#other) (1)
 
@@ -33,8 +33,10 @@
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - AI productivity studio desktop app: smart chat, autonomous agents, 300+ assistants, unified access to frontier LLM providers; AGPL-3.0.
 - [Discord](https://discord.com) - Group chat platform; communities, voice and text, app.
 - [GigaMail](https://github.com/adecubed/gigamail) - MCP email server for AI agents: multi-account Microsoft Graph + IMAP, calendar, local search index, sender memory, permission model, data masking; local data, stdio only; Python; AGPL-3.0.
+- [Google Chat](https://www.google.com/chat) - Team messaging; Google Workspace chat, app and web.
 - [Google Meet](https://meet.google.com) - Video conferencing; online meetings, Google Workspace.
 - [Inbox Zero](https://github.com/elie222/inbox-zero) - Open-source AI email assistant: auto-drafts replies in your style, bulk archive and unsubscribe, cold-email blocker, analytics and hourly digest; self-host with Docker.
+- [IRCCloud](https://www.irccloud.com) - IRCCloud; IRC client, web and app.
 - [Jami](https://jami.net) - Private and secure messenger; peer-to-peer, app.
 - [Jitsi](https://jitsi.org) - Free video conferencing; open-source meetings, web and app.
 - [Legcord](https://github.com/legcord/legcord) - Modder's Discord client: plugins, themes, privacy
@@ -83,10 +85,13 @@
 - [Botmail](https://botmail.pro/) - Email service for AI agents: agent claims an address via POST /v1/claim, owner approves, then send/receive/reply over MCP, REST API or CLI (npx botmail); spam checks; SaaS, free tier.
 - [BurnMail](https://burnermail.io/) - Disposable emails for sign-ups without spam
 - [Cloudflare Temp Email](https://github.com/dreamhunter2333/cloudflare_temp_email) - Temporary email on Cloudflare workers: your own domains, receiving emails, API, free self-host.
+- [Gmail](https://www.google.com/gmail/) - Email service; web mail, Google account.
 - [Mail Ticking](https://www.mailticking.com/) - temporary gmail
 - [Mailspring](https://www.getmailspring.com) - Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.
+- [Outlook.com](https://outlook.live.com) - Outlook email; web mail, Microsoft account.
 - [Temp Mail](https://temp-mail.org/en/) - temporary email for receiving SMS
 - [Thunderbird](https://www.thunderbird.net) - Free open-source email, calendar and news client for Windows, macOS and Linux.
+- [Tutanota](https://tutanota.com) - Secure email, calendar and contacts; encrypted, web.
 ↑ [back to top](#)
 
 ## Virtual Numbers

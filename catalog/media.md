@@ -4,24 +4,26 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 65**
+**Items in this section: 73**
 
 ## Contents
-- [Compression](#compression) (12)
-- [Images](#images) (6)
+- [Compression](#compression) (14)
+- [Images](#images) (10)
 - [OCR](#ocr) (16)
-- [Torrents & Downloads](#torrents--downloads) (8)
+- [Torrents & Downloads](#torrents--downloads) (10)
 - [Video Editing](#video-editing) (23)
 
 ## Compression
 - [7-Zip](https://www.7-zip.org) - File archiver for Windows; high compression, open source.
 - [compressO](https://github.com/codeforreal1/compressO) - free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss
 - [Compressor.io](https://compressor.io) - Image optimization; JPEG and PNG compressor, web.
+- [Convertio](https://convertio.co) - File converter; online file conversion, web.
 - [gifsicle](https://github.com/kohler/gifsicle) - Create, manipulate and optimize GIF images; GitHub repo.
 - [HatchZip](https://github.com/xevrion/hatchzip) - Archive extractor that unpacks huge zip/rar/7z/tar archives in place, shrinking the archive as files hatch, so only free space for the output is needed; CLI hz with right-click menu; MIT/Apache-2.0.
 - [ImageOptim](https://imageoptim.com) - Image optimization HTTP API; for web servers.
 - [Kraken.io](https://kraken.io) - Image optimizer; JPG, PNG, WebP, GIF, SVG, AVIF, HEIC, PDF.
 - [pngquant](https://pngquant.org) - Lossy PNG compressor; command-line tool.
+- [ResizeImage](https://resize-image.net) - Online image resizer; resize images, web.
 - [Shutter Encoder](https://www.shutterencoder.com) - Video encoder and converter; free desktop app, multiplatform.
 - [Squoosh](https://squoosh.app) - Image compression web app; browser-based image optimizer.
 - [SVGO](https://github.com/svg/svgo) - SVG optimizer for Node.js and CLI; GitHub repo.
@@ -33,8 +35,12 @@
 - [Exif](https://github.com/AryanVBW/Exif) - Metadata extraction, editing and removal tool for images, video, audio and documents
 - [Krita](https://krita.org) - Open-source digital painting application for illustrators, with brush engines and 2D animation support.
 - [OpenCV](https://github.com/opencv/opencv) - Open-source computer vision and image processing library with C++ core, deep learning modules, and bindings.
+- [Openverse](https://openverse.org) - Open-licensed images and audio search; CC media, web.
+- [Pexels](https://www.pexels.com) - Free stock photos and videos; CC0 media, web.
 - [Photopea](https://www.photopea.com) - Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.
+- [Pixabay](https://pixabay.com) - Free stock images, vectors and music; web.
 - [SVG](https://github.com/glincker/thesvg) - a huge pack of SVG images
+- [Unsplash](https://unsplash.com) - Free stock photography; high-resolution photos, web.
 ↑ [back to top](#)
 
 ## OCR
@@ -61,10 +67,12 @@
 - [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) - a collection of pirated content
 - [Cliply](https://github.com/Cliply/Cliply) - Small desktop video downloader (macOS/Windows): YouTube/TikTok/Pinterest, MP3/M4A, trimming, playlists, download queue, yt-dlp auto-update. EN/RU.
 - [cobalt](https://github.com/imputnet/cobalt) - Media downloader: paste a public link and get the file; self-hostable API and web UI, no ads or trackers; Node.js; AGPL-3.0.
+- [JDownloader](https://jdownloader.org) - Desktop download manager; file-hosting sites, open source.
 - [ReClip](https://github.com/averygan/reclip) - Self-hosted video downloader with a clean web UI: yt-dlp under the hood → 1000+ sites, MP4/MP3, bulk download, quality selection. Flask, ~150 lines.
 - [torlink](https://github.com/baairon/torlink) - program for searching and downloading torrents right from the terminal (command line), with no setup at all.
 - [yoinks](https://github.com/pablostanley/yoinks) - Terminal TUI video downloader from Pablo Stanley: yt-dlp under the hood → 1800+ sites, resolution choice or MP3, no ads or popups. npm i -g yoinks.
 - [Youtube DL WPF](https://github.com/database64128/youtube-dl-wpf) - a desktop app for downloading video and audio from YouTube and thousands of other sites (a wrapper over yt-dlp)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) - Command-line audio/video downloader; feature-rich, GitHub repo.
 ↑ [back to top](#)
 
 ## Video Editing
