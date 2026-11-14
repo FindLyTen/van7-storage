@@ -7,6 +7,7 @@
 - [Data Recovery](#data-recovery) (2)
 - [Developer Tools](#developer-tools) (32)
 - [Editors](#editors) (57)
+- [Package Managers](#package-managers) (0)
 - [Terminals](#terminals) (5)
 - [Visualization](#visualization) (7)
 - [Other](#other) (10)
@@ -117,6 +118,9 @@
 - [Vim](https://www.vim.org/) - Modal terminal text editor, ubiquitous on servers; huge plugin ecosystem; free, charityware license.
 - [Visual Studio Code](https://code.visualstudio.com/) - Microsoft free source-code editor: IntelliSense, debugging, Git integration, extensions marketplace; Windows/macOS/Linux.
 - [Zed](https://zed.dev/) - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
+
+## Package Managers
+_(empty)_
 
 ## Terminals
 - [Calyx](https://github.com/yuuichieguchi/Calyx) - Native macOS terminal built on Ghostty for running and supervising coding agents in parallel

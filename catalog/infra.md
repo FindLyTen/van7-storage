@@ -3,7 +3,8 @@
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
 ## Contents
-- [Cloud](#cloud) (43)
+- [Cloud](#cloud) (35)
+- [Databases](#databases) (7)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (14)
 - [Monitoring](#monitoring) (48)
@@ -12,7 +13,6 @@
 ## Cloud
 - [Alibaba Cloud Free](https://www.alibabacloud.com/en/free) - Alibaba Cloud free trial program with trial credits and free usage of selected cloud products.
 - [Ansible](https://www.ansible.com/) - Red Hat agentless automation: playbooks for config management and deployments over SSH; free, GPL.
-- [Appwrite](https://github.com/appwrite/appwrite) - Open-source backend cloud for agents and developers: auth, databases, storage, functions, messaging, hosting, realtime, MCP server; Docker self-host; TypeScript; BSD-3-Clause.
 - [AWS CLI](https://aws.amazon.com/cli/) - Official command-line tool to manage AWS services; free tool, AWS usage costs apply.
 - [AWS Free Tier](https://aws.amazon.com/free/) - AWS free tier program with free usage of core cloud services and trial offers for new accounts.
 - [AWS Lambda](https://aws.amazon.com/lambda/) - Amazon serverless functions: event-driven code without servers, pay per millisecond of execution. Cheap for small tasks, 15 min limits.
@@ -23,15 +23,11 @@
 - [Cloudflare R2](https://www.cloudflare.com/products/r2/) - S3-compatible object storage with no egress fees (egress = $0). Images, backups, static files — cheap and fast all over the world.
 - [Cloudflare Workers](https://www.cloudflare.com/products/workers/) - Serverless code on Cloudflare edge nodes worldwide: JS/TS/Python/WASM, no cold starts, KV/R2/D1 nearby. 100k requests/day free.
 - [CloudFront](https://aws.amazon.com/cloudfront/) - Amazon CDN: caching static files/video across 600+ points of presence, lambda@edge for logic at the edge. The basis of content delivery in AWS.
-- [Convex](https://www.convex.dev) - Backend platform with database, functions, and authentication.
 - [CoreWeave](https://coreweave.com) - AI cloud platform with NVIDIA GPU infrastructure for training and inference
 - [DCDATA](https://www.dcdata.ai/) - Decentralized decarbonized compute cloud built from solar plus battery compute nodes
 - [DigitalOcean](https://digitalocean.com) - Cloud platform with compute, GPU instances and managed services
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
 - [DriveBase](https://github.com/drivebase/drivebase) - all my clouds managed in one place
-- [DynamoDB](https://aws.amazon.com/dynamodb/) - Amazon non-relational DB: key-value and document model, millisecond latency at any scale, serverless with autoscale, has a forever free tier (25GB).
-- [Firebase](https://firebase.google.com) - Google platform for building and running mobile and web applications.
-- [Firestore](https://cloud.google.com/firestore/pricing) - Google non-relational document DB: realtime updates on clients, offline mode, serverless. The Firebase stack for apps. Pricing with a free quota.
 - [GMI Cloud](https://gmicloud.ai) - AI cloud for GPU compute, inference and agents on NVIDIA infrastructure
 - [Google Cloud Free](https://cloud.google.com/free) - Google Cloud free trial and always-free tier with credits and limited usage of core products.
 - [Google Cloud SDK](https://cloud.google.com/sdk) - CLI tools and libraries for Google Cloud (gcloud, gsutil, bq); free tool, GCP usage costs apply.
@@ -42,17 +38,23 @@
 - [Lightning AI](https://lightning.ai) - AI cloud for building, training and deploying models with on-demand GPUs
 - [MEGA](https://mega.io/ru/) - MEGA drive, free 20GB
 - [Microsoft Azure](https://azure.microsoft.com/en-us) - Microsoft's public cloud platform: compute, storage, databases, AI services, networking; free account with always-free services and 12-month credits.
-- [Neon](https://neon.com/) - Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.
 - [Nextcloud](https://nextcloud.com/) - Open-source personal cloud: files, calendars, contacts, office, sync — self-host.
 - [OnlyDrive](https://github.com/yava-code/OnlyDrive) - Single Go binary (gd) mounts Google Drive as local drive without Cloud project/API keys; pools accounts, exposes S3/WebDAV/MCP. Wraps rclone, local web panel. Not for live DBs. Apache-2.0.
 - [Oracle Cloud Free Tier](https://www.oracle.com/cloud/free/) - Oracle program with always-free cloud services and starting credits for compute, storage, and databases.
 - [Ray](https://github.com/ray-project/ray) - Distributed AI compute engine: core distributed runtime plus libraries for training, serving, tuning and RL workloads, scales Python from laptop to cluster; Apache-2.0.
 - [SAP BTP Trial](https://www.sap.com/products/technology-platform/trial.html) - Free trial of SAP Business Technology Platform for building and testing enterprise applications and integrations.
-- [Stripe](https://stripe.com) - Online payment processing platform for internet businesses.
-- [Supabase](https://supabase.com/) - Open-source Firebase alternative: Postgres, realtime subscriptions, auth, storage, edge functions, auto-generated API. Has a generous free tier.
 - [TeraBox](https://www.terabox.com/russian) - free terabyte
 - [Terraform](https://developer.hashicorp.com/terraform) - HashiCorp infrastructure-as-code: declarative resources for clouds and services; free core, paid cloud.
 - [Vultr](https://vultr.com) - Cloud platform with compute, GPU instances and managed services
+
+## Databases
+- [Appwrite](https://github.com/appwrite/appwrite) - Open-source backend cloud for agents and developers: auth, databases, storage, functions, messaging, hosting, realtime, MCP server; Docker self-host; TypeScript; BSD-3-Clause.
+- [Convex](https://www.convex.dev) - Backend platform with database, functions, and authentication.
+- [DynamoDB](https://aws.amazon.com/dynamodb/) - Amazon non-relational DB: key-value and document model, millisecond latency at any scale, serverless with autoscale, has a forever free tier (25GB).
+- [Firebase](https://firebase.google.com) - Google platform for building and running mobile and web applications.
+- [Firestore](https://cloud.google.com/firestore/pricing) - Google non-relational document DB: realtime updates on clients, offline mode, serverless. The Firebase stack for apps. Pricing with a free quota.
+- [Neon](https://neon.com/) - Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.
+- [Supabase](https://supabase.com/) - Open-source Firebase alternative: Postgres, realtime subscriptions, auth, storage, edge functions, auto-generated API. Has a generous free tier.
 
 ## Domains
 - [Cloudflare Registrar](https://domains.cloudflare.com/) - Domains at cost + free WHOIS privacy

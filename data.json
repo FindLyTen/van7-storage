@@ -943,6 +943,30 @@
    "id": "ai_search",
    "name": "AI Search",
    "parentId": "ai"
+  },
+  {
+   "id": "infra_db",
+   "name": "Databases",
+   "emoji": "🗄️",
+   "icon": null,
+   "color": "#0ea5e9",
+   "parentId": "infra"
+  },
+  {
+   "id": "biz_pay",
+   "name": "Payments",
+   "emoji": "💳",
+   "icon": null,
+   "color": "#eab308",
+   "parentId": "biz"
+  },
+  {
+   "id": "dev_pkg",
+   "name": "Package Managers",
+   "emoji": "📦",
+   "icon": null,
+   "color": "#64748b",
+   "parentId": "dev"
   }
  ],
  "items": [
@@ -5326,7 +5350,7 @@
    "name": "Supabase",
    "desc": "Open-source Firebase alternative: Postgres, realtime subscriptions, auth, storage, edge functions, auto-generated API. Has a generous free tier.",
    "url": "https://supabase.com/",
-   "cat": "infra_cloud"
+   "cat": "infra_db"
   },
   {
    "id": "it_1790793363843",
@@ -5403,7 +5427,7 @@
    "name": "Flexprice",
    "desc": "Open-source billing infrastructure for AI/SaaS: usage-based, credits, real-time entitlements, invoices. Stripe integrations, on-prem.",
    "url": "https://flexprice.io/",
-   "cat": "biz_shop"
+   "cat": "biz_pay"
   },
   {
    "id": "it_1790793363854",
@@ -5592,7 +5616,7 @@
    "name": "Neon",
    "desc": "Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.",
    "url": "https://neon.com/",
-   "cat": "infra_cloud"
+   "cat": "infra_db"
   },
   {
    "id": "it_1791034692195",
@@ -5613,14 +5637,14 @@
    "name": "DynamoDB",
    "desc": "Amazon non-relational DB: key-value and document model, millisecond latency at any scale, serverless with autoscale, has a forever free tier (25GB).",
    "url": "https://aws.amazon.com/dynamodb/",
-   "cat": "infra_cloud"
+   "cat": "infra_db"
   },
   {
    "id": "it_1791034692198",
    "name": "Firestore",
    "desc": "Google non-relational document DB: realtime updates on clients, offline mode, serverless. The Firebase stack for apps. Pricing with a free quota.",
    "url": "https://cloud.google.com/firestore/pricing",
-   "cat": "infra_cloud"
+   "cat": "infra_db"
   },
   {
    "id": "it_1791034692199",
@@ -8318,7 +8342,7 @@
    "url": "https://github.com/wevm/mppx"
   },
   {
-   "cat": "infra_cloud",
+   "cat": "infra_db",
    "desc": "Open-source backend cloud for agents and developers: auth, databases, storage, functions, messaging, hosting, realtime, MCP server; Docker self-host; TypeScript; BSD-3-Clause.",
    "id": "it_179274388094518",
    "name": "Appwrite",
@@ -12704,14 +12728,14 @@
    "name": "Firebase",
    "desc": "Google platform for building and running mobile and web applications.",
    "url": "https://firebase.google.com",
-   "cat": "infra_cloud"
+   "cat": "infra_db"
   },
   {
    "id": "it_1793732750647309466",
    "name": "Convex",
    "desc": "Backend platform with database, functions, and authentication.",
    "url": "https://www.convex.dev",
-   "cat": "infra_cloud"
+   "cat": "infra_db"
   },
   {
    "id": "it_1793732750647460790",
@@ -12746,7 +12770,7 @@
    "name": "Stripe",
    "desc": "Online payment processing platform for internet businesses.",
    "url": "https://stripe.com",
-   "cat": "infra_cloud"
+   "cat": "biz_pay"
   },
   {
    "id": "it_1793732750648384179",
@@ -13505,112 +13529,112 @@
    "cat": "games"
   },
   {
-   "id": "1794671930221496583",
+   "id": "it_1794671930221496583",
    "name": "AWS Emulator",
    "desc": "Local emulator of AWS APIs for offline development and testing without calling AWS.",
    "url": "https://github.com/aws/aws-emulator",
    "cat": "dev_tools"
   },
   {
-   "id": "1794671930221496584",
+   "id": "it_1794671930221496584",
    "name": "NoFx",
    "desc": "AI trading terminal assistant for US stocks, commodities, forex and crypto; runs locally.",
    "url": "https://github.com/NoFxAiOS/nofx",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496585",
+   "id": "it_1794671930221496585",
    "name": "Polygon MCP",
    "desc": "MCP server for Polygon financial market data.",
    "url": "https://github.com/polygon-io/mcp_polygon",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496586",
+   "id": "it_1794671930221496586",
    "name": "Alpha Vantage MCP",
    "desc": "MCP server for Alpha Vantage financial market data.",
    "url": "https://github.com/alphavantage/alpha_vantage_mcp",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496587",
+   "id": "it_1794671930221496587",
    "name": "Yahoo Finance MCP",
    "desc": "MCP server for Yahoo Finance stock market data.",
    "url": "https://github.com/Alex2Yang97/yahoo-finance-mcp",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496588",
+   "id": "it_1794671930221496588",
    "name": "Hyperliquid Python SDK",
    "desc": "Python SDK for trading with the Hyperliquid API.",
    "url": "https://github.com/hyperliquid-dex/hyperliquid-python-sdk",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496589",
+   "id": "it_1794671930221496589",
    "name": "AI Hedge Fund",
    "desc": "AI-powered hedge fund framework for trading decisions, educational purposes.",
    "url": "https://github.com/virattt/ai-hedge-fund",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496590",
+   "id": "it_1794671930221496590",
    "name": "FinRL",
    "desc": "Financial reinforcement learning library for trading decision-making.",
    "url": "https://github.com/AI4Finance-Foundation/FinRL",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496591",
+   "id": "it_1794671930221496591",
    "name": "FinGPT",
    "desc": "Open-source financial large language models.",
    "url": "https://github.com/AI4Finance-Foundation/FinGPT",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496592",
+   "id": "it_1794671930221496592",
    "name": "Jesse",
    "desc": "Advanced crypto trading bot written in Python.",
    "url": "https://github.com/jesse-ai/jesse",
    "cat": "biz_trade"
   },
   {
-   "id": "1794671930221496593",
+   "id": "it_1794671930221496593",
    "name": "Solana Agent Kit",
    "desc": "Connect AI agents to Solana protocols, runs locally.",
    "url": "https://github.com/sendaifun/solana-agent-kit",
    "cat": "biz_crypto"
   },
   {
-   "id": "1794671930221496594",
+   "id": "it_1794671930221496594",
    "name": "Portkey",
    "desc": "AI gateway for LLM apps: observability, guardrails and prompt management.",
    "url": "https://portkey.ai/",
    "cat": "ai_api"
   },
   {
-   "id": "1794671930221496595",
+   "id": "it_1794671930221496595",
    "name": "Mira",
    "desc": "Telegram-native AI assistant.",
    "url": "https://mira.tg/",
    "cat": "ai_agents"
   },
   {
-   "id": "1794671930221496596",
+   "id": "it_1794671930221496596",
    "name": "OpenClaw",
    "desc": "Open-source AI agent that acts on your behalf via messaging apps.",
    "url": "https://openclaw.ai/",
    "cat": "ai_agents"
   },
   {
-   "id": "1794671930221496597",
+   "id": "it_1794671930221496597",
    "name": "SillyTavern",
    "desc": "Local LLM chat interface with character creation and prompt customization.",
    "url": "https://sillytavern.app/",
    "cat": "ai_local"
   },
   {
-   "id": "1794671930221496598",
+   "id": "it_1794671930221496598",
    "name": "Descript",
    "desc": "AI video and podcast editor.",
    "url": "https://descript.com/",

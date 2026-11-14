@@ -2,7 +2,7 @@
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
  "items_total": 1810,
- "categories_total": 118,
+ "categories_total": 121,
  "sections": [
   {
    "id": "ai",
@@ -125,7 +125,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 161,
+   "count": 162,
    "subsections": [
     {
      "id": "biz_crm",
@@ -148,6 +148,11 @@
      "count": 62
     },
     {
+     "id": "biz_pay",
+     "name": "Payments",
+     "count": 2
+    },
+    {
      "id": "biz_realty",
      "name": "Real Estate",
      "count": 2
@@ -155,7 +160,7 @@
     {
      "id": "biz_shop",
      "name": "Shops",
-     "count": 3
+     "count": 2
     },
     {
      "id": "biz_fund",
@@ -291,6 +296,11 @@
      "count": 57
     },
     {
+     "id": "dev_pkg",
+     "name": "Package Managers",
+     "count": 0
+    },
+    {
      "id": "dev_term",
      "name": "Terminals",
      "count": 5
@@ -412,12 +422,17 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 143,
+   "count": 142,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 43
+     "count": 35
+    },
+    {
+     "id": "infra_db",
+     "name": "Databases",
+     "count": 7
     },
     {
      "id": "infra_domain",

@@ -7,8 +7,9 @@
 - [Crypto & Wallets](#crypto-wallets) (2)
 - [Jobs](#jobs) (1)
 - [Marketing & SEO](#marketing-seo) (62)
+- [Payments](#payments) (2)
 - [Real Estate](#real-estate) (2)
-- [Shops](#shops) (3)
+- [Shops](#shops) (2)
 - [Startup Funds](#startup-funds) (10)
 - [Tenders & Procurement](#tenders-procurement) (1)
 - [Trading](#trading) (64)
@@ -97,12 +98,15 @@
 - [XOutlier](https://xoutlier.com) - Chrome extension for X (Twitter) research: ranks top organic outlier posts on a profile over 180/365 days, filters boosted ads, exports to AI/CSV/JSON; local.
 - [YouTube MCP](https://github.com/pauling-ai/youtube-mcp-server) - Community YouTube MCP with 40 tools: upload, thumbnails, playlists, comments, Analytics; free, Google OAuth; official Data API underneath.
 
+## Payments
+- [Flexprice](https://flexprice.io/) - Open-source billing infrastructure for AI/SaaS: usage-based, credits, real-time entitlements, invoices. Stripe integrations, on-prem.
+- [Stripe](https://stripe.com) - Online payment processing platform for internet businesses.
+
 ## Real Estate
 - [AtHome Japan](https://www.athome.co.jp/) - Japan's largest real estate database
 - [Micro Real Estate](https://github.com/microrealestate/microrealestate) - Free rental property management for landlords: apartments, tenants, agreements from templates, rent tracking, tenant communication docs.
 
 ## Shops
-- [Flexprice](https://flexprice.io/) - Open-source billing infrastructure for AI/SaaS: usage-based, credits, real-time entitlements, invoices. Stripe integrations, on-prem.
 - [HStore](https://hstore.site/) - Store of digital goods and keys
 - [TaoBao](https://www.taobao.com/) - Giant Chinese marketplace
 
