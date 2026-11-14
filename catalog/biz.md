@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) ← | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 201**
+
 ## Contents
 - [CRM](#crm) (13)
 - [Crypto & Wallets](#crypto-wallets) (10)
@@ -29,6 +33,7 @@
 - [Plane](https://plane.so) - Open-source project and issue tracker with cycles, modules and a self-hosted option.
 - [Salesforce Developer Edition](https://developer.salesforce.com/signup) - Free Salesforce developer environment for building and testing CRM apps with sample data and APIs.
 - [Twenty](https://twenty.com/) - Open-source CRM for modern teams with a customizable data model, layouts, automations, permissions, workflow engine and AI chat assistant, extendable with code. Self-hostable or hosted.
+↑ [back to top](#)
 
 ## Crypto & Wallets
 - [Alchemy](https://www.alchemy.com) - Blockchain developer platform: RPC nodes, enhanced APIs, webhooks and smart contract tooling.
@@ -41,9 +46,11 @@
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connect AI agents to Solana protocols, runs locally.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
 - [The Graph](https://thegraph.com) - Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.
+↑ [back to top](#)
 
 ## Jobs
 - [openradar](https://github.com/MikhailSagalaev/openradar) - Open base of job vacancies and freelance orders from boards, RSS and Telegram; self-hosted shared hub with browser extension, MCP server and Python SDK.
+↑ [back to top](#)
 
 ## Marketing & SEO
 - [Ahrefs](https://ahrefs.com/) - SEO platform on own web index: Site/Keywords Explorer, Rank Tracker, Site Audit, Content Explorer, Brand Radar for AI-chatbot visibility. Free tools + AI Visibility Checker; core paid.
@@ -108,6 +115,7 @@
 - [X MCP](https://github.com/xdevplatform/xMCP) - Official X (Twitter) MCP: read/search + posting; free tier ~500 posts/mo write, Basic $200/mo; X developer account; official.
 - [XOutlier](https://xoutlier.com) - Chrome extension for X (Twitter) research: ranks top organic outlier posts on a profile over 180/365 days, filters boosted ads, exports to AI/CSV/JSON; local.
 - [YouTube MCP](https://github.com/pauling-ai/youtube-mcp-server) - Community YouTube MCP with 40 tools: upload, thumbnails, playlists, comments, Analytics; free, Google OAuth; official Data API underneath.
+↑ [back to top](#)
 
 ## Payments
 - [Adyen](https://www.adyen.com) - Enterprise payment platform: online and in-person payments, risk checks and unified reporting APIs.
@@ -125,15 +133,18 @@
 - [Recurly](https://recurly.com) - Subscription management and recurring billing platform with a REST API and hosted pages.
 - [Square Developers](https://developer.squareup.com) - Square developer platform: Payments, Orders, Catalog and Terminal APIs with SDKs and sandbox.
 - [Stripe](https://stripe.com) - Online payment processing platform for internet businesses.
+↑ [back to top](#)
 
 ## Real Estate
 - [AtHome Japan](https://www.athome.co.jp/) - Japan's largest real estate database
 - [Micro Real Estate](https://github.com/microrealestate/microrealestate) - Free rental property management for landlords: apartments, tenants, agreements from templates, rent tracking, tenant communication docs.
+↑ [back to top](#)
 
 ## Shops
 - [HStore](https://hstore.site/) - Store of digital goods and keys
 - [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
 - [TaoBao](https://www.taobao.com/) - Giant Chinese marketplace
+↑ [back to top](#)
 
 ## Startup Funds
 - [500.co](https://500.co/) - A global VC fund with offices around the world
@@ -146,9 +157,11 @@
 - [SMERGERS](https://www.smergers.com/) - online platform that connects owners of small and medium-sized businesses with investors, buyers and M&A advisors around the world
 - [Wellfound](https://wellfound.com/) - startup jobs and AI recruiting platform; post jobs and hire talent; for startups and job seekers; free and paid
 - [YCombinator](https://www.ycombinator.com/) - Legendary accelerator: Airbnb, Dropbox, Stripe came out of here
+↑ [back to top](#)
 
 ## Tenders & Procurement
 - [MTender](https://mtender.gov.md/ru/tenders) - Moldova's public procurement: tenders, auctions and contracts in open access
+↑ [back to top](#)
 
 ## Trading
 - [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) - Agentic Commerce Protocol: OpenAI and Stripe open standard connecting buyers, AI agents and merchants for checkout, payment handlers and orders; spec, RFCs; Apache-2.0.
@@ -229,6 +242,7 @@
 - [Yahoo Finance MCP](https://github.com/Alex2Yang97/yahoo-finance-mcp) - MCP server for Yahoo Finance stock market data.
 - [yfinance](https://github.com/ranaroussi/yfinance) - Python library for downloading Yahoo Finance market data: quotes, options, fundamentals — the standard for trading scripts and backtests.
 - [ZeroSum](https://zerosum.so/) - crypto and prediction markets: analytics, copy trading, portfolios
+↑ [back to top](#)
 
 ## Other
 - [Actual Budget](https://github.com/actualbudget/actual) - a local budget tracker with sync: finance tracking without clouds and subscriptions
@@ -237,3 +251,4 @@
 - [OpenProfit](https://openprofit.dev/) - Open-source app that puts revenue next to OpenAI, Vercel, and other bills, showing profit per app and tax figures.
 - [OpenProject](https://www.openproject.org/) - Open-source project management with task management, Gantt charts, boards, and team collaboration.
 - [Wallos](https://github.com/ellite/Wallos) - Self-hosted subscription tracker: recurring payments, categories, multi-currency with FX, stats, notifications (Telegram/Discord/email/gotify), OIDC, AI savings recommendations.
+↑ [back to top](#)

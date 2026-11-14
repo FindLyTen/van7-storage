@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) ← | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 170**
+
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (3)
@@ -21,11 +25,13 @@
 - [Public APIS](https://github.com/public-apis/public-apis) - The most complete catalog of public APIs
 - [RapidAPI](https://rapidapi.com/) - API marketplace to discover, test and subscribe to thousands of APIs from one account; freemium.
 - [Swagger](https://swagger.io/) - OpenAPI toolset: spec editor, codegen, UI documentation for REST APIs; free open-source tools plus paid hub.
+↑ [back to top](#)
 
 ## Data Recovery
 - [DataRecover](https://datarecover.ikramov.pro/) - search and recovery of data from flash drives, memory cards, raw volumes and disk images
 - [Duplicacy](https://github.com/gilbertchen/duplicacy) - Cross-platform backup with deduplication: incremental snapshots, encryption, lots of backends (S3, Mega, clouds).
 - [Restic](https://restic.net) - Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.
+↑ [back to top](#)
 
 ## Developer Tools
 - [Apache JMeter](https://jmeter.apache.org) - Apache load testing tool for web, API and database performance tests with GUI and CLI modes.
@@ -94,6 +100,7 @@
 - [Unleash](https://www.getunleash.io) - Feature flag service with an open-source core, gradual rollouts and A/B experimentation.
 - [uv](https://docs.astral.sh/uv/) - Rust-based Python package and project manager that replaces pip, venv and pip-tools.
 - [Vite](https://vite.dev) - Fast frontend build tool and development server.
+↑ [back to top](#)
 
 ## Editors
 - [ADCode](https://adcode.bluethenics.com/versions) - Free AI code editor: chat, helper agents, tools, preview, automations, AGENTS.md support; Windows/Linux deb/AppImage/Store; Apache-2.0.
@@ -156,6 +163,7 @@
 - [Visual Studio Code](https://code.visualstudio.com/) - Microsoft free source-code editor: IntelliSense, debugging, Git integration, extensions marketplace; Windows/macOS/Linux.
 - [Vitest](https://vitest.dev) - Vite-powered JavaScript test runner with Jest-compatible API, coverage and snapshots.
 - [Zed](https://zed.dev/) - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.
+↑ [back to top](#)
 
 ## Package Managers
 - [Chocolatey](https://chocolatey.org) - Package manager for Windows that wraps installers and scripts into installable packages.
@@ -166,6 +174,7 @@
 - [pnpm](https://pnpm.io) - Fast, disk-efficient package manager for JavaScript with strict node_modules layout.
 - [PyPI](https://pypi.org) - The Python Package Index: official repository for publishing and installing Python packages.
 - [Yarn](https://yarnpkg.com) - JavaScript package manager with workspaces, offline cache and deterministic installs.
+↑ [back to top](#)
 
 ## Terminals
 - [Calyx](https://github.com/yuuichieguchi/Calyx) - Native macOS terminal built on Ghostty for running and supervising coding agents in parallel
@@ -173,6 +182,7 @@
 - [Tabby](https://tabby.sh/) - Free open source SSH, local and Telnet terminal emulator
 - [Warp](https://warp.dev) - AI-powered terminal and agentic development environment for software teams.
 - [Wave Terminal](https://www.waveterm.dev/) - Open source AI-native terminal with file previews, remote file editing and built-in browser
+↑ [back to top](#)
 
 ## Visualization
 - [Apache Superset](https://superset.apache.org) - Open-source BI platform for exploring and visualising data with SQL Lab, dashboards and many chart types.
@@ -185,6 +195,7 @@
 - [sanity](https://github.com/milanofthe/sanity) - Visual repo monitor: files as zoomable canvas panels, live green/red change highlights. Replays git history commit-by-commit, exports MP4. Shows what coding agent is touching.
 - [ToolJet](https://github.com/tooljet/tooljet) - Open-source low-code for internal tools: drag-and-drop UI on top of DBs/APIs, 50+ integrations, JS extensions. Can be self-hosted.
 - [TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/) - Open-source library for fast financial charts in the browser with a small footprint.
+↑ [back to top](#)
 
 ## Other
 - [500.tools](https://500.tools/) - curated list of 500 best tools; for everyone; free
@@ -197,3 +208,4 @@
 - [Superplane](https://superplane.com/) - Platform for an internal developer platform / event-driven automation of dev processes.
 - [twelve.tools](https://twelve.tools/) - curated list of 12 best tools; updated daily; for everyone; free
 - [Vercel AI SDK](https://github.com/vercel/ai) - The AI Toolkit for TypeScript: unified API for text generation, structured output, tool calling and agent loops across providers, with React and Next.js UI primitives.
+↑ [back to top](#)

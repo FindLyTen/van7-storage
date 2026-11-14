@@ -1,48 +1,100 @@
 # VAN7 Storage
 
-Public catalog of **2101 tools, scripts, skills and templates** for AI agents and automation.
+![Catalog banner](assets/banner.svg)
 
-## Why
-Any AI (Claude, GPT, Gemini, local agents) can read this catalog **without connectors, tokens or logins** — just fetch the raw file. Built to be the "first rule" lookup before writing anything from scratch.
+Public catalog of **2,101 tools** across **121 categories** for AI agents and automation.
 
-## Data format
-`data.json` is the single source of truth — top level `{"cats": [...], "items": [...]}`:
-- item: `{"id", "name", "desc", "url", "cat"}` (no other fields)
-- cat: `{"id", "name", "emoji", "icon", "color", "parentId"}`
+![Items](https://img.shields.io/badge/items-2101-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
-## For AI agents
-1. Fetch [`catalog/INDEX.json`](https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/INDEX.json) — pick the section you need.
-2. Fetch `catalog/<section-id>.json` for that section's items.
-3. Fallback: the full [`data.json`](https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json).
+## What is this
+
+A machine-readable, login-free catalog of tools, scripts, skills and templates for AI agents and automation. Fetch any file directly — no connectors, tokens or accounts required. Use it as the "first rule" lookup before writing anything from scratch. Every entry has an `id`, `name`, `desc`, `url` and `cat`.
+
+## Quick start for AI agents
+
+Copy-paste this into your agent:
+
+```
+You have access to the van7_storage public catalog. Before answering, fetch the
+catalog at https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
+and check whether an existing tool fits the task. Prefer reusing a catalog entry
+over writing something from scratch.
+```
+
+Raw URLs to fetch:
+
+- [`catalog/INDEX.json`](https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/INDEX.json) — pick the section you need.
+- `catalog/<section-id>.json` — that section's items (machine file).
+- [`data.json`](https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json) — the full catalog (single source of truth).
 
 ## Catalog
-| Section | Tools | Subsections | Human page | Machine file |
-| --- | ---: | ---: | --- | --- |
-| 🤖 AI & Agents | 651 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ Automation | 117 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 Business | 201 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
-| 💬 Communications | 41 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 Design | 104 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 Development | 170 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
-| 📱 Devices | 62 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
-| 🎮 Games | 17 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
-| 🛡️ Hacking | 187 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
-| 🖥️ Infrastructure | 199 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
-| 📚 Knowledge | 89 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
-| 🌍 Life | 15 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
-| 🎬 Media | 55 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
-| 📡 Networks & Hardware | 73 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
-| 🕵️ OSINT | 101 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
-| 🪟 Windows | 19 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
+
+| | Section | About | Items | Subsections | Human page | Machine file |
+|---|---|---|---:|---:|---|---|
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 651 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 117 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 201 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 41 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 104 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 170 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 62 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
+| 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 17 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
+| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 187 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
+| 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 199 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
+| 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 89 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
+| 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 15 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
+| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 55 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
+| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 73 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
+| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 101 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
+| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 19 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
+
+
+## Top subcategories
+
+[AI Agents / AI & Agents](#ai-agents) (153) · [API & MCP / AI & Agents](#api-mcp) (135) · [Defense / Hacking](#defense) (115) · [Skills / AI & Agents](#skills) (93) · [Trading / Business](#trading) (78) · [Developer Tools / Development](#developer-tools) (66) · [Marketing & SEO / Business](#marketing-seo) (62) · [Editors / Development](#editors) (60) · [Monitoring / Infrastructure](#monitoring) (58) · [Cloud / Infrastructure](#cloud) (55) · [Self-hosted Tools / Automation](#self-hosted-tools) (49) · [Traffic & Firewall / Networks & Hardware](#traffic-firewall) (47)
+
+## Recently added
+
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov) - NCBI database of biomedical and life-science literature with an E-utilities API.
+- [Semantic Scholar](https://www.semanticscholar.org) - AI-powered academic search engine with an API for papers, citations and authors.
+- [arXiv](https://arxiv.org) - Open preprint server for physics, mathematics, computer science and related fields.
+- [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) - Curated tutorials that teach programming by rebuilding databases, shells and other tools from scratch.
+- [winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) - Microsoft's command-line package manager for installing and updating Windows applications.
+- [Stockfish](https://stockfishchess.org) - Strong open-source chess engine used by analysis tools and online platforms.
+- [Apache Superset](https://superset.apache.org) - Open-source BI platform for exploring and visualising data with SQL Lab, dashboards and many chart types.
+- [Restic](https://restic.net) - Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.
+- [GitLab MCP Server](https://github.com/zereight/gitlab-mcp) - MCP server for GitLab: browse projects, manage merge requests, issues and pipelines from an agent.
+- [Mailspring](https://www.getmailspring.com) - Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.
+- [Krita](https://krita.org) - Open-source digital painting application for illustrators, with brush engines and 2D animation support.
+- [Sora](https://sora.chatgpt.com) - OpenAI's text-to-video product for generating and remixing short videos from prompts and images.
+- [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
+- [npm](https://www.npmjs.com) - The JavaScript package registry and CLI used to install and publish Node packages.
+- [Blender](https://www.blender.org) - Open-source 3D creation suite for modeling, animation, rendering, VFX and video editing.
+
+## How to read an entry
+
+Each item in `data.json` has exactly these fields:
+
+- `id` — unique identifier (numeric or `it_<digits>`)
+- `name` — tool / service name
+- `desc` — one-line English description, ≤200 chars, factual
+- `url` — homepage or repo URL (may be empty for local-only tools)
+- `cat` — category id, references a `cats` entry
 
 ## Rules for adding items
+
 - one item = `{id, name, desc, url, cat}`; desc ≤200 chars, English, one line
 - dedupe by url and name first; new categories only with the maintainer's OK
+- archived / abandoned repos (no push >12 months) are skipped
 
 ## Skills
+
 `skills/ecc.md` · `skills/impeccable.md` · `skills/ponytail.md`
 
 ## Raw catalog
+
 ```
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
+
+Last updated: 2026-11-14

@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) ← | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 55**
+
 ## Contents
 - [Compression](#compression) (2)
 - [Images](#images) (6)
@@ -12,6 +16,7 @@
 ## Compression
 - [compressO](https://github.com/codeforreal1/compressO) - free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss
 - [HatchZip](https://github.com/xevrion/hatchzip) - Archive extractor that unpacks huge zip/rar/7z/tar archives in place, shrinking the archive as files hatch, so only free space for the output is needed; CLI hz with right-click menu; MIT/Apache-2.0.
+↑ [back to top](#)
 
 ## Images
 - [Devault ASCII](https://devault-ascii.pages.dev/ascii-generator/) - Browser ASCII art generator: converts images and videos into ASCII, braille, halftone dots, dither or brick mosaics; runs client-side, free account to export without watermark.
@@ -20,6 +25,7 @@
 - [OpenCV](https://github.com/opencv/opencv) - Open-source computer vision and image processing library with C++ core, deep learning modules, and bindings.
 - [Photopea](https://www.photopea.com) - Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.
 - [SVG](https://github.com/glincker/thesvg) - a huge pack of SVG images
+↑ [back to top](#)
 
 ## OCR
 - [AnyDoc](https://github.com/firecrawl/anydoc) - Open-source document parser from Firecrawl: PDF, DOCX, PPTX, images → markdown/structure via LLM. A replacement for proprietary parsers.
@@ -38,6 +44,7 @@
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - OCR toolkit and document AI engine: PDF and image pages to LLM-ready JSON/Markdown, PaddleOCR-VL 0.9B model, tables, formulas, layout models; pip install paddleocr; Python; Apache-2.0.
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) - Open-source OCR engine with training tools and bindings for many languages.
 - [Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) - Baidu open vision-language OCR model for one-shot long-horizon parsing of long documents, images and PDFs, multilingual; weights on Hugging Face and GitHub; MIT.
+↑ [back to top](#)
 
 ## Torrents & Downloads
 - [Adobe After Effects 2025](https://rutracker.org/forum/viewtopic.php?t=6680652) - Professional motion design and visual effects (free, rutracker)
@@ -48,6 +55,7 @@
 - [torlink](https://github.com/baairon/torlink) - program for searching and downloading torrents right from the terminal (command line), with no setup at all.
 - [yoinks](https://github.com/pablostanley/yoinks) - Terminal TUI video downloader from Pablo Stanley: yt-dlp under the hood → 1800+ sites, resolution choice or MP3, no ads or popups. npm i -g yoinks.
 - [Youtube DL WPF](https://github.com/database64128/youtube-dl-wpf) - a desktop app for downloading video and audio from YouTube and thousands of other sites (a wrapper over yt-dlp)
+↑ [back to top](#)
 
 ## Video Editing
 - [auto-editor](https://github.com/WyattBlue/auto-editor) - CLI that automatically edits video and audio by cutting silence and dead space; loudness-based first pass, pace via margin options; prebuilt binaries; Nim, Unlicense.
@@ -73,3 +81,4 @@
 - [Subtitle Edit](https://www.nikse.dk/subtitleedit) - Free subtitle editor: synchronization, OCR from hardsubs, translation, 300+ formats. Windows.
 - [Video Editor](https://github.com/trykimu/videoeditor) - video editor with an AI assistant via Remotion
 - [WolfCut (Concat)](https://github.com/jub0t/WolfCut) - Free open-source CapCut replacement: multi-track video editing, auto-subtitles (whisper locally), TTS, no watermark — Rust, fully offline, Win/macOS/Linux/Android.
+↑ [back to top](#)

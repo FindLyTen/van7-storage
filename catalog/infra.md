@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) ← | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 199**
+
 ## Contents
 - [Cloud](#cloud) (55)
 - [Databases](#databases) (21)
@@ -66,6 +70,7 @@
 - [TeraBox](https://www.terabox.com/russian) - free terabyte
 - [Terraform](https://developer.hashicorp.com/terraform) - HashiCorp infrastructure-as-code: declarative resources for clouds and services; free core, paid cloud.
 - [Vultr](https://vultr.com) - Cloud platform with compute, GPU instances and managed services
+↑ [back to top](#)
 
 ## Databases
 - [Amazon S3](https://aws.amazon.com/s3) - AWS object storage with lifecycle policies, versioning and SDKs for every language.
@@ -89,6 +94,7 @@
 - [Turso](https://turso.tech) - Managed SQLite database platform with embedded replicas and per-tenant databases.
 - [Typesense](https://typesense.org) - Open-source typo-tolerant search engine and vector store, self-hostable or cloud.
 - [Valkey](https://valkey.io) - Open-source Redis fork under the Linux Foundation, in-memory key-value store.
+↑ [back to top](#)
 
 ## Domains
 - [Cloudflare Registrar](https://domains.cloudflare.com/) - Domains at cost + free WHOIS privacy
@@ -104,6 +110,7 @@
 - [Porkbun](https://porkbun.com/) - Cheap domains without hidden fees
 - [Spaceship](https://www.spaceship.com/) - Domain registrar and related services
 - [Tldes](https://tldes.com/cheapest-domains) - price comparer for specific domains
+↑ [back to top](#)
 
 ## Hosting
 - [Azure Static Web Apps](https://azure.microsoft.com/en-us/products/app-service/static) - Azure hosting for static frontends with integrated APIs, auth and global distribution.
@@ -132,6 +139,7 @@
 - [Val Town](https://www.val.town) - Platform for writing and deploying small TypeScript or Python functions with cron and HTTP triggers.
 - [Vercel](https://vercel.com/) - Hosting for frontend and serverless functions with auto-deploy from Git
 - [Wispbyte](https://wispbyte.com/client/) - Free game server hosting: Minecraft, Rust, etc.
+↑ [back to top](#)
 
 ## Monitoring
 - [AKIPS](https://www.akips.com/) - Network monitoring at scale: 1-second polling, traps, syslog, no-charge for small networks; paid tiers.
@@ -192,6 +200,7 @@
 - [VictoriaMetrics](https://victoriametrics.com) - Fast, cost-efficient Prometheus-compatible time-series database and monitoring stack.
 - [Zabbix](https://www.zabbix.com/) - powerful IT infrastructure monitoring
 - [Zenoss](https://www.zenoss.com/) - Enterprise IT monitoring with application-aware analytics; paid SaaS (service moved to Virtana).
+↑ [back to top](#)
 
 ## VPS
 - [Agent Vault](https://github.com/Infisical/agent-vault) - Credential broker by Infisical: agents route HTTP through it and never hold real secrets; placeholders swapped on outbound requests, egress filtering, request logging, pluggable stores; Go.
@@ -220,3 +229,4 @@
 - [MobaXTerm](https://mobaxterm.mobatek.net/download-home-edition.html) - SSH manager, terminal, VPS file manager
 - [PatchMon](https://github.com/PatchMon/PatchMon) - Monitoring of vulnerabilities in WordPress plugins and themes
 - [RS top](https://github.com/ruiiiijiiiiang/rs-top) - TUI monitor of Linux server resources in real time
+↑ [back to top](#)

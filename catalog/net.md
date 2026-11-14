@@ -2,6 +2,10 @@
 
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
+[↑ README](README.md) | [🤖 AI & Agents](catalog/ai.md) | [⚙️ Automation](catalog/auto.md) | [💼 Business](catalog/biz.md) | [💬 Communications](catalog/chat.md) | [🎨 Design](catalog/design.md) | [💻 Development](catalog/dev.md) | [📱 Devices](catalog/devices.md) | [🎮 Games](catalog/games.md) | [🛡️ Hacking](catalog/hack.md) | [🖥️ Infrastructure](catalog/infra.md) | [📚 Knowledge](catalog/edu.md) | [🌍 Life](catalog/life.md) | [🎬 Media](catalog/media.md) | [📡 Networks & Hardware](catalog/net.md) ← | [🕵️ OSINT](catalog/osint.md) | [🪟 Windows](catalog/win.md)
+
+**Items in this section: 73**
+
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (10)
 - [Remote Access](#remote-access) (7)
@@ -20,6 +24,7 @@
 - [SigDigger](https://github.com/BatchDrake/SigDigger) - digital analyzer with a graphical interface, designed for analyzing and decoding unknown radio signals
 - [System Informer](https://github.com/winsiderss/systeminformer) - powerful task manager for Windows. Shows processes, network connections, CPU/memory load in much more detail than the standard task manager. Useful for finding suspicious processes
 - [Ubertooth](https://greatscottgadgets.com/ubertoothone/) - Open-source 2.4 GHz Bluetooth/ISM development platform for experimentation and sniffing; Great Scott Gadgets; hardware purchase.
+↑ [back to top](#)
 
 ## Remote Access
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) - Creates outbound-only tunnels that expose local services without opening ports.
@@ -29,6 +34,7 @@
 - [TigerVNC](https://github.com/TigerVNC/tigervnc/releases/tag/v1.16.2) - Classic VNC server for Linux remote desktop
 - [Tor Browser](https://www.torproject.org) - Privacy-focused browser that routes traffic through the Tor network.
 - [ZeroTier](https://www.zerotier.com) - Software-defined networking that creates virtual Layer 2 networks between devices.
+↑ [back to top](#)
 
 ## Traffic & Firewall
 - [Ad Guard Home](https://github.com/AdguardTeam/Adguardhome) - Ad blocking at the provider level
@@ -78,6 +84,7 @@
 - [VyOS](https://vyos.dev/) - Open-source network OS: routing, firewall, VPN on x86 and cloud; free rolling release plus paid LTS; GPL.
 - [WireGuard](https://www.wireguard.com/) - Modern fast VPN with small codebase and cryptokey routing; in-kernel since Linux 5.6; free, GPL/MIT mix.
 - [Wireshark](https://github.com/wireshark/wireshark) - Standard network traffic analyzer: deep dissection of hundreds of protocols, live capture, filters, follow stream. Detail view of any packet.
+↑ [back to top](#)
 
 ## Wi-Fi
 - [Aircrack-ng](https://www.aircrack-ng.org/) - Suite to assess Wi-Fi security: capture, inject, crack WEP/WPA keys; free, GPL; for authorized auditing only.
@@ -88,6 +95,8 @@
 - [Reaver](https://github.com/t6x/reaver-wps-fork-t6x) - WPS PIN brute-force tool for wireless audits (fork with pixie-dust); free, GPL; for authorized auditing only.
 - [WiFiSpace](https://wifispc.com/) - a map of Wi-Fi points with passwords around the world, added by users
 - [Wifite](https://github.com/derv82/wifite2) - Automates wireless auditing: attacks against WPS, WPA handshakes using aircrack/reaver tools; Python; free, GPL; for authorized auditing.
+↑ [back to top](#)
 
 ## Other
 - [AT Protocol](https://atproto.com/) - Open social network protocol (the basis of Bluesky): federated identity, feeds on the subscriber's algorithms, PDS hosting. SDK, docs.
+↑ [back to top](#)
