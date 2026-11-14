@@ -97,6 +97,7 @@
 {"id":144,"name":"Transition Dev","url":"https://transitions.dev","desc":"beautiful animations and motion for websites","cat":"design_anim"},
 {"id":206,"name":"UIBall","url":"https://uiball.com/ldrs/","desc":"loading animations, etc.","cat":"design_anim"},
 {"id":"it_17902579808782","name":"3DIcon","url":"https://github.com/samyost1/3dicon","desc":"Generator of 3D icons/illustrations from a prompt — a quick way to make visuals for landing pages and UI.","cat":"design_3d"},
+{"id":"it_1794671930221496889","name":"Blender","url":"https://www.blender.org","desc":"Open-source 3D creation suite for modeling, animation, rendering, VFX and video editing.","cat":"design_3d"},
 {"id":"it_17929462201873","name":"Dioramas","url":"https://github.com/blendi-remade/dioramas","desc":"Free open-source framework for cinematic interactive 3D websites: the 3D scene is the page, AI-generated hero assets (image-to-3D), real lighting, choreographed camera; 20 example sites; JavaScript.","cat":"design_3d"},
 {"id":"it_1794671930221496863","name":"FreeCAD","url":"https://www.freecad.org","desc":"Open-source parametric 3D CAD modeler for mechanical design and engineering.","cat":"design_3d"},
 {"id":"it_17939144453265","name":"MCP for Blender","url":"https://github.com/ahujasid/mcp-for-blender","desc":"Community MCP plugin to control Blender 3D with any LLM: modeling, materials, assets, AI model generation. Not affiliated with Blender Foundation.","cat":"design_3d"},

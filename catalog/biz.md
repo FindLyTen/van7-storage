@@ -9,7 +9,7 @@
 - [Marketing & SEO](#marketing-seo) (62)
 - [Payments](#payments) (15)
 - [Real Estate](#real-estate) (2)
-- [Shops](#shops) (2)
+- [Shops](#shops) (3)
 - [Startup Funds](#startup-funds) (10)
 - [Tenders & Procurement](#tenders-procurement) (1)
 - [Trading](#trading) (78)
@@ -132,6 +132,7 @@
 
 ## Shops
 - [HStore](https://hstore.site/) - Store of digital goods and keys
+- [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
 - [TaoBao](https://www.taobao.com/) - Giant Chinese marketplace
 
 ## Startup Funds

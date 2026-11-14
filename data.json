@@ -15648,6 +15648,34 @@
    "desc": "Open-source digital painting application for illustrators, with brush engines and 2D animation support.",
    "url": "https://krita.org",
    "cat": "media_img"
+  },
+  {
+   "id": "it_1794671930221496886",
+   "name": "Sora",
+   "desc": "OpenAI's text-to-video product for generating and remixing short videos from prompts and images.",
+   "url": "https://sora.chatgpt.com",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_1794671930221496887",
+   "name": "Paystack",
+   "desc": "African payments API for cards, transfers, subscriptions and virtual accounts.",
+   "url": "https://paystack.com",
+   "cat": "biz_shop"
+  },
+  {
+   "id": "it_1794671930221496888",
+   "name": "npm",
+   "desc": "The JavaScript package registry and CLI used to install and publish Node packages.",
+   "url": "https://www.npmjs.com",
+   "cat": "dev_pkg"
+  },
+  {
+   "id": "it_1794671930221496889",
+   "name": "Blender",
+   "desc": "Open-source 3D creation suite for modeling, animation, rendering, VFX and video editing.",
+   "url": "https://www.blender.org",
+   "cat": "design_3d"
   }
  ]
 }

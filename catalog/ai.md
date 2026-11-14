@@ -7,7 +7,7 @@
 - [AI Agents](#ai-agents) (153)
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (5)
-- [AI Video](#ai-video) (41)
+- [AI Video](#ai-video) (42)
 - [API & MCP](#api-mcp) (135)
 - [Avatars & Deepfakes](#avatars-deepfakes) (4)
 - [CLI Tools](#cli-tools) (31)
@@ -288,6 +288,7 @@
 - [Pika](https://experiment.pika.art/directors-suite) - AI tool for creating videos that works as an agent. You just write by text or voice, and it comes up with the concept, characters, storyboard on its own and generates clips that can then be assembled on a timeline
 - [Runway](https://runway.com) - Generative video platform with text-to-video, image-to-video, editing and VFX model APIs.
 - [SeeCut](https://github.com/YeJe-cpu/SeeCut) - AI skill for auto-editing talking heads: digital human/person → a short dynamic video. The agent cuts, renders and checks its own work via Gemini itself, up to 3 self-improvement iterations.
+- [Sora](https://sora.chatgpt.com) - OpenAI's text-to-video product for generating and remixing short videos from prompts and images.
 - [Video Edit MCP](https://github.com/Aditya2755/video-edit-mcp) - MCP server for video and audio editing: trim, merge, crop, resize, overlays, text and video overlays, format conversion, audio operations; works with Claude Desktop and Cursor; Python, MIT.
 - [VideoSOS](https://github.com/timoncool/videosos) - AI video studio: text/image-to-video, lip sync, voice, music, upscale via OpenRouter/fal/Runware plus multitrack NLE timeline; Rust+Tauri desktop app with MCP server; MIT.
 - [ViMax](https://github.com/hkuds/vimax) - All-in-one agentic video generation: director, screenwriter, producer and video generator in one pipeline; it breaks the task down and assembles the clip on its own.
