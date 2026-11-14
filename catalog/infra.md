@@ -3,16 +3,23 @@
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
 ## Contents
-- [Cloud](#cloud) (35)
-- [Databases](#databases) (7)
+- [Cloud](#cloud) (49)
+- [Databases](#databases) (16)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (14)
 - [Monitoring](#monitoring) (48)
 - [VPS](#vps) (25)
 
 ## Cloud
+- [Airbyte](https://airbyte.com) - Open-source data integration platform with connectors for moving data into warehouses.
+- [Aiven](https://aiven.io) - Managed open-source data services: PostgreSQL, Kafka, Redis, OpenSearch and ClickHouse.
+- [Algolia](https://www.algolia.com) - Hosted search and retrieval API with typo tolerance, faceting and vector search.
 - [Alibaba Cloud Free](https://www.alibabacloud.com/en/free) - Alibaba Cloud free trial program with trial credits and free usage of selected cloud products.
 - [Ansible](https://www.ansible.com/) - Red Hat agentless automation: playbooks for config management and deployments over SSH; free, GPL.
+- [Apache Airflow](https://airflow.apache.org) - Workflow scheduler for data pipelines defined as Python DAGs, with a rich operator ecosystem.
+- [Apache Kafka](https://kafka.apache.org) - Distributed event streaming platform for high-throughput publish-subscribe and stream processing.
+- [Argo CD](https://argo-cd.readthedocs.io) - Declarative GitOps continuous delivery controller for Kubernetes applications.
+- [Argo Workflows](https://argo-workflows.readthedocs.io) - Container-native workflow engine for orchestrating parallel jobs on Kubernetes.
 - [AWS CLI](https://aws.amazon.com/cli/) - Official command-line tool to manage AWS services; free tool, AWS usage costs apply.
 - [AWS Free Tier](https://aws.amazon.com/free/) - AWS free tier program with free usage of core cloud services and trial offers for new accounts.
 - [AWS Lambda](https://aws.amazon.com/lambda/) - Amazon serverless functions: event-driven code without servers, pay per millisecond of execution. Cheap for small tasks, 15 min limits.
@@ -24,23 +31,30 @@
 - [Cloudflare Workers](https://www.cloudflare.com/products/workers/) - Serverless code on Cloudflare edge nodes worldwide: JS/TS/Python/WASM, no cold starts, KV/R2/D1 nearby. 100k requests/day free.
 - [CloudFront](https://aws.amazon.com/cloudfront/) - Amazon CDN: caching static files/video across 600+ points of presence, lambda@edge for logic at the edge. The basis of content delivery in AWS.
 - [CoreWeave](https://coreweave.com) - AI cloud platform with NVIDIA GPU infrastructure for training and inference
+- [Dagster](https://dagster.io) - Data orchestrator for building, scheduling and observing asset-based pipelines.
 - [DCDATA](https://www.dcdata.ai/) - Decentralized decarbonized compute cloud built from solar plus battery compute nodes
 - [DigitalOcean](https://digitalocean.com) - Cloud platform with compute, GPU instances and managed services
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
 - [DriveBase](https://github.com/drivebase/drivebase) - all my clouds managed in one place
+- [Flux CD](https://fluxcd.io) - GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.
 - [GMI Cloud](https://gmicloud.ai) - AI cloud for GPU compute, inference and agents on NVIDIA infrastructure
 - [Google Cloud Free](https://cloud.google.com/free) - Google Cloud free trial and always-free tier with credits and limited usage of core products.
 - [Google Cloud SDK](https://cloud.google.com/sdk) - CLI tools and libraries for Google Cloud (gcloud, gsutil, bq); free tool, GCP usage costs apply.
 - [Google Compute Engine](https://cloud.google.com/products/compute) - Google Cloud virtual machines: per-second billing, preemptible instances at up to 90% discount, free egress tier of 200GB. A VPS in the Google cloud.
 - [IBM Cloud Free Tier](https://www.ibm.com/products/cloud/free) - IBM Cloud account tier with always-free products and a starting credit for paid services.
 - [Jenkins](https://www.jenkins.io/) - Self-hosted automation server: CI/CD pipelines with plugin ecosystem; free, MIT.
+- [K3s](https://k3s.io) - Lightweight certified Kubernetes distribution packaged as a single binary for edge and small servers.
 - [Kubernetes](https://kubernetes.io/) - Container orchestration: scheduling, scaling, self-healing, service discovery; free, CNCF project.
 - [Lightning AI](https://lightning.ai) - AI cloud for building, training and deploying models with on-demand GPUs
 - [MEGA](https://mega.io/ru/) - MEGA drive, free 20GB
 - [Microsoft Azure](https://azure.microsoft.com/en-us) - Microsoft's public cloud platform: compute, storage, databases, AI services, networking; free account with always-free services and 12-month credits.
+- [NATS](https://nats.io) - Cloud-native messaging system with pub-sub, request-reply and JetStream persistence.
 - [Nextcloud](https://nextcloud.com/) - Open-source personal cloud: files, calendars, contacts, office, sync — self-host.
 - [OnlyDrive](https://github.com/yava-code/OnlyDrive) - Single Go binary (gd) mounts Google Drive as local drive without Cloud project/API keys; pools accounts, exposes S3/WebDAV/MCP. Wraps rclone, local web panel. Not for live DBs. Apache-2.0.
+- [OpenTofu](https://opentofu.org) - Open-source Terraform fork for infrastructure as code, under the Linux Foundation.
 - [Oracle Cloud Free Tier](https://www.oracle.com/cloud/free/) - Oracle program with always-free cloud services and starting credits for compute, storage, and databases.
+- [Oracle OCI AI Services](https://www.oracle.com/artificial-intelligence/) - Oracle Cloud AI services and GPU infrastructure: model training, inference and AI agents.
+- [Prefect](https://www.prefect.io) - Python workflow orchestration platform for data pipelines and AI agents with observability.
 - [Ray](https://github.com/ray-project/ray) - Distributed AI compute engine: core distributed runtime plus libraries for training, serving, tuning and RL workloads, scales Python from laptop to cluster; Apache-2.0.
 - [SAP BTP Trial](https://www.sap.com/products/technology-platform/trial.html) - Free trial of SAP Business Technology Platform for building and testing enterprise applications and integrations.
 - [TeraBox](https://www.terabox.com/russian) - free terabyte
@@ -48,12 +62,21 @@
 - [Vultr](https://vultr.com) - Cloud platform with compute, GPU instances and managed services
 
 ## Databases
+- [Amazon S3](https://aws.amazon.com/s3) - AWS object storage with lifecycle policies, versioning and SDKs for every language.
+- [Apache Iceberg](https://iceberg.apache.org) - Open table format for huge analytic datasets with schema evolution and time travel.
 - [Appwrite](https://github.com/appwrite/appwrite) - Open-source backend cloud for agents and developers: auth, databases, storage, functions, messaging, hosting, realtime, MCP server; Docker self-host; TypeScript; BSD-3-Clause.
+- [Backblaze B2](https://www.backblaze.com/cloud-storage) - S3-compatible object storage with a CDN and predictable pricing for backups and media.
+- [Cloudflare D1](https://developers.cloudflare.com/d1/) - Serverless SQLite database on Cloudflare's edge, readable from Workers.
+- [CockroachDB](https://www.cockroachlabs.com) - Distributed SQL database with PostgreSQL compatibility, serializable transactions and multi-region survival.
 - [Convex](https://www.convex.dev) - Backend platform with database, functions, and authentication.
 - [DynamoDB](https://aws.amazon.com/dynamodb/) - Amazon non-relational DB: key-value and document model, millisecond latency at any scale, serverless with autoscale, has a forever free tier (25GB).
 - [Firebase](https://firebase.google.com) - Google platform for building and running mobile and web applications.
 - [Firestore](https://cloud.google.com/firestore/pricing) - Google non-relational document DB: realtime updates on clients, offline mode, serverless. The Firebase stack for apps. Pricing with a free quota.
+- [Meilisearch](https://www.meilisearch.com) - Open-source search engine with instant, typo-tolerant results, run as a single binary.
+- [Neo4j](https://neo4j.com) - Graph database with Cypher query language, vector indexes and graph analytics.
 - [Neon](https://neon.com/) - Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.
+- [PlanetScale](https://planetscale.com) - Managed MySQL-compatible database with branching, schema change workflows and zero-downtime migrations.
+- [Prisma Postgres](https://www.prisma.io/postgres) - Serverless PostgreSQL with type-safe ORM access, connection pooling and query caching.
 - [Supabase](https://supabase.com/) - Open-source Firebase alternative: Postgres, realtime subscriptions, auth, storage, edge functions, auto-generated API. Has a generous free tier.
 
 ## Domains
