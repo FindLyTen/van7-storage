@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 101**
+**Items in this section: 111**
 
 ## Contents
 - [By Email](#by-email) (10)
 - [By Phone Number](#by-phone-number) (5)
-- [By Photo](#by-photo) (5)
+- [By Photo](#by-photo) (8)
 - [By Username](#by-username) (7)
-- [By Video](#by-video) (1)
+- [By Video](#by-video) (8)
 - [Collections](#collections) (8)
 - [Frameworks](#frameworks) (21)
 - [GEOINT](#geoint) (7)
@@ -43,11 +43,14 @@
 ↑ [back to top](#)
 
 ## By Photo
+- [Lenso.ai](https://lenso.ai) - AI reverse image search with face match; image lookup, web.
 - [Netryx Astra V2](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool) - AI image geolocation tool matching photos against street-view panorama indexes to find GPS coordinates
 - [PimEyes](https://pimeyes.com/en) - Search for a person by photo across photos from the whole internet
 - [RevEye](https://github.com/steven2358/reveye) - Reverse image search extension for Chrome: sends the image or URL to Google, Bing, Yandex and TinEye from the context menu; free.
+- [SauceNAO](https://saucenao.com) - Reverse image search; artwork and image source lookup, web.
 - [Search by Image](https://github.com/dessant/search-by-image) - Reverse image search extension (Chrome/Edge/Firefox/Safari): right-click or capture part of a page to query several engines; free.
 - [TinEye](https://tineye.com/) - Reverse image search: find the source and copies of an image
+- [Yandex Images](https://yandex.com/images/search) - Yandex image search; reverse image search, web.
 ↑ [back to top](#)
 
 ## By Username
@@ -61,7 +64,14 @@
 ↑ [back to top](#)
 
 ## By Video
+- [Baidu Graph](https://graph.baidu.com) - Baidu web search; Chinese search engine, web.
+- [Bing Visual Search](https://www.bing.com/images/searchbyimage) - Bing visual search; reverse image and visual search, web.
+- [Filmot](https://filmot.com) - YouTube subtitle search; find videos by spoken words, web.
+- [HIVE Moderation](https://hivemoderation.com) - AI content moderation and deepfake detection; API and dashboard.
+- [Reality Defender](https://realitydefender.ai) - Deepfake and AI-generated media detection; enterprise platform.
 - [trace My Clip](https://www.tracemyclip.com/#) - Tool for reverse video search
+- [Trace.moe](https://trace.moe) - Anime scene search from screenshot; video frame lookup, web.
+- [Yandex Video Search](https://yandex.com/video/search) - Yandex video search; video search engine, web.
 ↑ [back to top](#)
 
 ## Collections

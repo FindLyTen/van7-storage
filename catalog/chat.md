@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) ← | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 41**
+**Items in this section: 54**
 
 ## Contents
 - [Bots & API](#bots--api) (4)
@@ -12,7 +12,7 @@
 - [Mailing](#mailing) (10)
 - [Messengers](#messengers) (9)
 - [Temporary Email](#temporary-email) (8)
-- [Virtual Numbers](#virtual-numbers) (1)
+- [Virtual Numbers](#virtual-numbers) (14)
 - [Other](#other) (1)
 
 ## Bots & API
@@ -70,7 +70,20 @@
 ↑ [back to top](#)
 
 ## Virtual Numbers
+- [5SIM](https://5sim.net) - Online SMS verification service; virtual numbers for SMS, web.
+- [Burner](https://www.burnerapp.com) - Temporary phone numbers for privacy; calls and texts, app.
+- [DIDLogic](https://www.didlogic.com) - SIP trunk and DID number provider; telephony API, web.
+- [Google Voice](https://voice.google.com) - Google VoIP service; phone number, calls and SMS, Google account.
+- [Grizzly SMS](https://grizzlysms.com) - Virtual phone numbers for SMS reception; web shop.
+- [Hushed](https://hushed.com) - Temporary and second phone numbers; app for calls and texting.
 - [OnlineSim](https://onlinesim.io/v2/numbers/) - online SMS service
+- [SMS-Activate](https://sms-activate.guru) - SMS activation service; virtual numbers for account verification.
+- [SMS-Man](https://sms-man.com) - SMS verification service; virtual numbers for OTP, web.
+- [SMSPool](https://sms-pool.net) - SMS verification pool; virtual numbers for verification codes.
+- [Telnyx](https://telnyx.com) - Communications API platform; voice, SMS, messaging, private network.
+- [TextNow](https://www.textnow.com) - Free phone number for calls and texts; app and web, ad-supported.
+- [Twilio](https://www.twilio.com) - SMS, voice, email and WhatsApp messaging API; REST API, pay per use.
+- [Vonage](https://www.vonage.com) - Business communications API; voice, SMS, verification, web.
 ↑ [back to top](#)
 
 ## Other

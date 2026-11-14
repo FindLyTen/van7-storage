@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 199**
+**Items in this section: 200**
 
 ## Contents
-- [Cloud](#cloud) (55)
+- [Cloud](#cloud) (56)
 - [Databases](#databases) (21)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (26)
@@ -34,6 +34,7 @@
 - [Cloudflare R2](https://www.cloudflare.com/products/r2/) - S3-compatible object storage with no egress fees (egress = $0). Images, backups, static files — cheap and fast all over the world.
 - [Cloudflare Workers](https://www.cloudflare.com/products/workers/) - Serverless code on Cloudflare edge nodes worldwide: JS/TS/Python/WASM, no cold starts, KV/R2/D1 nearby. 100k requests/day free.
 - [CloudFront](https://aws.amazon.com/cloudfront/) - Amazon CDN: caching static files/video across 600+ points of presence, lambda@edge for logic at the edge. The basis of content delivery in AWS.
+- [Cloudinary](https://cloudinary.com) - Cloud image and video management and delivery; API and web platform.
 - [CoreWeave](https://coreweave.com) - AI cloud platform with NVIDIA GPU infrastructure for training and inference
 - [Dagster](https://dagster.io) - Data orchestrator for building, scheduling and observing asset-based pipelines.
 - [dbt](https://www.getdbt.com) - SQL transformation framework for analytics engineering with tests, docs and lineage.

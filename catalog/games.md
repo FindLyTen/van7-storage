@@ -4,17 +4,30 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) ← | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 17**
+**Items in this section: 30**
 
 ## Contents
-- [Claimers](#claimers) (1)
+- [Claimers](#claimers) (14)
 - [Libraries](#libraries) (5)
 - [Mods](#mods) (8)
 - [Servers](#servers) (2)
 - [Other](#other) (1)
 
 ## Claimers
+- [Epic Store Free Games](https://store.epicgames.com/en-US/free-games) - Epic Games store free games; free PC games weekly, web.
+- [Fanatical](https://www.fanatical.com) - Game key store; bundles and Steam keys, web.
 - [Free Games Claimer](https://github.com/vogler/free-games-claimer) - Auto-claims free games/DLC from Epic, Prime Gaming, GOG, Unreal Engine assets; experimental Xbox support. Launches Firefox, logs in, claims without user input.
+- [FreeToPlay](https://www.freetoplay.com) - Free-to-play games tracker; list of free PC games, web.
+- [GameJolt](https://gamejolt.com) - Game sharing platform; indie games and community, web.
+- [GG.deals](https://gg.deals) - Game deals comparator; PC game prices and keys, web.
+- [GOG](https://www.gog.com) - GOG store; DRM-free PC games, web.
+- [Humble Bundle](https://www.humblebundle.com) - Game, book and software bundles; store and subscriptions, web.
+- [IndieGala](https://www.indiegala.com) - Indie game store; game bundles and Steam keys, web.
+- [itch.io](https://itch.io) - Indie game store and platform; games and game jams, web.
+- [Microsoft Store Games](https://www.microsoft.com/en-us/store/games) - Microsoft Store games section; Windows PC games, web.
+- [Prime Gaming](https://gaming.amazon.com) - Amazon Prime Gaming; free games and in-game loot with Prime, web.
+- [Steam](https://store.steampowered.com) - Steam store; PC games, downloads and community, web.
+- [SteamDB](https://steamdb.info) - Steam database and price tracker; depot and price history, web.
 ↑ [back to top](#)
 
 ## Libraries

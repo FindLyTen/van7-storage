@@ -165,6 +165,7 @@
 {"id":"it_1791034692195","name":"Cloudflare R2","url":"https://www.cloudflare.com/products/r2/","desc":"S3-compatible object storage with no egress fees (egress = $0). Images, backups, static files — cheap and fast all over the world.","cat":"infra_cloud"},
 {"id":"it_1791034692200","name":"Cloudflare Workers","url":"https://www.cloudflare.com/products/workers/","desc":"Serverless code on Cloudflare edge nodes worldwide: JS/TS/Python/WASM, no cold starts, KV/R2/D1 nearby. 100k requests/day free.","cat":"infra_cloud"},
 {"id":"it_1791034692199","name":"CloudFront","url":"https://aws.amazon.com/cloudfront/","desc":"Amazon CDN: caching static files/video across 600+ points of presence, lambda@edge for logic at the edge. The basis of content delivery in AWS.","cat":"infra_cloud"},
+{"id":"it_1794698792932225486","name":"Cloudinary","url":"https://cloudinary.com","desc":"Cloud image and video management and delivery; API and web platform.","cat":"infra_cloud"},
 {"id":"it_1793733721339","name":"CoreWeave","url":"https://coreweave.com","desc":"AI cloud platform with NVIDIA GPU infrastructure for training and inference","cat":"infra_cloud"},
 {"id":"it_1794671930221496788","name":"Dagster","url":"https://dagster.io","desc":"Data orchestrator for building, scheduling and observing asset-based pipelines.","cat":"infra_cloud"},
 {"id":"it_1794671930221496808","name":"dbt","url":"https://www.getdbt.com","desc":"SQL transformation framework for analytics engineering with tests, docs and lineage.","cat":"infra_cloud"},
