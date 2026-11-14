@@ -3,7 +3,7 @@
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
 ## Contents
-- [3D](#3d) (9)
+- [3D](#3d) (10)
 - [Animations](#animations) (15)
 - [Fonts](#fonts) (4)
 - [Icons](#icons) (10)
@@ -14,6 +14,7 @@
 
 ## 3D
 - [3DIcon](https://github.com/samyost1/3dicon) - Generator of 3D icons/illustrations from a prompt — a quick way to make visuals for landing pages and UI.
+- [Blender](https://www.blender.org) - Open-source 3D creation suite for modeling, animation, rendering, VFX and video editing.
 - [Dioramas](https://github.com/blendi-remade/dioramas) - Free open-source framework for cinematic interactive 3D websites: the 3D scene is the page, AI-generated hero assets (image-to-3D), real lighting, choreographed camera; 20 example sites; JavaScript.
 - [FreeCAD](https://www.freecad.org) - Open-source parametric 3D CAD modeler for mechanical design and engineering.
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Community MCP plugin to control Blender 3D with any LLM: modeling, materials, assets, AI model generation. Not affiliated with Blender Foundation.

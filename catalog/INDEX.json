@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2097,
+ "items_total": 2101,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 650,
+   "count": 651,
    "subsections": [
     {
      "id": "ai_memory",
@@ -33,7 +33,7 @@
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 41
+     "count": 42
     },
     {
      "id": "ai_api",
@@ -125,7 +125,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 200,
+   "count": 201,
    "subsections": [
     {
      "id": "biz_crm",
@@ -160,7 +160,7 @@
     {
      "id": "biz_shop",
      "name": "Shops",
-     "count": 2
+     "count": 3
     },
     {
      "id": "biz_fund",
@@ -227,12 +227,12 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 103,
+   "count": 104,
    "subsections": [
     {
      "id": "design_3d",
      "name": "3D",
-     "count": 9
+     "count": 10
     },
     {
      "id": "design_anim",
@@ -273,7 +273,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 169,
+   "count": 170,
    "subsections": [
     {
      "id": "dev_api",
@@ -298,7 +298,7 @@
     {
      "id": "dev_pkg",
      "name": "Package Managers",
-     "count": 7
+     "count": 8
     },
     {
      "id": "dev_term",

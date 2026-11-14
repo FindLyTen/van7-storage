@@ -7,7 +7,7 @@
 - [Data Recovery](#data-recovery) (3)
 - [Developer Tools](#developer-tools) (66)
 - [Editors](#editors) (60)
-- [Package Managers](#package-managers) (7)
+- [Package Managers](#package-managers) (8)
 - [Terminals](#terminals) (5)
 - [Visualization](#visualization) (10)
 - [Other](#other) (10)
@@ -162,6 +162,7 @@
 - [Conda](https://conda.io) - Cross-language package and environment manager for Python, R and native data-science libraries.
 - [Homebrew](https://brew.sh) - Package manager for macOS and Linux that installs CLI tools and apps from formulas.
 - [Maven Central](https://central.sonatype.com) - Central repository for Java and JVM artifacts with search and publishing via Sonatype.
+- [npm](https://www.npmjs.com) - The JavaScript package registry and CLI used to install and publish Node packages.
 - [pnpm](https://pnpm.io) - Fast, disk-efficient package manager for JavaScript with strict node_modules layout.
 - [PyPI](https://pypi.org) - The Python Package Index: official repository for publishing and installing Python packages.
 - [Yarn](https://yarnpkg.com) - JavaScript package manager with workspaces, offline cache and deterministic installs.
