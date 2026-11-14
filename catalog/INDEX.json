@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2409,
+ "items_total": 2412,
  "categories_total": 121,
  "sections": [
   {
@@ -84,7 +84,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 122,
+   "count": 125,
    "subsections": [
     {
      "id": "auto_acc",
@@ -99,7 +99,7 @@
     {
      "id": "auto_pc",
      "name": "PC Control",
-     "count": 6
+     "count": 9
     },
     {
      "id": "auto_parse",

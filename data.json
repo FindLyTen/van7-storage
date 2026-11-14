@@ -17832,6 +17832,27 @@
    "desc": "Open-source remote desktop; self-hosted server option.",
    "url": "https://rustdesk.com",
    "cat": "net_remote"
+  },
+  {
+   "id": "it_1794698843470811316",
+   "name": "PowerToys",
+   "desc": "Windows utilities; Microsoft PowerToys, GitHub repo.",
+   "url": "https://github.com/microsoft/PowerToys",
+   "cat": "auto_pc"
+  },
+  {
+   "id": "it_1794698843470811317",
+   "name": "ShareX",
+   "desc": "Screenshot and file sharing tool; open source, Windows.",
+   "url": "https://getsharex.com",
+   "cat": "auto_pc"
+  },
+  {
+   "id": "it_1794698843470811318",
+   "name": "Listary",
+   "desc": "File search and app launcher; Windows desktop.",
+   "url": "https://www.listary.com",
+   "cat": "auto_pc"
   }
  ]
 }

@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,409 tools** across **121 categories** for AI agents and automation.
+Public catalog of **2,412 tools** across **121 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2409-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2412-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -34,7 +34,7 @@ Raw URLs to fetch:
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 679 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 122 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 125 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 246 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 79 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 123 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
@@ -57,9 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [Openverse](https://openverse.org) - Open-licensed images and audio search; CC media, web.
-- [Gmail](https://www.google.com/gmail/) - Email service; web mail, Google account.
-- [Outlook.com](https://outlook.live.com) - Outlook email; web mail, Microsoft account.
 - [Tutanota](https://tutanota.com) - Secure email, calendar and contacts; encrypted, web.
 - [Lucide](https://lucide.dev) - Lucide; clean consistent icon set, web.
 - [Feather Icons](https://feathericons.com) - Minimal vector icons; open-source icon set, web.
@@ -72,6 +69,9 @@ Raw URLs to fetch:
 - [AnyDesk](https://anydesk.com) - Remote desktop software; cross-platform remote access, app.
 - [TeamViewer](https://www.teamviewer.com) - Remote access and support platform; app and web.
 - [RustDesk](https://rustdesk.com) - Open-source remote desktop; self-hosted server option.
+- [PowerToys](https://github.com/microsoft/PowerToys) - Windows utilities; Microsoft PowerToys, GitHub repo.
+- [ShareX](https://getsharex.com) - Screenshot and file sharing tool; open source, Windows.
+- [Listary](https://www.listary.com) - File search and app launcher; Windows desktop.
 
 ## How to read an entry
 
