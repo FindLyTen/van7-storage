@@ -15676,6 +15676,62 @@
    "desc": "Open-source 3D creation suite for modeling, animation, rendering, VFX and video editing.",
    "url": "https://www.blender.org",
    "cat": "design_3d"
+  },
+  {
+   "id": "it_1794696484465578583",
+   "name": "ZenMux",
+   "desc": "Unified API gateway for 100+ AI models from many providers; OpenAI/Anthropic/Vertex-compatible base URL, one API key after signup, paid plans.",
+   "url": "https://zenmux.ai/platform/management",
+   "cat": "ai_router"
+  },
+  {
+   "id": "it_1794696484465795249",
+   "name": "OpenGateway",
+   "desc": "LLM API gateway routing chat to OpenAI, Anthropic, Google and other creators via one base URL and Bearer key; public model list.",
+   "url": "https://opengateway.ai/api-docs",
+   "cat": "ai_router"
+  },
+  {
+   "id": "it_1794696484465997216",
+   "name": "Verboo Code",
+   "desc": "AI API provider with OpenAI-compatible router base URL; API key from dashboard for SDKs and coding agents (OpenCode, Cursor, Cline).",
+   "url": "https://code.verboo.ai/en/docs/getting-started",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794696484466171643",
+   "name": "Token Harbor",
+   "desc": "AI model API with chat playground, model catalog and pricing; API key from the Token Harbor dashboard.",
+   "url": "https://tokenharbor.ai/docs",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794696484466352492",
+   "name": "Lutheos",
+   "desc": "OpenAI/Anthropic-compatible API (lutheos.com/v1) for open models on partner GPUs; lrsk- API key from dashboard, pay per token.",
+   "url": "https://lutheos.com/docs",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794696484466562876",
+   "name": "kenari",
+   "desc": "LLM gateway: one API key for hundreds of models with automatic provider fallback; OpenAI/Anthropic-compatible, BYOK and prepaid balance.",
+   "url": "https://kenari.id",
+   "cat": "ai_router"
+  },
+  {
+   "id": "it_1794696484466742802",
+   "name": "Qoder",
+   "desc": "Agentic coding IDE/CLI with autonomous agents, context engineering and MCP; desktop app, JetBrains plugin and terminal CLI; free trial then paid.",
+   "url": "https://qoder.com",
+   "cat": "dev_edit"
+  },
+  {
+   "id": "it_1794696484466943298",
+   "name": "Z.ai Chat",
+   "desc": "Free web AI chat and agent by Z.ai (GLM models) at chat.z.ai; no login for basic use, paid plan for heavier workloads.",
+   "url": "https://chat.z.ai",
+   "cat": "ai_local"
   }
  ]
 }
