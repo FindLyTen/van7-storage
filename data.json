@@ -13639,6 +13639,706 @@
    "desc": "AI video and podcast editor.",
    "url": "https://descript.com/",
    "cat": "media_video"
+  },
+  {
+   "id": "it_1794671930221496599",
+   "name": "AWS MCP Servers",
+   "desc": "Official AWS MCP servers that let agents look up AWS docs, run CLI commands and call AWS services.",
+   "url": "https://github.com/awslabs/mcp",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496600",
+   "name": "Amazon Bedrock",
+   "desc": "Managed AWS service for foundation models from several vendors, with agents, guardrails and knowledge bases.",
+   "url": "https://aws.amazon.com/bedrock",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496601",
+   "name": "Apify MCP Server",
+   "desc": "Official Apify MCP server exposing Apify actors (web scraping, crawlers, automation) as tools for agents.",
+   "url": "https://github.com/apify/actors-mcp-server",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496602",
+   "name": "Azure AI Foundry",
+   "desc": "Microsoft's Azure platform for building, evaluating and deploying AI apps and agents on hosted models.",
+   "url": "https://azure.microsoft.com/en-us/products/ai-foundry",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496603",
+   "name": "Baidu Qianfan",
+   "desc": "Baidu Cloud platform for ERNIE models: inference APIs, model tuning and agent tooling (Chinese docs).",
+   "url": "https://cloud.baidu.com/product/qianfan.html",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496604",
+   "name": "BrowserStack MCP Server",
+   "desc": "Official BrowserStack MCP server: run and debug browser and mobile app tests from AI assistants.",
+   "url": "https://github.com/browserstack/mcp-server",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496605",
+   "name": "Elasticsearch MCP Server",
+   "desc": "Official Elastic MCP server to explore indices and query Elasticsearch data in natural language.",
+   "url": "https://github.com/elastic/mcp-server-elasticsearch",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496606",
+   "name": "Exa MCP Server",
+   "desc": "Official Exa MCP server for neural web search, deep research and page content extraction from AI clients.",
+   "url": "https://github.com/exa-labs/exa-mcp-server",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496607",
+   "name": "Grafana MCP",
+   "desc": "Official Grafana MCP server: search dashboards, query Prometheus/Loki and read incidents from an agent.",
+   "url": "https://github.com/grafana/mcp-grafana",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496608",
+   "name": "Honeycomb MCP",
+   "desc": "Official Honeycomb MCP server letting assistants query traces, SLOs and datasets in Honeycomb.",
+   "url": "https://docs.honeycomb.io/integrations/mcp/concepts",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496609",
+   "name": "IBM watsonx",
+   "desc": "IBM's enterprise AI platform: model catalog, watsonx.ai studio, governance and deployment tooling.",
+   "url": "https://www.ibm.com/products/watsonx",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496610",
+   "name": "Kubernetes MCP Server",
+   "desc": "MCP server for Kubernetes and OpenShift: list resources, read logs, apply manifests, inspect events.",
+   "url": "https://github.com/containers/kubernetes-mcp-server",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496611",
+   "name": "Linear MCP",
+   "desc": "Official hosted Linear MCP server: agents read and update issues, projects and cycles.",
+   "url": "https://linear.app/docs/mcp",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496612",
+   "name": "Mapbox MCP Server",
+   "desc": "Official Mapbox MCP server for geocoding, directions, isochrones, POI search and static maps.",
+   "url": "https://github.com/mapbox/mcp-server",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496613",
+   "name": "Microsoft MCP Servers",
+   "desc": "Microsoft's official catalog of MCP servers for Azure, Microsoft 365, Fabric and developer services.",
+   "url": "https://github.com/microsoft/mcp",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496614",
+   "name": "Milvus MCP Server",
+   "desc": "Official MCP server for Milvus and Zilliz Cloud vector databases: search, insert and collection info.",
+   "url": "https://github.com/zilliztech/mcp-server-milvus",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496615",
+   "name": "Kimi API Platform",
+   "desc": "Moonshot AI's Kimi platform: API keys, docs and endpoints for the Kimi family of models.",
+   "url": "https://platform.kimi.ai",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496616",
+   "name": "Neo4j MCP Servers",
+   "desc": "Official Neo4j MCP servers: run Cypher queries and use Neo4j as persistent agent memory.",
+   "url": "https://github.com/neo4j-contrib/mcp-neo4j",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496617",
+   "name": "Neon MCP Server",
+   "desc": "Official Neon MCP server: create projects and branches, run SQL and inspect schema on Neon Postgres.",
+   "url": "https://github.com/neondatabase/mcp-server-neon",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496618",
+   "name": "Pinecone MCP",
+   "desc": "Official Pinecone MCP server to search, upsert and manage vector indexes from AI assistants.",
+   "url": "https://github.com/pinecone-io/pinecone-mcp",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496619",
+   "name": "Postman MCP Server",
+   "desc": "Official Postman MCP server: run collections, manage workspaces, mocks and environments.",
+   "url": "https://github.com/postmanlabs/postman-mcp-server",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496620",
+   "name": "Replicate",
+   "desc": "Cloud API that runs thousands of open-source models for image, video, audio and text via one interface.",
+   "url": "https://replicate.com",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496621",
+   "name": "Snowflake MCP Server",
+   "desc": "Official Snowflake MCP server: query warehouses, inspect schemas and call Cortex AI functions.",
+   "url": "https://github.com/Snowflake-Labs/mcp",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496622",
+   "name": "Square MCP Server",
+   "desc": "Official Square MCP server to manage payments, orders, catalog and customers from an agent.",
+   "url": "https://github.com/square/square-mcp-server",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496623",
+   "name": "Terraform MCP Server",
+   "desc": "Official HashiCorp MCP server for Terraform: registry docs, provider schemas and workspace operations.",
+   "url": "https://github.com/hashicorp/terraform-mcp-server",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496624",
+   "name": "Vercel MCP",
+   "desc": "Official Vercel MCP server: deploy projects, read build logs and search Vercel documentation.",
+   "url": "https://vercel.com/docs/mcp",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496625",
+   "name": "Vertex AI",
+   "desc": "Google Cloud platform for running Gemini models and custom models: endpoints, tuning, evaluation, agents.",
+   "url": "https://cloud.google.com/vertex-ai",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496626",
+   "name": "Weaviate MCP Server",
+   "desc": "Official Weaviate MCP server: hybrid vector search and collection management for agents.",
+   "url": "https://github.com/weaviate/mcp-server-weaviate",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496627",
+   "name": "Z.ai API Docs",
+   "desc": "Z.ai (Zhipu) developer documentation for GLM models: chat, embeddings, vision and tool calling.",
+   "url": "https://docs.z.ai",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496628",
+   "name": "dbt MCP Server",
+   "desc": "Official dbt MCP server: discover models, run and test dbt projects, query the semantic layer.",
+   "url": "https://github.com/dbt-labs/dbt-mcp",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496629",
+   "name": "xAI API",
+   "desc": "Official xAI documentation for the Grok API: chat, image and video generation endpoints.",
+   "url": "https://docs.x.ai",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496630",
+   "name": "Atlassian MCP Server",
+   "desc": "MCP server for Jira and Confluence Cloud/Server: search, create and update issues and pages.",
+   "url": "https://github.com/sooperset/mcp-atlassian",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794671930221496631",
+   "name": "Comet",
+   "desc": "AI developer platform for experiment tracking, model evaluation and LLM observability.",
+   "url": "https://www.comet.com",
+   "cat": "ai_agents"
+  },
+  {
+   "id": "it_1794671930221496632",
+   "name": "Semantic Kernel",
+   "desc": "Microsoft SDK for building AI agents and plugins in C#, Python and Java with model-agnostic connectors.",
+   "url": "https://github.com/microsoft/semantic-kernel",
+   "cat": "ai_agents"
+  },
+  {
+   "id": "it_1794671930221496633",
+   "name": "smolagents",
+   "desc": "Hugging Face library for code-writing agents with sandboxed execution and tool integration.",
+   "url": "https://github.com/huggingface/smolagents",
+   "cat": "ai_agents"
+  },
+  {
+   "id": "it_1794671930221496634",
+   "name": "Black Forest Labs",
+   "desc": "Developer platform and API for the FLUX image generation and editing models.",
+   "url": "https://bfl.ai",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_1794671930221496635",
+   "name": "Stability AI Platform",
+   "desc": "Stability AI's API for Stable Image and Stable Audio generation, editing and upscaling.",
+   "url": "https://platform.stability.ai",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_1794671930221496636",
+   "name": "fal.ai",
+   "desc": "Serverless inference platform with APIs for image, video and audio generative models.",
+   "url": "https://fal.ai",
+   "cat": "ai_image"
+  },
+  {
+   "id": "it_1794671930221496637",
+   "name": "Awesome Copilot",
+   "desc": "GitHub's curated list of prompts, custom instructions and chat modes for GitHub Copilot.",
+   "url": "https://github.com/github/awesome-copilot",
+   "cat": "ai_lists"
+  },
+  {
+   "id": "it_1794671930221496638",
+   "name": "LM Studio",
+   "desc": "Desktop app to download and run local LLMs with a chat UI, local server and agent features.",
+   "url": "https://lmstudio.ai",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496639",
+   "name": "MLX",
+   "desc": "Apple's array framework for machine learning on Apple silicon, with LLM and diffusion examples.",
+   "url": "https://github.com/ml-explore/mlx",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496640",
+   "name": "Meta AI Developer Platform",
+   "desc": "Meta's developer hub for its AI models and tools, including Llama downloads and integration guides.",
+   "url": "https://dev.meta.ai",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496641",
+   "name": "ModelScope",
+   "desc": "Chinese model hub from Alibaba: open model and dataset downloads, demos and inference APIs.",
+   "url": "https://modelscope.cn",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496642",
+   "name": "NVIDIA Dynamo-Triton",
+   "desc": "NVIDIA's open-source inference server for deploying models from many frameworks on GPU and CPU.",
+   "url": "https://developer.nvidia.com/dynamo-triton",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496643",
+   "name": "Open WebUI",
+   "desc": "Self-hosted web interface for local and remote LLMs with RAG, tools and multi-user support.",
+   "url": "https://openwebui.com",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496644",
+   "name": "SGLang",
+   "desc": "Serving framework for LLMs and vision models with structured output and RadixAttention cache reuse.",
+   "url": "https://github.com/sgl-project/sglang",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496645",
+   "name": "llama.cpp",
+   "desc": "C/C++ inference engine for GGUF models that runs LLMs locally on CPU, GPU and Apple silicon.",
+   "url": "https://github.com/ggml-org/llama.cpp",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496646",
+   "name": "torchtune",
+   "desc": "PyTorch library for fine-tuning and post-training LLMs with readable recipes and memory-efficient techniques.",
+   "url": "https://github.com/meta-pytorch/torchtune",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496647",
+   "name": "vLLM",
+   "desc": "High-throughput LLM serving engine with PagedAttention, continuous batching and an OpenAI-compatible API.",
+   "url": "https://github.com/vllm-project/vllm",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496648",
+   "name": "LLaMA-Factory",
+   "desc": "Unified tool to fine-tune and serve many open LLMs and VLMs from a web UI or CLI.",
+   "url": "https://github.com/hiyouga/LLaMA-Factory",
+   "cat": "ai_local"
+  },
+  {
+   "id": "it_1794671930221496649",
+   "name": "Zilliz Cloud",
+   "desc": "Managed vector database service built on Milvus for semantic search and RAG workloads.",
+   "url": "https://zilliz.com",
+   "cat": "ai_memory"
+  },
+  {
+   "id": "it_1794671930221496650",
+   "name": "Mem0",
+   "desc": "Memory layer for AI agents that extracts, stores and retrieves user and session context.",
+   "url": "https://mem0.ai",
+   "cat": "ai_memory"
+  },
+  {
+   "id": "it_1794671930221496651",
+   "name": "Cloudflare AI Gateway",
+   "desc": "Proxy for AI providers with caching, rate limits, retries, logging and cost analytics.",
+   "url": "https://developers.cloudflare.com/ai-gateway/",
+   "cat": "ai_router"
+  },
+  {
+   "id": "it_1794671930221496652",
+   "name": "Exa",
+   "desc": "Neural search API for AI agents: web search, research, similar-link and content extraction endpoints.",
+   "url": "https://exa.ai",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794671930221496653",
+   "name": "SerpApi",
+   "desc": "API that returns structured search engine results pages for many engines and locales.",
+   "url": "https://serpapi.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794671930221496654",
+   "name": "Tavily",
+   "desc": "Search and extraction API built for AI agents, with optional domain filtering and answer summaries.",
+   "url": "https://www.tavily.com",
+   "cat": "ai_search"
+  },
+  {
+   "id": "it_1794671930221496655",
+   "name": "HunyuanVideo",
+   "desc": "Tencent's open-source video generation model and inference code for text-to-video and image-to-video.",
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_1794671930221496656",
+   "name": "Kling AI",
+   "desc": "Kuaishou's generative video and image platform with text-to-video, image-to-video and editing tools.",
+   "url": "https://kling.ai",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_1794671930221496657",
+   "name": "Luma AI",
+   "desc": "Generative video and 3D platform: Dream Machine video models plus capture and rendering tools.",
+   "url": "https://lumalabs.ai",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_1794671930221496658",
+   "name": "Runway",
+   "desc": "Generative video platform with text-to-video, image-to-video, editing and VFX model APIs.",
+   "url": "https://runway.com",
+   "cat": "ai_video"
+  },
+  {
+   "id": "it_1794671930221496659",
+   "name": "AssemblyAI",
+   "desc": "Speech-to-text and audio intelligence API: transcription, diarization, summarization and streaming.",
+   "url": "https://www.assemblyai.com",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_1794671930221496660",
+   "name": "Audacity",
+   "desc": "Free open-source audio editor and recorder for multitrack editing, cleanup and format conversion.",
+   "url": "https://www.audacityteam.org",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_1794671930221496661",
+   "name": "Cartesia",
+   "desc": "Real-time voice AI platform with low-latency text-to-speech and speech-to-text APIs for voice agents.",
+   "url": "https://cartesia.ai",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_1794671930221496662",
+   "name": "Deepgram",
+   "desc": "Speech-to-text, text-to-speech and voice agent APIs with streaming and multilingual models.",
+   "url": "https://deepgram.com",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_1794671930221496663",
+   "name": "ElevenLabs",
+   "desc": "Voice AI platform: text-to-speech, voice cloning, dubbing and conversational agents via API.",
+   "url": "https://elevenlabs.io",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_1794671930221496664",
+   "name": "Speechmatics",
+   "desc": "Speech-to-text APIs for real-time and batch transcription with broad language and accent coverage.",
+   "url": "https://www.speechmatics.com",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_1794671930221496665",
+   "name": "Whisper",
+   "desc": "OpenAI's open-source speech recognition model and CLI for transcribing and translating audio.",
+   "url": "https://github.com/openai/whisper",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_1794671930221496666",
+   "name": "faster-whisper",
+   "desc": "Reimplementation of Whisper on CTranslate2 for much faster transcription with lower memory use.",
+   "url": "https://github.com/SYSTRAN/faster-whisper",
+   "cat": "ai_voice"
+  },
+  {
+   "id": "it_1794671930221496667",
+   "name": "Browserbase",
+   "desc": "Cloud browser infrastructure for agents: headless Chrome sessions, proxies, stealth and session replay.",
+   "url": "https://www.browserbase.com",
+   "cat": "auto_browser"
+  },
+  {
+   "id": "it_1794671930221496668",
+   "name": "Bright Data",
+   "desc": "Web data platform: proxy networks, scraping APIs and structured datasets for public web data.",
+   "url": "https://brightdata.com",
+   "cat": "auto_parse"
+  },
+  {
+   "id": "it_1794671930221496669",
+   "name": "Airtable",
+   "desc": "Spreadsheet-database hybrid with views, automations, forms and a REST API for apps and agents.",
+   "url": "https://airtable.com",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496670",
+   "name": "Directus",
+   "desc": "Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.",
+   "url": "https://directus.com",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496671",
+   "name": "Inngest",
+   "desc": "Durable execution platform for background jobs, workflows and step functions with retries and scheduling.",
+   "url": "https://www.inngest.com",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496672",
+   "name": "Kestra",
+   "desc": "Declarative, language-agnostic orchestration platform for scheduled data and automation workflows.",
+   "url": "https://kestra.io",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496673",
+   "name": "Make",
+   "desc": "Visual automation platform for connecting apps and APIs in multi-step scenarios with an HTTP module.",
+   "url": "https://www.make.com",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496674",
+   "name": "Node-RED",
+   "desc": "Flow-based low-code programming tool for wiring APIs, devices and services on Node.js.",
+   "url": "https://nodered.org",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496675",
+   "name": "Notion",
+   "desc": "Workspace for docs, databases and wikis with an official REST API for pages and data sources.",
+   "url": "https://www.notion.com",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496676",
+   "name": "Obsidian",
+   "desc": "Local-first markdown knowledge base with graph view, plugins and plain-file storage.",
+   "url": "https://obsidian.md",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496677",
+   "name": "Payload CMS",
+   "desc": "Open-source headless CMS and app framework for Next.js with code-first schema and REST/GraphQL APIs.",
+   "url": "https://payloadcms.com",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496678",
+   "name": "Retool",
+   "desc": "Low-code builder for internal tools that connects to databases and APIs with a drag-and-drop UI.",
+   "url": "https://retool.com",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496679",
+   "name": "Strapi",
+   "desc": "Open-source headless CMS in TypeScript with a content-type builder and REST/GraphQL APIs.",
+   "url": "https://strapi.io",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496680",
+   "name": "Trigger.dev",
+   "desc": "Open-source platform for long-running background jobs and durable AI agent workflows in TypeScript.",
+   "url": "https://trigger.dev",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496681",
+   "name": "Windmill",
+   "desc": "Code-first platform to turn scripts into workflows, internal apps and scheduled jobs.",
+   "url": "https://www.windmill.dev",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496682",
+   "name": "PocketBase",
+   "desc": "Single-binary open-source backend: SQLite database, auth, file storage, realtime API and admin UI.",
+   "url": "https://pocketbase.io",
+   "cat": "auto_selfhost"
+  },
+  {
+   "id": "it_1794671930221496683",
+   "name": "DocuSign Developer",
+   "desc": "DocuSign developer portal: eSignature REST API, SDKs and webhook integration guides.",
+   "url": "https://developers.docusign.com",
+   "cat": "biz_crm"
+  },
+  {
+   "id": "it_1794671930221496684",
+   "name": "Odoo",
+   "desc": "Open-source ERP suite with CRM, sales, accounting, inventory and an XML-RPC/JSON-RPC API.",
+   "url": "https://www.odoo.com",
+   "cat": "biz_crm"
+  },
+  {
+   "id": "it_1794671930221496685",
+   "name": "Plane",
+   "desc": "Open-source project and issue tracker with cycles, modules and a self-hosted option.",
+   "url": "https://plane.so",
+   "cat": "biz_crm"
+  },
+  {
+   "id": "it_1794671930221496686",
+   "name": "Alchemy",
+   "desc": "Blockchain developer platform: RPC nodes, enhanced APIs, webhooks and smart contract tooling.",
+   "url": "https://www.alchemy.com",
+   "cat": "biz_crypto"
+  },
+  {
+   "id": "it_1794671930221496687",
+   "name": "Dune",
+   "desc": "Onchain analytics platform with SQL queries, dashboards and an API over decoded blockchain data.",
+   "url": "https://dune.com",
+   "cat": "biz_crypto"
+  },
+  {
+   "id": "it_1794671930221496688",
+   "name": "Etherscan API",
+   "desc": "Official Etherscan API for Ethereum accounts, transactions, logs, contracts and token data.",
+   "url": "https://docs.etherscan.io",
+   "cat": "biz_crypto"
+  },
+  {
+   "id": "it_1794671930221496689",
+   "name": "Infura",
+   "desc": "Hosted Ethereum and IPFS infrastructure: JSON-RPC endpoints, archive data and IPFS gateways.",
+   "url": "https://www.infura.io",
+   "cat": "biz_crypto"
+  },
+  {
+   "id": "it_1794671930221496690",
+   "name": "QuickNode",
+   "desc": "Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.",
+   "url": "https://www.quicknode.com",
+   "cat": "biz_crypto"
+  },
+  {
+   "id": "it_1794671930221496691",
+   "name": "Tenderly",
+   "desc": "Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.",
+   "url": "https://docs.tenderly.co",
+   "cat": "biz_crypto"
+  },
+  {
+   "id": "it_1794671930221496692",
+   "name": "The Graph",
+   "desc": "Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.",
+   "url": "https://thegraph.com",
+   "cat": "biz_crypto"
+  },
+  {
+   "id": "it_1794671930221496693",
+   "name": "Foundry",
+   "desc": "Rust toolkit for Ethereum development: compile, test, fuzz, debug and deploy with Forge and Anvil.",
+   "url": "https://getfoundry.sh",
+   "cat": "biz_crypto"
+  },
+  {
+   "id": "it_1794671930221496694",
+   "name": "Adyen",
+   "desc": "Enterprise payment platform: online and in-person payments, risk checks and unified reporting APIs.",
+   "url": "https://www.adyen.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496695",
+   "name": "Chargebee",
+   "desc": "Subscription billing and revenue management platform with a REST API for plans, invoices and payments.",
+   "url": "https://www.chargebee.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496696",
+   "name": "Flutterwave",
+   "desc": "African payments platform with APIs for collections, payouts, cards and mobile money.",
+   "url": "https://flutterwave.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496697",
+   "name": "GoCardless",
+   "desc": "Bank payment platform for direct debit and open banking collection with a REST API.",
+   "url": "https://gocardless.com",
+   "cat": "biz_pay"
+  },
+  {
+   "id": "it_1794671930221496698",
+   "name": "Lemon Squeezy",
+   "desc": "Merchant of record for digital products: checkout, subscriptions, license keys and tax handling.",
+   "url": "https://www.lemonsqueezy.com",
+   "cat": "biz_pay"
   }
  ]
 }
