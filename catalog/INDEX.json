@@ -1,44 +1,44 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 1810,
+ "items_total": 1910,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 581,
+   "count": 649,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 39
+     "count": 41
     },
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 150
+     "count": 153
     },
     {
      "id": "ai_image",
      "name": "AI Images",
-     "count": 25
+     "count": 28
     },
     {
      "id": "ai_search",
      "name": "AI Search",
-     "count": 2
+     "count": 5
     },
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 37
+     "count": 41
     },
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 102
+     "count": 134
     },
     {
      "id": "ai_avatar",
@@ -53,17 +53,17 @@
     {
      "id": "ai_lists",
      "name": "Collections",
-     "count": 34
+     "count": 35
     },
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 36
+     "count": 47
     },
     {
      "id": "ai_router",
      "name": "Routers & Gateways",
-     "count": 15
+     "count": 16
     },
     {
      "id": "ai_skills",
@@ -73,7 +73,7 @@
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 13
+     "count": 21
     }
    ],
    "json": "catalog/ai.json",
@@ -84,7 +84,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 101,
+   "count": 117,
    "subsections": [
     {
      "id": "auto_acc",
@@ -94,7 +94,7 @@
     {
      "id": "auto_browser",
      "name": "Browser",
-     "count": 25
+     "count": 26
     },
     {
      "id": "auto_pc",
@@ -104,12 +104,12 @@
     {
      "id": "auto_parse",
      "name": "Scraping",
-     "count": 23
+     "count": 24
     },
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 35
+     "count": 49
     },
     {
      "id": "auto_home",
@@ -125,17 +125,17 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 162,
+   "count": 178,
    "subsections": [
     {
      "id": "biz_crm",
      "name": "CRM",
-     "count": 10
+     "count": 13
     },
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 2
+     "count": 10
     },
     {
      "id": "biz_jobs",
@@ -150,7 +150,7 @@
     {
      "id": "biz_pay",
      "name": "Payments",
-     "count": 2
+     "count": 7
     },
     {
      "id": "biz_realty",

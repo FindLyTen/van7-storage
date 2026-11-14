@@ -3,11 +3,11 @@
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
 ## Contents
-- [CRM](#crm) (10)
-- [Crypto & Wallets](#crypto-wallets) (2)
+- [CRM](#crm) (13)
+- [Crypto & Wallets](#crypto-wallets) (10)
 - [Jobs](#jobs) (1)
 - [Marketing & SEO](#marketing-seo) (62)
-- [Payments](#payments) (2)
+- [Payments](#payments) (7)
 - [Real Estate](#real-estate) (2)
 - [Shops](#shops) (2)
 - [Startup Funds](#startup-funds) (10)
@@ -20,16 +20,27 @@
 - [Contrack](https://github.com/arvarik/contrack) - Personal CRM: merges Apple/Google/LinkedIn contacts, dedupes, AI enriches (Gemini/OpenAI/Anthropic), suggests reconnections. Timelines, Pulse, map, natural-language search. React/Express/TS/SQLite; Docker/npm. AGPL-3.0.
 - [crm](https://github.com/trycompai/crm) - open CRM system where the main "engine" is not a database but an AI agent: it searches for information about clients, checks it and writes it to the database on its own, instead of a human entering everything by hand.
 - [Deskcomm CRM](https://github.com/melgarafael/DeskcommCRM) - Lightweight self-hosted CRM: customers, deals, communications — for small businesses.
+- [DocuSign Developer](https://developers.docusign.com) - DocuSign developer portal: eSignature REST API, SDKs and webhook integration guides.
 - [Ever Gauzy](https://github.com/ever-co/ever-gauzy) - Open-source ERP/CRM: projects, HR, billing, inventory; a single platform for business.
 - [GoHighLevel](https://www.gohighlevel.com/) - All-in-one sales and marketing platform that agencies can white-label and resell to clients.
 - [Gr8r Studio](https://github.com/gr8rstudio/gr8r-studio) - Self-hosted project management workspace: dashboard, inbox, tasks, projects with board/list/table/calendar/timeline, members, teams; plain JS + Vite; license not stated.
 - [LobbyStack](https://github.com/lobbystack/lobbystack) - Open-source AI receptionist software for handling phone calls, texts, and appointment booking.
+- [Odoo](https://www.odoo.com) - Open-source ERP suite with CRM, sales, accounting, inventory and an XML-RPC/JSON-RPC API.
+- [Plane](https://plane.so) - Open-source project and issue tracker with cycles, modules and a self-hosted option.
 - [Salesforce Developer Edition](https://developer.salesforce.com/signup) - Free Salesforce developer environment for building and testing CRM apps with sample data and APIs.
 - [Twenty](https://twenty.com/) - Open-source CRM for modern teams with a customizable data model, layouts, automations, permissions, workflow engine and AI chat assistant, extendable with code. Self-hostable or hosted.
 
 ## Crypto & Wallets
+- [Alchemy](https://www.alchemy.com) - Blockchain developer platform: RPC nodes, enhanced APIs, webhooks and smart contract tooling.
+- [Dune](https://dune.com) - Onchain analytics platform with SQL queries, dashboards and an API over decoded blockchain data.
+- [Etherscan API](https://docs.etherscan.io) - Official Etherscan API for Ethereum accounts, transactions, logs, contracts and token data.
 - [Exodus](https://www.exodus.com/) - Self-custodial cryptocurrency wallet for sending, swapping and managing crypto assets
+- [Foundry](https://getfoundry.sh) - Rust toolkit for Ethereum development: compile, test, fuzz, debug and deploy with Forge and Anvil.
+- [Infura](https://www.infura.io) - Hosted Ethereum and IPFS infrastructure: JSON-RPC endpoints, archive data and IPFS gateways.
+- [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connect AI agents to Solana protocols, runs locally.
+- [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
+- [The Graph](https://thegraph.com) - Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.
 
 ## Jobs
 - [openradar](https://github.com/MikhailSagalaev/openradar) - Open base of job vacancies and freelance orders from boards, RSS and Telegram; self-hosted shared hub with browser extension, MCP server and Python SDK.
@@ -99,7 +110,12 @@
 - [YouTube MCP](https://github.com/pauling-ai/youtube-mcp-server) - Community YouTube MCP with 40 tools: upload, thumbnails, playlists, comments, Analytics; free, Google OAuth; official Data API underneath.
 
 ## Payments
+- [Adyen](https://www.adyen.com) - Enterprise payment platform: online and in-person payments, risk checks and unified reporting APIs.
+- [Chargebee](https://www.chargebee.com) - Subscription billing and revenue management platform with a REST API for plans, invoices and payments.
 - [Flexprice](https://flexprice.io/) - Open-source billing infrastructure for AI/SaaS: usage-based, credits, real-time entitlements, invoices. Stripe integrations, on-prem.
+- [Flutterwave](https://flutterwave.com) - African payments platform with APIs for collections, payouts, cards and mobile money.
+- [GoCardless](https://gocardless.com) - Bank payment platform for direct debit and open banking collection with a REST API.
+- [Lemon Squeezy](https://www.lemonsqueezy.com) - Merchant of record for digital products: checkout, subscriptions, license keys and tax handling.
 - [Stripe](https://stripe.com) - Online payment processing platform for internet businesses.
 
 ## Real Estate

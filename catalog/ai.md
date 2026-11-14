@@ -3,19 +3,19 @@
 > GENERATED from data.json by scripts/build_views.py — do not edit by hand.
 
 ## Contents
-- [Agent Memory](#agent-memory) (39)
-- [AI Agents](#ai-agents) (150)
-- [AI Images](#ai-images) (25)
-- [AI Search](#ai-search) (2)
-- [AI Video](#ai-video) (37)
-- [API & MCP](#api-mcp) (102)
+- [Agent Memory](#agent-memory) (41)
+- [AI Agents](#ai-agents) (153)
+- [AI Images](#ai-images) (28)
+- [AI Search](#ai-search) (5)
+- [AI Video](#ai-video) (41)
+- [API & MCP](#api-mcp) (134)
 - [Avatars & Deepfakes](#avatars-deepfakes) (4)
 - [CLI Tools](#cli-tools) (31)
-- [Collections](#collections) (34)
-- [Local Models](#local-models) (36)
-- [Routers & Gateways](#routers-gateways) (15)
+- [Collections](#collections) (35)
+- [Local Models](#local-models) (47)
+- [Routers & Gateways](#routers-gateways) (16)
 - [Skills](#skills) (93)
-- [Voice & Transcription](#voice-transcription) (13)
+- [Voice & Transcription](#voice-transcription) (21)
 
 ## Agent Memory
 - [Agent Memory](https://github.com/rohitg00/agentmemory) - Memory for AI agents: saves and recalls context
@@ -34,6 +34,7 @@
 - [HindSight](https://github.com/vectorize-io/hindsight) - Memory for LLM applications: context across sessions
 - [HydraDB](https://hydradb.com/) - Graph database for AI context on top of object storage: agent memory, company knowledge graph, LongMemEval 90%+. Rust, open-source, OpenCypher, Bolt-compatible.
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Python/TypeScript framework for RAG and agentic apps: connectors, indexes, retrieval, workflows, LlamaParse integration; pip/npm; MIT.
+- [Mem0](https://mem0.ai) - Memory layer for AI agents that extracts, stores and retrieves user and session context.
 - [memoir](https://github.com/zhangfengcdt/memoir) - memory system for AI agents with git-like versioning
 - [memos](https://github.com/usememos/memos) - Self-hosted notes and knowledge base for individuals and teams.
 - [MemoSync](https://github.com/SLEEPYBQ/MemoSync) - Local workbench for co-managing agent memory across sessions with Claude Code, Codex, Pi, and OpenCode.
@@ -57,6 +58,7 @@
 - [Utopia](https://github.com/deeplethe/utopia) - Open-source enterprise world model: bitemporal knowledge graph, ontologies, RAG, MCP, agentic search. Rust+Postgres, self-host, works offline/air-gapped.
 - [Voyage AI](https://www.voyageai.com/) - Embedding and reranking models API for search, retrieval, and RAG applications.
 - [Weaviate](https://weaviate.io/) - Open-source AI-native vector database with hybrid search, built-in modules, and a GraphQL API.
+- [Zilliz Cloud](https://zilliz.com) - Managed vector database service built on Milvus for semantic search and RAG workloads.
 
 ## AI Agents
 - [Abtop](https://github.com/graykode/abtop) - terminal program that shows in real time what your AI assistants are doing
@@ -89,6 +91,7 @@
 - [Cloudflare Agents](https://github.com/cloudflare/agents) - Cloudflare SDK for building and deploying AI agents on Workers: agent classes with state, scheduling, human-in-the-loop, MCP client and server support; MIT.
 - [Codegraff](https://github.com/justrach/codegraff) - A fast agentic coding harness in Zig: multi-provider, MCP, workflows and a DGM evolution loop. TS/Python SDK, a single dependency-free binary.
 - [Codegraph](https://github.com/colbymchenry/codegraph) - Builds a "map" of the codebase (a knowledge graph) so that AI agents (Claude Code, Cursor, Codex) instantly understand the project structure without re-traversing the files.
+- [Comet](https://www.comet.com) - AI developer platform for experiment tracking, model evaluation and LLM observability.
 - [Corami](https://github.com/tapeo/corami) - Always-on Linux server that runs your coding agent (OpenCode, Claude Code, Codex) while every computer keeps a two-way synced copy of the code; close the lid, agent keeps working; HTTPS previews.
 - [CowAgent](https://github.com/zhayujie/CowAgent) - Open-source personal AI assistant and agent harness: plans tasks, runs tools and skills, self-evolves with memory and knowledge; multi-agent, multi-model, multi-channel; MIT.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous AI agents in crews: role-based collaboration, tasks, tools, flows and hierarchical processes; Python; MIT.
@@ -192,9 +195,11 @@
 - [SAM (Google)](https://github.com/google/sam) - Sovereign Agent Mesh from Google: a P2P network for AI agents based on MCP; agents find each other and interact directly, without a central server.
 - [Sandbox](https://github.com/agent-infra/sandbox) - This is a ready-made "sandbox" for AI agents with a single command: browser, terminal, files and a code editor, all in one isolated container, so the agent can work safely without touching your real computer.
 - [Scenario](https://github.com/langwatch/scenario) - Agent testing framework based on simulations: simulated users in scenarios and edge cases, multi-turn control, judges at any point, works with any eval framework via one call() method; Python/TS/Go; Apache-2.0.
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft SDK for building AI agents and plugins in C#, Python and Java with model-agnostic connectors.
 - [ShowAI](https://github.com/Renaissance-Mind/ShowAI) - Evolving interface between humans and agents: Claude Code and Codex answer with interactive pages you can edit, keep and share; MIT.
 - [Skales](https://github.com/skalesapp/skales) - This is an AI assistant that lives right on your computer: you set it a goal, and it goes into the browser, files, email and calendar on its own, without you, to accomplish it.
 - [Skyvern](https://github.com/skyvern-ai/skyvern) - AI agent for browser automation: LLM + computer vision control web pages.
+- [smolagents](https://github.com/huggingface/smolagents) - Hugging Face library for code-writing agents with sandboxed execution and tool integration.
 - [SoL-Pi](https://github.com/NVlabs/SoL-Pi) - Extension from NVIDIA for the Pi agent: 4 token-saving mechanisms (Action Fusion, ObservationPack, log compression, context compaction) — fewer repeated model calls without loss of quality.
 - [StackAI](https://www.stackai.com/) - An enterprise no-code platform for AI agents: drag-and-drop workflows, deployment in VPC/on-premise, human-in-the-loop, audit logs and 100+ integrations. HIPAA/SOC2/ISO 27001 certifications.
 - [StarNet](https://github.com/androoAGI/starnet) - Local-first desktop harness for AI agents in the form of a pixel-art space station: room = team, corridor = task handoff. BYOK (OpenRouter/Anthropic/Ollama), real model calls, Night Shift, Telegram/Discord integrations.
@@ -213,12 +218,14 @@
 ## AI Images
 - [Adobe Firefly](https://firefly.adobe.com/) - Adobe's AI creative studio: images, video, vectors, text effects, trained on licensed content; free generative credits monthly.
 - [Bing Image Creator](https://www.bing.com/create) - Microsoft's free AI image generator in Bing: DALL-E-based text-to-image, boosts via Microsoft account.
+- [Black Forest Labs](https://bfl.ai) - Developer platform and API for the FLUX image generation and editing models.
 - [CGDream](https://www.cgdream.ai/) - Image generator with 3D-to-image and consistent character workflow; free credits daily, upscaler and editing.
 - [ChatGPT Images](https://chatgpt.com/) - ChatGPT's built-in image generation: create and edit images prompts-side in the chat; free tier with daily limits.
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Modular node-graph GUI and backend for running diffusion models locally to generate images, video, 3D, and audio, with optimized local inference.
 - [DeepAI](https://deepai.org/) - DeepAI web tools: AI image generator, editor and APIs; free with account limits, pay-per-use API.
 - [Diffusers](https://github.com/huggingface/diffusers) - Hugging Face library for state-of-the-art diffusion models: image, video and audio generation in PyTorch with pipelines, schedulers and training tools for thousands of checkpoints; Apache-2.0.
 - [Dream by Wombo](https://dream.ai/) - AI art generator app (Wombo): style-prompted images on web, iOS and Android; free to use with premium options.
+- [fal.ai](https://fal.ai) - Serverless inference platform with APIs for image, video and audio generative models.
 - [Gods Eye View](https://github.com/bilawalsidhu/gods-eye-view) - Generation of a "top-down view" (satellite-style) of maps/locations from a description; AI art for OSINT and design.
 - [Google Gemini Image Generation](https://gemini.google.com/) - Google Gemini's image generation (Nano Banana family): prompt-based editing and upscaling; free Google account tier.
 - [Google Stitch](https://stitch.withgoogle.com/) - free AI tool from Google Labs that turns a text description ("make a food delivery app screen with a cart and a map") into a ready UI mockup for a website or app
@@ -235,11 +242,15 @@
 - [Perchance AI Art Generator](https://perchance.org/ai-text-to-image-generator) - Free no-signup text-to-image generator (Perchance community page): unlimited generations, many styles.
 - [Playground AI](https://playground.com/) - AI design tool in-browser: logos, t-shirts and social media graphics with AI editing and free tier.
 - [Raphael AI](https://raphael.app/) - Free unlimited AI image generator on FLUX engine, no signup; web app with ads-supported limits.
+- [Stability AI Platform](https://platform.stability.ai) - Stability AI's API for Stable Image and Stable Audio generation, editing and upscaling.
 - [Stable Diffusion Online](https://stablediffusionweb.com/) - Web portal around Stable Diffusion: free text-to-image and image-to-image demos, model gallery and prompt tools.
 
 ## AI Search
+- [Exa](https://exa.ai) - Neural search API for AI agents: web search, research, similar-link and content extraction endpoints.
 - [Firecrawl Alexandria People](https://alexandria.firecrawl.dev/categories/people) - Firecrawl Alexandria: indexed directory of people-data providers for AI agents; person/company enrichment and work-email lookup.
 - [Perplexity](https://www.perplexity.ai/) - AI answer engine that searches the web and replies with cited sources
+- [SerpApi](https://serpapi.com) - API that returns structured search engine results pages for many engines and locales.
+- [Tavily](https://www.tavily.com) - Search and extraction API built for AI agents, with optional domain filtering and answer summaries.
 
 ## AI Video
 - [AI Short Video Factory](https://github.com/YILS-LIN/short-video-factory) - Desktop app that turns a text prompt plus clips into product marketing shorts: AI script, TTS voice, batch auto editing, subtitle effects; Electron and TypeScript, Windows/macOS/Linux; AGPL-3.0.
@@ -262,8 +273,11 @@
 - [Hailuo AI](https://hailuoai.video/) - AI video generator creating video from text and images
 - [Hedra](https://www.hedra.com/) - AI research lab and platform for video, image and audio generative models with developer API
 - [Hera](https://hera.video/) - This is (not a GitHub repo, but a website) a service for launching a product: you give a link to your site or just a description, and AI makes a nice promo video on its own, which you can then edit further by hand.
+- [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) - Tencent's open-source video generation model and inference code for text-to-video and image-to-video.
 - [Hypit](https://github.com/hypit-ai/hypit) - AI agent skill (Claude Code, Codex): clones viral videos whole (A-roll, subs, B-roll, effects) tied to words; one command to 100 variants. SVG video compiler, headless Chromium rendering.
+- [Kling AI](https://kling.ai) - Kuaishou's generative video and image platform with text-to-video, image-to-video and editing tools.
 - [LTX-Video](https://github.com/Lightricks/LTX-Video) - Lightricks real-time DiT video generation: text-to-video and image-to-video faster than playback, up to 1080p, Python pipelines and ComfyUI nodes; Apache-2.0.
+- [Luma AI](https://lumalabs.ai) - Generative video and 3D platform: Dream Machine video models plus capture and rendering tools.
 - [Melies Cinematic Bible](https://melies.co/cinematic-techniques) - Reference library of 424 cinematography techniques in 13 categories (camera, lighting, lenses, editing); each has definition, film grammar, examples, AI shot prompt for Melies.
 - [MiniMax](https://www.minimax.io/) - AI platform with language, video and speech foundation models including the Hailuo video model
 - [MiniMax H3](https://github.com/MiniMax-AI/MiniMax-H3) - An omni-modal generative system from MiniMax: understands text+images+video+audio, generates video up to 2K/15 sec with native stereo sound. Comes with 9 skills for prompts and styles.
@@ -272,6 +286,7 @@
 - [Open-Sora](https://github.com/hpcaitech/Open-Sora) - Open-source video production model: text-to-video generation up to 1080p with training and inference pipeline, model weights and datasets; Python; Apache-2.0.
 - [OpenCreator](https://github.com/krillinai/OpenCreator) - Open-source AI creator workspace (ex-KrillinAI): video translation and dubbing, image and video generation, TTS, scripts, agent chat, Skills, MCP, local runtime; TypeScript; Apache-2.0.
 - [Pika](https://experiment.pika.art/directors-suite) - AI tool for creating videos that works as an agent. You just write by text or voice, and it comes up with the concept, characters, storyboard on its own and generates clips that can then be assembled on a timeline
+- [Runway](https://runway.com) - Generative video platform with text-to-video, image-to-video, editing and VFX model APIs.
 - [SeeCut](https://github.com/YeJe-cpu/SeeCut) - AI skill for auto-editing talking heads: digital human/person → a short dynamic video. The agent cuts, renders and checks its own work via Gemini itself, up to 3 self-improvement iterations.
 - [Video Edit MCP](https://github.com/Aditya2755/video-edit-mcp) - MCP server for video and audio editing: trim, merge, crop, resize, overlays, text and video overlays, format conversion, audio operations; works with Claude Desktop and Cursor; Python, MIT.
 - [VideoSOS](https://github.com/timoncool/videosos) - AI video studio: text/image-to-video, lip sync, voice, music, upscale via OpenRouter/fal/Runware plus multitrack NLE timeline; Rust+Tauri desktop app with MCP server; MIT.
@@ -283,9 +298,16 @@
 ## API & MCP
 - [AgentGateway](https://github.com/agentgateway/agentgateway) - Open source proxy for agent traffic on MCP and A2A protocols: security, observability and governance for agent-to-LLM, agent-to-tool and agent-to-agent communication; Rust; Apache-2.0.
 - [Alibaba Model Studio](https://www.alibabacloud.com/en/product/modelstudio) - Alibaba Cloud platform for Qwen models with API access, fine-tuning, and dedicated deployment.
+- [Amazon Bedrock](https://aws.amazon.com/bedrock) - Managed AWS service for foundation models from several vendors, with agents, guardrails and knowledge bases.
+- [Apify MCP Server](https://github.com/apify/actors-mcp-server) - Official Apify MCP server exposing Apify actors (web scraping, crawlers, automation) as tools for agents.
+- [Atlassian MCP Server](https://github.com/sooperset/mcp-atlassian) - MCP server for Jira and Confluence Cloud/Server: search, create and update issues and pages.
+- [AWS MCP Servers](https://github.com/awslabs/mcp) - Official AWS MCP servers that let agents look up AWS docs, run CLI commands and call AWS services.
+- [Azure AI Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) - Microsoft's Azure platform for building, evaluating and deploying AI apps and agents on hosted models.
+- [Baidu Qianfan](https://cloud.baidu.com/product/qianfan.html) - Baidu Cloud platform for ERNIE models: inference APIs, model tuning and agent tooling (Chinese docs).
 - [Baseten](https://baseten.co) - AI inference platform for deploying open-source models in production
 - [BrainAPI2](https://github.com/Lumen-Labs/brainapi2) - API gateway to brain interfaces/neural data from Lumen Labs.
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Official Brave Search MCP with free tier (~1k-2k queries/mo): web search API for agents; freemium, free key; official Brave, active.
+- [BrowserStack MCP Server](https://github.com/browserstack/mcp-server) - Official BrowserStack MCP server: run and debug browser and mobile app tests from AI assistants.
 - [Cerebras Inference](https://www.cerebras.ai/) - Cerebras cloud inference on WSE hardware: very fast time-to-first-token for open LLMs at low per-token latency; REST API with key or hosted chat, docs, usage-based pricing.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - MCP server letting coding agents control and inspect live Chrome: performance traces, network requests, screenshots, console logs, Puppeteer automation; npx chrome-devtools-mcp; Apache-2.0.
 - [ClickHouse MCP Server](https://github.com/ClickHouse/mcp-clickhouse) - MCP server for ClickHouse: read-only SQL queries, database and table listing and schema access for self-hosted or ClickHouse Cloud via HTTP or native; pip install mcp-clickhouse; Apache-2.0.
@@ -295,12 +317,15 @@
 - [Composio](https://composio.dev/) - Integration for 1500+ apps (Gmail, Slack, GitHub, Notion, HubSpot): works with Claude, ChatGPT, Codex, Cursor, any MCP. SDKs handle auth, triggers, sandboxed exec. Free: 100k calls/mo. Open-source unclear.
 - [Context7](https://github.com/upstash/context7) - Up-to-date library documentation and code examples for AI agents: resolves library IDs, fetches version-specific docs via MCP or CLI; free tier with optional API key; MIT.
 - [DBHub](https://github.com/bytebase/dbhub) - Database MCP gateway for MCP clients: schema exploration, SQL execution and markdown results on PostgreSQL, MySQL, MariaDB, SQLite and others; npx @bytebase/dbhub; MIT.
+- [dbt MCP Server](https://github.com/dbt-labs/dbt-mcp) - Official dbt MCP server: discover models, run and test dbt projects, query the semantic layer.
 - [DeepInfra](https://deepinfra.com) - AI inference cloud with APIs for open-source models
 - [DeepWiki MCP](https://mcp.deepwiki.com/) - Hosted MCP server for asking questions about any public GitHub repo: no auth needed, instant repo understanding; free, no key; Devin-hosted.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker CLI plugin (docker-mcp) running MCP servers in isolated containers: unified gateway, secrets management, OAuth flows, dynamic tool discovery, catalog; works with Docker Desktop or standalone; Go; MIT.
 - [dsh Our Free Model](https://github.com/Ebony-Vinyl/dsh-our-free-model) - Plugin for the dsh CLI that exposes third-party public free gateways (OpenCode Zen, Kilo) as OpenAI-compatible local endpoints; no own account needed; MIT.
 - [DuckDB MCP Server](https://github.com/motherduckdb/mcp-server-motherduck) - Local MCP server for DuckDB and MotherDuck: read/write analytics SQL, catalog browsing and on-the-fly connection switching, local files and S3; uvx mcp-server-motherduck; MIT.
 - [DuckDuckGo MCP](https://github.com/nickclyde/duckduckgo-mcp-server) - Zero-API-key web search MCP using DuckDuckGo: no signup alternative to Tavily/Brave; free, no key; popular community server.
+- [Elasticsearch MCP Server](https://github.com/elastic/mcp-server-elasticsearch) - Official Elastic MCP server to explore indices and query Elasticsearch data in natural language.
+- [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) - Official Exa MCP server for neural web search, deep research and page content extraction from AI clients.
 - [Excalidraw+ MCP](https://plus.excalidraw.com/docs/mcp) - Access Excalidraw+ whiteboard through the Model Context Protocol.
 - [Facebook MCP Server](https://github.com/hagaihen/facebook-mcp-server) - MCP server for Facebook using official Graph API on your own Page.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - MCP application framework: servers, clients and interactive apps defined in plain Python with decorators, auth, proxying and composition; pip install fastmcp; Apache-2.0.
@@ -320,17 +345,24 @@
 - [Google MCP Servers](https://github.com/google/mcp) - Google's official list of managed and open-source Model Context Protocol servers, with deployment guidance and examples.
 - [Google PageSpeed MCP](https://github.com/GoogleChromeLabs/pagespeed-mcp) - Core Web Vitals / speed checks MCP for websites: free, no key; community.
 - [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) - Comprehensive Google Workspace MCP server: control Gmail, Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search and Drive from AI agents; CLI included; MIT.
+- [Grafana MCP](https://github.com/grafana/mcp-grafana) - Official Grafana MCP server: search dashboards, query Prometheus/Loki and read incidents from an agent.
 - [Grep by Vercel](https://mcp.grep.app) - Regex search across 1M+ public GitHub repos via MCP remote server: instant real-world code examples for any library or pattern; free, no key; Vercel-maintained.
 - [Headroom](https://github.com/chopratejas/headroom) - tool that "compresses" information before sending it to an AI model
 - [Higgsfield API Platform](https://open.higgsfield.ai/explore) - Official Higgsfield developer platform: browse image and video models, view pricing, and create API keys for generation.
 - [Higgsfield MCP](https://higgsfield.ai/mcp) - Official Higgsfield MCP server for image and video generation from Claude, OpenClaw, and other MCP clients; no API key required.
+- [Honeycomb MCP](https://docs.honeycomb.io/integrations/mcp/concepts) - Official Honeycomb MCP server letting assistants query traces, SLOs and datasets in Honeycomb.
+- [IBM watsonx](https://www.ibm.com/products/watsonx) - IBM's enterprise AI platform: model catalog, watsonx.ai studio, governance and deployment tooling.
 - [IMAP SMTP email-mcp](https://github.com/codefuturist/email-mcp) - Multi-account IMAP/SMTP + IDLE push MCP: covers any mailbox incl. self-hosted; free, own creds; community.
 - [Inception Labs](https://docs.inceptionlabs.ai/get-started) - Streaming diffusion API for real-time AI video/image generation: output streams progressively instead of full-sequence render; hosted API with key, Python/JS SDKs, docs and cookbook.
 - [Instagram MCP](https://github.com/mcpware/instagram-mcp) - MCP server for Instagram using official Graph API on your own business account.
 - [iPhone MCP](https://github.com/blitzdotdev/iphone-mcp) - MCP server that lets AI agents control real iPhones and simulators on macOS.
+- [Kimi API Platform](https://platform.kimi.ai) - Moonshot AI's Kimi platform: API keys, docs and endpoints for the Kimi family of models.
 - [Klavis](https://github.com/Klavis-AI/klavis) - MCP integration platform: Strata connectors optimize agent context window across thousands of tools, plus MCP servers for Slack/GitHub/Docs and custom tools; Python, SaaS + open source; Apache-2.0.
+- [Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server) - MCP server for Kubernetes and OpenShift: list resources, read logs, apply manifests, inspect events.
+- [Linear MCP](https://linear.app/docs/mcp) - Official hosted Linear MCP server: agents read and update issues, projects and cycles.
 - [LinkedIn MCP Server](https://github.com/stickerdaniel/linkedin-mcp-server) - Open-source MCP server for LinkedIn: read profiles, companies, jobs and messages through your own browser session.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Open-source AI gateway calling 100+ LLM APIs in OpenAI format with cost control, routing, budgets and fallbacks; self-host proxy or SDK
+- [Mapbox MCP Server](https://github.com/mapbox/mcp-server) - Official Mapbox MCP server for geocoding, directions, isochrones, POI search and static maps.
 - [Markitdown MCP](https://github.com/trsdn/markitdown-mcp) - MCP server that converts 29+ file formats to Markdown for Claude Desktop and AI workflows.
 - [MCP Email Server](https://github.com/Wh1isper/mcp-email-server) - Full-featured multi-account MCP email server: read, search, organize and send via IMAP and SMTP on Windows, macOS and Linux; scheduled actions; Python; BSD-3-Clause.
 - [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) - Reference MCP server implementations by the MCP steering group: filesystem, fetch, memory, git and time servers as educational examples, plus community links; Python/Node; Apache-2.0/MIT.
@@ -340,7 +372,9 @@
 - [MCPHub](https://github.com/samanhappy/mcphub) - Self-hosted MCP gateway and control plane: connect local/remote MCP servers once, stable endpoints, auth with scoped credentials and per-user visibility, logs and health monitoring; TypeScript; Apache-2.0.
 - [Memory MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Official reference MCP server for simple knowledge graph memory: alternative to agentmemory; free, no key; maintained by MCP team.
 - [Meta MCP](https://developers.facebook.com/documentation/mcp) - Meta official MCP servers for Facebook, Instagram, WhatsApp, and Meta Ads.
+- [Microsoft MCP Servers](https://github.com/microsoft/mcp) - Microsoft's official catalog of MCP servers for Azure, Microsoft 365, Fabric and developer services.
 - [MikroMCP](https://github.com/AliKarami/MikroMCP) - MCP server for MikroTik RouterOS routers and SwOS switches, giving AI agents validated, auditable tools for network automation.
+- [Milvus MCP Server](https://github.com/zilliztech/mcp-server-milvus) - Official MCP server for Milvus and Zilliz Cloud vector databases: search, insert and collection info.
 - [Mistral Console](https://console.mistral.ai/) - Mistral developer console (La Plateforme): create/manage API keys, view usage and docs, playgrounds for chat models; web console for Mistral AI APIs; usage-based billing.
 - [Mobile MCP](https://github.com/mobile-next/mobile-mcp) - An MCP server for mobile automation and scraping: iOS, Android, emulators, simulators and real devices. Let the AI agent poke at your phone itself.
 - [Model Context Protocol](https://modelcontextprotocol.io) - Official Model Context Protocol specification and documentation.
@@ -349,6 +383,8 @@
 - [Monid](https://monid.ai/) - Agent skill hub: one skill unlocks 1800+ tools and APIs for AI agents; discovery and pay-per-call usage billing instead of per-tool sign-ups or subscriptions; commercial.
 - [MS 365 MCP Server](https://github.com/Softeria/ms-365-mcp-server) - MCP server for Microsoft 365 via Graph API: Excel, calendar, mail, OneDrive, Teams, Outlook personal and business scopes; 100+ tools; Python; MIT.
 - [MySQL MCP Server (benborla)](https://github.com/benborla/mcp-server-mysql) - MCP server for MySQL: schema inspection, read-only SQL queries by default with opt-in writes, SSH tunnels, multi-database mode, PII redaction; npx; TypeScript; MIT.
+- [Neo4j MCP Servers](https://github.com/neo4j-contrib/mcp-neo4j) - Official Neo4j MCP servers: run Cypher queries and use Neo4j as persistent agent memory.
+- [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) - Official Neon MCP server: create projects and branches, run SQL and inspect schema on Neon Postgres.
 - [new-api](https://github.com/QuantumNous/new-api) - Open-source self-hosted LLM gateway with OpenAI/Claude/Gemini-compatible APIs, model routing, accounts and billing; one panel for many providers
 - [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) - Self-hosted MCP server for the Notion API: read and edit pages, query databases, keyword search. No longer actively maintained; Notion recommends hosted Remote Notion MCP.
 - [NVIDIA Build (NIM)](https://build.nvidia.com/) - NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications.
@@ -357,31 +393,42 @@
 - [Phone Harness MCP](https://github.com/phone-harness/mcp) - Phone Harness MCP: MCP server to control cloud iPhones and Android emulators: screen, tap, type, swipe, launch apps; OAuth sign-in, paid devices.
 - [pi-anyrouter](https://github.com/xifan2333/pi-anyrouter) - Pi provider extension adapting requests to client-specific shapes accepted by Any_router Claude Code and Codex Responses Lite routes
 - [pi-free](https://github.com/apmantza/pi-free) - Pi extension registering 20+ free/freemium model providers (Kilo, Cline, LLM7, AnyAPI, Qoder...) with free-only filter and auto-fallback between free models
+- [Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp) - Official Pinecone MCP server to search, upsert and manage vector indexes from AI assistants.
 - [Pinterest MCP Server](https://github.com/collactivelabs/pinterest-mcp-server) - MCP server for integrating Pinterest API with AI agents via your own developer account.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft official MCP server for browser automation via Playwright: click, type, screenshot using accessibility tree; free, no key; very active (~37k stars).
 - [Portkey](https://portkey.ai/) - AI gateway for LLM apps: observability, guardrails and prompt management.
 - [Postgres MCP Pro](https://github.com/crystaldba/postgres-mcp) - Postgres MCP server for the whole dev cycle: index tuning, EXPLAIN plan analysis, health checks and safe-mode SQL execution; Docker image or pip install postgres-mcp; MIT.
+- [Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server) - Official Postman MCP server: run collections, manage workspaces, mocks and environments.
 - [Qdrant MCP Server](https://github.com/qdrant/mcp-server-qdrant) - Official MCP server exposing Qdrant vector search as semantic memory: qdrant-store and qdrant-search tools with metadata and collections; uvx mcp-server-qdrant; Apache-2.0.
 - [Reddit MCP Server](https://github.com/jordanburke/reddit-mcp-server) - MCP server for fetching and creating Reddit content via official API with your own account.
 - [Redis MCP Server](https://github.com/redis/mcp-redis) - Official Redis MCP server: natural-language interface for agentic storage, vector search, caching and streams over ACL-restricted tools; pip install mcp-redis; Python; MIT.
+- [Replicate](https://replicate.com) - Cloud API that runs thousands of open-source models for image, video, audio and text via one interface.
 - [Resend MCP](https://github.com/resend/resend-mcp) - Official Resend MCP server: send emails and manage domains and audiences from AI agents; Resend API key required; TypeScript; MIT.
 - [Roblox Studio MCP](https://github.com/chrrxs/robloxstudio-mcp) - MCP server for Roblox Studio: debug live games, run Luau, control playtests, capture screenshots, logs, memory and profiler data from AI agents.
 - [Search Console MCP (AminForou)](https://github.com/AminForou/mcp-gsc) - Search Console MCP: queries, countries, devices, sitemap, indexing status; free, Google OAuth; active (updated Sep 2026), Python/uvx.
 - [Search Console MCP (Suganthan)](https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP) - Search Console MCP with 29 SEO tools: quick wins, content decay, CTR benchmarks, image audit; free, Google OAuth; very active (v2.5, Aug 2026).
 - [Semgrep MCP](https://github.com/semgrep/mcp) - Security scanning MCP for code diffs: finds vulnerabilities in PRs and local changes; freemium with free tier; official Semgrep, active.
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Official reference MCP server for step-by-step reasoning scaffold: structured thinking tool for agents; free, no key; maintained by MCP team.
+- [Snowflake MCP Server](https://github.com/Snowflake-Labs/mcp) - Official Snowflake MCP server: query warehouses, inspect schemas and call Cortex AI functions.
 - [Snyk Studio MCP](https://github.com/snyk/studio-mcp) - Snyk MCP server that adds Snyk security scanning (code, deps, IaC, containers, secrets) to MCP-enabled AI tools.
+- [Square MCP Server](https://github.com/square/square-mcp-server) - Official Square MCP server to manage payments, orders, catalog and customers from an agent.
 - [Sub2Api](https://github.com/Wei-Shaw/sub2api) - platform for reselling and "splitting" subscriptions to AI services (Claude, OpenAI, Gemini) among several people through a single API
 - [Supabase MCP](https://github.com/supabase/mcp) - Official MCP server for Supabase projects: manage tables, fetch logs and configs, run queries and generate TypeScript types for AI assistants; npx @supabase/mcp-server-supabase; Apache-2.0.
 - [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) - Tavily MCP server: web search, extract, map and crawl tools for AI agents; local npm or remote HTTP with API key; Node/TypeScript; MIT.
 - [Telegram MCP](https://github.com/chigwell/telegram-mcp) - MCP server for Telegram: reading/sending messages, account management right from Claude/other MCP clients.
+- [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - Official HashiCorp MCP server for Terraform: registry docs, provider schemas and workspace operations.
 - [TikTok MCP](https://github.com/seym0n/tiktok-mcp) - MCP server for TikTok video analysis via TikNeuron API: subtitles, post details, search.
 - [Together AI](https://together.ai) - AI platform for inference, fine-tuning and GPU clusters with open models
 - [ToolHive](https://github.com/stacklok/toolhive) - MCP platform: runs every MCP server in an isolated container, identity and access policy per request, semantic tool search (up to 85% token savings), Kubernetes operator, OTel traces; Go; Apache-2.0.
 - [ToolUniverse](https://github.com/mims-harvard/ToolUniverse) - MCP server ecosystem for AI scientists: 1000+ ML models, datasets, APIs and scientific packages via AI-Tool Interaction Protocol; tool composition, async ops; Harvard MIMS; Python; Apache-2.0.
 - [unbrowse](https://github.com/unbrowse-ai/unbrowse) - tool that lets AI agents access websites directly through hidden APIs
+- [Vercel MCP](https://vercel.com/docs/mcp) - Official Vercel MCP server: deploy projects, read build logs and search Vercel documentation.
+- [Vertex AI](https://cloud.google.com/vertex-ai) - Google Cloud platform for running Gemini models and custom models: endpoints, tuning, evaluation, agents.
+- [Weaviate MCP Server](https://github.com/weaviate/mcp-server-weaviate) - Official Weaviate MCP server: hybrid vector search and collection management for agents.
 - [web-retrieval-mcp](https://github.com/VelvetSP/web-retrieval-mcp) - MCP server for source-grounded web research: Exa/Tavily search, multi-tier page fetch with Camoufox and Firecrawl, paper and developer search; Python, stdio/HTTP; MIT.
 - [X MCP Servers](https://docs.x.com/tools/mcp) - Official X API MCP servers for AI tools to access X data with your own account.
+- [xAI API](https://docs.x.ai) - Official xAI documentation for the Grok API: chat, image and video generation endpoints.
+- [Z.ai API Docs](https://docs.z.ai) - Z.ai (Zhipu) developer documentation for GLM models: chat, embeddings, vision and tool calling.
 - [Zotero MCP](https://github.com/54yyyu/zotero-mcp) - Connects a Zotero research library to Claude and AI assistants via MCP for paper discussion, summaries, and citations.
 
 ## Avatars & Deepfakes
@@ -432,6 +479,7 @@
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated directory of 2,000+ independent AI startups in 18 categories: agents, coding, video, design, infra, finance; Markdown list with PR submissions; CC0-1.0.
 - [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) - the most complete catalog of everything for Claude Code: commands, hooks, MCP, skills, guides
 - [Awesome Claude Connectors](https://github.com/rdmgator12/awesome-claude-connectors) - Community directory of 841 MCP integrations from Anthropic's Claude Connectors catalog, in 30 categories with a description and use case for each. Refreshed weekly, CC0-1.0, not affiliated with Anthropic.
+- [Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's curated list of prompts, custom instructions and chat modes for GitHub Copilot.
 - [Awesome Free LLM APIs](https://github.com/mnfst/awesome-free-llm-apis) - List of permanent free LLM APIs with API keys.
 - [Awesome generative AI](https://github.com/steven2358/awesome-generative-ai) - big curated list (a so-called "awesome list", a common format on GitHub) of links to everything related to generative AI: models, tools, articles, frameworks, startups
 - [Awesome Local LLM](https://github.com/rafska/Awesome-local-LLM) - A selection of everything about local LLMs: models, tools, guides
@@ -482,26 +530,38 @@
 - [Kimi K3](https://github.com/MoonshotAI/Kimi-K3) - New-generation open LLM from Moonshot
 - [Kimi K3 in C](https://github.com/FareedKhan-dev/kimi-k3-in-c) - Implementation of the Kimi K3 LLM in pure C: weight parser, inference, tokenizer — learn how LLMs work inside without frameworks.
 - [Llama 4](https://dev.meta.ai/llama/models/llama-4) - Meta's official Llama 4 page: natively multimodal models for text and image understanding, with download and deployment links.
+- [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) - Unified tool to fine-tune and serve many open LLMs and VLMs from a web UI or CLI.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) - C/C++ inference engine for GGUF models that runs LLMs locally on CPU, GPU and Apple silicon.
+- [LM Studio](https://lmstudio.ai) - Desktop app to download and run local LLMs with a chat UI, local server and agent features.
 - [LobsterAI](https://github.com/netease-youdao/LobsterAI) - Headless AI agent for servers without a monitor
 - [local deep research](https://github.com/LearningCircuit/local-deep-research) - local "deep research" assistant: you ask a complex question and it searches arXiv, PubMed, Google, your personal documents, etc. on its own
 - [MatrAIx Persona 8B](https://github.com/MatrAIx-ai/MatrAIx-Persona-8B) - A local 8B model for simulating human behavior before real events: you run a scenario with AI personas before acting in reality.
+- [Meta AI Developer Platform](https://dev.meta.ai) - Meta's developer hub for its AI models and tools, including Llama downloads and integration guides.
 - [Mistral AI](https://mistral.ai/) - Mistral AI official site: open-weight and commercial models, Forge customization, Studio deployment, and cloud options.
+- [MLX](https://github.com/ml-explore/mlx) - Apple's array framework for machine learning on Apple silicon, with LLM and diffusion examples.
+- [ModelScope](https://modelscope.cn) - Chinese model hub from Alibaba: open model and dataset downloads, demos and inference APIs.
+- [NVIDIA Dynamo-Triton](https://developer.nvidia.com/dynamo-triton) - NVIDIA's open-source inference server for deploying models from many frameworks on GPU and CPU.
 - [Ollama](https://ollama.com/) - Model runner for local and cloud LLMs: 257 models (21 cloud) with tools, thinking, vision, embedding support; ollama pull and run, local REST API, one binary; Go; MIT.
+- [Open WebUI](https://openwebui.com) - Self-hosted web interface for local and remote LLMs with RAG, tools and multi-user support.
 - [OpenAI Models](https://developers.openai.com/api/docs/models) - Official catalog of OpenAI models with capabilities, context limits, pricing, and API usage guidance.
 - [Phi](https://azure.microsoft.com/en-us/products/phi/) - Microsoft's Phi family of small language models for efficient generative AI, available in Azure AI Foundry.
 - [Project Maya](https://github.com/mw00/project-maya) - Runs 321B GLM-5.3-Flash MoE locally on 1-2 NVIDIA GPUs (Linux); tiered expert caching across GPU/RAM/NVMe. OpenAI/Anthropic-compatible API server + browser dashboard. Needs ~32GB RAM, 100GB NVMe. MIT.
 - [Qwen](https://chat.qwen.ai/) - Chat with top Qwen models from Alibaba
 - [Qwen3.6-27B AEON Ultimate Uncensored](https://github.com/AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash) - A fully uncensored Qwen3.6-27B (abliteration) with DFlash speculative decoding and NVFP4 quantization: 6 variants for DGX Spark and regular graphics cards, docker-compose out of the box.
 - [Qwen3.8-27B Defiance Uncensored](https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF) - Uncensored Qwen3.8-27B GGUF (IQ4_XS 15.7 GB, Q6_K_P 25.9 GB), 40 selectable modes via chat template, MTP draft file for llama.cpp. 24 GB GPU for IQ4_XS. Apache-2.0.
+- [SGLang](https://github.com/sgl-project/sglang) - Serving framework for LLMs and vision models with structured output and RadixAttention cache reuse.
 - [SillyTavern](https://sillytavern.app/) - Local LLM chat interface with character creation and prompt customization.
+- [torchtune](https://github.com/meta-pytorch/torchtune) - PyTorch library for fine-tuning and post-training LLMs with readable recipes and memory-efficient techniques.
 - [transformers](https://github.com/huggingface/transformers) - Open-source Python library for defining, training, and running state-of-the-art ML models (text, vision, audio, multimodal) with PyTorch/TensorFlow/JAX.
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) - custom engine in Swift/Metal that lets you run the large Gemma 4 model (26 billion parameters) on an ordinary Mac with just 8 GB of memory, using ~2 GB of RAM
+- [vLLM](https://github.com/vllm-project/vllm) - High-throughput LLM serving engine with PagedAttention, continuous batching and an OpenAI-compatible API.
 
 ## Routers & Gateways
 - [9router](https://9router.com/) - AI gateway: one API key for dozens of models (GPT, Claude, Gemini)
 - [9router](https://github.com/decolua/9router) - Self-hosted router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint, 40+ providers, subscription-cheap-free fallback tiers.
 - [APInexGate Reseller](https://apinex.bond/resell) - Open-source AI API gateway and reseller storefront: branded API platform from one upstream key, billing, subscriptions, vouchers, admin panel; web.
 - [claude-code-router](https://github.com/musistudio/claude-code-router) - Local control plane routing Claude Code and other AI agents across models and providers; route by task, fuse tools, stay free
+- [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Proxy for AI providers with caching, rate limits, retries, logging and cost analytics.
 - [Duck.ai](https://duck.ai/) - Private AI chat front-end by DuckDuckGo: free access to ChatGPT, Claude and other models without an account; browser-based.
 - [Groq](https://groq.com/) - the fastest and cheapest possible execution of AI requests
 - [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) - Self-hosted gateway: one OpenAI Responses-compatible API for Codex, Claude Code, OpenCode and 26 agent harnesses; sessions, streaming, files; Docker; Apache-2.0.
@@ -611,15 +671,23 @@
 
 ## Voice & Transcription
 - [AI Telephony Demo](https://github.com/videosdk-community/ai-telephony-demo) - A demo of an AI phone agent from VideoSDK: receiving and making calls with a voice AI; real-time conversations, Twilio-style on an open-source stack.
+- [AssemblyAI](https://www.assemblyai.com) - Speech-to-text and audio intelligence API: transcription, diarization, summarization and streaming.
+- [Audacity](https://www.audacityteam.org) - Free open-source audio editor and recorder for multitrack editing, cleanup and format conversion.
 - [AutoSubs](https://github.com/tmoroney/auto-subs) - On-device speech-to-text subtitles with speaker labels and 1000+ languages, fully offline; plugins for DaVinci Resolve, Premiere, After Effects; Rust and TypeScript desktop app; MIT.
+- [Cartesia](https://cartesia.ai) - Real-time voice AI platform with low-latency text-to-speech and speech-to-text APIs for voice agents.
 - [Clownfish](https://clownfish-translator.com/voicechanger/) - a good voice changer
 - [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Speech enhancement framework: real-time noise suppression for full-band 48 kHz audio with deep filtering; deep-filter CLI and LADSPA/PipeWire virtual mic plugin; Rust; MIT OR Apache-2.0.
+- [Deepgram](https://deepgram.com) - Speech-to-text, text-to-speech and voice agent APIs with streaming and multilingual models.
+- [ElevenLabs](https://elevenlabs.io) - Voice AI platform: text-to-speech, voice cloning, dubbing and conversational agents via API.
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Reimplementation of Whisper on CTranslate2 for much faster transcription with lower memory use.
 - [Gemini 3.5 Transcribe](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/) - Google's most accurate speech-to-text model: WER 2.6%, 85+ languages, self-corrections ("on Tuesday, no, on Wednesday"), filler word removal, up to 3 speakers with timecodes. Live API + Interactions API.
 - [Gemini TTS (AI Studio)](https://aistudio.google.com/generate-speech?model=gemini-3.8-flash-tts) - Speech generation with Gemini 3.8 Flash TTS in AI Studio: multi-voice narration, style control via prompt.
 - [Handy](https://github.com/cjpais/Handy) - Offline speech-to-text desktop app: hotkey dictation into any text field with local Whisper models, recording history, custom vocabularies, cross-platform; Tauri; MIT.
 - [Qwen Live Translate](https://omni.qwen.ai/live-translate) - Online real-time translation of calls/speech from Qwen (omni.qwen.ai) — live transcription and translation of a conversation.
 - [Real Time Voice Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) - Cloning any voice and voiceover in real time
+- [Speechmatics](https://www.speechmatics.com) - Speech-to-text APIs for real-time and batch transcription with broad language and accent coverage.
 - [SuperTonic](https://github.com/supertone-inc/supertonic) - Real-time AI engine: voice synthesis and voice changing on the fly
 - [Vibe](https://github.com/thewh1teagle/vibe) - Offline audio/video transcription via Whisper: no data leaves device; generates subtitles and conversation summaries.
 - [Voicebox](https://github.com/jamiepine/voicebox) - An open-source AI voice studio: cloning, dictation, speech generation. Whisper + Qwen3-TTS, runs on CUDA and MLX (Mac).
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) - a voice cloning studio: speech synthesis, conversion and dubbing in one app
+- [Whisper](https://github.com/openai/whisper) - OpenAI's open-source speech recognition model and CLI for transcribing and translating audio.

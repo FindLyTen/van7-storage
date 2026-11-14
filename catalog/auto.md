@@ -4,10 +4,10 @@
 
 ## Contents
 - [Accounts & Mail](#accounts-mail) (6)
-- [Browser](#browser) (25)
+- [Browser](#browser) (26)
 - [PC Control](#pc-control) (6)
-- [Scraping](#scraping) (23)
-- [Self-hosted Tools](#self-hosted-tools) (35)
+- [Scraping](#scraping) (24)
+- [Self-hosted Tools](#self-hosted-tools) (49)
 - [Smart Home](#smart-home) (2)
 - [Other](#other) (4)
 
@@ -24,6 +24,7 @@
 - [Archify](https://github.com/tt-a1i/archify) - An archive of browser history and open tabs into a local database, search through the past.
 - [Brave](https://brave.com/) - Privacy browser with Shields ad/tracker blocking and optional Brave Rewards; free, Chromium-based.
 - [Browser Use](https://github.com/browser-use/browser-use) - This is a tool that gives AI hands to control a browser: it opens sites, clicks, fills in forms and extracts data on its own, just from a text command.
+- [Browserbase](https://www.browserbase.com) - Cloud browser infrastructure for agents: headless Chrome sessions, proxies, stealth and session replay.
 - [BrowserCode](https://github.com/browser-use/browsercode) - A browser-native agent framework from browser-use: the agent lives right in the browser and writes/runs code in the context of the page.
 - [BrowserWing](https://github.com/browserwing/browserwing) - browser automation platform built for AI agents. You record your actions in the browser (clicks, text input, navigation), and it turns them into ready-made commands that the agent can call directly
 - [CloackBrowser](https://github.com/CloakHQ/CloakBrowser) - Anti-detect browser with isolated profiles for multi-accounting
@@ -58,6 +59,7 @@
 - [Apify](https://fluyeporlaweb.com/herramientas/apify/) - Web scraping and browser automation platform: Actors store, cloud runs, residential/datacenter proxies, API; free plan with $5 usage, paid from $19/month; hosted.
 - [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - A selection of tools, frameworks and articles about scraping
 - [Botasaurus](https://github.com/omkarcloud/botasaurus) - Python wrapper for Selenium that slips past most bot detection: patches webdriver flag, randomizes fingerprints, stealth navigation and cookies, headless or headed; pip install; MIT.
+- [Bright Data](https://brightdata.com) - Web data platform: proxy networks, scraping APIs and structured datasets for public web data.
 - [Context (scraping API)](https://www.context.dev/) - Scraping API for agents: pages to clean markdown plus prebuilt parsers (Google Maps, app stores, Instagram, TikTok, G2, contacts); API key, zero data retention.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - web scraper/parser for AI agents
 - [Design Oracle](https://github.com/jomvick/design-oracle) - Screenshot a site, get design breakdown (colors, fonts, components) as ready-to-paste Tailwind config or React code.
@@ -82,6 +84,7 @@
 ## Self-hosted Tools
 - [Activepieces](https://github.com/activepieces/activepieces) - Open source no-code automation, Zapier replacement: flow builder, 280+ integrations, pieces in TypeScript, MCP support, self-host or cloud; MIT core.
 - [AFFiNE](https://affine.pro/) - Open-source workspace with docs, whiteboard canvas and databases; self-host or cloud; the closest open Miro alternative
+- [Airtable](https://airtable.com) - Spreadsheet-database hybrid with views, automations, forms and a REST API for apps and agents.
 - [AppFlowy](https://appflowy.com/) - Open-source Notion alternative: documents, databases, AI, local data.
 - [Apprise](https://github.com/caronc/apprise) - A Python library for push notifications to ~100 services (Telegram, Discord, Slack, ntfy, email, SMS...) through a single URL syntax. pip install apprise, has a CLI.
 - [Authelia](https://github.com/authelia/authelia) - Authelia: self-hosted SSO and multi-factor authentication portal for web apps via reverse proxy; OpenID Connect, WebAuthn passkeys, TOTP. Apache-2.0.
@@ -91,30 +94,43 @@
 - [Browsery Tools](https://github.com/aghyad97/browserytools) - Local useful tools for the browser
 - [Cal.com](https://cal.com/) - Open-source meeting scheduler: slot links, calendar integrations, self-host.
 - [Convert X](https://github.com/C4illin/ConvertX) - local cool converter for a thousand formats
+- [Directus](https://directus.com) - Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.
 - [Dovecot](https://www.dovecot.org/) - Open-source IMAP/POP3 mail server with high performance, full-text search, Sieve; free, MIT/LGPL mix.
 - [Exim](https://www.exim.org/) - Flexible message transfer agent with rich routing/rewrite configuration, Debian default MTA; free, GPL.
 - [FreshRSS](https://freshrss.org/index.html) - Free self hosted RSS and Atom feed aggregator
 - [Gitea](https://github.com/go-gitea/gitea) - Painless self-hosted all-in-one software development service: Git hosting, code review, team collaboration, package registry and CI/CD in one lightweight Go binary; MIT.
 - [Haraka](https://haraka.github.io/) - High-performance extensible SMTP server written in Node.js with plugin architecture; free, MIT.
 - [Immich](https://immich.app/) - Self-hosted photo hosting — a Google Photos replacement: auto-upload from the phone, face recognition, search, ML.
+- [Inngest](https://www.inngest.com) - Durable execution platform for background jobs, workflows and step functions with retries and scheduling.
 - [iRedMail](https://iredmail.org/) - Shell script installing a full mail server (Postfix, Dovecot, SOGo, Rspamd) on major distros; free core plus paid Pro.
 - [It's a Plan](https://itsaplan.dev/) - Self-hosted open-source issue tracker where people and AI agents share the same board, AGPL-3.0.
+- [Kestra](https://kestra.io) - Declarative, language-agnostic orchestration platform for scheduled data and automation workflows.
 - [Mail-in-a-Box](https://mailinabox.email/) - Turn-key mail server on Ubuntu: Postfix, Dovecot, Nextcloud, DNS, TLS automation in one script; free, CC0/code public domain.
 - [Mailcow](https://mailcow.email/) - Dockerized mail server suite: Postfix, Dovecot, Rspamd, SOGo webmail, admin UI; free, GPL.
 - [Mailu](https://mailu.io/) - Docker-based full-featured mail server: webmail, admin, antispam, web antispam training; free, MIT.
+- [Make](https://www.make.com) - Visual automation platform for connecting apps and APIs in multi-step scenarios with an HTTP module.
 - [Modoboa](https://modoboa.org/) - Modular mail hosting platform: admin, quarantine, DMARC reports on Postfix/Dovecot; free core plus paid.
 - [n8n](https://github.com/n8n-io/n8n) - Self-hosted automation platform: 400+ integrations, visual workflow builder, AI agents and code nodes. A Zapier alternative.
 - [Navidrome](https://www.navidrome.org/) - Lightweight streaming server for your own music: web player, Subsonic API, all clients, self-host in Go.
 - [NocoDB](https://nocodb.com/) - Turns any database (MySQL/Postgres) into smart Airtable-style spreadsheets, API, self-host.
+- [Node-RED](https://nodered.org) - Flow-based low-code programming tool for wiring APIs, devices and services on Node.js.
+- [Notion](https://www.notion.com) - Workspace for docs, databases and wikis with an official REST API for pages and data sources.
+- [Obsidian](https://obsidian.md) - Local-first markdown knowledge base with graph view, plugins and plain-file storage.
 - [OpenSign](https://www.opensignlabs.com/) - Open-source e-signature for PDFs (DocuSign alt): multi-signer, completion cert with access logs, API, OpenSign Drive. Free unlimited e-signatures or self-host from GitHub.
 - [Paperless NGX](https://github.com/paperless-ngx/paperless-ngx) - system for turning paper documents into a smart searchable archive
+- [Payload CMS](https://payloadcms.com) - Open-source headless CMS and app framework for Next.js with code-first schema and REST/GraphQL APIs.
 - [Pipedream](https://github.com/PipedreamHQ/pipedream) - Event-driven workflow platform: triggers (HTTP, row, GitHub, Slack) + prebuilt/custom Node/Python/Go/Bash steps, 1000+ integrations. Hosted free tier; repo holds components, roadmap, docs.
+- [PocketBase](https://pocketbase.io) - Single-binary open-source backend: SQLite database, auth, file storage, realtime API and admin UI.
 - [Poste.io](https://poste.io/) - Complete mail server in a single Docker container: web administration, webmail, antivirus, antispam; free tier plus paid.
 - [Postfix](https://www.postfix.org/) - Standard open-source SMTP mail transfer agent: routing, aliases, policy filters; free, IBM Public License.
+- [Retool](https://retool.com) - Low-code builder for internal tools that connects to databases and APIs with a drag-and-drop UI.
 - [SearXNG](https://github.com/searxng/searxng) - Tracking-free metasearch engine: aggregates search engines, self-host, API for automation.
 - [Simple NixOS Mailserver](https://gitlab.com/simple-nixos-mailserver/nixos-mailserver) - Declarative full-featured mail server module for NixOS (Rspamd, DKIM, sieve); free, MIT.
 - [Stalwart](https://stalw.com/) - All-in-one Rust mail server: SMTP, IMAP, JMAP, built-in spam filters and DKIM; open-source community edition plus paid.
+- [Strapi](https://strapi.io) - Open-source headless CMS in TypeScript with a content-type builder and REST/GraphQL APIs.
+- [Trigger.dev](https://trigger.dev) - Open-source platform for long-running background jobs and durable AI agent workflows in TypeScript.
 - [VFlow](https://vflow.live/) - Visual workflows without code: automations, integrations, dashboards.
+- [Windmill](https://www.windmill.dev) - Code-first platform to turn scripts into workflows, internal apps and scheduled jobs.
 
 ## Smart Home
 - [Home assistant](https://github.com/home-assistant) - self-hosted smart home software with a ton of integrations
