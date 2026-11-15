@@ -16226,9 +16226,9 @@
   {
    "id": "it_1794698792932225458",
    "name": "Baidu Graph",
-   "desc": "Baidu web search; Chinese search engine, web.",
+   "desc": "Baidu image search: reverse image search by upload; free web.",
    "url": "https://graph.baidu.com",
-   "cat": "osint_video"
+   "cat": "osint_photo"
   },
   {
    "id": "it_1794698792932225459",
@@ -16333,7 +16333,7 @@
    "name": "SteamDB",
    "desc": "Steam database and price tracker; depot and price history, web.",
    "url": "https://steamdb.info",
-   "cat": "games_claim"
+   "cat": "games_lib"
   },
   {
    "id": "it_1794698792932225474",
@@ -17863,7 +17863,7 @@
   },
   {
    "cat": "design_anim",
-   "desc": "Motion design tool from DesignBookmark; create motion graphics for design projects; web.",
+   "desc": "Gallery of animated UI components, each with a copyable prompt for AI coding agents; web.",
    "id": "it_1794751336854344422",
    "name": "DesignBookmark Motion",
    "url": "https://designbookmark.com/motion"

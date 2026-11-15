@@ -39,6 +39,7 @@
 {"id":"it_1793733331825079782","name":"Odyc.js","url":"https://odyc.dev/","desc":"Small JavaScript library for creating video games without programming experience.","cat":"games_lib"},
 {"id":231,"name":"PlayNite","url":"https://playnite.link/","desc":"program that collects all your games from different platforms in one library","cat":"games_lib"},
 {"id":"it_1791217649102","name":"ScummVM","url":"https://www.scummvm.org/","desc":"Engine for classic LucasArts/Sierra quests: running old adventures on modern systems.","cat":"games_lib"},
+{"id":"it_1794698792932225473","name":"SteamDB","url":"https://steamdb.info","desc":"Steam database and price tracker; depot and price history, web.","cat":"games_lib"},
 {"id":"it_1794671930221496880","name":"Stockfish","url":"https://stockfishchess.org","desc":"Strong open-source chess engine used by analysis tools and online platforms.","cat":"games_lib"},
 {"id":"it_1794698792932225465","name":"Epic Store Free Games","url":"https://store.epicgames.com/en-US/free-games","desc":"Epic Games store free games; free PC games weekly, web.","cat":"games_claim"},
 {"id":"it_1794698792932225475","name":"Fanatical","url":"https://www.fanatical.com","desc":"Game key store; bundles and Steam keys, web.","cat":"games_claim"},
@@ -52,7 +53,6 @@
 {"id":"it_1794698792932225470","name":"itch.io","url":"https://itch.io","desc":"Indie game store and platform; games and game jams, web.","cat":"games_claim"},
 {"id":"it_1794698792932225477","name":"Microsoft Store Games","url":"https://www.microsoft.com/en-us/store/games","desc":"Microsoft Store games section; Windows PC games, web.","cat":"games_claim"},
 {"id":"it_1794698792932225466","name":"Prime Gaming","url":"https://gaming.amazon.com","desc":"Amazon Prime Gaming; free games and in-game loot with Prime, web.","cat":"games_claim"},
-{"id":"it_1794698792932225468","name":"Steam","url":"https://store.steampowered.com","desc":"Steam store; PC games, downloads and community, web.","cat":"games_claim"},
-{"id":"it_1794698792932225473","name":"SteamDB","url":"https://steamdb.info","desc":"Steam database and price tracker; depot and price history, web.","cat":"games_claim"}
+{"id":"it_1794698792932225468","name":"Steam","url":"https://store.steampowered.com","desc":"Steam store; PC games, downloads and community, web.","cat":"games_claim"}
 ]
 }

@@ -355,12 +355,12 @@
     {
      "id": "games_claim",
      "name": "Claimers",
-     "count": 14
+     "count": 13
     },
     {
      "id": "games_lib",
      "name": "Libraries",
-     "count": 7
+     "count": 8
     },
     {
      "id": "games_mods",
@@ -612,7 +612,7 @@
     {
      "id": "osint_photo",
      "name": "By Photo",
-     "count": 10
+     "count": 11
     },
     {
      "id": "osint_nick",
@@ -622,7 +622,7 @@
     {
      "id": "osint_video",
      "name": "By Video",
-     "count": 8
+     "count": 7
     },
     {
      "id": "osint_lists",
