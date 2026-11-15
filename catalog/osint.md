@@ -9,9 +9,9 @@
 ## Contents
 - [By Email](#by-email) (10)
 - [By Phone Number](#by-phone-number) (5)
-- [By Photo](#by-photo) (10)
+- [By Photo](#by-photo) (11)
 - [By Username](#by-username) (7)
-- [By Video](#by-video) (8)
+- [By Video](#by-video) (7)
 - [Collections](#collections) (8)
 - [Frameworks](#frameworks) (22)
 - [GEOINT](#geoint) (7)
@@ -43,6 +43,7 @@
 ↑ [back to top](#)
 
 ## By Photo
+- [Baidu Graph](https://graph.baidu.com) - Baidu image search: reverse image search by upload; free web.
 - [ExifData](https://exifdata.com) - View, edit and remove image EXIF data; web.
 - [FotoForensics](https://fotoforensics.com) - Image forensics; photo analysis, web.
 - [Lenso.ai](https://lenso.ai) - AI reverse image search with face match; image lookup, web.
@@ -66,7 +67,6 @@
 ↑ [back to top](#)
 
 ## By Video
-- [Baidu Graph](https://graph.baidu.com) - Baidu web search; Chinese search engine, web.
 - [Bing Visual Search](https://www.bing.com/images/searchbyimage) - Bing visual search; reverse image and visual search, web.
 - [Filmot](https://filmot.com) - YouTube subtitle search; find videos by spoken words, web.
 - [HIVE Moderation](https://hivemoderation.com) - AI content moderation and deepfake detection; API and dashboard.

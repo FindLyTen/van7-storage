@@ -7,8 +7,8 @@
 **Items in this section: 52**
 
 ## Contents
-- [Claimers](#claimers) (14)
-- [Libraries](#libraries) (7)
+- [Claimers](#claimers) (13)
+- [Libraries](#libraries) (8)
 - [Mods](#mods) (12)
 - [Servers](#servers) (12)
 - [Other](#other) (7)
@@ -27,7 +27,6 @@
 - [Microsoft Store Games](https://www.microsoft.com/en-us/store/games) - Microsoft Store games section; Windows PC games, web.
 - [Prime Gaming](https://gaming.amazon.com) - Amazon Prime Gaming; free games and in-game loot with Prime, web.
 - [Steam](https://store.steampowered.com) - Steam store; PC games, downloads and community, web.
-- [SteamDB](https://steamdb.info) - Steam database and price tracker; depot and price history, web.
 ↑ [back to top](#)
 
 ## Libraries
@@ -37,6 +36,7 @@
 - [Odyc.js](https://odyc.dev/) - Small JavaScript library for creating video games without programming experience.
 - [PlayNite](https://playnite.link/) - program that collects all your games from different platforms in one library
 - [ScummVM](https://www.scummvm.org/) - Engine for classic LucasArts/Sierra quests: running old adventures on modern systems.
+- [SteamDB](https://steamdb.info) - Steam database and price tracker; depot and price history, web.
 - [Stockfish](https://stockfishchess.org) - Strong open-source chess engine used by analysis tools and online platforms.
 ↑ [back to top](#)
 
