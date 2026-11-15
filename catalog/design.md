@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 123**
+**Items in this section: 124**
 
 ## Contents
 - [3D](#3d) (10)
-- [Animations](#animations) (15)
+- [Animations](#animations) (16)
 - [Fonts](#fonts) (15)
 - [Icons](#icons) (14)
 - [Maps](#maps) (7)
@@ -33,6 +33,7 @@
 - [60fps Design](https://60fps.design/) - Collection of sites with smooth 60fps animations: examples of award-winning motion, scroll and hover effect patterns.
 - [Amicro](https://github.com/Subhan-code/Amicro--Micro-transitions-) - A collection of premium React micro-interactions: transitions and card components on Motion. Installed via CLI (npx add) as in shadcn.
 - [Anime.js](https://animejs.com/) - Lightweight JS animation library for the web
+- [DesignBookmark Motion](https://designbookmark.com/motion) - Motion design tool from DesignBookmark; create motion graphics for design projects; web.
 - [GSAP UI](https://gsap.com/ui/) - GSAP UI animation plugins for web interfaces including Flip, Draggable and SplitText
 - [Jitter](https://jitter.video/) - Web based collaborative motion design tool with AI generated animations
 - [Kawai Text Animations](https://kawai-text-animation.pages.dev/) - Browser gallery of 100 text animations: preview them, pick the ones you like and copy the code straight into a site.

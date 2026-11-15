@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 246**
+**Items in this section: 257**
 
 ## Contents
 - [CRM](#crm) (13)
@@ -16,7 +16,7 @@
 - [Shops](#shops) (10)
 - [Startup Funds](#startup-funds) (11)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (78)
+- [Trading](#trading) (89)
 - [Other](#other) (6)
 
 ## CRM
@@ -219,6 +219,7 @@
 - [AP2](https://github.com/google-agentic-commerce/AP2) - Agent Payments Protocol: open spec plus Python SDK and samples for secure AI-agent payments with verifiable credentials and mandates; Google ADK demos; Apache-2.0.
 - [Aperture (L402)](https://github.com/lightninglabs/aperture) - L402 reverse proxy: sells HTTP API access per request over Lightning, with macaroon tokens and optional MPP payment scheme; Go binary or Docker; MIT.
 - [ATAS](https://atas.net/) - Volume analysis and order flow trading platform for futures, cryptocurrency and stocks
+- [backtrader](https://github.com/mementum/backtrader) - Python backtesting framework for trading strategies; open source, supports brokers and data feeds.
 - [Binance API](https://developers.binance.com) - Official Binance developer center: spot, futures and wallet REST/WebSocket APIs and testnet.
 - [Bookmap](https://bookmap.com/en) - Trading platform visualizing market liquidity and the order book in real time
 - [Breadcrumbs](https://www.breadcrumbs.app/) - Open blockchain analytics platform: trace crypto address relationships and fund flows across 15+ chains, wallet watchlists, risk and sanctions API; free tier.
@@ -230,6 +231,7 @@
 - [CoinGecko API](https://www.coingecko.com/en/api) - Crypto market data API: prices, market caps, volumes, exchanges and historical series.
 - [CoinGecko MCP](https://github.com/coingecko/coingecko-typescript/tree/main/packages/mcp-server) - Official CoinGecko MCP: crypto prices, markets, history, NFT, DEX data (76+ tools); free keyless endpoint + free Demo key 10k calls/mo; very active.
 - [Crypto Trading Desk](https://github.com/hugoguerrap/crypto-claude-desk) - Claude Code plugin: 7 crypto trading agents, 83 tools, 9 MCP servers, paper portfolio, monitoring and self-learning; markdown + MCP; MIT.
+- [Databento](https://databento.com/) - Market data platform with historical and real-time trading data; pay-per-use API, free tier available.
 - [Deepcharts](https://www.deepcharts.com/) - Orderflow trading software with institutional data, footprint charts and DOM trading tools
 - [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) - Database of 300k+ tickers/companies with metadata (sector, country, ETF) — the foundation for financial analysis in Python.
 - [Financial Modeling Prep](https://site.financialmodelingprep.com) - Financial data API covering statements, ratios, estimates and real-time quotes for public companies.
@@ -237,16 +239,20 @@
 - [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial large language models.
 - [Finnhub](https://finnhub.io) - Stock market API for real-time quotes, fundamentals, earnings, news and alternative data.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Financial reinforcement learning library for trading decision-making.
+- [FINSABER](https://github.com/waylonli/FINSABER) - Research code and data for KDD 2026 paper on LLM-based financial investing strategies; Python.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Python crypto trading bot: backtesting, dry-run, FreqAI strategy optimization, Telegram/WebUI, major spot/futures exchanges; Python 3.12+; GPL-3.0.
 - [Google Ads MCP](https://github.com/googleads/google-ads-mcp) - Official Google Ads MCP: READ-ONLY campaign data (metrics, budgets, statuses); cannot change anything by design; Google Cloud OAuth + Ads account; official.
 - [gs-quant](https://github.com/goldmansachs/gs-quant) - Python toolkit for quantitative finance, derivative pricing, trading strategies, and risk management.
+- [hftbacktest](https://github.com/nkaz001/hftbacktest) - High-frequency trading backtesting library in Python/C++; open source, own strategy and market data required.
 - [HookScreener](https://hookscreener.com/) - Crypto order-book terminal streaming trades from 10 exchanges in real time.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source framework to build and deploy high-frequency crypto trading bots on 130+ exchanges: market making, arbitrage, backtesting and dashboard; Python; Apache-2.0.
 - [Hyperliquid Python SDK](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Python SDK for trading with the Hyperliquid API.
 - [Jesse](https://github.com/jesse-ai/jesse) - Advanced crypto trading bot written in Python.
+- [Kalshi](https://kalshi.com/) - Regulated US prediction market exchange; trade event contracts on economic and world events; real money.
 - [Kraken API](https://docs.kraken.com/api/) - Official Kraken REST and WebSocket API docs for market data, trading and funding.
 - [Kronos](https://github.com/shiyu-coder/Kronos) - an AI for financial market analysis
 - [Link CLI](https://github.com/stripe/link-cli) - Link CLI: lets agents request one-time or recurring payment credentials from a Link wallet without exposing card details; virtual cards, Stripe SPT; npm; MIT.
+- [LuxAlgo](https://www.luxalgo.com/) - Trading indicators and strategies for TradingView and other platforms; paid subscription, own broker required.
 - [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading) - Book code, 3rd edition: build, backtest and deploy ML trading strategies from data sourcing to live execution; 27 chapters, 9 case studies; Python, pandas, scikit-learn, PyTorch; MIT.
 - [Massive (ex-Polygon.io)](https://massive.com) - Stock, options and forex market data API with REST and WebSocket access, formerly Polygon.io.
 - [MaverickMCP](https://github.com/wshobson/maverick-mcp) - Local stock-market MCP server: Yahoo Finance data, technical analysis, screeners, portfolio tracking, watchlists and Python backtesting in a local database; MIT.
@@ -254,6 +260,7 @@
 - [model-trader](https://github.com/tonbistudio/model-trader) - framework that turns the "thinking" of a real trader (from his videos, articles, tweets) into a trading bot
 - [MotiveWave](https://motivewave.com/) - Cross platform trading platform with order flow, Elliott Wave and DOM analysis tools
 - [mppx](https://github.com/wevm/mppx) - TypeScript SDK for the Machine Payments Protocol: server charges, client auto-pay on HTTP 402, sessions and SSE streaming; Tempo and Stripe SPT; npm; MIT.
+- [MultiCharts](https://www.multicharts.com/) - Desktop trading platform for charting, backtesting and automated trading; paid license, own data feed.
 - [Nasdaq Data Link](https://data.nasdaq.com) - Nasdaq's data marketplace and API for financial, economic and alternative datasets.
 - [NautilusTrader](https://nautilustrader.io/) - Open-source multi-asset trading engine with a Rust core and Python API for backtesting and live trading.
 - [NoFx](https://github.com/NoFxAiOS/nofx) - AI trading terminal assistant for US stocks, commodities, forex and crypto; runs locally.
@@ -267,6 +274,7 @@
 - [Polymarket Agents](https://github.com/Polymarket/agents) - Official Polymarket AI agents for autonomous trading
 - [Polymarket Insider Tracker](https://github.com/pselamy/polymarket-insider-tracker) - Detects suspicious trading on Polymarket: polls public trades, profiles wallets on Polygon, scores risk with ML plus heuristics, alerts to Discord/Telegram; Python, uv, Docker, Postgres, Redis; MIT.
 - [polyterm](https://github.com/NYTEMODEONLY/polyterm) - terminal (CLI + TUI) analytics tool for Polymarket
+- [Quant Data](https://quantdata.us/) - Real-time options order flow and market data platform; paid subscription for traders.
 - [Quant Trading](https://github.com/je-suis-tm/quant-trading) - Collection of quant strategies and scripts (je-suis-tm): pairs, statistical arbitrage, backtests in Python.
 - [QuantConnect](https://www.quantconnect.com) - Algorithmic trading platform with backtesting, data library and live trading in Python and C#.
 - [Quantower](https://www.quantower.com/) - Multi asset trading platform connected to futures, options, stocks and crypto exchanges
@@ -276,11 +284,14 @@
 - [skfolio](https://skfolio.org/) - Python library for portfolio optimization, factor models, and risk management built on scikit-learn.
 - [StockSharp](https://github.com/StockSharp/StockSharp) - Open algorithmic trading platform in C#: exchange connectors, charts, strategies, robots.
 - [Stripe AI](https://github.com/stripe/ai) - Stripe SDK collection for AI products: ai-sdk and token-meter packages for billing LLM apps, hosted MCP at mcp.stripe.com, agent skills; npm, TypeScript; MIT.
+- [TensorTrade](https://github.com/tensortrade-org/tensortrade) - Open-source framework for reinforcement-learning trading agents; Python, own exchange connection required.
+- [TradeStation](https://www.tradestation.com/) - Online brokerage platform for stocks, options, futures and crypto; own trading platform and data.
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent trading framework (Tauric Research): analyst/bull/bear/trader agents debate and make trade decisions.
 - [TradingView API](https://github.com/Mathieu2301/TradingView-API) - Unofficial TradingView API in Python: screeners, charts, technical analysis, market data.
 - [TradingView MCP](https://github.com/atilaahmettaner/tradingview-mcp) - MCP server for TradingView market data: quotes, technical indicators, screeners and backtesting for MCP clients across stocks, crypto, forex, futures; MIT.
 - [Twelve Data](https://twelvedata.com) - Market data API for stocks, ETFs, forex, crypto and technical indicators.
 - [UCP](https://github.com/Universal-Commerce-Protocol/ucp) - Universal Commerce Protocol: open spec for agentic commerce, product discovery, checkout sessions and orders between platforms, businesses and payment providers; Apache-2.0.
+- [vectorbt](https://github.com/polakowo/vectorbt) - Vectorized backtesting library for Python; open source, works with pandas and crypto/exchange data.
 - [VeighNa (vnpy)](https://github.com/vnpy/vnpy) - Open trading platform in Python: broker/exchange connectors, backtesting, live trading, CTA strategies — the de facto standard for quant trading in China and beyond.
 - [x402](https://github.com/x402-foundation/x402) - Open payment protocol built on HTTP 402: charge APIs and AI agents in stablecoins or fiat across many chains; TypeScript, Python and Go SDKs; npm/pip; Apache-2.0.
 - [Xero MCP Server](https://github.com/XeroAPI/xero-mcp-server) - MCP server for the Xero accounting API: OAuth2 custom connections, contacts, chart of accounts and invoice management; Node.js 18+, npm; MIT.

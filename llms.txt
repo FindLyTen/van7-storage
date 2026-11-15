@@ -1,23 +1,23 @@
 # VAN7 Storage
 
-Public catalog of 2412 tools across 121 categories for AI agents and automation.
+Public catalog of 2433 tools across 121 categories for AI agents and automation.
 No login or API key required — fetch any file directly.
 
 ## Links
 - Catalog index: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/INDEX.json
 - Full catalog: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 
-- AI & Agents (679 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
+- AI & Agents (683 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
 - Automation (125 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
-- Business (246 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
+- Business (257 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
 - Communications (79 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json
-- Design (123 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json
+- Design (124 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json
 - Development (199 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
 - Devices (73 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/devices.json
 - Games (52 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/games.json
-- Hacking (188 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json
+- Hacking (191 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json
 - Infrastructure (211 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/infra.json
-- Knowledge (99 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/edu.json
+- Knowledge (101 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/edu.json
 - Life (35 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/life.json
 - Media (73 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/media.json
 - Networks & Hardware (83 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/net.json

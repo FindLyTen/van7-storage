@@ -4,18 +4,18 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 679**
+**Items in this section: 683**
 
 ## Contents
 - [Agent Memory](#agent-memory) (41)
-- [AI Agents](#ai-agents) (153)
+- [AI Agents](#ai-agents) (155)
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (20)
 - [AI Video](#ai-video) (42)
 - [API & MCP](#api--mcp) (138)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (31)
-- [Collections](#collections) (35)
+- [Collections](#collections) (37)
 - [Local Models](#local-models) (48)
 - [Routers & Gateways](#routers--gateways) (19)
 - [Skills](#skills) (93)
@@ -191,10 +191,12 @@
 - [pi (coding agent)](https://pi.dev/) - Open-source coding agent from Earendil with a package ecosystem (pi-free aggregates free providers); Pi Durable sessions; MIT
 - [PicoClaw](https://github.com/sipeed/picoclaw) - Ultra-efficient AI assistant in Go for tiny hardware: 10 dollar boards, 10MB RAM, millisecond boot on x86, ARM64, MIPS and RISC-V; MIT.
 - [Pipelex](https://github.com/Pipelex/pipelex) - Build repeatable AI pipelines with your coding agent and run them anywhere: as an MCP server for chatbots, as a webapp or via API; structured document pipelines; Python.
+- [pipeshub](https://github.com/pipeshub-ai/pipeshub-ai) - Open-source context layer for AI agents: permission-aware search with cited answers across 30+ sources via MCP/SDKs; self-hosted or cloud.
 - [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) - A self-improving RLM agent from Prime Intellect: learns from its own mistakes in coding workflows and long autonomous tasks; works better and better over time.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - LLM eval and red-teaming CLI/library: test prompts, models and agents before release, vulnerability scanning, CI integration, web viewer; npm/pip/brew; TypeScript; MIT (now part of OpenAI).
 - [QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Personal AI assistant from Alibaba AgentScope team: easy install, deploy on your machine or the cloud, connects to multiple chat apps, extensible capabilities; Apache-2.0.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Open-source evaluation framework for LLM and RAG pipelines with reference-free and reference-based metrics.
+- [RD-Agent](https://github.com/microsoft/rd-agent) - Microsoft open-source R&D agent that automates research-to-code loops with AI; Python, data-driven R&D.
 - [Reef](https://github.com/Human-Agent-Society/reef) - Open environment framework for AI agents (Human Agent Society): sandbox environments, tools, evaluation.
 - [Roo Code](https://github.com/RooCodeInc/Roo-Code) - Open-source AI coding agent for VS Code, fork of Cline.
 - [SAM (Google)](https://github.com/google/sam) - Sovereign Agent Mesh from Google: a P2P network for AI agents based on MCP; agents find each other and interact directly, without a central server.
@@ -524,6 +526,8 @@
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Curated list: Model Context Protocol servers (file access, databases, API integrations), MCP clients, tutorials and frameworks; the reference MCP directory; MIT.
 - [Awesome Model Routing](https://github.com/yenanjing/awesome-model-routing) - Curated CC0 directory of 53+ LLM model routing frameworks, gateways and inference engines with comparison notes; active Oct 2026.
 - [Awesome Opus 5.5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) - Collection of 418 viral videos made with Claude Opus 5.5 animation-as-code (HTML, Canvas, SVG, Three.js), each with its creator prompt, plus 703 prompts in the repo; MIT.
+- [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) - Curated list of quantitative finance libraries, data sources and resources; GitHub awesome list.
+- [Bytewax Awesome Public Real-Time Datasets](https://github.com/bytewax/awesome-public-real-time-datasets) - Curated list of public real-time data streams for streaming/data engineering; GitHub awesome list.
 - [Claude Code Templates](https://www.aitmpl.com/) - Open-source catalog and CLI of ready-made Claude Code agents, slash commands, skills, hooks, settings, and MCP integrations.
 - [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Collection: Anthropic cookbook of copyable code recipes and guides for building with the Claude API; Python; MIT.
 - [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts) - Anthropic's collection of Claude API starter projects: customer support agent, financial data analyst, computer use and browser use demos; official sample agents; MIT.
