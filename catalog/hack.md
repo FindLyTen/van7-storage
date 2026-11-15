@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 188**
+**Items in this section: 191**
 
 ## Contents
 - [Brute Force](#brute-force) (6)
 - [DDoS](#ddos) (2)
 - [Defense](#defense) (115)
-- [Pentest](#pentest) (39)
+- [Pentest](#pentest) (42)
 - [Phishing](#phishing) (4)
 - [Tools](#tools) (9)
 - [Other](#other) (13)
@@ -156,6 +156,7 @@
 - [Burp Suite Professional](https://github.com/xiv3r/Burpsuite-Professional) - The main proxy for web pentesting: intercepting and replaying requests, vulnerability scanner, Intruder fuzzer, extensions via the BApp Store.
 - [Cobalt Strike](https://www.cobaltstrike.com/) - Fortra adversary simulation and red-team platform: beacons, post-exploitation, reporting; paid, licensed to vetted orgs.
 - [Core Impact](https://www.coresecurity.com/products/core-impact) - Commercial penetration testing platform by HelpSystems/Core Security: automated and guided tests; paid, vendor pricing.
+- [CyLab Academy (picoCTF)](https://cylabacademy.org/) - Carnegie Mellon CyLab cybersecurity academy; free capture-the-flag and training content (picoCTF moved here).
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) - autonomous AI agent for professional red team that goes through the full attack chain on its own
 - [Deep Eye](https://github.com/zakirkun/deep-eye) - An AI-based pentest orchestrator: runs 10+ providers (OpenAI, Claude, Grok, Ollama...) to generate payloads, scans 45+ vulnerability types and produces professional reports with compliance mapping.
 - [dnstwist MCP](https://github.com/elceef/dnstwist) - Typosquat detection, domain permutation checking: free, no key; community.
@@ -169,6 +170,7 @@
 - [Nikto](https://github.com/sullo/nikto) - Classic web server scanner: outdated software, dangerous files, injections, misconfigurations. A quick first pass over a site.
 - [Nmap](https://nmap.org/) - Network discovery and port scanning tool with NSE scripts, for authorized testing and inventory; free, GPL.
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based vulnerability scanner from ProjectDiscovery: thousands of ready-made templates (CVE, panels, exposure) + your own in YAML. Fast, accurate, CLI.
+- [OverTheWire Wargames](https://overthewire.org/wargames/) - Free wargames for learning security concepts and command-line skills; OSINT and pentest training.
 - [OWASP ZAP](https://www.zaproxy.org/) - OWASP open-source web app security scanner and proxy for finding vulnerabilities, for authorized testing; free, Apache-2.0.
 - [Pentagi](https://github.com/vxcontrol/pentagi) - Autonomous AI agent system for complex penetration testing tasks; multi-agent pentest workflows; self-hosted via Docker; Go/React; pentagi.com; MIT.
 - [Pentest Agent](https://github.com/0xSojalSec/PentestAgent) - AI pentest assistant: plain-language task ("check this server") triggers Nmap, Metasploit, SQLMap etc., outputs report.
@@ -183,6 +185,7 @@
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection combine: detects the DB type, dumps tables, reads files, gets a shell. The standard in web pentesting.
 - [Strix](https://github.com/usestrix/strix) - autonomous AI agents for pentesting: they run code themselves, look for vulnerabilities (SQLi, XSS, SSRF, IDOR, etc.) and prove them with a real working exploit, not just a warning
 - [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) - An autonomous red-team platform from plinius: a multi-agent meta-harness for offensive security; agents plan and carry out attacks on their own.
+- [TryHackMe](https://tryhackme.com/) - Online cybersecurity training platform with guided labs, rooms and walkthroughs; free and paid tiers.
 - [USBKill](https://usbkill.com/) - USB hardware stress test and kill switch device for penetration testing
 - [VirusTotal MCP](https://github.com/w0h1v/mcp-virustotal) - URL/hash/domain maliciousness scans via VirusTotal API: freemium with rate-limited free tier; community.
 - [Vulnerator AI](https://github.com/irraz/vulnerator-ai) - Autonomous agent for authorized penetration testing: OODA-loop reasoning, Kali and Playwright browser tools over MCP, ATT&CK-style orientation; MIT.

@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 99**
+**Items in this section: 101**
 
 ## Contents
 - [Collections](#collections) (8)
-- [Courses](#courses) (33)
+- [Courses](#courses) (35)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
 - [Libraries](#libraries) (10)
@@ -36,11 +36,13 @@
 - [Build AI Agent Harness (Vercel Academy)](https://vercel.com/academy/build-ai-agent-harness) - A 38-lesson course from Vercel: build your own AI coding agent harness from scratch: tool loop, sandboxes, security gates, context trimming, subagents, skills. All on the AI SDK.
 - [Class Central](https://classcentral.com/collection/top-free-online-courses) - an aggregator of free online courses from all platforms, ratings and reviews
 - [Codecademy](https://www.codecademy.com/) - interactive programming learning right in the browser
+- [Computational Finance Course](https://github.com/LechGrzelak/Computational-Finance-Course) - Course on computational finance with code examples and numerical methods; free open educational material.
 - [Coursera](https://www.coursera.org/) - courses and certificates from Stanford, Google, IBM and hundreds of universities
 - [Crash Course](https://thecrashcourse.com/) - dynamic video lectures on history, science, economics and philosophy by John and Hank Green
 - [Digital Defynd](https://digitaldefynd.com/best-free-certification-course-training-online/) - a catalog of the best free courses with certificates from Google, Harvard and others
 - [Duolingo](https://www.duolingo.com) - Language learning app and website; free and subscription.
 - [edX](https://www.edx.org/) - courses from MIT, Harvard and other top universities, free, with certificates for a fee
+- [Financial Models Numerical Methods](https://github.com/cantaro86/Financial-Models-Numerical-Methods) - Numerical methods for financial modeling; course repository with code examples; free/open.
 - [GitHub Student Developer Pack](https://education.github.com/pack) - GitHub Education program giving students free developer tools, services, and credits from partner companies.
 - [Grammarly](https://www.grammarly.com) - Writing assistant; grammar and style checking, web and app.
 - [hello-agents](https://github.com/datawhalechina/hello-agents) - Free Chinese open course by Datawhale: build AI agents from scratch — planning, memory, tools, multi-agent patterns with runnable code; 85k stars.
