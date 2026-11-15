@@ -4,22 +4,23 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 683**
+**Items in this section: 695**
 
 ## Contents
 - [Agent Memory](#agent-memory) (41)
-- [AI Agents](#ai-agents) (155)
+- [AI Agents](#ai-agents) (156)
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (20)
 - [AI Video](#ai-video) (42)
-- [API & MCP](#api--mcp) (138)
+- [API & MCP](#api--mcp) (142)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
-- [CLI Tools](#cli-tools) (31)
+- [CLI Tools](#cli-tools) (33)
 - [Collections](#collections) (37)
 - [Local Models](#local-models) (48)
-- [Routers & Gateways](#routers--gateways) (19)
+- [Routers & Gateways](#routers--gateways) (23)
 - [Skills](#skills) (93)
 - [Voice & Transcription](#voice--transcription) (21)
+- [Other](#other) (1)
 
 ## Agent Memory
 - [Agent Memory](https://github.com/rohitg00/agentmemory) - Memory for AI agents: saves and recalls context
@@ -158,6 +159,7 @@
 - [MLflow](https://github.com/mlflow/mlflow) - AI engineering platform: experiment tracking, tracing, LLM evaluation, prompt registry and optimization, AI gateway for model access; Python SDK; Apache-2.0.
 - [Mobile-Agent (Tongyi Lab)](https://github.com/X-PLUG/MobileAgent) - GUI agent family by Alibaba Tongyi Lab: phone and computer use with GUI-Owl models, multimodal screen understanding, planning and reflection loops; Python; MIT.
 - [MobileUse](https://github.com/MadeAgents/mobile-use) - Android GUI agent: controls real devices via ADB with multimodal LLMs, hierarchical reflection and multi-agent tasks; WebUI/Python API; MIT.
+- [MonkeyCode](https://monkeycode-ai.com) - All-in-one AI development platform for work and code: agent tasks, cloud dev environments, model choice, team collaboration; open source and self-hostable.
 - [Nanobot](https://github.com/HKUDS/nanobot) - Ultra-lightweight self-hosted personal AI agent framework in Python: WebUI, tools, memory, MCP, multi-agent workflows, automation and chat apps; MIT.
 - [Nanoclaw](https://github.com/nanocoai/nanoclaw) - Lightweight OpenClaw alternative running agents in containers for security: connects WhatsApp, Telegram, Slack, Discord and Gmail; memory, scheduled jobs; Anthropic Agents SDK; MIT.
 - [NemoClaw](https://github.com/NVIDIA/NemoClaw) - NVIDIA reference stack to run AI agents in OpenShell sandboxes: guided onboarding, managed inference, network policy, integrations, state persistence, CLI; OpenClaw, Hermes, Deep Agents; Apache-2.0.
@@ -332,6 +334,7 @@
 - [Azure AI Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) - Microsoft's Azure platform for building, evaluating and deploying AI apps and agents on hosted models.
 - [Baidu Qianfan](https://cloud.baidu.com/product/qianfan.html) - Baidu Cloud platform for ERNIE models: inference APIs, model tuning and agent tooling (Chinese docs).
 - [Baseten](https://baseten.co) - AI inference platform for deploying open-source models in production
+- [beatapi](https://beatapi.io) - One API key for AI agents: access to 70+ models, 1,000+ data APIs and web tools via MCP or REST, with capability search.
 - [BrainAPI2](https://github.com/Lumen-Labs/brainapi2) - API gateway to brain interfaces/neural data from Lumen Labs.
 - [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Official Brave Search MCP with free tier (~1k-2k queries/mo): web search API for agents; freemium, free key; official Brave, active.
 - [BrowserStack MCP Server](https://github.com/browserstack/mcp-server) - Official BrowserStack MCP server: run and debug browser and mobile app tests from AI assistants.
@@ -340,6 +343,7 @@
 - [ClickHouse MCP Server](https://github.com/ClickHouse/mcp-clickhouse) - MCP server for ClickHouse: read-only SQL queries, database and table listing and schema access for self-hosted or ClickHouse Cloud via HTTP or native; pip install mcp-clickhouse; Apache-2.0.
 - [Cloudflare Radar MCP](https://github.com/cloudflare/mcp-server-cloudflare/tree/main/apps/radar) - Official Cloudflare MCP for traffic trends, DNS intel, security research: free with Cloudflare OAuth; official, very active.
 - [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) - Serverless AI inference at the edge: LLMs, image models, embeddings/vectorize, fine-tuning on Workers or REST endpoint; usage-based pricing with free tier and Hobby.
+- [Coarena](https://coarena.ai) - Computer-use AI benchmark and model leaderboard with a free OpenAI/Anthropic-compatible Model API; one key for any Coarena model.
 - [Cohere](https://cohere.com/) - Enterprise AI platform with language models, embeddings, reranking, and private deployment options.
 - [Composio](https://composio.dev/) - Integration for 1500+ apps (Gmail, Slack, GitHub, Notion, HubSpot): works with Claude, ChatGPT, Codex, Cursor, any MCP. SDKs handle auth, triggers, sandboxed exec. Free: 100k calls/mo. Open-source unclear.
 - [Context7](https://github.com/upstash/context7) - Up-to-date library documentation and code examples for AI agents: resolves library IDs, fetches version-specific docs via MCP or CLI; free tier with optional API key; MIT.
@@ -380,6 +384,7 @@
 - [Higgsfield MCP](https://higgsfield.ai/mcp) - Official Higgsfield MCP server for image and video generation from Claude, OpenClaw, and other MCP clients; no API key required.
 - [Honeycomb MCP](https://docs.honeycomb.io/integrations/mcp/concepts) - Official Honeycomb MCP server letting assistants query traces, SLOs and datasets in Honeycomb.
 - [IBM watsonx](https://www.ibm.com/products/watsonx) - IBM's enterprise AI platform: model catalog, watsonx.ai studio, governance and deployment tooling.
+- [IFM Console](https://ifm.ai) - IFM platform for hosted foundation models: create API keys and call models via api.ifm.ai; open-weight research models.
 - [IMAP SMTP email-mcp](https://github.com/codefuturist/email-mcp) - Multi-account IMAP/SMTP + IDLE push MCP: covers any mailbox incl. self-hosted; free, own creds; community.
 - [Inception Labs](https://docs.inceptionlabs.ai/get-started) - Streaming diffusion API for real-time AI video/image generation: output streams progressively instead of full-sequence render; hosted API with key, Python/JS SDKs, docs and cookbook.
 - [Instagram MCP](https://github.com/mcpware/instagram-mcp) - MCP server for Instagram using official Graph API on your own business account.
@@ -416,6 +421,7 @@
 - [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) - Official Neon MCP server: create projects and branches, run SQL and inspect schema on Neon Postgres.
 - [new-api](https://github.com/QuantumNous/new-api) - Open-source self-hosted LLM gateway with OpenAI/Claude/Gemini-compatible APIs, model routing, accounts and billing; one panel for many providers
 - [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) - Self-hosted MCP server for the Notion API: read and edit pages, query databases, keyword search. No longer actively maintained; Notion recommends hosted Remote Notion MCP.
+- [Nous Portal](https://nousresearch.com) - Nous Research portal for open AI models and agents (Hermes); open-source model access, research and training platform.
 - [NVIDIA Build (NIM)](https://build.nvidia.com/) - NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications.
 - [OpenCode Zen](https://opencode.ai/zen) - Curated model set for coding agents from the OpenCode team: models tested and benchmarked for agent use, transparent per-request pricing with zero markup, monthly spend limits; proprietary SaaS.
 - [Oxylabs Web API MCP](https://github.com/oxylabs/web-api-mcp) - Oxylabs Web API MCP server: search, scrape to Markdown/JSON/screenshot, async polling, target scrapers, token-aware output; Python 3.10+, self-host; MIT.
@@ -477,6 +483,7 @@
 ↑ [back to top](#)
 
 ## CLI Tools
+- [Alysis Code](https://alysiscode.com) - Open-source, multi-model coding agent CLI and desktop app; sandboxed by default, bring your own model or run locally.
 - [APInex CLI](https://github.com/Apinex-AI/APInex-CLI) - Zero-config autonomous terminal coding assistant for APInex: full-screen TUI, native tools (write_file, shell, package managers), animated pixel mascot; npm apinex-cli, Node >=20; MIT.
 - [Ask (Kagi)](https://github.com/kagisearch/ask) - A lightweight bash script from Kagi for querying AI models via OpenRouter: tuned for direct executable answers; you ask, get a command, run it.
 - [call-me](https://github.com/ZeframLou/call-me) - Claude Code plugin that calls your phone when an agent needs a decision.
@@ -490,6 +497,7 @@
 - [Claude Usage](https://github.com/phuryn/claude-usage) - local dashboard for those who work with Claude Code: shows how many tokens and how much money you have spent, by model, by day/project
 - [CLI Anything](https://github.com/HKUDS/CLI-Anything) - tool that automatically creates a command line for any program so that AI agents can control it
 - [Codeburn](https://github.com/getagentseal/codeburn) - interactive TUI dashboard in the terminal for tracking token spending in Claude Code, Codex, Cursor and other AI tools
+- [Command Code](https://commandcode.ai) - Coding agent CLI for open models that continuously learns your coding taste; installs via npm as `cmd`.
 - [Fabric](https://github.com/danielmiessler/fabric) - Open-source framework augmenting humans with AI: crowd-selected prompt patterns (summarize, extract) applied anywhere via CLI; Go; MIT.
 - [Free Coding Models](https://github.com/vava-nessa/free-coding-models) - A CLI tool: finds, benchmarks and installs 170+ free coding LLMs from 15+ providers in real time; a free replacement for paid APIs for agents.
 - [free-pi](https://freepi.ai/) - Free AI coding agent CLI for the terminal: Pi harness, daily free allowance funded by terminal ads, several hosted models; npx free-pi-cli; TypeScript; MIT.
@@ -620,7 +628,11 @@
 - [OpenCodex](https://github.com/lidge-jun/opencodex) - A universal proxy provider for OpenAI Codex and Claude Code: connect any LLM (Claude, Gemini, Grok, DeepSeek, Ollama) to Codex CLI/App/SDK and Claude Code.
 - [OpenGateway](https://opengateway.ai/api-docs) - LLM API gateway routing chat to OpenAI, Anthropic, Google and other creators via one base URL and Bearer key; public model list.
 - [OpenRouter](https://openrouter.ai/) - Unified API and web chat for 500+ models from 80+ providers: automatic routing and fallbacks, per-model pricing, data policies, ranked models; REST API with own key, paid per token.
+- [OrcaRouter](https://orcarouter.ai) - One AI gateway for adaptive LLM routing and governance: 200+ models, zero token markup, privacy-first inference; API key.
+- [Respan](https://www.respan.ai) - Open-source AI gateway to route, monitor and evaluate every agent run; observability, traces and red-teaming through one API.
+- [UnoRouter](https://unorouter.com) - One key for 233+ AI models through a single OpenAI-compatible API; chat, agents and coding clients; free and paid models.
 - [ZenMux](https://zenmux.ai/platform/management) - Unified API gateway for 100+ AI models from many providers; OpenAI/Anthropic/Vertex-compatible base URL, one API key after signup, paid plans.
+- [Zro](https://zro.moonmath.ai) - Private, zero-retention inference endpoint for coding agents; OpenAI-compatible API, multi-region, open-source serving stack.
 ↑ [back to top](#)
 
 ## Skills
@@ -741,4 +753,8 @@
 - [Voicebox](https://github.com/jamiepine/voicebox) - An open-source AI voice studio: cloning, dictation, speech generation. Whisper + Qwen3-TTS, runs on CUDA and MLX (Mac).
 - [VoiceStudio](https://github.com/debpalash/VoiceStudio) - a voice cloning studio: speech synthesis, conversion and dubbing in one app
 - [Whisper](https://github.com/openai/whisper) - OpenAI's open-source speech recognition model and CLI for transcribing and translating audio.
+↑ [back to top](#)
+
+## Other
+- [NotebookLM](https://notebooklm.google.com) - Google's AI research notebook: ground notes and audio overviews in your own sources and files; built on Gemini models.
 ↑ [back to top](#)

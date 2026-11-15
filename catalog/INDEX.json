@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2433,
+ "items_total": 2445,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 683,
+   "count": 695,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 155
+     "count": 156
     },
     {
      "id": "ai_image",
@@ -38,7 +38,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 138
+     "count": 142
     },
     {
      "id": "ai_avatar",
@@ -48,7 +48,7 @@
     {
      "id": "ai_cli",
      "name": "CLI Tools",
-     "count": 31
+     "count": 33
     },
     {
      "id": "ai_lists",
@@ -63,7 +63,7 @@
     {
      "id": "ai_router",
      "name": "Routers & Gateways",
-     "count": 19
+     "count": 23
     },
     {
      "id": "ai_skills",

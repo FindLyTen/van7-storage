@@ -18000,6 +18000,90 @@
    "id": "it_1794751336860165376",
    "name": "TensorTrade",
    "url": "https://github.com/tensortrade-org/tensortrade"
+  },
+  {
+   "id": "it_1794752816702663964",
+   "name": "IFM Console",
+   "desc": "IFM platform for hosted foundation models: create API keys and call models via api.ifm.ai; open-weight research models.",
+   "url": "https://ifm.ai",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794752816702663965",
+   "name": "OrcaRouter",
+   "desc": "One AI gateway for adaptive LLM routing and governance: 200+ models, zero token markup, privacy-first inference; API key.",
+   "url": "https://orcarouter.ai",
+   "cat": "ai_router"
+  },
+  {
+   "id": "it_1794752816702663966",
+   "name": "Nous Portal",
+   "desc": "Nous Research portal for open AI models and agents (Hermes); open-source model access, research and training platform.",
+   "url": "https://nousresearch.com",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794752816702663967",
+   "name": "MonkeyCode",
+   "desc": "All-in-one AI development platform for work and code: agent tasks, cloud dev environments, model choice, team collaboration; open source and self-hostable.",
+   "url": "https://monkeycode-ai.com",
+   "cat": "ai_agents"
+  },
+  {
+   "id": "it_1794752816702663968",
+   "name": "Zro",
+   "desc": "Private, zero-retention inference endpoint for coding agents; OpenAI-compatible API, multi-region, open-source serving stack.",
+   "url": "https://zro.moonmath.ai",
+   "cat": "ai_router"
+  },
+  {
+   "id": "it_1794752816702663969",
+   "name": "Command Code",
+   "desc": "Coding agent CLI for open models that continuously learns your coding taste; installs via npm as `cmd`.",
+   "url": "https://commandcode.ai",
+   "cat": "ai_cli"
+  },
+  {
+   "id": "it_1794752816702663970",
+   "name": "beatapi",
+   "desc": "One API key for AI agents: access to 70+ models, 1,000+ data APIs and web tools via MCP or REST, with capability search.",
+   "url": "https://beatapi.io",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794752816702663971",
+   "name": "Alysis Code",
+   "desc": "Open-source, multi-model coding agent CLI and desktop app; sandboxed by default, bring your own model or run locally.",
+   "url": "https://alysiscode.com",
+   "cat": "ai_cli"
+  },
+  {
+   "id": "it_1794752816702663972",
+   "name": "UnoRouter",
+   "desc": "One key for 233+ AI models through a single OpenAI-compatible API; chat, agents and coding clients; free and paid models.",
+   "url": "https://unorouter.com",
+   "cat": "ai_router"
+  },
+  {
+   "id": "it_1794752816702663973",
+   "name": "Respan",
+   "desc": "Open-source AI gateway to route, monitor and evaluate every agent run; observability, traces and red-teaming through one API.",
+   "url": "https://www.respan.ai",
+   "cat": "ai_router"
+  },
+  {
+   "id": "it_1794752816702663974",
+   "name": "Coarena",
+   "desc": "Computer-use AI benchmark and model leaderboard with a free OpenAI/Anthropic-compatible Model API; one key for any Coarena model.",
+   "url": "https://coarena.ai",
+   "cat": "ai_api"
+  },
+  {
+   "id": "it_1794752816702663975",
+   "name": "NotebookLM",
+   "desc": "Google's AI research notebook: ground notes and audio overviews in your own sources and files; built on Gemini models.",
+   "url": "https://notebooklm.google.com",
+   "cat": "ai"
   }
  ]
 }
