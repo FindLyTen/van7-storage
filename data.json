@@ -17853,6 +17853,153 @@
    "desc": "File search and app launcher; Windows desktop.",
    "url": "https://www.listary.com",
    "cat": "auto_pc"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Open-source context layer for AI agents: permission-aware search with cited answers across 30+ sources via MCP/SDKs; self-hosted or cloud.",
+   "id": "it_1794751336853959632",
+   "name": "pipeshub",
+   "url": "https://github.com/pipeshub-ai/pipeshub-ai"
+  },
+  {
+   "cat": "design_anim",
+   "desc": "Motion design tool from DesignBookmark; create motion graphics for design projects; web.",
+   "id": "it_1794751336854344422",
+   "name": "DesignBookmark Motion",
+   "url": "https://designbookmark.com/motion"
+  },
+  {
+   "cat": "ai_lists",
+   "desc": "Curated list of public real-time data streams for streaming/data engineering; GitHub awesome list.",
+   "id": "it_1794751336854651387",
+   "name": "Bytewax Awesome Public Real-Time Datasets",
+   "url": "https://github.com/bytewax/awesome-public-real-time-datasets"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Regulated US prediction market exchange; trade event contracts on economic and world events; real money.",
+   "id": "it_1794751336854937443",
+   "name": "Kalshi",
+   "url": "https://kalshi.com/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Online cybersecurity training platform with guided labs, rooms and walkthroughs; free and paid tiers.",
+   "id": "it_1794751336855239869",
+   "name": "TryHackMe",
+   "url": "https://tryhackme.com/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Free wargames for learning security concepts and command-line skills; OSINT and pentest training.",
+   "id": "it_1794751336855545743",
+   "name": "OverTheWire Wargames",
+   "url": "https://overthewire.org/wargames/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Carnegie Mellon CyLab cybersecurity academy; free capture-the-flag and training content (picoCTF moved here).",
+   "id": "it_1794751336855985296",
+   "name": "CyLab Academy (picoCTF)",
+   "url": "https://cylabacademy.org/"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Microsoft open-source R&D agent that automates research-to-code loops with AI; Python, data-driven R&D.",
+   "id": "it_1794751336856278505",
+   "name": "RD-Agent",
+   "url": "https://github.com/microsoft/rd-agent"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Research code and data for KDD 2026 paper on LLM-based financial investing strategies; Python.",
+   "id": "it_1794751336856570673",
+   "name": "FINSABER",
+   "url": "https://github.com/waylonli/FINSABER"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Trading indicators and strategies for TradingView and other platforms; paid subscription, own broker required.",
+   "id": "it_1794751336856867639",
+   "name": "LuxAlgo",
+   "url": "https://www.luxalgo.com/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Online brokerage platform for stocks, options, futures and crypto; own trading platform and data.",
+   "id": "it_1794751336857165607",
+   "name": "TradeStation",
+   "url": "https://www.tradestation.com/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Desktop trading platform for charting, backtesting and automated trading; paid license, own data feed.",
+   "id": "it_1794751336857463274",
+   "name": "MultiCharts",
+   "url": "https://www.multicharts.com/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Real-time options order flow and market data platform; paid subscription for traders.",
+   "id": "it_1794751336857759900",
+   "name": "Quant Data",
+   "url": "https://quantdata.us/"
+  },
+  {
+   "cat": "ai_lists",
+   "desc": "Curated list of quantitative finance libraries, data sources and resources; GitHub awesome list.",
+   "id": "it_1794751336858062848",
+   "name": "Awesome Quant",
+   "url": "https://github.com/wilsonfreitas/awesome-quant"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Course on computational finance with code examples and numerical methods; free open educational material.",
+   "id": "it_1794751336858358170",
+   "name": "Computational Finance Course",
+   "url": "https://github.com/LechGrzelak/Computational-Finance-Course"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Numerical methods for financial modeling; course repository with code examples; free/open.",
+   "id": "it_1794751336858652382",
+   "name": "Financial Models Numerical Methods",
+   "url": "https://github.com/cantaro86/Financial-Models-Numerical-Methods"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "High-frequency trading backtesting library in Python/C++; open source, own strategy and market data required.",
+   "id": "it_1794751336858949518",
+   "name": "hftbacktest",
+   "url": "https://github.com/nkaz001/hftbacktest"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Market data platform with historical and real-time trading data; pay-per-use API, free tier available.",
+   "id": "it_1794751336859244030",
+   "name": "Databento",
+   "url": "https://databento.com/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Vectorized backtesting library for Python; open source, works with pandas and crypto/exchange data.",
+   "id": "it_1794751336859559871",
+   "name": "vectorbt",
+   "url": "https://github.com/polakowo/vectorbt"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Python backtesting framework for trading strategies; open source, supports brokers and data feeds.",
+   "id": "it_1794751336859868510",
+   "name": "backtrader",
+   "url": "https://github.com/mementum/backtrader"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Open-source framework for reinforcement-learning trading agents; Python, own exchange connection required.",
+   "id": "it_1794751336860165376",
+   "name": "TensorTrade",
+   "url": "https://github.com/tensortrade-org/tensortrade"
   }
  ]
 }
