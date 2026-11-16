@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 199**
+**Items in this section: 201**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (75)
+- [Developer Tools](#developer-tools) (77)
 - [Editors](#editors) (66)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
@@ -47,6 +47,7 @@
 ↑ [back to top](#)
 
 ## Developer Tools
+- [Apache Bench](https://httpd.apache.org/docs/2.4/programs/ab.html) - ab: classic command-line load testing and benchmarking tool from Apache HTTP server: sends concurrent requests and reports throughput, latency percentiles and failures.
 - [Apache JMeter](https://jmeter.apache.org) - Apache load testing tool for web, API and database performance tests with GUI and CLI modes.
 - [ArcticDB](https://github.com/man-group/ArcticDB) - High-performance serverless DataFrame database for the Python data science ecosystem.
 - [asdf](https://asdf-vm.com) - Version manager for runtimes; CLI tool, many languages.
@@ -91,6 +92,7 @@
 - [k9s](https://k9scli.io) - Terminal UI to browse and manage Kubernetes clusters, pods, logs and events.
 - [LazyGit](https://github.com/jesseduffield/lazygit) - Simple terminal UI for git commands; GitHub repo.
 - [Lens](https://lenshq.io) - Kubernetes IDE for managing clusters, workloads and logs, now with AI agent controls.
+- [Litestar](https://github.com/litestar-org/litestar) - High-performance opinionated ASGI framework for Python focused on APIs: fast data validation, dependency injection, ORM integration, auth primitives and plugins.
 - [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) - Material Design theme for MkDocs documentation sites with search, tabs and plugins.
 - [Next.js](https://nextjs.org) - React framework for building production web applications.
 - [Nix](https://nixos.org) - Purely functional package manager and reproducible build system behind NixOS.

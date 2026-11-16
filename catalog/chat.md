@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) ← | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 79**
+**Items in this section: 80**
 
 ## Contents
 - [Bots & API](#bots--api) (11)
-- [Clients](#clients) (23)
+- [Clients](#clients) (24)
 - [Mailing](#mailing) (10)
 - [Messengers](#messengers) (9)
 - [Temporary Email](#temporary-email) (11)
@@ -31,6 +31,7 @@
 
 ## Clients
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - AI productivity studio desktop app: smart chat, autonomous agents, 300+ assistants, unified access to frontier LLM providers; AGPL-3.0.
+- [Codync](https://github.com/leepokai/Codync) - Open-source Grok Bot alternative: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ coding agents as bots on your own computer from phone, desktop or terminal; Rust, free.
 - [Discord](https://discord.com) - Group chat platform; communities, voice and text, app.
 - [GigaMail](https://github.com/adecubed/gigamail) - MCP email server for AI agents: multi-account Microsoft Graph + IMAP, calendar, local search index, sender memory, permission model, data masking; local data, stdio only; Python; AGPL-3.0.
 - [Google Chat](https://www.google.com/chat) - Team messaging; Google Workspace chat, app and web.

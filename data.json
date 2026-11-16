@@ -18084,6 +18084,160 @@
    "desc": "Google's AI research notebook: ground notes and audio overviews in your own sources and files; built on Gemini models.",
    "url": "https://notebooklm.google.com",
    "cat": "ai"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Paste your website and get a brand kit AI understands: colors, fonts, logo and voice as DESIGN.md, BRAND.md, SKILL.md for Claude, ChatGPT, Cursor; free, no sign up.",
+   "id": "it_17948509002771",
+   "name": "Baked AI Brand Kit",
+   "url": "https://baked.design/ai-brand-kit/"
+  },
+  {
+   "cat": "chat_clients",
+   "desc": "Open-source Grok Bot alternative: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ coding agents as bots on your own computer from phone, desktop or terminal; Rust, free.",
+   "id": "it_17948509002772",
+   "name": "Codync",
+   "url": "https://github.com/leepokai/Codync"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "Full cloud computers for humans and AI agents: Linux VMs with runtime API, SSH and browser desktops; start one from the dashboard or run agent fleets via API and TypeScript SDK.",
+   "id": "it_17948509002773",
+   "name": "Oblien",
+   "url": "https://oblien.com/"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Local CLI that turns isolated Claude Code or Codex sessions into a continuous working relationship: named work, session briefs, dated notes and a mailbox; SQLite and markdown in ~/.flow.",
+   "id": "it_17948509002774",
+   "name": "flow",
+   "url": "https://github.com/Facets-cloud/flow"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "Free AMD developer program for building AI on AMD hardware: complimentary Instinct cloud credits, ROCm training and certification, AI playbooks, one-click notebooks and expert support.",
+   "id": "it_17948509002775",
+   "name": "AMD AI Developer Program",
+   "url": "https://developer.amd.com/ai-developer-program/"
+  },
+  {
+   "cat": "infra_db",
+   "desc": "Object-storage native graph database for long-horizon agents: typed ontology schemas, Git-style branching and unified vector/BM25/graph retrieval; open Lance data format.",
+   "id": "it_17948509002776",
+   "name": "Omnigraph",
+   "url": "https://github.com/ModernRelay/omnigraph"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "Self-hosted agentless Windows workflow automation: design, schedule and run PowerShell, registry, service, REST and SQL jobs over WinRM from a browser UI; SCOrch runbook import; Apache-2.0.",
+   "id": "it_17948509002777",
+   "name": "NodePilot",
+   "url": "https://github.com/Sev7eNup/NodePilot"
+  },
+  {
+   "cat": "ai_search",
+   "desc": "Alexandria by Firecrawl: every major AI/ML paper, updated daily; agents connect via Firecrawl MCP, connector or CLI to research papers, read full text and check claims.",
+   "id": "it_17948509002778",
+   "name": "Alexandria AI Papers",
+   "url": "https://alexandria.firecrawl.dev/go/aipapers"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Runtime substrate for meta-agents: records agent runs as reversible Git-like execution traces to observe, fork, replay and revert; copy-on-write forks and KV-cache reuse; Python, alpha.",
+   "id": "it_17948509002779",
+   "name": "Shepherd",
+   "url": "https://github.com/shepherd-agents/shepherd"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Free self-paced learning platform: math, programming, web development and computer science with certifications; learn via the site, codebase is open source.",
+   "id": "it_17948522792771",
+   "name": "freeCodeCamp",
+   "url": "https://www.freecodecamp.org/"
+  },
+  {
+   "cat": "edu_lists",
+   "desc": "Community-maintained list of free learning resources in many languages: programming books, courses, podcasts and interactive tutorials; searchable website; huge GitHub classic.",
+   "id": "it_17948522792772",
+   "name": "Free Programming Books",
+   "url": "https://github.com/EbookFoundation/free-programming-books"
+  },
+  {
+   "cat": "edu_lists",
+   "desc": "Directory of Awesome lists about all kinds of interesting topics: design, education, productivity, security, AI and more; the meta-list to start GitHub resource hunting.",
+   "id": "it_17948522792773",
+   "name": "Awesome",
+   "url": "https://github.com/sindresorhus/awesome"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Open-source study guide for designing large-scale systems: scalable architecture principles, system design interview prep, flashcards and organized resources; multi-language.",
+   "id": "it_17948522792774",
+   "name": "System Design Primer",
+   "url": "https://github.com/donnemartin/system-design-primer"
+  },
+  {
+   "cat": "ai_lists",
+   "desc": "prompts.chat: the largest open-source AI prompt library, works with ChatGPT, Claude, Gemini, Llama and Mistral; role prompts ready to copy; formerly Awesome ChatGPT Prompts.",
+   "id": "it_17948522792775",
+   "name": "Awesome ChatGPT Prompts",
+   "url": "https://github.com/f/awesome-chatgpt-prompts"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Curated list of 20,000+ hours of free courses with certificates across IT, computer science, design and business; organized by platform and searchable.",
+   "id": "it_17948522792776",
+   "name": "Awesome Certificates",
+   "url": "https://github.com/PanXProject/awesome-certificates"
+  },
+  {
+   "cat": "ai_lists",
+   "desc": "Large curated directory of AI agents by e2b: hundreds of agent projects with descriptions and links across coding, autonomy and automation categories; regularly updated.",
+   "id": "it_17948522792777",
+   "name": "Awesome AI Agents",
+   "url": "https://github.com/e2b-dev/awesome-ai-agents"
+  },
+  {
+   "cat": "infra_mon",
+   "desc": "Open source OpenTelemetry Collector distribution with built-in Prometheus pipelines and support for metrics, logs, traces and profiles; single binary; successor to Promtail.",
+   "id": "it_17948571681091",
+   "name": "Grafana Alloy",
+   "url": "https://github.com/grafana/alloy"
+  },
+  {
+   "cat": "infra_mon",
+   "desc": "Continuous profiling database from Grafana: stores and queries CPU, memory and other profiles at scale; v2 writes profiles straight to object storage; integrates with Grafana dashboards.",
+   "id": "it_17948571681092",
+   "name": "Grafana Pyroscope",
+   "url": "https://github.com/grafana/pyroscope"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "ab: classic command-line load testing and benchmarking tool from Apache HTTP server: sends concurrent requests and reports throughput, latency percentiles and failures.",
+   "id": "it_17948571681093",
+   "name": "Apache Bench",
+   "url": "https://httpd.apache.org/docs/2.4/programs/ab.html"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "High-performance opinionated ASGI framework for Python focused on APIs: fast data validation, dependency injection, ORM integration, auth primitives and plugins.",
+   "id": "it_17948571681094",
+   "name": "Litestar",
+   "url": "https://github.com/litestar-org/litestar"
+  },
+  {
+   "cat": "infra_mon",
+   "desc": "Multi Router Traffic Grapher: classic tool monitoring traffic load on network links via SNMP, generating HTML pages with live PNG graphs; ancestor of Cacti.",
+   "id": "it_17948571681095",
+   "name": "MRTG",
+   "url": "https://oss.oetiker.ch/mrtg/"
+  },
+  {
+   "cat": "infra_mon",
+   "desc": "Distributed tracing system: collects timing data to troubleshoot latency in service architectures; jump from trace ID in logs, query by service, operation, tags and duration.",
+   "id": "it_17948571681096",
+   "name": "Zipkin",
+   "url": "https://zipkin.io/"
   }
  ]
 }
