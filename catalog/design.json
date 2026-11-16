@@ -44,6 +44,7 @@
 {"id":"it_1793732750645894286","name":"Webflow","url":"https://webflow.com","desc":"Visual website builder with AI features for professional sites.","cat":"design_ui"},
 {"id":"it_1793733331825079836","name":"Adobe Express","url":"https://www.adobe.com/express/","desc":"Adobe Express design tool with templates for graphics, social posts, photos, and short videos; free tier.","cat":"design_tools"},
 {"id":"it_1792239605968","name":"ArtCraft","url":"https://getartcraft.com/apps","desc":"Creative studio: 13 free Rust apps (image, vector, video, raw, PDF, motion, layout, UI, word, audio, presentations, CAD, sheets). Local, no Electron; CLI/JSON/MCP; 12 to WASM. Permissive; some alpha.","cat":"design_tools"},
+{"id":"it_17948509002771","name":"Baked AI Brand Kit","url":"https://baked.design/ai-brand-kit/","desc":"Paste your website and get a brand kit AI understands: colors, fonts, logo and voice as DESIGN.md, BRAND.md, SKILL.md for Claude, ChatGPT, Cursor; free, no sign up.","cat":"design_tools"},
 {"id":"it_1793376156675005","name":"Canva AI","url":"https://www.canva.com/","desc":"Design suite with AI features: Magic Design generation, background remover, AI image and text tools; free tier.","cat":"design_tools"},
 {"id":87,"name":"Designs AI","url":"https://designs.ai/","desc":"A suite of AI tools: logos, banners, video, texts","cat":"design_tools"},
 {"id":"it_1794671930221496870","name":"Figma","url":"https://www.figma.com","desc":"Collaborative design and prototyping platform with a REST API and dev mode handoff.","cat":"design_tools"},

@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 101**
+**Items in this section: 106**
 
 ## Contents
-- [Collections](#collections) (8)
-- [Courses](#courses) (35)
+- [Collections](#collections) (10)
+- [Courses](#courses) (38)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
 - [Libraries](#libraries) (10)
@@ -16,11 +16,13 @@
 - [Other](#other) (1)
 
 ## Collections
+- [Awesome](https://github.com/sindresorhus/awesome) - Directory of Awesome lists about all kinds of interesting topics: design, education, productivity, security, AI and more; the meta-list to start GitHub resource hunting.
 - [Awesome Free Apps](https://github.com/Axorax/awesome-free-apps#) - A catalog of free apps and services for every occasion in life
 - [Awesome Reverse-Engineered](https://github.com/alexgaoth/awesome-reverse-engineered) - Curated index of 12,865 open-source reverse-engineered projects across apps, APIs, devices, protocols and formats; searchable site, agent skill, nightly refresh; MIT + CC0.
 - [Awesome Reversing](https://github.com/tylerha97/awesome-reversing) - Curated list of awesome reversing resources: books, courses, YouTube channels, practice sites, hex editors, disassemblers, binary analysis, debugging and Android tooling.
 - [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) - Curated tutorials that teach programming by rebuilding databases, shells and other tools from scratch.
 - [Definitive Open Source](https://github.com/mustbeperfect/definitive-opensource) - Curated list of 840+ of the best open-source applications (desktop, CLI, selfhosted) with platform tags, development status and stars. Has a web client.
+- [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) - Community-maintained list of free learning resources in many languages: programming books, courses, podcasts and interactive tutorials; searchable website; huge GitHub classic.
 - [KnowledgeFXG](https://en.knowledgefxg.com/) - Mega-catalog of resources for learning English: podcasts, series, YouTube, books, games — all by level.
 - [Remade](https://remade.wiki/) - Independent software directory of open-source reimplementations: discover projects that replace commercial software (Photoshop, Fusion, Animate), plus community project requests; catalog JSON export.
 - [Start.me](https://start.me/) - a builder of personal start pages: bookmarks, widgets, RSS in one place
@@ -31,6 +33,7 @@
 - [Agents From Scratch](https://github.com/langchain-ai/agents-from-scratch) - LangChain course that builds an email assistant agent from scratch: tool calling, human-in-the-loop interrupts, memory and LangGraph deployment; free materials; MIT.
 - [Art for Introverts](https://new.artforintrovert.ru/) - lectures on art, history and philosophy in a cozy format
 - [Arzamas](https://arzamas.academy/) - humanities courses and podcasts: literature, history, art
+- [Awesome Certificates](https://github.com/PanXProject/awesome-certificates) - Curated list of 20,000+ hours of free courses with certificates across IT, computer science, design and business; organized by platform and searchable.
 - [Azure for Students](https://azure.microsoft.com/en-us/free/students) - Microsoft program giving students Azure credits and access to cloud and developer tools.
 - [Big Think](https://bigthink.com/) - short interviews and essays by leading scientists and thinkers about the future and ideas
 - [Build AI Agent Harness (Vercel Academy)](https://vercel.com/academy/build-ai-agent-harness) - A 38-lesson course from Vercel: build your own AI coding agent harness from scratch: tool loop, sandboxes, security gates, context trimming, subagents, skills. All on the AI SDK.
@@ -43,6 +46,7 @@
 - [Duolingo](https://www.duolingo.com) - Language learning app and website; free and subscription.
 - [edX](https://www.edx.org/) - courses from MIT, Harvard and other top universities, free, with certificates for a fee
 - [Financial Models Numerical Methods](https://github.com/cantaro86/Financial-Models-Numerical-Methods) - Numerical methods for financial modeling; course repository with code examples; free/open.
+- [freeCodeCamp](https://www.freecodecamp.org/) - Free self-paced learning platform: math, programming, web development and computer science with certifications; learn via the site, codebase is open source.
 - [GitHub Student Developer Pack](https://education.github.com/pack) - GitHub Education program giving students free developer tools, services, and credits from partner companies.
 - [Grammarly](https://www.grammarly.com) - Writing assistant; grammar and style checking, web and app.
 - [hello-agents](https://github.com/datawhalechina/hello-agents) - Free Chinese open course by Datawhale: build AI agents from scratch — planning, memory, tools, multi-agent patterns with runnable code; 85k stars.
@@ -60,6 +64,7 @@
 - [PostNauka](https://postnauka.org/) - Russian-language lectures and articles by scientists: science, society, philosophy
 - [Quizlet](https://quizlet.com) - Flashcards and study tools; learning modes, web and app.
 - [roadmap.sh](https://roadmap.sh/) - interactive developer roadmaps: frontend, backend, DevOps, AI and 50+ more paths
+- [System Design Primer](https://github.com/donnemartin/system-design-primer) - Open-source study guide for designing large-scale systems: scalable architecture principles, system design interview prep, flashcards and organized resources; multi-language.
 - [The School of Life](https://www.theschooloflife.com/) - emotional literacy: relationships, work, everyday philosophy
 - [Udemy](https://www.udemy.com/) - the largest online course platform: from programming to design, frequent sales
 ↑ [back to top](#)

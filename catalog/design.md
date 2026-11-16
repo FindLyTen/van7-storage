@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 124**
+**Items in this section: 125**
 
 ## Contents
 - [3D](#3d) (10)
@@ -12,7 +12,7 @@
 - [Fonts](#fonts) (15)
 - [Icons](#icons) (14)
 - [Maps](#maps) (7)
-- [Tools](#tools) (22)
+- [Tools](#tools) (23)
 - [UI Libraries](#ui-libraries) (36)
 - [Other](#other) (4)
 
@@ -96,6 +96,7 @@
 ## Tools
 - [Adobe Express](https://www.adobe.com/express/) - Adobe Express design tool with templates for graphics, social posts, photos, and short videos; free tier.
 - [ArtCraft](https://getartcraft.com/apps) - Creative studio: 13 free Rust apps (image, vector, video, raw, PDF, motion, layout, UI, word, audio, presentations, CAD, sheets). Local, no Electron; CLI/JSON/MCP; 12 to WASM. Permissive; some alpha.
+- [Baked AI Brand Kit](https://baked.design/ai-brand-kit/) - Paste your website and get a brand kit AI understands: colors, fonts, logo and voice as DESIGN.md, BRAND.md, SKILL.md for Claude, ChatGPT, Cursor; free, no sign up.
 - [Canva AI](https://www.canva.com/) - Design suite with AI features: Magic Design generation, background remover, AI image and text tools; free tier.
 - [Designs AI](https://designs.ai/) - A suite of AI tools: logos, banners, video, texts
 - [Figma](https://www.figma.com) - Collaborative design and prototyping platform with a REST API and dev mode handoff.

@@ -4,18 +4,18 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 695**
+**Items in this section: 700**
 
 ## Contents
 - [Agent Memory](#agent-memory) (41)
-- [AI Agents](#ai-agents) (156)
+- [AI Agents](#ai-agents) (158)
 - [AI Images](#ai-images) (28)
-- [AI Search](#ai-search) (20)
+- [AI Search](#ai-search) (21)
 - [AI Video](#ai-video) (42)
 - [API & MCP](#api--mcp) (142)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (33)
-- [Collections](#collections) (37)
+- [Collections](#collections) (39)
 - [Local Models](#local-models) (48)
 - [Routers & Gateways](#routers--gateways) (23)
 - [Skills](#skills) (93)
@@ -116,6 +116,7 @@
 - [Factory Droid](https://factory.com/) - AI software engineering agents that automate coding, testing, and deployment.
 - [Firebase Studio](https://firebase.google.com/docs/studio) - Google AI-powered cloud development environment for full-stack applications.
 - [FirstMate](https://github.com/kunchenguid/firstmate) - An AI assistant for code review and onboarding into a repository.
+- [flow](https://github.com/Facets-cloud/flow) - Local CLI that turns isolated Claude Code or Codex sessions into a continuous working relationship: named work, session briefs, dated notes and a mailbox; SQLite and markdown in ~/.flow.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Low-code visual builder for AI agents and chatflows: drag-and-drop LLM chains, tools, RAG and API endpoints; npm or Docker; Apache-2.0; repo archived.
 - [Free DeepSeek API](https://github.com/ForgetMeAI/FreeDeepseekAPI) - Free DeepSeek API workaround: mimics browser login to DeepSeek site, exposes chat as API key for use in tools like Claude Code.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) - LLM eval, red-teaming and test generation for agents: dynamic multi-turn tests, vulnerability scanner (giskard-scan), RAG evaluation, async-first modular design; Python 3.12+; Apache-2.0.
@@ -205,6 +206,7 @@
 - [Sandbox](https://github.com/agent-infra/sandbox) - This is a ready-made "sandbox" for AI agents with a single command: browser, terminal, files and a code editor, all in one isolated container, so the agent can work safely without touching your real computer.
 - [Scenario](https://github.com/langwatch/scenario) - Agent testing framework based on simulations: simulated users in scenarios and edge cases, multi-turn control, judges at any point, works with any eval framework via one call() method; Python/TS/Go; Apache-2.0.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft SDK for building AI agents and plugins in C#, Python and Java with model-agnostic connectors.
+- [Shepherd](https://github.com/shepherd-agents/shepherd) - Runtime substrate for meta-agents: records agent runs as reversible Git-like execution traces to observe, fork, replay and revert; copy-on-write forks and KV-cache reuse; Python, alpha.
 - [ShowAI](https://github.com/Renaissance-Mind/ShowAI) - Evolving interface between humans and agents: Claude Code and Codex answer with interactive pages you can edit, keep and share; MIT.
 - [Skales](https://github.com/skalesapp/skales) - This is an AI assistant that lives right on your computer: you set it a goal, and it goes into the browser, files, email and calendar on its own, without you, to accomplish it.
 - [Skyvern](https://github.com/skyvern-ai/skyvern) - AI agent for browser automation: LLM + computer vision control web pages.
@@ -257,6 +259,7 @@
 ↑ [back to top](#)
 
 ## AI Search
+- [Alexandria AI Papers](https://alexandria.firecrawl.dev/go/aipapers) - Alexandria by Firecrawl: every major AI/ML paper, updated daily; agents connect via Firecrawl MCP, connector or CLI to research papers, read full text and check claims.
 - [Brave Search](https://search.brave.com) - Private search engine with its own index; free web search, API available.
 - [Coveo](https://www.coveo.com) - Enterprise search and relevance platform; AI search for workplaces, web.
 - [DuckDuckGo](https://duckduckgo.com) - Private search engine; no tracking, web and app.
@@ -524,7 +527,9 @@
 - [aifree.dev Offers](https://aifree.dev/offers) - Catalog of 231 free AI offers: free tiers, credits, student and startup programs, card/no-card filters, monthly verification; web list.
 - [Anthropic Financial Services](https://github.com/anthropics/financial-services) - Anthropic reference materials on applying Claude in financial services: cases, compliance, patterns.
 - [Artemis](https://github.com/google/artemis) - Google's framework for comparing LLM models: a single run (WebDev, agentic GPU, ADS, etc.), reproducible rankings.
+- [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - Large curated directory of AI agents by e2b: hundreds of agent projects with descriptions and links across coding, autonomy and automation categories; regularly updated.
 - [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) - Curated directory of 2,000+ independent AI startups in 18 categories: agents, coding, video, design, infra, finance; Markdown list with PR submissions; CC0-1.0.
+- [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts) - prompts.chat: the largest open-source AI prompt library, works with ChatGPT, Claude, Gemini, Llama and Mistral; role prompts ready to copy; formerly Awesome ChatGPT Prompts.
 - [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) - the most complete catalog of everything for Claude Code: commands, hooks, MCP, skills, guides
 - [Awesome Claude Connectors](https://github.com/rdmgator12/awesome-claude-connectors) - Community directory of 841 MCP integrations from Anthropic's Claude Connectors catalog, in 30 categories with a description and use case for each. Refreshed weekly, CC0-1.0, not affiliated with Anthropic.
 - [Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's curated list of prompts, custom instructions and chat modes for GitHub Copilot.

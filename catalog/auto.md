@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 125**
+**Items in this section: 126**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (27)
 - [PC Control](#pc-control) (9)
 - [Scraping](#scraping) (24)
-- [Self-hosted Tools](#self-hosted-tools) (50)
+- [Self-hosted Tools](#self-hosted-tools) (51)
 - [Smart Home](#smart-home) (2)
 - [Other](#other) (7)
 
@@ -127,6 +127,7 @@
 - [Navidrome](https://www.navidrome.org/) - Lightweight streaming server for your own music: web player, Subsonic API, all clients, self-host in Go.
 - [NocoDB](https://nocodb.com/) - Turns any database (MySQL/Postgres) into smart Airtable-style spreadsheets, API, self-host.
 - [Node-RED](https://nodered.org) - Flow-based low-code programming tool for wiring APIs, devices and services on Node.js.
+- [NodePilot](https://github.com/Sev7eNup/NodePilot) - Self-hosted agentless Windows workflow automation: design, schedule and run PowerShell, registry, service, REST and SQL jobs over WinRM from a browser UI; SCOrch runbook import; Apache-2.0.
 - [Notion](https://www.notion.com) - Workspace for docs, databases and wikis with an official REST API for pages and data sources.
 - [Obsidian](https://obsidian.md) - Local-first markdown knowledge base with graph view, plugins and plain-file storage.
 - [OpenSign](https://www.opensignlabs.com/) - Open-source e-signature for PDFs (DocuSign alt): multi-signer, completion cert with access logs, API, OpenSign Drive. Free unlimited e-signatures or self-host from GitHub.

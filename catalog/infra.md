@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 211**
+**Items in this section: 218**
 
 ## Contents
-- [Cloud](#cloud) (60)
-- [Databases](#databases) (21)
+- [Cloud](#cloud) (62)
+- [Databases](#databases) (22)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (26)
-- [Monitoring](#monitoring) (58)
+- [Monitoring](#monitoring) (62)
 - [VPS](#vps) (33)
 
 ## Cloud
@@ -20,6 +20,7 @@
 - [Akamai](https://www.akamai.com) - CDN and cloud security; content delivery and edge computing, web.
 - [Algolia](https://www.algolia.com) - Hosted search and retrieval API with typo tolerance, faceting and vector search.
 - [Alibaba Cloud Free](https://www.alibabacloud.com/en/free) - Alibaba Cloud free trial program with trial credits and free usage of selected cloud products.
+- [AMD AI Developer Program](https://developer.amd.com/ai-developer-program/) - Free AMD developer program for building AI on AMD hardware: complimentary Instinct cloud credits, ROCm training and certification, AI playbooks, one-click notebooks and expert support.
 - [Ansible](https://www.ansible.com/) - Red Hat agentless automation: playbooks for config management and deployments over SSH; free, GPL.
 - [Apache Airflow](https://airflow.apache.org) - Workflow scheduler for data pipelines defined as Python DAGs, with a rich operator ecosystem.
 - [Apache Kafka](https://kafka.apache.org) - Distributed event streaming platform for high-throughput publish-subscribe and stream processing.
@@ -60,6 +61,7 @@
 - [Microsoft Azure](https://azure.microsoft.com/en-us) - Microsoft's public cloud platform: compute, storage, databases, AI services, networking; free account with always-free services and 12-month credits.
 - [NATS](https://nats.io) - Cloud-native messaging system with pub-sub, request-reply and JetStream persistence.
 - [Nextcloud](https://nextcloud.com/) - Open-source personal cloud: files, calendars, contacts, office, sync — self-host.
+- [Oblien](https://oblien.com/) - Full cloud computers for humans and AI agents: Linux VMs with runtime API, SSH and browser desktops; start one from the dashboard or run agent fleets via API and TypeScript SDK.
 - [OnlyDrive](https://github.com/yava-code/OnlyDrive) - Single Go binary (gd) mounts Google Drive as local drive without Cloud project/API keys; pools accounts, exposes S3/WebDAV/MCP. Wraps rclone, local web panel. Not for live DBs. Apache-2.0.
 - [OpenTofu](https://opentofu.org) - Open-source Terraform fork for infrastructure as code, under the Linux Foundation.
 - [Oracle Cloud Free Tier](https://www.oracle.com/cloud/free/) - Oracle program with always-free cloud services and starting credits for compute, storage, and databases.
@@ -91,6 +93,7 @@
 - [Meilisearch](https://www.meilisearch.com) - Open-source search engine with instant, typo-tolerant results, run as a single binary.
 - [Neo4j](https://neo4j.com) - Graph database with Cypher query language, vector indexes and graph analytics.
 - [Neon](https://neon.com/) - Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.
+- [Omnigraph](https://github.com/ModernRelay/omnigraph) - Object-storage native graph database for long-horizon agents: typed ontology schemas, Git-style branching and unified vector/BM25/graph retrieval; open Lance data format.
 - [PlanetScale](https://planetscale.com) - Managed MySQL-compatible database with branching, schema change workflows and zero-downtime migrations.
 - [Prisma Postgres](https://www.prisma.io/postgres) - Serverless PostgreSQL with type-safe ORM access, connection pooling and query caching.
 - [QuestDB](https://questdb.com) - Open-source time-series database with SQL, high ingest throughput and low-latency queries.
@@ -161,8 +164,10 @@
 - [Gatus](https://github.com/TwiN/gatus) - Developer health dashboard: monitors services via HTTP, ICMP, TCP and DNS with conditions on status code, response time, certificate expiry; alerts to Slack, Teams, PagerDuty; Go, Docker.
 - [Globalping MCP](https://github.com/jsdelivr/globalping-mcp-server) - Ping/traceroute/DNS from global probes: free, no key; official jsDelivr, active.
 - [Grafana](https://grafana.com/) - monitoring of applications and servers
+- [Grafana Alloy](https://github.com/grafana/alloy) - Open source OpenTelemetry Collector distribution with built-in Prometheus pipelines and support for metrics, logs, traces and profiles; single binary; successor to Promtail.
 - [Grafana Loki](https://grafana.com/oss/loki/) - Horizontally scalable log aggregation system designed for Grafana, indexes labels only; free, AGPL.
 - [Grafana Mimir](https://grafana.com/oss/mimir/) - Horizontally scalable Prometheus-compatible long-term metrics storage.
+- [Grafana Pyroscope](https://github.com/grafana/pyroscope) - Continuous profiling database from Grafana: stores and queries CPU, memory and other profiles at scale; v2 writes profiles straight to object storage; integrates with Grafana dashboards.
 - [Grafana Tempo](https://grafana.com/oss/tempo/) - Distributed tracing backend that stores traces in object storage and integrates with Grafana.
 - [Healthchecks MCP](https://github.com/ni-c/healthchecks-mcp) - Cron/heartbeat liveness monitoring MCP: agent sees when a bot stops reporting; free, self-hostable; community, active.
 - [HomeDashboard](https://github.com/demencia89/HomeDashboard) - Web dashboard for monitoring Linux devices via ssh
@@ -174,6 +179,7 @@
 - [LibreNMS](https://www.librenms.org/) - Auto-discovering network monitoring: SNMP, alerts, billing, API; free, GPL-3.0.
 - [LogicMonitor](https://www.logicmonitor.com/) - SaaS observability for infrastructure and apps: dashboards, alerts, AIOps; paid.
 - [Monitorix](https://www.monitorix.org/) - Lightweight system monitoring with per-service graphs, alerts, web UI; free, GPL-2.0.
+- [MRTG](https://oss.oetiker.ch/mrtg/) - Multi Router Traffic Grapher: classic tool monitoring traffic load on network links via SNMP, generating HTML pages with live PNG graphs; ancestor of Cacti.
 - [Nagios](https://www.nagios.com/) - Industry-standard monitoring of hosts/services with alerts and plugins; Nagios Core free, XI paid.
 - [netcheck](https://github.com/m1/netcheck) - Checks availability of a list of network targets and exports Prometheus metrics for Alertmanager; Docker container and Helm chart for Kubernetes, pingdom alternative; Rust; GPL-3.0.
 - [NetCrunch](https://www.adremsoft.com/netcrunch/) - Adrem network monitoring: maps, SNMP, packet analysis, monitoring packs; paid with trial.
@@ -205,6 +211,7 @@
 - [VictoriaMetrics](https://victoriametrics.com) - Fast, cost-efficient Prometheus-compatible time-series database and monitoring stack.
 - [Zabbix](https://www.zabbix.com/) - powerful IT infrastructure monitoring
 - [Zenoss](https://www.zenoss.com/) - Enterprise IT monitoring with application-aware analytics; paid SaaS (service moved to Virtana).
+- [Zipkin](https://zipkin.io/) - Distributed tracing system: collects timing data to troubleshoot latency in service architectures; jump from trace ID in logs, query by service, operation, tags and duration.
 ↑ [back to top](#)
 
 ## VPS

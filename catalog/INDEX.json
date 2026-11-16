@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2445,
+ "items_total": 2467,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 695,
+   "count": 700,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 156
+     "count": 158
     },
     {
      "id": "ai_image",
@@ -28,7 +28,7 @@
     {
      "id": "ai_search",
      "name": "AI Search",
-     "count": 20
+     "count": 21
     },
     {
      "id": "ai_video",
@@ -53,7 +53,7 @@
     {
      "id": "ai_lists",
      "name": "Collections",
-     "count": 37
+     "count": 39
     },
     {
      "id": "ai_local",
@@ -84,7 +84,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 125,
+   "count": 126,
    "subsections": [
     {
      "id": "auto_acc",
@@ -109,7 +109,7 @@
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 50
+     "count": 51
     },
     {
      "id": "auto_home",
@@ -186,7 +186,7 @@
    "id": "chat",
    "name": "Communications",
    "emoji": "💬",
-   "count": 79,
+   "count": 80,
    "subsections": [
     {
      "id": "chat_bots",
@@ -196,7 +196,7 @@
     {
      "id": "chat_clients",
      "name": "Clients",
-     "count": 23
+     "count": 24
     },
     {
      "id": "chat_send",
@@ -227,7 +227,7 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 124,
+   "count": 125,
    "subsections": [
     {
      "id": "design_3d",
@@ -257,7 +257,7 @@
     {
      "id": "design_tools",
      "name": "Tools",
-     "count": 22
+     "count": 23
     },
     {
      "id": "design_ui",
@@ -273,7 +273,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 199,
+   "count": 201,
    "subsections": [
     {
      "id": "dev_api",
@@ -288,7 +288,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 75
+     "count": 77
     },
     {
      "id": "dev_edit",
@@ -422,17 +422,17 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 211,
+   "count": 218,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 60
+     "count": 62
     },
     {
      "id": "infra_db",
      "name": "Databases",
-     "count": 21
+     "count": 22
     },
     {
      "id": "infra_domain",
@@ -447,7 +447,7 @@
     {
      "id": "infra_mon",
      "name": "Monitoring",
-     "count": 58
+     "count": 62
     },
     {
      "id": "infra_vps",
@@ -463,17 +463,17 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 101,
+   "count": 106,
    "subsections": [
     {
      "id": "edu_lists",
      "name": "Collections",
-     "count": 8
+     "count": 10
     },
     {
      "id": "edu_courses",
      "name": "Courses",
-     "count": 35
+     "count": 38
     },
     {
      "id": "edu_arch",
