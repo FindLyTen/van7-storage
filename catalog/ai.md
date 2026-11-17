@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 700**
+**Items in this section: 701**
 
 ## Contents
 - [Agent Memory](#agent-memory) (41)
-- [AI Agents](#ai-agents) (158)
+- [AI Agents](#ai-agents) (159)
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (21)
 - [AI Video](#ai-video) (42)
@@ -93,6 +93,7 @@
 - [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) - Turns a Claude Code session into a coordinated game development studio with 49 specialized agents, 74 skills, hooks and rules across design, programming, art, audio, narrative and QA.
 - [Claude Commerce Agents](https://claude.com/blog/claude-for-commerce-agents) - Anthropic blueprint for commerce agents on Claude: reference shopping/merchant agents + Claude Code plugin; buildable with Messages API/Agent SDK, deployable via Claude API/Bedrock/Foundry/Vertex.
 - [Claude Context](https://github.com/zilliztech/claude-context) - tool that gives Claude Code "memory" of your whole project, even if it is huge
+- [Claude Octopus](https://github.com/nyldn/claude-octopus) - Claude Code extension that runs multiple AI models against the same task: 12 provider integrations (Codex, Copilot, Ollama, Grok and more) with consensus gates that flag disagreements before you ship.
 - [Cline](https://github.com/cline/cline) - AI coding agent in VS Code: writes, edits and runs code itself, with access to the terminal and browser
 - [Cloudflare Agents](https://github.com/cloudflare/agents) - Cloudflare SDK for building and deploying AI agents on Workers: agent classes with state, scheduling, human-in-the-loop, MCP client and server support; MIT.
 - [Codegraff](https://github.com/justrach/codegraff) - A fast agentic coding harness in Zig: multi-provider, MCP, workflows and a DGM evolution loop. TS/Python SDK, a single dependency-free binary.
