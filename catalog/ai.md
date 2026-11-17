@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 701**
+**Items in this section: 702**
 
 ## Contents
-- [Agent Memory](#agent-memory) (41)
+- [Agent Memory](#agent-memory) (42)
 - [AI Agents](#ai-agents) (159)
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (21)
@@ -24,6 +24,7 @@
 
 ## Agent Memory
 - [Agent Memory](https://github.com/rohitg00/agentmemory) - Memory for AI agents: saves and recalls context
+- [AgentDB](https://github.com/ruvnet/agentdb) - Self-learning vector memory for agents: single-file container holding vectors, indexes, learning state and audit trail; improves up to 36% from feedback; runs in Node, browser, edge, offline.
 - [Apache Cassandra](https://cassandra.apache.org/) - Open-source distributed NoSQL database for large-scale data, with vector search support in recent releases.
 - [Auto Ontology](https://github.com/NVIDIA/auto-ontology) - Open library that builds an enterprise ontology and knowledge-graph context layer from metadata, reconciles definitions across systems, exposes it to agents via MCP, CLI and API.
 - [Awesome AI Memory](https://github.com/topoteretes/awesome-ai-memory) - A collection of projects on AI agent memory: vector DBs, long-term memory, RAG stores and context frameworks, all in one list with links.
