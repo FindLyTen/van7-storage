@@ -18245,6 +18245,13 @@
    "id": "it_17949406523221",
    "name": "Claude Octopus",
    "url": "https://github.com/nyldn/claude-octopus"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Self-learning vector memory for agents: single-file container holding vectors, indexes, learning state and audit trail; improves up to 36% from feedback; runs in Node, browser, edge, offline.",
+   "id": "it_17949557445701",
+   "name": "AgentDB",
+   "url": "https://github.com/ruvnet/agentdb"
   }
  ]
 }

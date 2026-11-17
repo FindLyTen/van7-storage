@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,468 tools** across **121 categories** for AI agents and automation.
+Public catalog of **2,469 tools** across **121 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2468-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2469-blue) ![Categories](https://img.shields.io/badge/categories-121-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,7 +33,7 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 701 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 702 | 13 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 126 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 257 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 80 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
@@ -57,7 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [Shepherd](https://github.com/shepherd-agents/shepherd) - Runtime substrate for meta-agents: records agent runs as reversible Git-like execution traces to observe, fork, replay and revert; copy-on-write forks and KV-cache reuse; Python, alpha.
 - [freeCodeCamp](https://www.freecodecamp.org/) - Free self-paced learning platform: math, programming, web development and computer science with certifications; learn via the site, codebase is open source.
 - [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) - Community-maintained list of free learning resources in many languages: programming books, courses, podcasts and interactive tutorials; searchable website; huge GitHub classic.
 - [Awesome](https://github.com/sindresorhus/awesome) - Directory of Awesome lists about all kinds of interesting topics: design, education, productivity, security, AI and more; the meta-list to start GitHub resource hunting.
@@ -72,6 +71,7 @@ Raw URLs to fetch:
 - [MRTG](https://oss.oetiker.ch/mrtg/) - Multi Router Traffic Grapher: classic tool monitoring traffic load on network links via SNMP, generating HTML pages with live PNG graphs; ancestor of Cacti.
 - [Zipkin](https://zipkin.io/) - Distributed tracing system: collects timing data to troubleshoot latency in service architectures; jump from trace ID in logs, query by service, operation, tags and duration.
 - [Claude Octopus](https://github.com/nyldn/claude-octopus) - Claude Code extension that runs multiple AI models against the same task: 12 provider integrations (Codex, Copilot, Ollama, Grok and more) with consensus gates that flag disagreements before you ship.
+- [AgentDB](https://github.com/ruvnet/agentdb) - Self-learning vector memory for agents: single-file container holding vectors, indexes, learning state and audit trail; improves up to 36% from feedback; runs in Node, browser, edge, offline.
 
 ## How to read an entry
 

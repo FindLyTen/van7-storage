@@ -1,19 +1,19 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2468,
+ "items_total": 2469,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 701,
+   "count": 702,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 41
+     "count": 42
     },
     {
      "id": "ai_agents",
