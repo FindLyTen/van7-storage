@@ -1,13 +1,13 @@
 # VAN7 Storage
 
-Public catalog of 2467 tools across 121 categories for AI agents and automation.
+Public catalog of 2468 tools across 121 categories for AI agents and automation.
 No login or API key required — fetch any file directly.
 
 ## Links
 - Catalog index: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/INDEX.json
 - Full catalog: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 
-- AI & Agents (700 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
+- AI & Agents (701 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
 - Automation (126 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
 - Business (257 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
 - Communications (80 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json
@@ -24,4 +24,4 @@ No login or API key required — fetch any file directly.
 - OSINT (121 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/osint.json
 - Windows (26 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/win.json
 
-Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-16.
+Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-17.
