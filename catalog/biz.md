@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 257**
+**Items in this section: 258**
 
 ## Contents
 - [CRM](#crm) (13)
 - [Crypto & Wallets](#crypto--wallets) (10)
-- [Jobs](#jobs) (18)
+- [Jobs](#jobs) (19)
 - [Marketing & SEO](#marketing--seo) (62)
 - [Payments](#payments) (19)
 - [Real Estate](#real-estate) (8)
@@ -63,6 +63,7 @@
 - [RemoteOK](https://remoteok.com) - Remote job board; programming, design and sales roles.
 - [SimplyHired](https://www.simplyhired.com) - Job search aggregator; listings from job boards and company sites.
 - [Toptal](https://www.toptal.com) - Freelance talent marketplace; top freelancers and developers, web.
+- [treg Jobs API](https://treg.to/jobs-api) - Job data API for agents: search open roles across Greenhouse, Lever and Ashby boards, rank fit against a resume, find the hiring manager and check posted pay; pay per call plus open source.
 - [Upwork](https://www.upwork.com) - Freelance marketplace; clients and freelancers connect via web platform.
 - [We Work Remotely](https://weworkremotely.com) - Remote job board; remote role listings.
 - [Workana](https://www.workana.com) - Latin American freelance marketplace; hourly and fixed-price projects.

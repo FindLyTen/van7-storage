@@ -1,18 +1,18 @@
 # VAN7 Storage
 
-Public catalog of 2469 tools across 121 categories for AI agents and automation.
+Public catalog of 2476 tools across 121 categories for AI agents and automation.
 No login or API key required — fetch any file directly.
 
 ## Links
 - Catalog index: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/INDEX.json
 - Full catalog: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 
-- AI & Agents (702 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
+- AI & Agents (707 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
 - Automation (126 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
-- Business (257 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
+- Business (258 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
 - Communications (80 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json
 - Design (125 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json
-- Development (201 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
+- Development (202 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
 - Devices (73 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/devices.json
 - Games (52 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/games.json
 - Hacking (191 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json
@@ -24,4 +24,4 @@ No login or API key required — fetch any file directly.
 - OSINT (121 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/osint.json
 - Windows (26 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/win.json
 
-Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-17.
+Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-18.

@@ -18252,6 +18252,55 @@
    "id": "it_17949557445701",
    "name": "AgentDB",
    "url": "https://github.com/ruvnet/agentdb"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "ascli: open-source automation CLI for IBM Aspera with MCP server: high-speed FASP transfers, packages, file management and admin across Faspex, HSTS, Node, Shares and Orchestrator.",
+   "id": "it_17950316287391",
+   "name": "IBM Aspera CLI",
+   "url": "https://github.com/IBM/aspera-cli"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "MCP server for the Unity Editor with 160 tools: inspect scenes, edit GameObjects, manage assets, animation and VFX, run playtests and capture results from any MCP client; Unity 6.",
+   "id": "it_17950316287392",
+   "name": "Unity Biome MCP",
+   "url": "https://github.com/german-krasnikov/unity-biome-mcp"
+  },
+  {
+   "cat": "ai_router",
+   "desc": "Self-hosted proxy turning the free Gemini web app into an OpenAI-compatible API and native Gemini endpoint, with MCP tools; no API key; cookie and proxy pools, admin dashboard; Go.",
+   "id": "it_17950316287393",
+   "name": "Gemini Web2API Go",
+   "url": "https://github.com/zexadev/gemini-web2api-go"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract plus MCP server for Claude Code, Cursor and Codex; cut, captions, reframe, loudness, exports.",
+   "id": "it_17950316287394",
+   "name": "ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Open-source autoresearch harness: AI agents run experiments in a loop for hours on your machines toward one metric; a hidden judge keeps only confirmed wins; dashboard with REST API and MCP.",
+   "id": "it_17950316287395",
+   "name": "Thermite",
+   "url": "https://github.com/iammrduncan/thermite"
+  },
+  {
+   "cat": "ai_search",
+   "desc": "Firecrawl Alexandria search that answers with data instead of links: stock news, people and company lookup for your AI agent via the Firecrawl connector, MCP or CLI.",
+   "id": "it_17950316287396",
+   "name": "Ultrasearch",
+   "url": "https://alexandria.firecrawl.dev/go/ultrasearch"
+  },
+  {
+   "cat": "biz_jobs",
+   "desc": "Job data API for agents: search open roles across Greenhouse, Lever and Ashby boards, rank fit against a resume, find the hiring manager and check posted pay; pay per call plus open source.",
+   "id": "it_17950316287397",
+   "name": "treg Jobs API",
+   "url": "https://treg.to/jobs-api"
   }
  ]
 }

@@ -4,21 +4,21 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 702**
+**Items in this section: 707**
 
 ## Contents
 - [Agent Memory](#agent-memory) (42)
-- [AI Agents](#ai-agents) (159)
+- [AI Agents](#ai-agents) (160)
 - [AI Images](#ai-images) (28)
-- [AI Search](#ai-search) (21)
+- [AI Search](#ai-search) (22)
 - [AI Video](#ai-video) (42)
-- [API & MCP](#api--mcp) (142)
+- [API & MCP](#api--mcp) (143)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (33)
 - [Collections](#collections) (39)
 - [Local Models](#local-models) (48)
-- [Routers & Gateways](#routers--gateways) (23)
-- [Skills](#skills) (93)
+- [Routers & Gateways](#routers--gateways) (24)
+- [Skills](#skills) (94)
 - [Voice & Transcription](#voice--transcription) (21)
 - [Other](#other) (1)
 
@@ -222,6 +222,7 @@
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Benchmark: evaluates LLMs on real-world GitHub issues; model gets codebase + issue, must generate a resolving patch; Docker harness, Verified 500-task subset, Multimodal v2; Python; MIT.
 - [T3 Code](https://t3.codes/) - Open-source control plane for coding agents (Theo/t3.gg): Claude Code, Codex, OpenCode, Cursor, Grok in one window, your own subscriptions, mobile clients.
 - [Tau2-Bench](https://github.com/sierra-research/tau2-bench) - Benchmark: tool-agent-user interaction in realistic customer service (airline, retail, telecom); tau-bench 2.0 adds 6 languages, full-duplex voice, post-hoc judges; live leaderboard; Python; MIT.
+- [Thermite](https://github.com/iammrduncan/thermite) - Open-source autoresearch harness: AI agents run experiments in a loop for hours on your machines toward one metric; a hidden judge keeps only confirmed wins; dashboard with REST API and MCP.
 - [TRL](https://github.com/huggingface/trl) - Hugging Face post-training library for foundation models: SFT, DPO, GRPO and reward modelling with Extensible Trainer API, LoRA and multi-GPU support; pip install trl; Python; Apache-2.0.
 - [TruLens](https://github.com/truera/trulens) - Agent tracing and eval: OpenTelemetry-native traces with per-step latency/tokens/cost, self-explaining LLM judges (RAG Triad), version comparison leaderboards; Python; MIT.
 - [Uniichat](https://github.com/VictorTaelin/uniichat) - Multimodal design agent that turns designs and sketches into production-ready code via CLI, API or webhook; works headless in pipelines; TypeScript; Apache-2.0.
@@ -280,6 +281,7 @@
 - [Serper](https://serper.dev) - Google Search API for real-time SERP scraping.
 - [Startpage](https://www.startpage.com) - Private search engine; Google results without tracking, web.
 - [Tavily](https://www.tavily.com) - Search and extraction API built for AI agents, with optional domain filtering and answer summaries.
+- [Ultrasearch](https://alexandria.firecrawl.dev/go/ultrasearch) - Firecrawl Alexandria search that answers with data instead of links: stock news, people and company lookup for your AI agent via the Firecrawl connector, MCP or CLI.
 - [WolframAlpha](https://www.wolframalpha.com) - Computational answer engine; knowledge computation, web and app.
 - [You.com](https://you.com) - AI search engine with assistant and AI models; web, free and Pro.
 ↑ [back to top](#)
@@ -463,6 +465,7 @@
 - [ToolHive](https://github.com/stacklok/toolhive) - MCP platform: runs every MCP server in an isolated container, identity and access policy per request, semantic tool search (up to 85% token savings), Kubernetes operator, OTel traces; Go; Apache-2.0.
 - [ToolUniverse](https://github.com/mims-harvard/ToolUniverse) - MCP server ecosystem for AI scientists: 1000+ ML models, datasets, APIs and scientific packages via AI-Tool Interaction Protocol; tool composition, async ops; Harvard MIMS; Python; Apache-2.0.
 - [unbrowse](https://github.com/unbrowse-ai/unbrowse) - tool that lets AI agents access websites directly through hidden APIs
+- [Unity Biome MCP](https://github.com/german-krasnikov/unity-biome-mcp) - MCP server for the Unity Editor with 160 tools: inspect scenes, edit GameObjects, manage assets, animation and VFX, run playtests and capture results from any MCP client; Unity 6.
 - [Verboo Code](https://code.verboo.ai/en/docs/getting-started) - AI API provider with OpenAI-compatible router base URL; API key from dashboard for SDKs and coding agents (OpenCode, Cursor, Cline).
 - [Vercel MCP](https://vercel.com/docs/mcp) - Official Vercel MCP server: deploy projects, read build logs and search Vercel documentation.
 - [Vertex AI](https://cloud.google.com/vertex-ai) - Google Cloud platform for running Gemini models and custom models: endpoints, tuning, evaluation, agents.
@@ -623,6 +626,7 @@
 - [claude-code-router](https://github.com/musistudio/claude-code-router) - Local control plane routing Claude Code and other AI agents across models and providers; route by task, fuse tools, stay free
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Proxy for AI providers with caching, rate limits, retries, logging and cost analytics.
 - [Duck.ai](https://duck.ai/) - Private AI chat front-end by DuckDuckGo: free access to ChatGPT, Claude and other models without an account; browser-based.
+- [Gemini Web2API Go](https://github.com/zexadev/gemini-web2api-go) - Self-hosted proxy turning the free Gemini web app into an OpenAI-compatible API and native Gemini endpoint, with MCP tools; no API key; cookie and proxy pools, admin dashboard; Go.
 - [Groq](https://groq.com/) - the fastest and cheapest possible execution of AI requests
 - [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) - Self-hosted gateway: one OpenAI Responses-compatible API for Codex, Claude Code, OpenCode and 26 agent harnesses; sessions, streaming, files; Docker; Apache-2.0.
 - [kenari](https://kenari.id) - LLM gateway: one API key for hundreds of models with automatic provider fallback; OpenAI/Anthropic-compatible, BYOK and prepaid balance.
@@ -678,6 +682,7 @@
 - [ECC](https://github.com/affaan-m/ECC) - ECC is a huge "improvement pack" for AI coding assistants (Claude Code, Cursor, Codex and others) that turns an ordinary AI coder into a more experienced, organized and effective developer
 - [editonny](https://github.com/soumatheusgomes/editonny) - Video editing skill for Claude Code and Codex: cut pauses and mistakes, add captions, fix audio, reframe, turn speech into motion scenes - all local transcription and rendering; MIT.
 - [Facebook Skills](https://github.com/sergebulaev/facebook-skills) - Claude Code and Codex skills for Facebook Pages: write short and story posts, extract hooks, draft replies and plan a week of content; approve before publishing.
+- [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract plus MCP server for Claude Code, Cursor and Codex; cut, captions, reframe, loudness, exports.
 - [gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) - A skill for generating B-roll in the style of halftone collages: three-stage approval, animation assembled from the first/last frame via Gemini Omni Flash.
 - [GEO SEO Claude](https://github.com/zubair-trabzada/geo-seo-claude) - Claude Code skill for GEO/SEO auditing of a site for AI search: citability, AI crawlers, llms.txt, brand mentions, schema, PDF reports for clients.
 - [GSAP Skills](https://github.com/greensock/gsap-skills) - skills for AI agents on GSAP: professional web animations from a text description
