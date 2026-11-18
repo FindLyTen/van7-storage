@@ -232,6 +232,7 @@
 {"id":"it_1794698792932225404","name":"RemoteOK","url":"https://remoteok.com","desc":"Remote job board; programming, design and sales roles.","cat":"biz_jobs"},
 {"id":"it_1794698792932225410","name":"SimplyHired","url":"https://www.simplyhired.com","desc":"Job search aggregator; listings from job boards and company sites.","cat":"biz_jobs"},
 {"id":"it_1794698792932225408","name":"Toptal","url":"https://www.toptal.com","desc":"Freelance talent marketplace; top freelancers and developers, web.","cat":"biz_jobs"},
+{"id":"it_17950316287397","name":"treg Jobs API","url":"https://treg.to/jobs-api","desc":"Job data API for agents: search open roles across Greenhouse, Lever and Ashby boards, rank fit against a resume, find the hiring manager and check posted pay; pay per call plus open source.","cat":"biz_jobs"},
 {"id":"it_1794698792932225402","name":"Upwork","url":"https://www.upwork.com","desc":"Freelance marketplace; clients and freelancers connect via web platform.","cat":"biz_jobs"},
 {"id":"it_1794698792932225405","name":"We Work Remotely","url":"https://weworkremotely.com","desc":"Remote job board; remote role listings.","cat":"biz_jobs"},
 {"id":"it_1794698792932225414","name":"Workana","url":"https://www.workana.com","desc":"Latin American freelance marketplace; hourly and fixed-price projects.","cat":"biz_jobs"},

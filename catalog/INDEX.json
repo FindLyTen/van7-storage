@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2469,
+ "items_total": 2476,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 702,
+   "count": 707,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 159
+     "count": 160
     },
     {
      "id": "ai_image",
@@ -28,7 +28,7 @@
     {
      "id": "ai_search",
      "name": "AI Search",
-     "count": 21
+     "count": 22
     },
     {
      "id": "ai_video",
@@ -38,7 +38,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 142
+     "count": 143
     },
     {
      "id": "ai_avatar",
@@ -63,12 +63,12 @@
     {
      "id": "ai_router",
      "name": "Routers & Gateways",
-     "count": 23
+     "count": 24
     },
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 93
+     "count": 94
     },
     {
      "id": "ai_voice",
@@ -125,7 +125,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 257,
+   "count": 258,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,7 +140,7 @@
     {
      "id": "biz_jobs",
      "name": "Jobs",
-     "count": 18
+     "count": 19
     },
     {
      "id": "biz_mkt",
@@ -273,7 +273,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 201,
+   "count": 202,
    "subsections": [
     {
      "id": "dev_api",
@@ -288,7 +288,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 77
+     "count": 78
     },
     {
      "id": "dev_edit",

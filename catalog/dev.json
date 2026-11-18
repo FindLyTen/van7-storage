@@ -140,6 +140,7 @@
 {"id":"it_1794671930221496748","name":"Hoppscotch","url":"https://hoppscotch.io","desc":"Open-source web and desktop API client for REST, GraphQL, WebSocket and SSE.","cat":"dev_tools"},
 {"id":"it_1794671930221496746","name":"HTTPie","url":"https://httpie.io","desc":"Command-line and desktop HTTP client with readable output for testing APIs.","cat":"dev_tools"},
 {"id":"it_1793401277210068","name":"Humanizer","url":"https://github.com/humanizr/humanizer","desc":".NET library for manipulating and displaying strings, enums, dates, times, numbers, and quantities.","cat":"dev_tools"},
+{"id":"it_17950316287391","name":"IBM Aspera CLI","url":"https://github.com/IBM/aspera-cli","desc":"ascli: open-source automation CLI for IBM Aspera with MCP server: high-speed FASP transfers, packages, file management and admin across Faspex, HSTS, Node, Shares and Orchestrator.","cat":"dev_tools"},
 {"id":"it_1793733331825079779","name":"il.ly Tools","url":"https://il.ly/tools","desc":"Curated collection of free developer, SEO, and AI tools including generators, trackers, and calculators.","cat":"dev_tools"},
 {"id":"it_1793733331825079781","name":"itty.dev","url":"https://itty.dev/","desc":"Ultra-small JavaScript libraries for web development including a router, fetcher, and packaging CLI.","cat":"dev_tools"},
 {"id":"it_1793733331825079786","name":"Jam Dev Utilities","url":"https://jam.dev/utilities","desc":"Free ad-free developer utilities for format and conversion tasks such as JSON, JWT, Base64, and CSS.","cat":"dev_tools"},

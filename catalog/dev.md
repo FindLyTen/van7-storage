@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 201**
+**Items in this section: 202**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (77)
+- [Developer Tools](#developer-tools) (78)
 - [Editors](#editors) (66)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
@@ -85,6 +85,7 @@
 - [Hoppscotch](https://hoppscotch.io) - Open-source web and desktop API client for REST, GraphQL, WebSocket and SSE.
 - [HTTPie](https://httpie.io) - Command-line and desktop HTTP client with readable output for testing APIs.
 - [Humanizer](https://github.com/humanizr/humanizer) - .NET library for manipulating and displaying strings, enums, dates, times, numbers, and quantities.
+- [IBM Aspera CLI](https://github.com/IBM/aspera-cli) - ascli: open-source automation CLI for IBM Aspera with MCP server: high-speed FASP transfers, packages, file management and admin across Faspex, HSTS, Node, Shares and Orchestrator.
 - [il.ly Tools](https://il.ly/tools) - Curated collection of free developer, SEO, and AI tools including generators, trackers, and calculators.
 - [itty.dev](https://itty.dev/) - Ultra-small JavaScript libraries for web development including a router, fetcher, and packaging CLI.
 - [Jam Dev Utilities](https://jam.dev/utilities) - Free ad-free developer utilities for format and conversion tasks such as JSON, JWT, Base64, and CSS.
