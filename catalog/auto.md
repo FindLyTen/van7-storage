@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 126**
+**Items in this section: 127**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
-- [Browser](#browser) (27)
+- [Browser](#browser) (28)
 - [PC Control](#pc-control) (9)
 - [Scraping](#scraping) (24)
 - [Self-hosted Tools](#self-hosted-tools) (51)
@@ -25,6 +25,7 @@
 ↑ [back to top](#)
 
 ## Browser
+- [agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI from Vercel Labs built for AI agents: the agent opens a page, clicks through it and verifies the design itself.
 - [AIPex](https://github.com/AIPexStudio/AIPex) - Open-source AI browser automation agent as an extension: lives in your Chrome without separate browsers and subscriptions, BYOK keys, MCP bridge for Claude Code/Cursor. An alternative to Claude Chrome/Atlas.
 - [Archify](https://github.com/tt-a1i/archify) - An archive of browser history and open tabs into a local database, search through the past.
 - [Bardeen](https://www.bardeen.com) - Browser automation for workflows; extension and web.

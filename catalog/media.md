@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 73**
+**Items in this section: 81**
 
 ## Contents
 - [Compression](#compression) (14)
-- [Images](#images) (10)
+- [Images](#images) (12)
 - [OCR](#ocr) (16)
 - [Torrents & Downloads](#torrents--downloads) (10)
-- [Video Editing](#video-editing) (23)
+- [Video Editing](#video-editing) (29)
 
 ## Compression
 - [7-Zip](https://www.7-zip.org) - File archiver for Windows; high compression, open source.
@@ -39,6 +39,8 @@
 - [Pexels](https://www.pexels.com) - Free stock photos and videos; CC0 media, web.
 - [Photopea](https://www.photopea.com) - Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.
 - [Pixabay](https://pixabay.com) - Free stock images, vectors and music; web.
+- [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Practical image and video super-resolution: upscales blurry footage to sharp high resolution with pretrained GAN models, including a video pipeline.
+- [rembg](https://github.com/danielgatis/rembg) - One-line background removal for images: Python CLI, library and HTTP server with many pretrained models; runs locally, no cloud and no green screen.
 - [SVG](https://github.com/glincker/thesvg) - a huge pack of SVG images
 - [Unsplash](https://unsplash.com) - Free stock photography; high-resolution photos, web.
 ↑ [back to top](#)
@@ -81,21 +83,27 @@
 - [BridgeClip](https://github.com/bridge-mind/bridgeclip) - Open-source desktop app that turns long videos into captioned short clips using your own AI key
 - [Clipchamp](https://app.clipchamp.com/) - Free video editor and video maker from Microsoft with a web app: edit video, audio and images from scratch or start from templates.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Professional video editing, color grading, VFX and audio post-production suite with a free edition.
+- [Demucs](https://github.com/facebookresearch/demucs) - Music source separation from Meta: splits a track into vocals, drums, bass and other stems using hybrid spectrogram and waveform models.
 - [Descript](https://descript.com/) - AI video and podcast editor.
 - [Donkey](https://github.com/DonkeyCut/Donkey) - An open-source analog of CapCut: a fast video editor for short videos with similar UX; tracks, effects, export without a watermark.
 - [FFmpeg](https://ffmpeg.org) - Command-line toolkit to record, convert, stream and filter audio and video in any format.
 - [ffmpeg-webCLI](https://github.com/tejaswigowda/ffmpeg-webCLI) - A video editor right in the browser on ffmpeg.wasm: trimming, encoding and video processing without uploading to a server; everything is computed locally on WebAssembly.
 - [FunClip](https://github.com/modelscope/FunClip) - Open-source local video clipping tool: FunASR/Paraformer speech recognition with timestamps and speaker labels, LLM-assisted clip selection, SRT subtitles, Gradio UI; Python; MIT.
 - [HandBrake](https://handbrake.fr) - Open-source video transcoder with presets for converting media to modern codecs.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - Free open-source AI video editor from HeyGen: describe a video and get a real editable project you can change down to the frame.
+- [LosslessCut](https://github.com/mifi/lossless-cut) - Swiss army knife of lossless video and audio editing: cut and trim without re-encoding, fast segment export on top of ffmpeg; Windows, macOS, Linux.
 - [OBS Studio](https://obsproject.com) - Open-source software for live streaming and screen recording with scenes and filters.
 - [OpenChatCut](https://github.com/0xsline/OpenChatCut) - Local-first open-source AI video editor: multitrack timeline, Remotion render, Agent Skills and MCP so Codex or Claude Code edits and exports real projects; Electron, React; AGPL-3.0.
+- [OpenCut](https://github.com/OpenCut-app/OpenCut) - Open-source CapCut alternative: a browser-based video editor with timeline, effects and local-first storage, no subscription.
 - [OpenMontage](https://github.com/calesthio/OpenMontage) - open-source system that turns your AI coding assistant (Claude Code, Cursor, etc.) into a whole video production studio
 - [Openreel](https://github.com/Augani/openreel-video) - free open-source video editor that works right in the browser, with no program installation and without uploading video to the cloud
 - [Palmier Pro](https://github.com/palmier-io/palmier-pro) - free video editor for Mac, but with a twist: you can work together with an AI agent (Claude, Cursor, etc.) right on the timeline.
+- [PeakCut](https://github.com/haziqahmedqasmi/PeakCut) - Self-hosted AI clipping for long videos and live streams: finds the best moments and cuts shorts automatically, bring your own AI key.
 - [PreenCut](https://github.com/roothch/PreenCut) - Video cutting
 - [pyvideotrans](https://github.com/jianchang512/pyvideotrans) - Translates videos between languages by generating subtitles and dubbed audio via speech-to-text and text-to-speech, then re-encodes the video.
 - [Recordly](https://github.com/webadderall/Recordly) - beautiful screen recording with animations, no editing
 - [Reelfolio](https://reelfolio.io) - Turn screenshots and screen recordings into polished portfolio showreels: 245+ motion styles, drag-and-drop editor, cloud render in 16:9, 9:16 and square; freemium.
+- [Remotion](https://github.com/remotion-dev/remotion) - Make videos programmatically with React: write components as frames and render MP4 files; used for captions, data videos and automated motion graphics.
 - [Subtitle Edit](https://www.nikse.dk/subtitleedit) - Free subtitle editor: synchronization, OCR from hardsubs, translation, 300+ formats. Windows.
 - [Video Editor](https://github.com/trykimu/videoeditor) - video editor with an AI assistant via Remotion
 - [WolfCut (Concat)](https://github.com/jub0t/WolfCut) - Free open-source CapCut replacement: multi-track video editing, auto-subtitles (whisper locally), TTS, no watermark — Rust, fully offline, Win/macOS/Linux/Android.

@@ -95,6 +95,7 @@
 {"id":74,"name":"Screen Pipe","url":"https://github.com/screenpipe/screenpipe","desc":"Continuous screen recording with AI search across everything seen","cat":"auto_pc"},
 {"id":"it_1794698843470811317","name":"ShareX","url":"https://getsharex.com","desc":"Screenshot and file sharing tool; open source, Windows.","cat":"auto_pc"},
 {"id":71,"name":"UI Tars Desktop","url":"https://github.com/bytedance/UI-TARS-desktop","desc":"GUI agent from ByteDance: AI controls the computer with eyes and a mouse","cat":"auto_pc"},
+{"id":"it_17951225762529","name":"agent-browser","url":"https://github.com/vercel-labs/agent-browser","desc":"Browser automation CLI from Vercel Labs built for AI agents: the agent opens a page, clicks through it and verifies the design itself.","cat":"auto_browser"},
 {"id":"it_1791218836030","name":"AIPex","url":"https://github.com/AIPexStudio/AIPex","desc":"Open-source AI browser automation agent as an extension: lives in your Chrome without separate browsers and subscriptions, BYOK keys, MCP bridge for Claude Code/Cursor. An alternative to Claude Chrome/Atlas.","cat":"auto_browser"},
 {"id":"it_17898239559319","name":"Archify","url":"https://github.com/tt-a1i/archify","desc":"An archive of browser history and open tabs into a local database, search through the past.","cat":"auto_browser"},
 {"id":"it_1794698839498295385","name":"Bardeen","url":"https://www.bardeen.com","desc":"Browser automation for workflows; extension and web.","cat":"auto_browser"},

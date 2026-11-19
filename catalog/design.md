@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 125**
+**Items in this section: 131**
 
 ## Contents
 - [3D](#3d) (10)
@@ -12,8 +12,8 @@
 - [Fonts](#fonts) (15)
 - [Icons](#icons) (14)
 - [Maps](#maps) (7)
-- [Tools](#tools) (23)
-- [UI Libraries](#ui-libraries) (36)
+- [Tools](#tools) (24)
+- [UI Libraries](#ui-libraries) (41)
 - [Other](#other) (4)
 
 ## 3D
@@ -95,6 +95,7 @@
 
 ## Tools
 - [Adobe Express](https://www.adobe.com/express/) - Adobe Express design tool with templates for graphics, social posts, photos, and short videos; free tier.
+- [Adobe Leonardo](https://github.com/adobe/leonardo) - Adobe's open-source tool for generating accessible color palettes from a target contrast ratio; web app plus JS API for designers and design systems.
 - [ArtCraft](https://getartcraft.com/apps) - Creative studio: 13 free Rust apps (image, vector, video, raw, PDF, motion, layout, UI, word, audio, presentations, CAD, sheets). Local, no Electron; CLI/JSON/MCP; 12 to WASM. Permissive; some alpha.
 - [Baked AI Brand Kit](https://baked.design/ai-brand-kit/) - Paste your website and get a brand kit AI understands: colors, fonts, logo and voice as DESIGN.md, BRAND.md, SKILL.md for Claude, ChatGPT, Cursor; free, no sign up.
 - [Canva AI](https://www.canva.com/) - Design suite with AI features: Magic Design generation, background remover, AI image and text tools; free tier.
@@ -121,6 +122,7 @@
 
 ## UI Libraries
 - [A2UI](https://github.com/a2ui-project/a2ui) - Open standard letting agents generate rich user interfaces: agent sends declarative JSON describing UI intent, client renders with native Flutter, Angular or Lit components; Apache-2.0.
+- [Astryx](https://github.com/meta/astryx) - Meta's open-source design system, fully customizable and built agent-ready: components and tokens an AI agent can understand and apply consistently.
 - [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools) - 400+ of the best design tools in one list
 - [Base44](https://base44.com/) - No-code AI platform that turns prompts into working web apps and websites.
 - [Bubble](https://bubble.io) - No-code AI app builder for creating web applications without writing code.
@@ -130,7 +132,9 @@
 - [dembrandt](https://github.com/dembrandt/dembrandt) - You give it a link to any site, and within seconds the program "takes apart" its design into components (colors, fonts, spacing, logo) and outputs it all as ready-made values you can use in your own project.
 - [Design Spells](https://designspells.com/) - design templates
 - [Design Systems One](https://www.designsystems.one/) - Catalog of company design systems: patterns, tokens, components — references for your own UI.
+- [DESIGN.md](https://github.com/google-labs-code/design.md) - Format specification from Google Labs for describing a visual identity to coding agents, giving them a persistent structured understanding of a design system.
 - [Ecomm Design](https://ecomm.design/) - Gallery of real e-commerce sites: hundreds of examples of product cards, checkouts, landing pages with category filters. Reference for store design.
+- [Figma Context MCP](https://github.com/GLips/Figma-Context-MCP) - MCP server that feeds Figma layout information to AI coding agents such as Cursor, so generated UI matches the real design instead of guessing.
 - [Figma Make](https://www.figma.com/make/) - AI-powered website and app builder that turns Figma designs into code.
 - [Framer](https://www.framer.com) - AI website builder for designing and publishing sites visually.
 - [Game UI Database](https://www.gameuidatabase.com/index.php) - Reference gallery of 79000+ game UI screenshots and videos for UI and UX designers
@@ -139,6 +143,8 @@
 - [Kokonut UI](https://kokonutui.com/) - Copy-paste UI components for React
 - [Lazyweb](https://www.lazyweb.com/) - research of modern designs and copying them
 - [Liquid Glass Design](https://liquidglassdesign.com/) - Resource on “liquid glass” style design (Apple's glassmorphism 2.0): collection of CSS effects, examples, tools for iOS 26 style.
+- [Magic MCP](https://github.com/21st-dev/magic-mcp) - MCP server that puts v0-style UI generation inside Cursor, Claude Code or Windsurf: search 10000+ React/Tailwind components, generate UI and publish your own.
+- [Magic UI](https://github.com/magicuidesign/magicui) - UI library for design engineers: animated components and effects you copy and paste into React and Tailwind apps; free and open source.
 - [MagicUI Design](https://magicui.design/) - 150+ animated components for React
 - [Penpot](https://penpot.app/) - Open-source design platform for UI/UX: prototypes, design systems, works in the browser, self-host — a Figma alternative.
 - [QuickLiquid](https://github.com/amarnath3003/quickLiquid) - Apple-style liquid glass for React/vanilla JS: SVG background refraction, rim-lighting, chromatic dispersion, spring gestures, droplet merging. Map caching, CSS fallback for non-Chromium.

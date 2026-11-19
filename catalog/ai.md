@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 707**
+**Items in this section: 711**
 
 ## Contents
 - [Agent Memory](#agent-memory) (42)
@@ -12,14 +12,14 @@
 - [AI Images](#ai-images) (28)
 - [AI Search](#ai-search) (22)
 - [AI Video](#ai-video) (42)
-- [API & MCP](#api--mcp) (143)
+- [API & MCP](#api--mcp) (145)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (33)
 - [Collections](#collections) (39)
 - [Local Models](#local-models) (48)
 - [Routers & Gateways](#routers--gateways) (24)
-- [Skills](#skills) (94)
-- [Voice & Transcription](#voice--transcription) (21)
+- [Skills](#skills) (95)
+- [Voice & Transcription](#voice--transcription) (22)
 - [Other](#other) (1)
 
 ## Agent Memory
@@ -395,6 +395,7 @@
 - [IMAP SMTP email-mcp](https://github.com/codefuturist/email-mcp) - Multi-account IMAP/SMTP + IDLE push MCP: covers any mailbox incl. self-hosted; free, own creds; community.
 - [Inception Labs](https://docs.inceptionlabs.ai/get-started) - Streaming diffusion API for real-time AI video/image generation: output streams progressively instead of full-sequence render; hosted API with key, Python/JS SDKs, docs and cookbook.
 - [Instagram MCP](https://github.com/mcpware/instagram-mcp) - MCP server for Instagram using official Graph API on your own business account.
+- [Instructor](https://github.com/567-labs/instructor) - Structured outputs for LLMs in Python: Pydantic models, automatic validation and retries on bad JSON, works with any provider.
 - [iPhone MCP](https://github.com/blitzdotdev/iphone-mcp) - MCP server that lets AI agents control real iPhones and simulators on macOS.
 - [Kimi API Platform](https://platform.kimi.ai) - Moonshot AI's Kimi platform: API keys, docs and endpoints for the Kimi family of models.
 - [Klavis](https://github.com/Klavis-AI/klavis) - MCP integration platform: Strata connectors optimize agent context window across thousands of tools, plus MCP servers for Slack/GitHub/Docs and custom tools; Python, SaaS + open source; Apache-2.0.
@@ -431,6 +432,7 @@
 - [Nous Portal](https://nousresearch.com) - Nous Research portal for open AI models and agents (Hermes); open-source model access, research and training platform.
 - [NVIDIA Build (NIM)](https://build.nvidia.com/) - NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications.
 - [OpenCode Zen](https://opencode.ai/zen) - Curated model set for coding agents from the OpenCode team: models tested and benchmarked for agent use, transparent per-request pricing with zero markup, monthly spend limits; proprietary SaaS.
+- [Outlines](https://github.com/dottxt-ai/outlines) - Structured generation for language models: constrain output with regex, JSON schema and grammars so the model can only produce valid values.
 - [Oxylabs Web API MCP](https://github.com/oxylabs/web-api-mcp) - Oxylabs Web API MCP server: search, scrape to Markdown/JSON/screenshot, async polling, target scrapers, token-aware output; Python 3.10+, self-host; MIT.
 - [Phone Harness MCP](https://github.com/phone-harness/mcp) - Phone Harness MCP: MCP server to control cloud iPhones and Android emulators: screen, tap, type, swipe, launch apps; OAuth sign-in, paid devices.
 - [pi-anyrouter](https://github.com/xifan2333/pi-anyrouter) - Pi provider extension adapting requests to client-specific shapes accepted by Any_router Claude Code and Codex Responses Lite routes
@@ -725,6 +727,7 @@
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - security scanner specifically for such skills
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) - 14 agent skills for social research via ScrapeCreators API: outlier posts, comment mining, transcripts, competitor teardown, ad libraries, trends, influencers; npx skills add; MIT.
 - [Social Media Skills](https://github.com/charlie947/social-media-skills) - 17 markdown skills for Codex/Claude: LinkedIn profile/posts, post scoring, niche research, content planning, Reel/YouTube thumbnails, carousels/infographics. Plugin/skill/zipped install. MIT.
+- [Stitch Skills](https://github.com/google-labs-code/stitch-skills) - Agent Skills library for Google's Stitch MCP server: turn a prompt into UI screens; follows the Agent Skills open standard for Claude Code, Cursor, Gemini CLI.
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) - a Claude Code extension framework: persona, commands, MCP integrations, thinking
 - [superCMO Skills](https://github.com/SupercmoHQ/superCMO-skills) - Open-source skills for any AI agent (Claude, Cursor, Hermes) to generate end-to-end marketing campaigns: UGC videos, ad videos and product photography; Apache-2.0.
 - [Supergoal](https://github.com/robzilla1738/supergoal) - Plans and autonomously implements a whole software task
@@ -749,6 +752,7 @@
 - [Audacity](https://www.audacityteam.org) - Free open-source audio editor and recorder for multitrack editing, cleanup and format conversion.
 - [AutoSubs](https://github.com/tmoroney/auto-subs) - On-device speech-to-text subtitles with speaker labels and 1000+ languages, fully offline; plugins for DaVinci Resolve, Premiere, After Effects; Rust and TypeScript desktop app; MIT.
 - [Cartesia](https://cartesia.ai) - Real-time voice AI platform with low-latency text-to-speech and speech-to-text APIs for voice agents.
+- [Chatterbox](https://github.com/resemble-ai/chatterbox) - State-of-the-art open-source text-to-speech from Resemble AI: voice cloning and synthesis that runs fully locally without a cloud API.
 - [Clownfish](https://clownfish-translator.com/voicechanger/) - a good voice changer
 - [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Speech enhancement framework: real-time noise suppression for full-band 48 kHz audio with deep filtering; deep-filter CLI and LADSPA/PipeWire virtual mic plugin; Rust; MIT OR Apache-2.0.
 - [Deepgram](https://deepgram.com) - Speech-to-text, text-to-speech and voice agent APIs with streaming and multilingual models.
