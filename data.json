@@ -967,6 +967,14 @@
    "icon": null,
    "color": "#64748b",
    "parentId": "dev"
+  },
+  {
+   "color": "#a78bfa",
+   "emoji": "🔐",
+   "icon": null,
+   "id": "ai_security",
+   "name": "AI Security",
+   "parentId": "ai"
   }
  ],
  "items": [
@@ -7642,7 +7650,7 @@
    "url": "https://github.com/StJudeWasHere/seonaut"
   },
   {
-   "cat": "ai_agents",
+   "cat": "ai_security",
    "desc": "LLM eval and red-teaming CLI/library: test prompts, models and agents before release, vulnerability scanning, CI integration, web viewer; npm/pip/brew; TypeScript; MIT (now part of OpenAI).",
    "id": "it_17927069541596",
    "name": "Promptfoo",
@@ -7670,7 +7678,7 @@
    "url": "https://github.com/harbor-framework/harbor"
   },
   {
-   "cat": "ai_agents",
+   "cat": "ai_security",
    "desc": "LLM eval, red-teaming and test generation for agents: dynamic multi-turn tests, vulnerability scanner (giskard-scan), RAG evaluation, async-first modular design; Python 3.12+; Apache-2.0.",
    "id": "it_17927070276273",
    "name": "Giskard",
@@ -9133,7 +9141,7 @@
    "url": "https://www.npmjs.com/package/opencode-supermemory"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "OpenCode plugin that auto-redacts secrets/PII before they reach the AI; free, no key; community.",
    "id": "it_1793207870015033",
    "name": "opencode-vibeguard",
@@ -12304,7 +12312,7 @@
    "url": "https://github.com/langchain-ai/openwiki"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "Full-stack AI red teaming platform scanning AI ecosystems and evaluating LLM jailbreaks.",
    "id": "it_1793401277210065",
    "name": "AI-Infra-Guard",
@@ -16245,7 +16253,7 @@
    "url": "https://filmot.com"
   },
   {
-   "cat": "osint_video",
+   "cat": "ai_security",
    "desc": "AI content moderation and deepfake detection; API and dashboard.",
    "id": "it_1794698792932225461",
    "name": "HIVE Moderation",
@@ -18429,35 +18437,35 @@
    "url": "https://github.com/haziqahmedqasmi/PeakCut"
   },
   {
-   "cat": "hack_pentest",
+   "cat": "ai_security",
    "desc": "NVIDIA's LLM vulnerability scanner: probes models for jailbreaks, prompt injection, hallucination and data leakage with hundreds of detectors.",
    "id": "it_179512257625219",
    "name": "Garak",
    "url": "https://github.com/NVIDIA/garak"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "Protect AI's security toolkit for LLM interactions: sanitizes input, detects prompt injection, blocks sensitive data leaks and scans output; modular Python scanners.",
    "id": "it_179512257625220",
    "name": "LLM Guard",
    "url": "https://github.com/protectai/llm-guard"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "Validate and control LLM output: define schemas and validators, enforce structured responses, retry or fix bad generations; open-source Python framework.",
    "id": "it_179512257625221",
    "name": "Guardrails AI",
    "url": "https://github.com/guardrails-ai/guardrails"
   },
   {
-   "cat": "hack_pentest",
+   "cat": "ai_security",
    "desc": "Microsoft's unified evaluation framework for LLMs: benchmarks models against prompting methods, adversarial attacks and prompt injection across datasets.",
    "id": "it_179512257625222",
    "name": "PromptBench",
    "url": "https://github.com/microsoftarchive/promptbench"
   },
   {
-   "cat": "hack_pentest",
+   "cat": "ai_security",
    "desc": "Reference implementation of universal and transferable adversarial attacks on aligned language models (GCG), recreating published jailbreak research.",
    "id": "it_179512257625223",
    "name": "LLM Attacks",
@@ -18499,42 +18507,42 @@
    "url": "https://github.com/fortra/impacket"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "Open-source library from NVIDIA for programmable safety rails on LLM apps: control dialogue flow, block unsafe topics and validate model output.",
    "id": "it_17951227411931",
    "name": "NeMo Guardrails",
    "url": "https://github.com/NVIDIA/NeMo-Guardrails"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "Open-source data privacy framework for detecting, redacting, masking and anonymizing PII in text, images and structured data; Python.",
    "id": "it_17951227411932",
    "name": "Microsoft Presidio",
    "url": "https://github.com/microsoft/presidio"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "AI-native security platform that screens prompts and model traffic in real time for prompt injection, jailbreaks, data leakage and harmful content.",
    "id": "it_17951227411933",
    "name": "Lakera Guard",
    "url": "https://www.lakera.ai/"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "AI runtime security, now part of SentinelOne: protects LLM apps and AI copilots from prompt injection, data leaks and shadow AI use.",
    "id": "it_17951227411934",
    "name": "Prompt Security",
    "url": "https://prompt.security/"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "Azure service detecting offensive, violent or inappropriate text and images, with prompt shield for jailbreak attempts and groundedness detection.",
    "id": "it_17951227411935",
    "name": "Azure AI Content Safety",
    "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety"
   },
   {
-   "cat": "hack_def",
+   "cat": "ai_security",
    "desc": "Configurable guardrails for generative AI on AWS: harmful content filters, denied topics, word filters, PII redaction and contextual grounding checks.",
    "id": "it_17951227411936",
    "name": "AWS Bedrock Guardrails",

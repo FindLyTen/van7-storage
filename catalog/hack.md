@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 206**
+**Items in this section: 193**
 
 ## Contents
 - [Brute Force](#brute-force) (6)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (123)
-- [Pentest](#pentest) (49)
+- [Defense](#defense) (113)
+- [Pentest](#pentest) (46)
 - [Phishing](#phishing) (4)
 - [Tools](#tools) (9)
 - [Other](#other) (13)
@@ -31,7 +31,6 @@
 
 ## Defense
 - [1Password](https://1password.com) - Password and secrets manager for teams with CLI, SSH agent and developer integrations.
-- [AI-Infra-Guard](https://github.com/tencent/AI-Infra-Guard) - Full-stack AI red teaming platform scanning AI ecosystems and evaluating LLM jailbreaks.
 - [AIDE](https://aide.github.io/) - Advanced Intrusion Detection Environment: file and directory integrity checker via db of hashes; free, GPL.
 - [Anchore Engine](https://github.com/anchore/anchore-engine) - Service scanning container images against vulnerability and policy checks; free, Apache-2.0; successor Anchore Enterprise.
 - [AppArmor](https://apparmor.net/) - Linux security module confining programs via profile paths and capabilities; free, GPL.
@@ -41,8 +40,6 @@
 - [Auditbeat](https://www.elastic.co/beats/auditbeat) - Elastic shipper for audit data: file integrity, system calls, live process monitoring into Elastic; free basic tier.
 - [auditd](https://github.com/linux-audit/audit-userspace) - Linux audit system userspace: syscall and file-access auditing to log files; free, GPL/LGPL.
 - [Autopsy](https://www.autopsy.com/) - Digital forensics platform GUI for The Sleuth Kit: timeline, keyword search, file analysis; free, Apache-2.0.
-- [AWS Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/) - Configurable guardrails for generative AI on AWS: harmful content filters, denied topics, word filters, PII redaction and contextual grounding checks.
-- [Azure AI Content Safety](https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety) - Azure service detecting offensive, violent or inappropriate text and images, with prompt shield for jailbreak attempts and groundedness detection.
 - [Bandit](https://bandit.readthedocs.io/) - PyCQA static analyzer finding common security issues in Python code; free, Apache-2.0.
 - [BPF-LSM](https://kernel.org/doc/html/latest/bpf/prog_lsm.html) - Attaching eBPF programs to Linux security module hooks for custom policy; free, GPL.
 - [Bubblewrap](https://github.com/containers/bubblewrap) - Low-overhead sandboxing tool using Linux user namespaces, used by Flatpak; free, LGPL.
@@ -78,7 +75,6 @@
 - [GRR Rapid Response](https://github.com/google/grr) - Google incident response framework: remote live forensics, artifact collection, hunt across fleets; free, Apache-2.0.
 - [Grsecurity](https://grsecurity.net/) - Hardened Linux kernel patches and RBAC system; commercial subscriptions for stable patches; free test patches historically.
 - [Grype](https://github.com/anchore/grype) - Vulnerability scanner for container images, filesystems and SBOMs.
-- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validate and control LLM output: define schemas and validators, enforce structured responses, retry or fix bad generations; open-source Python framework.
 - [Guymager](https://sourceforge.net/projects/guymager/) - Forensic imager for Linux: fast EWF/dd image acquisition with verification; free, GPL.
 - [HashiCorp Vault](https://developer.hashicorp.com/vault) - Secrets management: dynamic credentials, encryption as a service, PKI; free self-hosted core, paid cloud.
 - [HCL AppScan](https://www.hcl-software.com/appscan) - Application security testing suite: SAST, DAST, IAST for web and mobile; paid commercial.
@@ -86,20 +82,15 @@
 - [Katello](https://katello.org/) - Foreman-based content and lifecycle management: RPM repos, errata, provisioning; free, GPL.
 - [KeePass](https://keepass.info/) - Windows password manager with kdbx database, plugins, TOTP; free, GPL.
 - [KeePassXC](https://keepassxc.org/) - Cross-platform KeePass client: encrypted database, browser integration, TOTP; free, GPL-3.0.
-- [Lakera Guard](https://www.lakera.ai/) - AI-native security platform that screens prompts and model traffic in real time for prompt injection, jailbreaks, data leakage and harmful content.
 - [Landlock](https://landlock.io/) - Unprivileged sandboxing LSM: processes self-restrict filesystem and network access; in-kernel; free, GPL.
 - [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.
-- [LLM Guard](https://github.com/protectai/llm-guard) - Protect AI's security toolkit for LLM interactions: sanitizes input, detects prompt injection, blocks sensitive data leaks and scans output; modular Python scanners.
 - [logwatch](https://sourceforge.net/projects/logwatch/) - Perl log analyzer sending daily summaries of system logs by mail; free, GPL-like.
 - [Lynis](https://cisofy.com/lynis/) - Security auditing and hardening tool for UNIX-like systems: compliance checks, suggestions; free, GPL-3.0.
-- [Microsoft Presidio](https://github.com/microsoft/presidio) - Open-source data privacy framework for detecting, redacting, masking and anonymizing PII in text, images and structured data; Python.
 - [MinerSearch](https://github.com/BlendLog/MinerSearch) - Finding and removing hidden miners on Windows
 - [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) - Web application firewall engine (v2 Apache, v3 lib) with SecRules; trustwave->OWASP; free, Apache-2.0.
-- [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Open-source library from NVIDIA for programmable safety rails on LLM apps: control dialogue flow, block unsafe topics and validate model output.
 - [Nessus](https://www.tenable.com/products/nessus) - Tenable vulnerability scanner: 100k+ plugins, config audits; free Essentials for home, paid Pro.
 - [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) - Network forensic analysis tool parsing PCAP: files, credentials, sessions, OS fingerprint; free community plus paid pro.
 - [Nexpose](https://www.rapid7.com/products/nexpose/) - Rapid7 vulnerability management: scan, prioritize with risk scores; paid, free community time-limited.
-- [opencode-vibeguard](https://www.npmjs.com/package/opencode-vibeguard) - OpenCode plugin that auto-redacts secrets/PII before they reach the AI; free, no key; community.
 - [OpenEDR](https://github.com/ComodoSecurity/openedr) - Comodo open-source EDR agent for Windows: process, file and network telemetry to backend; free, Apache-2.0.
 - [OpenSCAP](https://www.open-scap.org/) - Open-source SCAP compliance scanner: vulnerabilities and policy checks with SCAP content; free, LGPL.
 - [OpenVAS / GVM](https://www.greenbone.net/) - Open-source vulnerability scanner by Greenbone (GVM framework): authenticated scans, CVE feeds, web UI; free; for authorized testing.
@@ -116,7 +107,6 @@
 - [PhoneHackScan](https://github.com/UCYBERS/PhoneHackScan) - Android/iPhone spyware check: USB quick scan, androidqf + MVT full scan, iOS backup analysis, optional VirusTotal hashes; Python 3.10+; GPL-3.0.
 - [Privacy Guides](https://www.privacyguides.org) - Non-profit site with recommendations for privacy-respecting tools, browsers and services.
 - [PrivacyTools.io](https://privacytools.io/apps) - Curated privacy app directory: 350+ reviewed tools and services with filters, ratings and alternatives for encryption, VPN, browsers and self-hosting; web directory.
-- [Prompt Security](https://prompt.security/) - AI runtime security, now part of SentinelOne: protects LLM apps and AI copilots from prompt injection, data leaks and shadow AI use.
 - [Proton Pass](https://proton.me/pass) - End-to-end encrypted password manager from Proton with email aliases and browser extensions.
 - [pwgen](https://pwgen.sourceforge.io/) - CLI password generator with configurable character policies and pronounceable mode; free, GPL.
 - [Retina](https://www.beyondtrust.com/products/retina-network-security-scanner) - Beyondtrust network vulnerability scanner for on-prem Windows environments; paid with free trial.
@@ -171,12 +161,10 @@
 - [dnstwist MCP](https://github.com/elceef/dnstwist) - Typosquat detection, domain permutation checking: free, no key; community.
 - [Exploit-DB](https://www.exploit-db.com/) - Offensive Security archive of public exploits and shellcode with search and CVE links; free, for authorized testing reference.
 - [ffuf](https://github.com/ffuf/ffuf) - Fast web fuzzer in Go: brute-forcing directories/files/parameters, vhost fuzzing, recursion, filters by size/code/time. Based on gobuster, but more powerful.
-- [Garak](https://github.com/NVIDIA/garak) - NVIDIA's LLM vulnerability scanner: probes models for jailbreaks, prompt injection, hallucination and data leakage with hundreds of detectors.
 - [Gobuster](https://github.com/OJ/gobuster) - Directory/file, DNS and vhost brute-forcer in Go for discovering hidden paths on web servers; free, Apache-2.0; for authorized testing.
 - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) - MCP server letting AI agents operate 150+ cybersecurity tools for authorized pentesting (recon, scanning, exploitation tooling); MIT; 13k stars.
 - [Impacket](https://github.com/fortra/impacket) - Python classes for working with network protocols: SMB, MSRPC, Kerberos and LDAP attack tooling widely used in Active Directory security testing.
 - [Kali Linux](https://www.kali.org/) - Advanced penetration testing Linux distribution: hundreds of preinstalled security tools, official docs, ARM and WSL builds, maintained by Offensive Security.
-- [LLM Attacks](https://github.com/llm-attacks/llm-attacks) - Reference implementation of universal and transferable adversarial attacks on aligned language models (GCG), recreating published jailbreak research.
 - [Masscan](https://github.com/robertdavidgraham/masscan) - The fastest port scanner on the planet: the whole internet in 6 minutes, millions of packets/sec. To find open ports — only this. Account for the limitations of SYN scanning.
 - [Metasploit](https://www.metasploit.com/) - The main exploit framework: thousands of exploits and payloads, post-exploitation, meterpreter, automatic exploitation of vulnerabilities.
 - [NetExec](https://github.com/Pennyw0rth/NetExec) - A fork of CrackMapExec — a Swiss army knife for networks: credential checks on SMB/WinRM/LDAP/SSH/MSSQL, login dumping, password spraying. Alive and developing.
@@ -189,7 +177,6 @@
 - [Pentagi](https://github.com/vxcontrol/pentagi) - Autonomous AI agent system for complex penetration testing tasks; multi-agent pentest workflows; self-hosted via Docker; Go/React; pentagi.com; MIT.
 - [Pentest Agent](https://github.com/0xSojalSec/PentestAgent) - AI pentest assistant: plain-language task ("check this server") triggers Nmap, Metasploit, SQLMap etc., outputs report.
 - [PentestCode](https://github.com/s0ld13rr/pentestcode) - Autonomous pentest agent in the terminal: multi-agent attack chain with nmap, SMB/LDAP enumeration, AS-REP roast, spraying, post-exploit, engagement state, 20+ LLM providers; fork of OpenCode; MIT.
-- [PromptBench](https://github.com/microsoftarchive/promptbench) - Microsoft's unified evaluation framework for LLMs: benchmarks models against prompting methods, adversarial attacks and prompt injection across datasets.
 - [pwn.college](https://pwn.college/) - a platform for learning pentesting and binary exploitation from ASU: theory + hands-on labs
 - [Recon-ng](https://github.com/lanmaster53/recon-ng) - Web reconnaissance framework with Metasploit-style modules: hosts, contacts, creds from public sources; Python; free, GPL; for authorized testing.
 - [reKover](https://github.com/BruteLogic/reKover) - Bash URL mapper for recon: robots/sitemap parsing, weighted brute force, JS-aware crawl, Wayback CDX probes; JSON output; needs parallel+curl; MIT.
