@@ -1,21 +1,21 @@
 # VAN7 Storage
 
-Public catalog of 2504 tools across 121 categories for AI agents and automation.
+Public catalog of 2525 tools across 121 categories for AI agents and automation.
 No login or API key required — fetch any file directly.
 
 ## Links
 - Catalog index: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/INDEX.json
 - Full catalog: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 
-- AI & Agents (711 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
-- Automation (127 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
+- AI & Agents (724 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
+- Automation (128 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
 - Business (258 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
 - Communications (80 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json
 - Design (131 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json
-- Development (202 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
+- Development (203 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
 - Devices (73 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/devices.json
 - Games (52 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/games.json
-- Hacking (200 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json
+- Hacking (206 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json
 - Infrastructure (218 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/infra.json
 - Knowledge (106 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/edu.json
 - Life (35 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/life.json

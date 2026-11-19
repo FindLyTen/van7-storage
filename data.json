@@ -18497,6 +18497,153 @@
    "id": "it_179512257625228",
    "name": "Impacket",
    "url": "https://github.com/fortra/impacket"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Open-source library from NVIDIA for programmable safety rails on LLM apps: control dialogue flow, block unsafe topics and validate model output.",
+   "id": "it_17951227411931",
+   "name": "NeMo Guardrails",
+   "url": "https://github.com/NVIDIA/NeMo-Guardrails"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Open-source data privacy framework for detecting, redacting, masking and anonymizing PII in text, images and structured data; Python.",
+   "id": "it_17951227411932",
+   "name": "Microsoft Presidio",
+   "url": "https://github.com/microsoft/presidio"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "AI-native security platform that screens prompts and model traffic in real time for prompt injection, jailbreaks, data leakage and harmful content.",
+   "id": "it_17951227411933",
+   "name": "Lakera Guard",
+   "url": "https://www.lakera.ai/"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "AI runtime security, now part of SentinelOne: protects LLM apps and AI copilots from prompt injection, data leaks and shadow AI use.",
+   "id": "it_17951227411934",
+   "name": "Prompt Security",
+   "url": "https://prompt.security/"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Azure service detecting offensive, violent or inappropriate text and images, with prompt shield for jailbreak attempts and groundedness detection.",
+   "id": "it_17951227411935",
+   "name": "Azure AI Content Safety",
+   "url": "https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Configurable guardrails for generative AI on AWS: harmful content filters, denied topics, word filters, PII redaction and contextual grounding checks.",
+   "id": "it_17951227411936",
+   "name": "AWS Bedrock Guardrails",
+   "url": "https://aws.amazon.com/bedrock/guardrails/"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "ML platform for experiment tracking, dataset versioning and model registry; Weave adds tracing and evaluation for LLM applications.",
+   "id": "it_17951227411937",
+   "name": "Weights & Biases",
+   "url": "https://wandb.ai/site"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Testing and validation suite for ML and LLM systems: dozens of built-in checks for data integrity, model performance and RAG pipelines, in notebooks and CI.",
+   "id": "it_17951227411938",
+   "name": "DeepChecks",
+   "url": "https://deepchecks.com/"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Memory layer for AI agents: stores conversations and business data in a temporal knowledge graph and serves fast, relevant context at runtime.",
+   "id": "it_17951227411939",
+   "name": "Zep",
+   "url": "https://github.com/getzep/zep"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Platform for stateful agents with advanced memory, formerly MemGPT: agents that learn and self-improve using editable memory blocks and tools.",
+   "id": "it_179512274119310",
+   "name": "Letta",
+   "url": "https://github.com/letta-ai/letta"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Agent framework from the Pydantic team: typed agents, structured outputs, dependency injection, tools and evals with familiar Python validation.",
+   "id": "it_179512274119311",
+   "name": "PydanticAI",
+   "url": "https://github.com/pydantic/pydantic-ai"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "Managed agents on Amazon Bedrock: connect foundation models to APIs, knowledge bases and RAG without building orchestration infrastructure yourself.",
+   "id": "it_179512274119312",
+   "name": "AWS Bedrock Agents",
+   "url": "https://aws.amazon.com/bedrock/agents/"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "Affordable automation and marketing platform: multi-step workflows, email marketing and subscription billing, with lifetime pricing instead of subscriptions.",
+   "id": "it_179512274119313",
+   "name": "Pabbly",
+   "url": "https://www.pabbly.com/"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Vector search inside MongoDB Atlas: store embeddings next to operational data and run semantic queries from one unified index.",
+   "id": "it_179512274119314",
+   "name": "MongoDB Atlas Vector Search",
+   "url": "https://www.mongodb.com/products/platform/atlas-vector-search"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Framework for programming language models instead of prompting them: declarative modules and automatic prompt optimization, from Stanford NLP.",
+   "id": "it_179512274119315",
+   "name": "DSPy",
+   "url": "https://github.com/stanfordnlp/dspy"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Open-source toolkit that turns messy documents such as PDF, DOCX, HTML and images into clean structured data for RAG and LLM pipelines.",
+   "id": "it_179512274119316",
+   "name": "Unstructured",
+   "url": "https://github.com/Unstructured-IO/unstructured"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "Community-driven registry service for Model Context Protocol servers: publish, discover and install MCP servers in a standard way.",
+   "id": "it_179512274119317",
+   "name": "MCP Registry",
+   "url": "https://github.com/modelcontextprotocol/registry"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Python framework for data and AI apps: turn scripts into shareable web apps in minutes, positioned as an agent-native app framework.",
+   "id": "it_179512274119318",
+   "name": "Streamlit",
+   "url": "https://streamlit.io/"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "AI image generation service known for strong artistic quality: prompt-based creation, style references and an editor, via web and Discord.",
+   "id": "it_179512274119319",
+   "name": "Midjourney",
+   "url": "https://www.midjourney.com/"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI video creation and editing platform: turn scripts or prompts into narrated videos with stock footage, avatars and templates.",
+   "id": "it_179512274119320",
+   "name": "InVideo",
+   "url": "https://invideo.io/"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Multi-agent framework for research and production: role-playing agents, society simulations and studies of agent collaboration and data generation.",
+   "id": "it_179512274119321",
+   "name": "CAMEL",
+   "url": "https://github.com/camel-ai/camel"
   }
  ]
 }

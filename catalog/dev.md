@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 202**
+**Items in this section: 203**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (78)
+- [Developer Tools](#developer-tools) (79)
 - [Editors](#editors) (66)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
@@ -118,6 +118,7 @@
 - [shadcn/ui](https://ui.shadcn.com) - Reusable React components built with Tailwind CSS.
 - [Sourcegraph](https://sourcegraph.com) - Code search and navigation across repositories, with an API for agents and editors.
 - [Sourcetree](https://www.sourcetreeapp.com) - Git desktop client; Git and Mercurial GUI, Windows and Mac.
+- [Streamlit](https://streamlit.io/) - Python framework for data and AI apps: turn scripts into shareable web apps in minutes, positioned as an agent-native app framework.
 - [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework for rapid UI development.
 - [Testcontainers](https://testcontainers.com) - Library that spins up throwaway Docker containers for databases and services in tests.
 - [Turborepo](https://turborepo.dev) - High-performance build system for JavaScript monorepos with remote caching.
