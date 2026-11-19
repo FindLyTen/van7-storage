@@ -1,6 +1,6 @@
 # VAN7 Storage
 
-![Catalog banner](assets/banner.svg)
+![banner](assets/banner.png)
 
 Public catalog of **2,525 tools** across **122 categories** for AI agents and automation.
 
