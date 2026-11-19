@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 200**
+**Items in this section: 206**
 
 ## Contents
 - [Brute Force](#brute-force) (6)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (117)
+- [Defense](#defense) (123)
 - [Pentest](#pentest) (49)
 - [Phishing](#phishing) (4)
 - [Tools](#tools) (9)
@@ -41,6 +41,8 @@
 - [Auditbeat](https://www.elastic.co/beats/auditbeat) - Elastic shipper for audit data: file integrity, system calls, live process monitoring into Elastic; free basic tier.
 - [auditd](https://github.com/linux-audit/audit-userspace) - Linux audit system userspace: syscall and file-access auditing to log files; free, GPL/LGPL.
 - [Autopsy](https://www.autopsy.com/) - Digital forensics platform GUI for The Sleuth Kit: timeline, keyword search, file analysis; free, Apache-2.0.
+- [AWS Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/) - Configurable guardrails for generative AI on AWS: harmful content filters, denied topics, word filters, PII redaction and contextual grounding checks.
+- [Azure AI Content Safety](https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety) - Azure service detecting offensive, violent or inappropriate text and images, with prompt shield for jailbreak attempts and groundedness detection.
 - [Bandit](https://bandit.readthedocs.io/) - PyCQA static analyzer finding common security issues in Python code; free, Apache-2.0.
 - [BPF-LSM](https://kernel.org/doc/html/latest/bpf/prog_lsm.html) - Attaching eBPF programs to Linux security module hooks for custom policy; free, GPL.
 - [Bubblewrap](https://github.com/containers/bubblewrap) - Low-overhead sandboxing tool using Linux user namespaces, used by Flatpak; free, LGPL.
@@ -84,13 +86,16 @@
 - [Katello](https://katello.org/) - Foreman-based content and lifecycle management: RPM repos, errata, provisioning; free, GPL.
 - [KeePass](https://keepass.info/) - Windows password manager with kdbx database, plugins, TOTP; free, GPL.
 - [KeePassXC](https://keepassxc.org/) - Cross-platform KeePass client: encrypted database, browser integration, TOTP; free, GPL-3.0.
+- [Lakera Guard](https://www.lakera.ai/) - AI-native security platform that screens prompts and model traffic in real time for prompt injection, jailbreaks, data leakage and harmful content.
 - [Landlock](https://landlock.io/) - Unprivileged sandboxing LSM: processes self-restrict filesystem and network access; in-kernel; free, GPL.
 - [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Protect AI's security toolkit for LLM interactions: sanitizes input, detects prompt injection, blocks sensitive data leaks and scans output; modular Python scanners.
 - [logwatch](https://sourceforge.net/projects/logwatch/) - Perl log analyzer sending daily summaries of system logs by mail; free, GPL-like.
 - [Lynis](https://cisofy.com/lynis/) - Security auditing and hardening tool for UNIX-like systems: compliance checks, suggestions; free, GPL-3.0.
+- [Microsoft Presidio](https://github.com/microsoft/presidio) - Open-source data privacy framework for detecting, redacting, masking and anonymizing PII in text, images and structured data; Python.
 - [MinerSearch](https://github.com/BlendLog/MinerSearch) - Finding and removing hidden miners on Windows
 - [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) - Web application firewall engine (v2 Apache, v3 lib) with SecRules; trustwave->OWASP; free, Apache-2.0.
+- [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Open-source library from NVIDIA for programmable safety rails on LLM apps: control dialogue flow, block unsafe topics and validate model output.
 - [Nessus](https://www.tenable.com/products/nessus) - Tenable vulnerability scanner: 100k+ plugins, config audits; free Essentials for home, paid Pro.
 - [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) - Network forensic analysis tool parsing PCAP: files, credentials, sessions, OS fingerprint; free community plus paid pro.
 - [Nexpose](https://www.rapid7.com/products/nexpose/) - Rapid7 vulnerability management: scan, prioritize with risk scores; paid, free community time-limited.
@@ -111,6 +116,7 @@
 - [PhoneHackScan](https://github.com/UCYBERS/PhoneHackScan) - Android/iPhone spyware check: USB quick scan, androidqf + MVT full scan, iOS backup analysis, optional VirusTotal hashes; Python 3.10+; GPL-3.0.
 - [Privacy Guides](https://www.privacyguides.org) - Non-profit site with recommendations for privacy-respecting tools, browsers and services.
 - [PrivacyTools.io](https://privacytools.io/apps) - Curated privacy app directory: 350+ reviewed tools and services with filters, ratings and alternatives for encryption, VPN, browsers and self-hosting; web directory.
+- [Prompt Security](https://prompt.security/) - AI runtime security, now part of SentinelOne: protects LLM apps and AI copilots from prompt injection, data leaks and shadow AI use.
 - [Proton Pass](https://proton.me/pass) - End-to-end encrypted password manager from Proton with email aliases and browser extensions.
 - [pwgen](https://pwgen.sourceforge.io/) - CLI password generator with configurable character policies and pronounceable mode; free, GPL.
 - [Retina](https://www.beyondtrust.com/products/retina-network-security-scanner) - Beyondtrust network vulnerability scanner for on-prem Windows environments; paid with free trial.

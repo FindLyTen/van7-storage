@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 711**
+**Items in this section: 724**
 
 ## Contents
-- [Agent Memory](#agent-memory) (42)
-- [AI Agents](#ai-agents) (160)
-- [AI Images](#ai-images) (28)
+- [Agent Memory](#agent-memory) (46)
+- [AI Agents](#ai-agents) (165)
+- [AI Images](#ai-images) (29)
 - [AI Search](#ai-search) (22)
-- [AI Video](#ai-video) (42)
-- [API & MCP](#api--mcp) (145)
+- [AI Video](#ai-video) (43)
+- [API & MCP](#api--mcp) (147)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (33)
 - [Collections](#collections) (39)
@@ -39,12 +39,14 @@
 - [Haystack](https://github.com/deepset-ai/haystack) - deepset Python framework for building RAG pipelines and LLM applications: pipelines, retrievers, agents, integrations with vector DBs.
 - [HindSight](https://github.com/vectorize-io/hindsight) - Memory for LLM applications: context across sessions
 - [HydraDB](https://hydradb.com/) - Graph database for AI context on top of object storage: agent memory, company knowledge graph, LongMemEval 90%+. Rust, open-source, OpenCypher, Bolt-compatible.
+- [Letta](https://github.com/letta-ai/letta) - Platform for stateful agents with advanced memory, formerly MemGPT: agents that learn and self-improve using editable memory blocks and tools.
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Python/TypeScript framework for RAG and agentic apps: connectors, indexes, retrieval, workflows, LlamaParse integration; pip/npm; MIT.
 - [Mem0](https://mem0.ai) - Memory layer for AI agents that extracts, stores and retrieves user and session context.
 - [memoir](https://github.com/zhangfengcdt/memoir) - memory system for AI agents with git-like versioning
 - [memos](https://github.com/usememos/memos) - Self-hosted notes and knowledge base for individuals and teams.
 - [MemoSync](https://github.com/SLEEPYBQ/MemoSync) - Local workbench for co-managing agent memory across sessions with Claude Code, Codex, Pi, and OpenCode.
 - [Milvus](https://milvus.io/) - High-performance open-source vector database for storing and searching embeddings — billions of vectors, hybrid search, GPU indexes.
+- [MongoDB Atlas Vector Search](https://www.mongodb.com/products/platform/atlas-vector-search) - Vector search inside MongoDB Atlas: store embeddings next to operational data and run semantic queries from one unified index.
 - [Nomic Atlas](https://atlas.nomic.ai/) - Platform for exploring and operationalizing large text, PDF, image, and embedding datasets for AI workflows.
 - [Obsidian Mind](https://github.com/breferrari/obsidian-mind) - template of an Obsidian vault that gives AI agents like Claude Code persistent memory between sessions
 - [Open Glean](https://github.com/hydra-db/open-glean) - Open-source AI workspace (“second brain”) on top of HydraDB: a question about your files/notes/connectors → an answer with citations, Deep Research with DAG planning, Mindmap of the knowledge graph. BYOM.
@@ -61,9 +63,11 @@
 - [Sentence Transformers](https://sbert.net/) - Python library for state-of-the-art text and image embeddings, similarity search, and reranking, with documentation.
 - [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) - A team memory hub for AI agents from Tencent: turns conversations, documents and code into 4 reusable assets (chat memory, skills, LLM wiki, code graph) that agents share with each other.
 - [txtai](https://github.com/neuml/txtai) - All-in-one AI framework for semantic search, embeddings databases, LLM orchestration, and language model workflows.
+- [Unstructured](https://github.com/Unstructured-IO/unstructured) - Open-source toolkit that turns messy documents such as PDF, DOCX, HTML and images into clean structured data for RAG and LLM pipelines.
 - [Utopia](https://github.com/deeplethe/utopia) - Open-source enterprise world model: bitemporal knowledge graph, ontologies, RAG, MCP, agentic search. Rust+Postgres, self-host, works offline/air-gapped.
 - [Voyage AI](https://www.voyageai.com/) - Embedding and reranking models API for search, retrieval, and RAG applications.
 - [Weaviate](https://weaviate.io/) - Open-source AI-native vector database with hybrid search, built-in modules, and a GraphQL API.
+- [Zep](https://github.com/getzep/zep) - Memory layer for AI agents: stores conversations and business data in a temporal knowledge graph and serves fast, relevant context at runtime.
 - [Zilliz Cloud](https://zilliz.com) - Managed vector database service built on Milvus for semantic search and RAG workloads.
 ↑ [back to top](#)
 
@@ -91,6 +95,7 @@
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft framework for multi-agent systems: LLM assistant agents, autonomous interaction, human-in-the-loop, group chats and code execution.
 - [Bolt.new](https://bolt.new/) - StackBlitz web-based AI agent: prompt full-stack apps in the browser with WebContainers, no local setup; free tier plus paid.
 - [Buzz](https://github.com/block/buzz) - Self-hosted work chat (Slack-like) where AI agents are full employees: code, review, collaborate in channels alongside humans.
+- [CAMEL](https://github.com/camel-ai/camel) - Multi-agent framework for research and production: role-playing agents, society simulations and studies of agent collaboration and data generation.
 - [Claude Code Game Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) - Turns a Claude Code session into a coordinated game development studio with 49 specialized agents, 74 skills, hooks and rules across design, programming, art, audio, narrative and QA.
 - [Claude Commerce Agents](https://claude.com/blog/claude-for-commerce-agents) - Anthropic blueprint for commerce agents on Claude: reference shopping/merchant agents + Claude Code plugin; buildable with Messages API/Agent SDK, deployable via Claude API/Bedrock/Foundry/Vertex.
 - [Claude Context](https://github.com/zilliztech/claude-context) - tool that gives Claude Code "memory" of your whole project, even if it is huge
@@ -107,12 +112,14 @@
 - [CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) - AI platform for security testing in Go
 - [Dataroom](https://dataroom.hanxiao.io/) - autonomous AI researcher that assembles a structured folder of data on any topic you give it
 - [Deep Agents](https://github.com/langchain-ai/deepagents) - LangChain framework for deep agents: planning, memory, long-running tasks.
+- [DeepChecks](https://deepchecks.com/) - Testing and validation suite for ML and LLM systems: dozens of built-in checks for data integrity, model performance and RAG pipelines, in notebooks and CI.
 - [DeepEval](https://github.com/confident-ai/deepeval) - LLM evaluation framework, pytest-style: 20+ metrics (G-Eval, hallucination, task completion, tool correctness, RAG), LLM-as-a-judge or local NLP models, agent trajectory evals; Python pip; Apache-2.0.
 - [DeepSeek Harness](https://deepseek.com/harness/en/) - DeepSeek's agent mode: autonomous tasks using tools right on the site
 - [DeerFlow](https://github.com/bytedance/deer-flow) - Super-agent harness: orchestrates sub-agents, memory, sandboxes and skills for long research and coding tasks; Python/Node; Docker quickstart; MIT.
 - [Devin 2.0](https://devin.ai/) - Autonomous AI engineer from Cognition: a full agent with its own VM, plans, PRs. Available in CLI/Slack, group parallel work on repositories.
 - [Dify](https://dify.ai/) - Open-source platform for LLM applications: RAG, agents, visual workflow builder, API. Self-host or cloud.
 - [DSH SuperAgent Prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) - DeepSeek coding agent prototype for autonomous software development.
+- [DSPy](https://github.com/stanfordnlp/dspy) - Framework for programming language models instead of prompting them: declarative modules and automatic prompt optimization, from Stanford NLP.
 - [Eigent](https://github.com/eigent-ai/eigent) - Multi-agent platform for business tasks: agent swarm, self-host.
 - [eliza](https://github.com/elizaOS/eliza) - Open source agentic operating system: a framework for building autonomous AI agents with plugins, RAG, and messaging integrations (Discord, Slack, Telegram).
 - [Factory Droid](https://factory.com/) - AI software engineering agents that automate coding, testing, and deployment.
@@ -199,6 +206,7 @@
 - [pipeshub](https://github.com/pipeshub-ai/pipeshub-ai) - Open-source context layer for AI agents: permission-aware search with cited answers across 30+ sources via MCP/SDKs; self-hosted or cloud.
 - [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) - A self-improving RLM agent from Prime Intellect: learns from its own mistakes in coding workflows and long autonomous tasks; works better and better over time.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - LLM eval and red-teaming CLI/library: test prompts, models and agents before release, vulnerability scanning, CI integration, web viewer; npm/pip/brew; TypeScript; MIT (now part of OpenAI).
+- [PydanticAI](https://github.com/pydantic/pydantic-ai) - Agent framework from the Pydantic team: typed agents, structured outputs, dependency injection, tools and evals with familiar Python validation.
 - [QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Personal AI assistant from Alibaba AgentScope team: easy install, deploy on your machine or the cloud, connects to multiple chat apps, extensible capabilities; Apache-2.0.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Open-source evaluation framework for LLM and RAG pipelines with reference-free and reference-based metrics.
 - [RD-Agent](https://github.com/microsoft/rd-agent) - Microsoft open-source R&D agent that automates research-to-code loops with AI; Python, data-driven R&D.
@@ -227,6 +235,7 @@
 - [TruLens](https://github.com/truera/trulens) - Agent tracing and eval: OpenTelemetry-native traces with per-step latency/tokens/cost, self-explaining LLM judges (RAG Triad), version comparison leaderboards; Python; MIT.
 - [Uniichat](https://github.com/VictorTaelin/uniichat) - Multimodal design agent that turns designs and sketches into production-ready code via CLI, API or webhook; works headless in pipelines; TypeScript; Apache-2.0.
 - [Video Use](https://github.com/browser-use/video-use) - Computer control through video: a browser-use agent watches the screen and clicks — a demo of a new approach to GUI agents.
+- [Weights & Biases](https://wandb.ai/site) - ML platform for experiment tracking, dataset versioning and model registry; Weave adds tracing and evaluation for LLM applications.
 - [Zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) - Fast, small and fully autonomous AI personal assistant infrastructure in Rust: any OS and platform, deploy anywhere, swap models and channels; Apache-2.0.
 ↑ [back to top](#)
 
@@ -250,6 +259,7 @@
 - [Logo Creator](https://github.com/Nutlope/logocreator) - This is a logo generator: you describe your company, and AI (the Flux model) draws several logo options in the chosen style within seconds.
 - [Mage.Space](https://mage.space/) - AI image and video generator in the browser, free to start, model choice and negative prompts; paid tiers for higher limits.
 - [Meta AI Image Generator](https://www.meta.ai/) - Meta AI assistant with free image generation from text prompts, animations and editing; web and inside Meta apps.
+- [Midjourney](https://www.midjourney.com/) - AI image generation service known for strong artistic quality: prompt-based creation, style references and an editor, via web and Discord.
 - [NightCafe Studio](https://creator.nightcafe.studio/) - AI art generator community app (SD/FLUX/DALL-E models): styles, prints, daily free credits.
 - [OnePromptDesign](https://onepromptdesign.com/) - Library of AI image prompts and visual references for designers and developers (posters, mockups, gradients, backdrops), grouped into collections that share one art direction.
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) - free open-source studio for generating AI images, videos, cinematic clips and lipsync
@@ -309,6 +319,7 @@
 - [Hera](https://hera.video/) - This is (not a GitHub repo, but a website) a service for launching a product: you give a link to your site or just a description, and AI makes a nice promo video on its own, which you can then edit further by hand.
 - [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) - Tencent's open-source video generation model and inference code for text-to-video and image-to-video.
 - [Hypit](https://github.com/hypit-ai/hypit) - AI agent skill (Claude Code, Codex): clones viral videos whole (A-roll, subs, B-roll, effects) tied to words; one command to 100 variants. SVG video compiler, headless Chromium rendering.
+- [InVideo](https://invideo.io/) - AI video creation and editing platform: turn scripts or prompts into narrated videos with stock footage, avatars and templates.
 - [Kling AI](https://kling.ai) - Kuaishou's generative video and image platform with text-to-video, image-to-video and editing tools.
 - [LTX-Video](https://github.com/Lightricks/LTX-Video) - Lightricks real-time DiT video generation: text-to-video and image-to-video faster than playback, up to 1080p, Python pipelines and ComfyUI nodes; Apache-2.0.
 - [Luma AI](https://lumalabs.ai) - Generative video and 3D platform: Dream Machine video models plus capture and rendering tools.
@@ -337,6 +348,7 @@
 - [Amazon Bedrock](https://aws.amazon.com/bedrock) - Managed AWS service for foundation models from several vendors, with agents, guardrails and knowledge bases.
 - [Apify MCP Server](https://github.com/apify/actors-mcp-server) - Official Apify MCP server exposing Apify actors (web scraping, crawlers, automation) as tools for agents.
 - [Atlassian MCP Server](https://github.com/sooperset/mcp-atlassian) - MCP server for Jira and Confluence Cloud/Server: search, create and update issues and pages.
+- [AWS Bedrock Agents](https://aws.amazon.com/bedrock/agents/) - Managed agents on Amazon Bedrock: connect foundation models to APIs, knowledge bases and RAG without building orchestration infrastructure yourself.
 - [AWS MCP Servers](https://github.com/awslabs/mcp) - Official AWS MCP servers that let agents look up AWS docs, run CLI commands and call AWS services.
 - [Azure AI Foundry](https://azure.microsoft.com/en-us/products/ai-foundry) - Microsoft's Azure platform for building, evaluating and deploying AI apps and agents on hosted models.
 - [Baidu Qianfan](https://cloud.baidu.com/product/qianfan.html) - Baidu Cloud platform for ERNIE models: inference APIs, model tuning and agent tooling (Chinese docs).
@@ -408,6 +420,7 @@
 - [Markitdown MCP](https://github.com/trsdn/markitdown-mcp) - MCP server that converts 29+ file formats to Markdown for Claude Desktop and AI workflows.
 - [MCP Email Server](https://github.com/Wh1isper/mcp-email-server) - Full-featured multi-account MCP email server: read, search, organize and send via IMAP and SMTP on Windows, macOS and Linux; scheduled actions; Python; BSD-3-Clause.
 - [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) - Reference MCP server implementations by the MCP steering group: filesystem, fetch, memory, git and time servers as educational examples, plus community links; Python/Node; Apache-2.0/MIT.
+- [MCP Registry](https://github.com/modelcontextprotocol/registry) - Community-driven registry service for Model Context Protocol servers: publish, discover and install MCP servers in a standard way.
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - open MCP server that connects AI agents directly to databases
 - [mcp-go](https://github.com/mark3labs/mcp-go) - Go SDK implementing MCP: servers and clients with tools, resources and prompts over stdio and SSE/streamable-HTTP transports; go get github.com/mark3labs/mcp-go; MIT.
 - [mcp-use](https://github.com/mcp-use/mcp-use) - TypeScript framework to build, test and ship MCP servers, ChatGPT plugins and Claude connectors: native MCP Apps, built-in Inspector, agent support; npm i mcp-use; MIT.

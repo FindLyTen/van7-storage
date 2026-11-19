@@ -173,6 +173,7 @@
 {"id":"it_1793732750646892506","name":"shadcn/ui","url":"https://ui.shadcn.com","desc":"Reusable React components built with Tailwind CSS.","cat":"dev_tools"},
 {"id":"it_1794671930221496761","name":"Sourcegraph","url":"https://sourcegraph.com","desc":"Code search and navigation across repositories, with an API for agents and editors.","cat":"dev_tools"},
 {"id":"it_1794698839498295391","name":"Sourcetree","url":"https://www.sourcetreeapp.com","desc":"Git desktop client; Git and Mercurial GUI, Windows and Mac.","cat":"dev_tools"},
+{"id":"it_179512274119318","name":"Streamlit","url":"https://streamlit.io/","desc":"Python framework for data and AI apps: turn scripts into shareable web apps in minutes, positioned as an agent-native app framework.","cat":"dev_tools"},
 {"id":"it_1793732750646740672","name":"Tailwind CSS","url":"https://tailwindcss.com","desc":"Utility-first CSS framework for rapid UI development.","cat":"dev_tools"},
 {"id":"it_1794671930221496762","name":"Testcontainers","url":"https://testcontainers.com","desc":"Library that spins up throwaway Docker containers for databases and services in tests.","cat":"dev_tools"},
 {"id":"it_1794671930221496763","name":"Turborepo","url":"https://turborepo.dev","desc":"High-performance build system for JavaScript monorepos with remote caching.","cat":"dev_tools"},
