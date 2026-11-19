@@ -4,13 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 724**
+**Items in this section: 738**
 
 ## Contents
 - [Agent Memory](#agent-memory) (46)
-- [AI Agents](#ai-agents) (165)
+- [AI Agents](#ai-agents) (163)
 - [AI Images](#ai-images) (29)
 - [AI Search](#ai-search) (22)
+- [AI Security](#ai-security) (16)
 - [AI Video](#ai-video) (43)
 - [API & MCP](#api--mcp) (147)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
@@ -128,7 +129,6 @@
 - [flow](https://github.com/Facets-cloud/flow) - Local CLI that turns isolated Claude Code or Codex sessions into a continuous working relationship: named work, session briefs, dated notes and a mailbox; SQLite and markdown in ~/.flow.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Low-code visual builder for AI agents and chatflows: drag-and-drop LLM chains, tools, RAG and API endpoints; npm or Docker; Apache-2.0; repo archived.
 - [Free DeepSeek API](https://github.com/ForgetMeAI/FreeDeepseekAPI) - Free DeepSeek API workaround: mimics browser login to DeepSeek site, exposes chat as API key for use in tools like Claude Code.
-- [Giskard](https://github.com/Giskard-AI/giskard-oss) - LLM eval, red-teaming and test generation for agents: dynamic multi-turn tests, vulnerability scanner (giskard-scan), RAG evaluation, async-first modular design; Python 3.12+; Apache-2.0.
 - [gnhf](https://github.com/kunchenguid/gnhf) - orchestrator that runs a coding agent (Claude Code, Codex, etc.) in an endless loop of "small step → commit → next step" while you sleep
 - [Google AX](https://github.com/google/ax) - Google framework for AI-oriented CLI tools: property tests, LLM evaluation, fast iteration on CLI agents.
 - [Goose](https://goose-docs.ai/) - Open-source extensible AI agent by Block for code, research, and automation.
@@ -205,7 +205,6 @@
 - [Pipelex](https://github.com/Pipelex/pipelex) - Build repeatable AI pipelines with your coding agent and run them anywhere: as an MCP server for chatbots, as a webapp or via API; structured document pipelines; Python.
 - [pipeshub](https://github.com/pipeshub-ai/pipeshub-ai) - Open-source context layer for AI agents: permission-aware search with cited answers across 30+ sources via MCP/SDKs; self-hosted or cloud.
 - [Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent) - A self-improving RLM agent from Prime Intellect: learns from its own mistakes in coding workflows and long autonomous tasks; works better and better over time.
-- [Promptfoo](https://github.com/promptfoo/promptfoo) - LLM eval and red-teaming CLI/library: test prompts, models and agents before release, vulnerability scanning, CI integration, web viewer; npm/pip/brew; TypeScript; MIT (now part of OpenAI).
 - [PydanticAI](https://github.com/pydantic/pydantic-ai) - Agent framework from the Pydantic team: typed agents, structured outputs, dependency injection, tools and evals with familiar Python validation.
 - [QwenPaw](https://github.com/agentscope-ai/QwenPaw) - Personal AI assistant from Alibaba AgentScope team: easy install, deploy on your machine or the cloud, connects to multiple chat apps, extensible capabilities; Apache-2.0.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Open-source evaluation framework for LLM and RAG pipelines with reference-free and reference-based metrics.
@@ -294,6 +293,25 @@
 - [Ultrasearch](https://alexandria.firecrawl.dev/go/ultrasearch) - Firecrawl Alexandria search that answers with data instead of links: stock news, people and company lookup for your AI agent via the Firecrawl connector, MCP or CLI.
 - [WolframAlpha](https://www.wolframalpha.com) - Computational answer engine; knowledge computation, web and app.
 - [You.com](https://you.com) - AI search engine with assistant and AI models; web, free and Pro.
+↑ [back to top](#)
+
+## AI Security
+- [AI-Infra-Guard](https://github.com/tencent/AI-Infra-Guard) - Full-stack AI red teaming platform scanning AI ecosystems and evaluating LLM jailbreaks.
+- [AWS Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/) - Configurable guardrails for generative AI on AWS: harmful content filters, denied topics, word filters, PII redaction and contextual grounding checks.
+- [Azure AI Content Safety](https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety) - Azure service detecting offensive, violent or inappropriate text and images, with prompt shield for jailbreak attempts and groundedness detection.
+- [Garak](https://github.com/NVIDIA/garak) - NVIDIA's LLM vulnerability scanner: probes models for jailbreaks, prompt injection, hallucination and data leakage with hundreds of detectors.
+- [Giskard](https://github.com/Giskard-AI/giskard-oss) - LLM eval, red-teaming and test generation for agents: dynamic multi-turn tests, vulnerability scanner (giskard-scan), RAG evaluation, async-first modular design; Python 3.12+; Apache-2.0.
+- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validate and control LLM output: define schemas and validators, enforce structured responses, retry or fix bad generations; open-source Python framework.
+- [HIVE Moderation](https://hivemoderation.com) - AI content moderation and deepfake detection; API and dashboard.
+- [Lakera Guard](https://www.lakera.ai/) - AI-native security platform that screens prompts and model traffic in real time for prompt injection, jailbreaks, data leakage and harmful content.
+- [LLM Attacks](https://github.com/llm-attacks/llm-attacks) - Reference implementation of universal and transferable adversarial attacks on aligned language models (GCG), recreating published jailbreak research.
+- [LLM Guard](https://github.com/protectai/llm-guard) - Protect AI's security toolkit for LLM interactions: sanitizes input, detects prompt injection, blocks sensitive data leaks and scans output; modular Python scanners.
+- [Microsoft Presidio](https://github.com/microsoft/presidio) - Open-source data privacy framework for detecting, redacting, masking and anonymizing PII in text, images and structured data; Python.
+- [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Open-source library from NVIDIA for programmable safety rails on LLM apps: control dialogue flow, block unsafe topics and validate model output.
+- [opencode-vibeguard](https://www.npmjs.com/package/opencode-vibeguard) - OpenCode plugin that auto-redacts secrets/PII before they reach the AI; free, no key; community.
+- [Prompt Security](https://prompt.security/) - AI runtime security, now part of SentinelOne: protects LLM apps and AI copilots from prompt injection, data leaks and shadow AI use.
+- [PromptBench](https://github.com/microsoftarchive/promptbench) - Microsoft's unified evaluation framework for LLMs: benchmarks models against prompting methods, adversarial attacks and prompt injection across datasets.
+- [Promptfoo](https://github.com/promptfoo/promptfoo) - LLM eval and red-teaming CLI/library: test prompts, models and agents before release, vulnerability scanning, CI integration, web viewer; npm/pip/brew; TypeScript; MIT (now part of OpenAI).
 ↑ [back to top](#)
 
 ## AI Video

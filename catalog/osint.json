@@ -85,7 +85,6 @@
 {"id":"it_1793401277210001","name":"The OSINT Rack","url":"https://osintrack.com/","desc":"Curated directory of 500+ OSINT tools with categories (breach data, scraping, crypto, dark web) and filters; successor of closed osint.rocks; free.","cat":"osint_lists"},
 {"id":"it_1794698792932225464","name":"Bing Visual Search","url":"https://www.bing.com/images/searchbyimage","desc":"Bing visual search; reverse image and visual search, web.","cat":"osint_video"},
 {"id":"it_1794698792932225460","name":"Filmot","url":"https://filmot.com","desc":"YouTube subtitle search; find videos by spoken words, web.","cat":"osint_video"},
-{"id":"it_1794698792932225461","name":"HIVE Moderation","url":"https://hivemoderation.com","desc":"AI content moderation and deepfake detection; API and dashboard.","cat":"osint_video"},
 {"id":"it_1794698792932225462","name":"Reality Defender","url":"https://realitydefender.ai","desc":"Deepfake and AI-generated media detection; enterprise platform.","cat":"osint_video"},
 {"id":297,"name":"trace My Clip","url":"https://www.tracemyclip.com/#","desc":"Tool for reverse video search","cat":"osint_video"},
 {"id":"it_1794698792932225455","name":"Trace.moe","url":"https://trace.moe","desc":"Anime scene search from screenshot; video frame lookup, web.","cat":"osint_video"},

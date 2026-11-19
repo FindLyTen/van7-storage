@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 121**
+**Items in this section: 120**
 
 ## Contents
 - [By Email](#by-email) (10)
 - [By Phone Number](#by-phone-number) (5)
 - [By Photo](#by-photo) (11)
 - [By Username](#by-username) (7)
-- [By Video](#by-video) (7)
+- [By Video](#by-video) (6)
 - [Collections](#collections) (8)
 - [Frameworks](#frameworks) (22)
 - [GEOINT](#geoint) (7)
@@ -69,7 +69,6 @@
 ## By Video
 - [Bing Visual Search](https://www.bing.com/images/searchbyimage) - Bing visual search; reverse image and visual search, web.
 - [Filmot](https://filmot.com) - YouTube subtitle search; find videos by spoken words, web.
-- [HIVE Moderation](https://hivemoderation.com) - AI content moderation and deepfake detection; API and dashboard.
 - [Reality Defender](https://realitydefender.ai) - Deepfake and AI-generated media detection; enterprise platform.
 - [trace My Clip](https://www.tracemyclip.com/#) - Tool for reverse video search
 - [Trace.moe](https://trace.moe) - Anime scene search from screenshot; video frame lookup, web.

@@ -2,13 +2,13 @@
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
  "items_total": 2525,
- "categories_total": 121,
+ "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 724,
+   "count": 738,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 165
+     "count": 163
     },
     {
      "id": "ai_image",
@@ -29,6 +29,11 @@
      "id": "ai_search",
      "name": "AI Search",
      "count": 22
+    },
+    {
+     "id": "ai_security",
+     "name": "AI Security",
+     "count": 16
     },
     {
      "id": "ai_video",
@@ -381,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 206,
+   "count": 193,
    "subsections": [
     {
      "id": "hack_brute",
@@ -396,12 +401,12 @@
     {
      "id": "hack_def",
      "name": "Defense",
-     "count": 123
+     "count": 113
     },
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 49
+     "count": 46
     },
     {
      "id": "hack_phish",
@@ -597,7 +602,7 @@
    "id": "osint",
    "name": "OSINT",
    "emoji": "🕵️",
-   "count": 121,
+   "count": 120,
    "subsections": [
     {
      "id": "osint_mail",
@@ -622,7 +627,7 @@
     {
      "id": "osint_video",
      "name": "By Video",
-     "count": 7
+     "count": 6
     },
     {
      "id": "osint_lists",
