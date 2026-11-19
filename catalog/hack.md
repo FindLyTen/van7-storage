@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 191**
+**Items in this section: 200**
 
 ## Contents
 - [Brute Force](#brute-force) (6)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (115)
-- [Pentest](#pentest) (42)
+- [Defense](#defense) (117)
+- [Pentest](#pentest) (49)
 - [Phishing](#phishing) (4)
 - [Tools](#tools) (9)
 - [Other](#other) (13)
@@ -76,6 +76,7 @@
 - [GRR Rapid Response](https://github.com/google/grr) - Google incident response framework: remote live forensics, artifact collection, hunt across fleets; free, Apache-2.0.
 - [Grsecurity](https://grsecurity.net/) - Hardened Linux kernel patches and RBAC system; commercial subscriptions for stable patches; free test patches historically.
 - [Grype](https://github.com/anchore/grype) - Vulnerability scanner for container images, filesystems and SBOMs.
+- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validate and control LLM output: define schemas and validators, enforce structured responses, retry or fix bad generations; open-source Python framework.
 - [Guymager](https://sourceforge.net/projects/guymager/) - Forensic imager for Linux: fast EWF/dd image acquisition with verification; free, GPL.
 - [HashiCorp Vault](https://developer.hashicorp.com/vault) - Secrets management: dynamic credentials, encryption as a service, PKI; free self-hosted core, paid cloud.
 - [HCL AppScan](https://www.hcl-software.com/appscan) - Application security testing suite: SAST, DAST, IAST for web and mobile; paid commercial.
@@ -85,6 +86,7 @@
 - [KeePassXC](https://keepassxc.org/) - Cross-platform KeePass client: encrypted database, browser integration, TOTP; free, GPL-3.0.
 - [Landlock](https://landlock.io/) - Unprivileged sandboxing LSM: processes self-restrict filesystem and network access; in-kernel; free, GPL.
 - [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.
+- [LLM Guard](https://github.com/protectai/llm-guard) - Protect AI's security toolkit for LLM interactions: sanitizes input, detects prompt injection, blocks sensitive data leaks and scans output; modular Python scanners.
 - [logwatch](https://sourceforge.net/projects/logwatch/) - Perl log analyzer sending daily summaries of system logs by mail; free, GPL-like.
 - [Lynis](https://cisofy.com/lynis/) - Security auditing and hardening tool for UNIX-like systems: compliance checks, suggestions; free, GPL-3.0.
 - [MinerSearch](https://github.com/BlendLog/MinerSearch) - Finding and removing hidden miners on Windows
@@ -150,6 +152,7 @@
 ## Pentest
 - [AIMap](https://github.com/BishopFox/aimap) - Bishop Fox platform for discovering and security testing exposed AI agent infrastructure such as MCP servers and Ollama instances
 - [Amass (OWASP)](https://github.com/owasp-amass/amass) - Powerful reconnaissance of domains and subdomains: passive sources, DNS brute force, scraping, building a map of external infrastructure.
+- [ARTEX](https://github.com/BaaRai/ARTEX) - AI autonomous penetration testing system: multi-agent framework for authorized security testing, asset discovery and vulnerability management; AGPL-3.0.
 - [Bettercap](https://www.bettercap.org/) - Swiss-army network attacks and monitoring framework: MITM, spoofing, WiFi/Bluetooth recon, HTTP proxy; for authorized testing; free, GPL.
 - [BloodHound](https://github.com/specterops/bloodhound) - Graph analysis of an Active Directory domain: collects relationships between users/groups/hosts and finds hidden escalation paths to domain admin. SpecterOps.
 - [Burp Suite (PortSwigger)](https://portswigger.net/burp) - Official Burp Suite (PortSwigger): standard web app security toolkit. Free Community for manual testing, Pro with Scanner for pentesters, DAST for automated CI scanning.
@@ -162,8 +165,12 @@
 - [dnstwist MCP](https://github.com/elceef/dnstwist) - Typosquat detection, domain permutation checking: free, no key; community.
 - [Exploit-DB](https://www.exploit-db.com/) - Offensive Security archive of public exploits and shellcode with search and CVE links; free, for authorized testing reference.
 - [ffuf](https://github.com/ffuf/ffuf) - Fast web fuzzer in Go: brute-forcing directories/files/parameters, vhost fuzzing, recursion, filters by size/code/time. Based on gobuster, but more powerful.
+- [Garak](https://github.com/NVIDIA/garak) - NVIDIA's LLM vulnerability scanner: probes models for jailbreaks, prompt injection, hallucination and data leakage with hundreds of detectors.
 - [Gobuster](https://github.com/OJ/gobuster) - Directory/file, DNS and vhost brute-forcer in Go for discovering hidden paths on web servers; free, Apache-2.0; for authorized testing.
 - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) - MCP server letting AI agents operate 150+ cybersecurity tools for authorized pentesting (recon, scanning, exploitation tooling); MIT; 13k stars.
+- [Impacket](https://github.com/fortra/impacket) - Python classes for working with network protocols: SMB, MSRPC, Kerberos and LDAP attack tooling widely used in Active Directory security testing.
+- [Kali Linux](https://www.kali.org/) - Advanced penetration testing Linux distribution: hundreds of preinstalled security tools, official docs, ARM and WSL builds, maintained by Offensive Security.
+- [LLM Attacks](https://github.com/llm-attacks/llm-attacks) - Reference implementation of universal and transferable adversarial attacks on aligned language models (GCG), recreating published jailbreak research.
 - [Masscan](https://github.com/robertdavidgraham/masscan) - The fastest port scanner on the planet: the whole internet in 6 minutes, millions of packets/sec. To find open ports — only this. Account for the limitations of SYN scanning.
 - [Metasploit](https://www.metasploit.com/) - The main exploit framework: thousands of exploits and payloads, post-exploitation, meterpreter, automatic exploitation of vulnerabilities.
 - [NetExec](https://github.com/Pennyw0rth/NetExec) - A fork of CrackMapExec — a Swiss army knife for networks: credential checks on SMB/WinRM/LDAP/SSH/MSSQL, login dumping, password spraying. Alive and developing.
@@ -172,9 +179,11 @@
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based vulnerability scanner from ProjectDiscovery: thousands of ready-made templates (CVE, panels, exposure) + your own in YAML. Fast, accurate, CLI.
 - [OverTheWire Wargames](https://overthewire.org/wargames/) - Free wargames for learning security concepts and command-line skills; OSINT and pentest training.
 - [OWASP ZAP](https://www.zaproxy.org/) - OWASP open-source web app security scanner and proxy for finding vulnerabilities, for authorized testing; free, Apache-2.0.
+- [Parrot OS](https://www.parrotsec.org/) - Security-focused Debian-based Linux distribution for pentesting, digital forensics and development, with a lightweight desktop and a large tool collection.
 - [Pentagi](https://github.com/vxcontrol/pentagi) - Autonomous AI agent system for complex penetration testing tasks; multi-agent pentest workflows; self-hosted via Docker; Go/React; pentagi.com; MIT.
 - [Pentest Agent](https://github.com/0xSojalSec/PentestAgent) - AI pentest assistant: plain-language task ("check this server") triggers Nmap, Metasploit, SQLMap etc., outputs report.
 - [PentestCode](https://github.com/s0ld13rr/pentestcode) - Autonomous pentest agent in the terminal: multi-agent attack chain with nmap, SMB/LDAP enumeration, AS-REP roast, spraying, post-exploit, engagement state, 20+ LLM providers; fork of OpenCode; MIT.
+- [PromptBench](https://github.com/microsoftarchive/promptbench) - Microsoft's unified evaluation framework for LLMs: benchmarks models against prompting methods, adversarial attacks and prompt injection across datasets.
 - [pwn.college](https://pwn.college/) - a platform for learning pentesting and binary exploitation from ASU: theory + hands-on labs
 - [Recon-ng](https://github.com/lanmaster53/recon-ng) - Web reconnaissance framework with Metasploit-style modules: hosts, contacts, creds from public sources; Python; free, GPL; for authorized testing.
 - [reKover](https://github.com/BruteLogic/reKover) - Bash URL mapper for recon: robots/sitemap parsing, weighted brute force, JS-aware crawl, Wayback CDX probes; JSON output; needs parallel+curl; MIT.

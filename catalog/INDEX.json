@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2476,
+ "items_total": 2504,
  "categories_total": 121,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 707,
+   "count": 711,
    "subsections": [
     {
      "id": "ai_memory",
@@ -38,7 +38,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 143
+     "count": 145
     },
     {
      "id": "ai_avatar",
@@ -68,12 +68,12 @@
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 94
+     "count": 95
     },
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 21
+     "count": 22
     }
    ],
    "json": "catalog/ai.json",
@@ -84,7 +84,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 126,
+   "count": 127,
    "subsections": [
     {
      "id": "auto_acc",
@@ -94,7 +94,7 @@
     {
      "id": "auto_browser",
      "name": "Browser",
-     "count": 27
+     "count": 28
     },
     {
      "id": "auto_pc",
@@ -227,7 +227,7 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 125,
+   "count": 131,
    "subsections": [
     {
      "id": "design_3d",
@@ -257,12 +257,12 @@
     {
      "id": "design_tools",
      "name": "Tools",
-     "count": 23
+     "count": 24
     },
     {
      "id": "design_ui",
      "name": "UI Libraries",
-     "count": 36
+     "count": 41
     }
    ],
    "json": "catalog/design.json",
@@ -381,7 +381,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 191,
+   "count": 200,
    "subsections": [
     {
      "id": "hack_brute",
@@ -396,12 +396,12 @@
     {
      "id": "hack_def",
      "name": "Defense",
-     "count": 115
+     "count": 117
     },
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 42
+     "count": 49
     },
     {
      "id": "hack_phish",
@@ -530,7 +530,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 73,
+   "count": 81,
    "subsections": [
     {
      "id": "media_comp",
@@ -540,7 +540,7 @@
     {
      "id": "media_img",
      "name": "Images",
-     "count": 10
+     "count": 12
     },
     {
      "id": "media_ocr",
@@ -555,7 +555,7 @@
     {
      "id": "media_video",
      "name": "Video Editing",
-     "count": 23
+     "count": 29
     }
    ],
    "json": "catalog/media.json",

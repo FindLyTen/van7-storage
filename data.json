@@ -18301,6 +18301,202 @@
    "id": "it_17950316287397",
    "name": "treg Jobs API",
    "url": "https://treg.to/jobs-api"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Agent Skills library for Google's Stitch MCP server: turn a prompt into UI screens; follows the Agent Skills open standard for Claude Code, Cursor, Gemini CLI.",
+   "id": "it_17951225762521",
+   "name": "Stitch Skills",
+   "url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Format specification from Google Labs for describing a visual identity to coding agents, giving them a persistent structured understanding of a design system.",
+   "id": "it_17951225762522",
+   "name": "DESIGN.md",
+   "url": "https://github.com/google-labs-code/design.md"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Meta's open-source design system, fully customizable and built agent-ready: components and tokens an AI agent can understand and apply consistently.",
+   "id": "it_17951225762523",
+   "name": "Astryx",
+   "url": "https://github.com/meta/astryx"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "UI library for design engineers: animated components and effects you copy and paste into React and Tailwind apps; free and open source.",
+   "id": "it_17951225762524",
+   "name": "Magic UI",
+   "url": "https://github.com/magicuidesign/magicui"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "MCP server that puts v0-style UI generation inside Cursor, Claude Code or Windsurf: search 10000+ React/Tailwind components, generate UI and publish your own.",
+   "id": "it_17951225762525",
+   "name": "Magic MCP",
+   "url": "https://github.com/21st-dev/magic-mcp"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "MCP server that feeds Figma layout information to AI coding agents such as Cursor, so generated UI matches the real design instead of guessing.",
+   "id": "it_17951225762526",
+   "name": "Figma Context MCP",
+   "url": "https://github.com/GLips/Figma-Context-MCP"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Adobe's open-source tool for generating accessible color palettes from a target contrast ratio; web app plus JS API for designers and design systems.",
+   "id": "it_17951225762527",
+   "name": "Adobe Leonardo",
+   "url": "https://github.com/adobe/leonardo"
+  },
+  {
+   "cat": "media_img",
+   "desc": "One-line background removal for images: Python CLI, library and HTTP server with many pretrained models; runs locally, no cloud and no green screen.",
+   "id": "it_17951225762528",
+   "name": "rembg",
+   "url": "https://github.com/danielgatis/rembg"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "Browser automation CLI from Vercel Labs built for AI agents: the agent opens a page, clicks through it and verifies the design itself.",
+   "id": "it_17951225762529",
+   "name": "agent-browser",
+   "url": "https://github.com/vercel-labs/agent-browser"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Swiss army knife of lossless video and audio editing: cut and trim without re-encoding, fast segment export on top of ffmpeg; Windows, macOS, Linux.",
+   "id": "it_179512257625210",
+   "name": "LosslessCut",
+   "url": "https://github.com/mifi/lossless-cut"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Make videos programmatically with React: write components as frames and render MP4 files; used for captions, data videos and automated motion graphics.",
+   "id": "it_179512257625211",
+   "name": "Remotion",
+   "url": "https://github.com/remotion-dev/remotion"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "State-of-the-art open-source text-to-speech from Resemble AI: voice cloning and synthesis that runs fully locally without a cloud API.",
+   "id": "it_179512257625212",
+   "name": "Chatterbox",
+   "url": "https://github.com/resemble-ai/chatterbox"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Music source separation from Meta: splits a track into vocals, drums, bass and other stems using hybrid spectrogram and waveform models.",
+   "id": "it_179512257625213",
+   "name": "Demucs",
+   "url": "https://github.com/facebookresearch/demucs"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Practical image and video super-resolution: upscales blurry footage to sharp high resolution with pretrained GAN models, including a video pipeline.",
+   "id": "it_179512257625214",
+   "name": "Real-ESRGAN",
+   "url": "https://github.com/xinntao/Real-ESRGAN"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Open-source CapCut alternative: a browser-based video editor with timeline, effects and local-first storage, no subscription.",
+   "id": "it_179512257625215",
+   "name": "OpenCut",
+   "url": "https://github.com/OpenCut-app/OpenCut"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free open-source AI video editor from HeyGen: describe a video and get a real editable project you can change down to the frame.",
+   "id": "it_179512257625216",
+   "name": "HyperFrames",
+   "url": "https://github.com/heygen-com/hyperframes"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "AI autonomous penetration testing system: multi-agent framework for authorized security testing, asset discovery and vulnerability management; AGPL-3.0.",
+   "id": "it_179512257625217",
+   "name": "ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Self-hosted AI clipping for long videos and live streams: finds the best moments and cuts shorts automatically, bring your own AI key.",
+   "id": "it_179512257625218",
+   "name": "PeakCut",
+   "url": "https://github.com/haziqahmedqasmi/PeakCut"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "NVIDIA's LLM vulnerability scanner: probes models for jailbreaks, prompt injection, hallucination and data leakage with hundreds of detectors.",
+   "id": "it_179512257625219",
+   "name": "Garak",
+   "url": "https://github.com/NVIDIA/garak"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Protect AI's security toolkit for LLM interactions: sanitizes input, detects prompt injection, blocks sensitive data leaks and scans output; modular Python scanners.",
+   "id": "it_179512257625220",
+   "name": "LLM Guard",
+   "url": "https://github.com/protectai/llm-guard"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Validate and control LLM output: define schemas and validators, enforce structured responses, retry or fix bad generations; open-source Python framework.",
+   "id": "it_179512257625221",
+   "name": "Guardrails AI",
+   "url": "https://github.com/guardrails-ai/guardrails"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Microsoft's unified evaluation framework for LLMs: benchmarks models against prompting methods, adversarial attacks and prompt injection across datasets.",
+   "id": "it_179512257625222",
+   "name": "PromptBench",
+   "url": "https://github.com/microsoftarchive/promptbench"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Reference implementation of universal and transferable adversarial attacks on aligned language models (GCG), recreating published jailbreak research.",
+   "id": "it_179512257625223",
+   "name": "LLM Attacks",
+   "url": "https://github.com/llm-attacks/llm-attacks"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "Structured generation for language models: constrain output with regex, JSON schema and grammars so the model can only produce valid values.",
+   "id": "it_179512257625224",
+   "name": "Outlines",
+   "url": "https://github.com/dottxt-ai/outlines"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "Structured outputs for LLMs in Python: Pydantic models, automatic validation and retries on bad JSON, works with any provider.",
+   "id": "it_179512257625225",
+   "name": "Instructor",
+   "url": "https://github.com/567-labs/instructor"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Advanced penetration testing Linux distribution: hundreds of preinstalled security tools, official docs, ARM and WSL builds, maintained by Offensive Security.",
+   "id": "it_179512257625226",
+   "name": "Kali Linux",
+   "url": "https://www.kali.org/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Security-focused Debian-based Linux distribution for pentesting, digital forensics and development, with a lightweight desktop and a large tool collection.",
+   "id": "it_179512257625227",
+   "name": "Parrot OS",
+   "url": "https://www.parrotsec.org/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Python classes for working with network protocols: SMB, MSRPC, Kerberos and LDAP attack tooling widely used in Active Directory security testing.",
+   "id": "it_179512257625228",
+   "name": "Impacket",
+   "url": "https://github.com/fortra/impacket"
   }
  ]
 }
