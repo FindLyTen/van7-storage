@@ -1,10 +1,10 @@
 # VAN7 Storage
 
-![banner](assets/banner.png)
+![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,525 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,531 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2525-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2531-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,11 +33,11 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 738 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 741 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 128 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 258 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 260 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 80 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 131 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 203 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 73 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 52 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
@@ -53,16 +53,10 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (163) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (147) · [Defense / Hacking](catalog/hack.md#defense) (113) · [Skills / AI & Agents](catalog/ai.md#skills) (95) · [Trading / Business](catalog/biz.md#trading) (89) · [Developer Tools / Development](catalog/dev.md#developer-tools) (79) · [Editors / Development](catalog/dev.md#editors) (66) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Cloud / Infrastructure](catalog/infra.md#cloud) (62) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (52) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (52)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (163) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (147) · [Defense / Hacking](catalog/hack.md#defense) (113) · [Skills / AI & Agents](catalog/ai.md#skills) (98) · [Trading / Business](catalog/biz.md#trading) (89) · [Developer Tools / Development](catalog/dev.md#developer-tools) (79) · [Editors / Development](catalog/dev.md#editors) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (64) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Cloud / Infrastructure](catalog/infra.md#cloud) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (52) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (52)
 
 ## Recently added
 
-- [Weights & Biases](https://wandb.ai/site) - ML platform for experiment tracking, dataset versioning and model registry; Weave adds tracing and evaluation for LLM applications.
-- [DeepChecks](https://deepchecks.com/) - Testing and validation suite for ML and LLM systems: dozens of built-in checks for data integrity, model performance and RAG pipelines, in notebooks and CI.
-- [Zep](https://github.com/getzep/zep) - Memory layer for AI agents: stores conversations and business data in a temporal knowledge graph and serves fast, relevant context at runtime.
-- [Letta](https://github.com/letta-ai/letta) - Platform for stateful agents with advanced memory, formerly MemGPT: agents that learn and self-improve using editable memory blocks and tools.
-- [PydanticAI](https://github.com/pydantic/pydantic-ai) - Agent framework from the Pydantic team: typed agents, structured outputs, dependency injection, tools and evals with familiar Python validation.
-- [AWS Bedrock Agents](https://aws.amazon.com/bedrock/agents/) - Managed agents on Amazon Bedrock: connect foundation models to APIs, knowledge bases and RAG without building orchestration infrastructure yourself.
 - [Pabbly](https://www.pabbly.com/) - Affordable automation and marketing platform: multi-step workflows, email marketing and subscription billing, with lifetime pricing instead of subscriptions.
 - [MongoDB Atlas Vector Search](https://www.mongodb.com/products/platform/atlas-vector-search) - Vector search inside MongoDB Atlas: store embeddings next to operational data and run semantic queries from one unified index.
 - [DSPy](https://github.com/stanfordnlp/dspy) - Framework for programming language models instead of prompting them: declarative modules and automatic prompt optimization, from Stanford NLP.
@@ -72,6 +66,12 @@ Raw URLs to fetch:
 - [Midjourney](https://www.midjourney.com/) - AI image generation service known for strong artistic quality: prompt-based creation, style references and an editor, via web and Discord.
 - [InVideo](https://invideo.io/) - AI video creation and editing platform: turn scripts or prompts into narrated videos with stock footage, avatars and templates.
 - [CAMEL](https://github.com/camel-ai/camel) - Multi-agent framework for research and production: role-playing agents, society simulations and studies of agent collaboration and data generation.
+- [Corey Haines Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents: CRO, copywriting, SEO, analytics and growth engineering, packaged as reusable Agent Skills.
+- [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - Universal SEO skill for Claude Code: 26 sub-skills and 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, backlinks and local SEO.
+- [Claude Ads](https://github.com/AgriciDaniel/claude-ads) - Paid-media operations skill for Claude Code across 12 ad platforms: Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat and X.
+- [Ryze Marketing Skills](https://github.com/irinabuht12-oss/marketing-skills) - 49 free marketing skills for Claude Code and claude.ai: Google Ads, Meta Ads, SEO and AI visibility, plus the Ryze Google Ads and Meta Ads MCP servers.
+- [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) - Thirteen Claude skills that run an Instagram account: Reels from 26 scored hook formulas, viral research, caption linting and a humanizer; free, MIT.
+- [MotionSites Claude Skill](https://github.com/Motionsites-AI/claude-skill) - Free Claude skill from MotionSites that makes the agent build award-level, cinematic landing pages with motion instead of generic AI layouts.
 
 ## How to read an entry
 
