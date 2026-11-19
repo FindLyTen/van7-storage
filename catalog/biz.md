@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 258**
+**Items in this section: 260**
 
 ## Contents
 - [CRM](#crm) (13)
 - [Crypto & Wallets](#crypto--wallets) (10)
 - [Jobs](#jobs) (19)
-- [Marketing & SEO](#marketing--seo) (62)
+- [Marketing & SEO](#marketing--seo) (64)
 - [Payments](#payments) (19)
 - [Real Estate](#real-estate) (8)
 - [Shops](#shops) (10)
@@ -82,6 +82,8 @@
 - [Better Launch](https://betterlaunch.co/) - post your product and get discovered; for builders and founders; free; community of early adopters
 - [Buffer MCP](https://mcp.buffer.com/mcp) - Official Buffer MCP: drafts/schedules posts to 10 channels (FB, IG, TikTok, YouTube, LinkedIn, X, etc.); free plan 3 channels, OAuth, no API key; official.
 - [Clarity](https://clarity.microsoft.com/) - Microsoft Clarity free web analytics: session recordings, heatmaps, AI summaries and chat, AI visibility tracking, brand agents; MCP server and browser extension; GDPR/CCPA ready, free forever.
+- [Claude Ads](https://github.com/AgriciDaniel/claude-ads) - Paid-media operations skill for Claude Code across 12 ad platforms: Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat and X.
+- [Claude SEO](https://github.com/AgriciDaniel/claude-seo) - Universal SEO skill for Claude Code: 26 sub-skills and 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, backlinks and local SEO.
 - [ConfettiSaaS](https://confettisaas.com/) - SaaS directory for founders; submit product for visibility and backlinks; for founders; free listing; backlinks
 - [DarkUGC](https://darkugc.com) - Free research library of viral short-form UGC videos for app marketing: 15000+ videos from 400+ brands with creator, views, format and engagement data, benchmarks and creator brief builder.
 - [Distribb](https://distribb.io/) - Distribb: AI SEO platform that writes and publishes articles and builds contextual backlinks via a business network; paid SaaS with free trial.

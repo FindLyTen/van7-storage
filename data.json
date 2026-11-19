@@ -18652,6 +18652,48 @@
    "id": "it_179512274119321",
    "name": "CAMEL",
    "url": "https://github.com/camel-ai/camel"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Marketing skills for Claude Code and AI agents: CRO, copywriting, SEO, analytics and growth engineering, packaged as reusable Agent Skills.",
+   "id": "it_17951285681721",
+   "name": "Corey Haines Marketing Skills",
+   "url": "https://github.com/coreyhaines31/marketingskills"
+  },
+  {
+   "cat": "biz_mkt",
+   "desc": "Universal SEO skill for Claude Code: 26 sub-skills and 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness, backlinks and local SEO.",
+   "id": "it_17951285681722",
+   "name": "Claude SEO",
+   "url": "https://github.com/AgriciDaniel/claude-seo"
+  },
+  {
+   "cat": "biz_mkt",
+   "desc": "Paid-media operations skill for Claude Code across 12 ad platforms: Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat and X.",
+   "id": "it_17951285681723",
+   "name": "Claude Ads",
+   "url": "https://github.com/AgriciDaniel/claude-ads"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "49 free marketing skills for Claude Code and claude.ai: Google Ads, Meta Ads, SEO and AI visibility, plus the Ryze Google Ads and Meta Ads MCP servers.",
+   "id": "it_17951285681724",
+   "name": "Ryze Marketing Skills",
+   "url": "https://github.com/irinabuht12-oss/marketing-skills"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Thirteen Claude skills that run an Instagram account: Reels from 26 scored hook formulas, viral research, caption linting and a humanizer; free, MIT.",
+   "id": "it_17951285681725",
+   "name": "Instagram Agent Skill",
+   "url": "https://github.com/Jakeschincariol/instagram-agent-skill"
+  },
+  {
+   "cat": "design_ui",
+   "desc": "Free Claude skill from MotionSites that makes the agent build award-level, cinematic landing pages with motion instead of generic AI layouts.",
+   "id": "it_17951285681726",
+   "name": "MotionSites Claude Skill",
+   "url": "https://github.com/Motionsites-AI/claude-skill"
   }
  ]
 }

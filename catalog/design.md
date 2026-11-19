@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 131**
+**Items in this section: 132**
 
 ## Contents
 - [3D](#3d) (10)
@@ -13,7 +13,7 @@
 - [Icons](#icons) (14)
 - [Maps](#maps) (7)
 - [Tools](#tools) (24)
-- [UI Libraries](#ui-libraries) (41)
+- [UI Libraries](#ui-libraries) (42)
 - [Other](#other) (4)
 
 ## 3D
@@ -146,6 +146,7 @@
 - [Magic MCP](https://github.com/21st-dev/magic-mcp) - MCP server that puts v0-style UI generation inside Cursor, Claude Code or Windsurf: search 10000+ React/Tailwind components, generate UI and publish your own.
 - [Magic UI](https://github.com/magicuidesign/magicui) - UI library for design engineers: animated components and effects you copy and paste into React and Tailwind apps; free and open source.
 - [MagicUI Design](https://magicui.design/) - 150+ animated components for React
+- [MotionSites Claude Skill](https://github.com/Motionsites-AI/claude-skill) - Free Claude skill from MotionSites that makes the agent build award-level, cinematic landing pages with motion instead of generic AI layouts.
 - [Penpot](https://penpot.app/) - Open-source design platform for UI/UX: prototypes, design systems, works in the browser, self-host — a Figma alternative.
 - [QuickLiquid](https://github.com/amarnath3003/quickLiquid) - Apple-style liquid glass for React/vanilla JS: SVG background refraction, rim-lighting, chromatic dispersion, spring gestures, droplet merging. Map caching, CSS fallback for non-Chromium.
 - [React Bits](https://github.com/DavidHDev/react-bits) - extensive collection of animated, interactive and fully customizable React components designed for creating memorable websites

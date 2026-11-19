@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2525,
+ "items_total": 2531,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 738,
+   "count": 741,
    "subsections": [
     {
      "id": "ai_memory",
@@ -73,7 +73,7 @@
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 95
+     "count": 98
     },
     {
      "id": "ai_voice",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 258,
+   "count": 260,
    "subsections": [
     {
      "id": "biz_crm",
@@ -150,7 +150,7 @@
     {
      "id": "biz_mkt",
      "name": "Marketing & SEO",
-     "count": 62
+     "count": 64
     },
     {
      "id": "biz_pay",
@@ -232,7 +232,7 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 131,
+   "count": 132,
    "subsections": [
     {
      "id": "design_3d",
@@ -267,7 +267,7 @@
     {
      "id": "design_ui",
      "name": "UI Libraries",
-     "count": 41
+     "count": 42
     }
    ],
    "json": "catalog/design.json",

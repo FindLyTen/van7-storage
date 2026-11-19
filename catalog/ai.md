@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 738**
+**Items in this section: 741**
 
 ## Contents
 - [Agent Memory](#agent-memory) (46)
@@ -19,7 +19,7 @@
 - [Collections](#collections) (39)
 - [Local Models](#local-models) (48)
 - [Routers & Gateways](#routers--gateways) (24)
-- [Skills](#skills) (95)
+- [Skills](#skills) (98)
 - [Voice & Transcription](#voice--transcription) (22)
 - [Other](#other) (1)
 
@@ -707,6 +707,7 @@
 - [Claudex Loop](https://github.com/chaseai-yt/claudex-loop) - Claude Code and Codex skills for plan hardening: reconnaissance, adversarial review, build and independent inspection before code is written.
 - [Clean Code Skills](https://github.com/btseee/clean-code-skills) - Agent skill for clean code and clean architecture: rule packs for 21 languages and 27 frameworks, repo structure map, project context loading; works with Claude Code, Codex, Cursor; MIT.
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Claude Code skill from Cloudflare: security audit of web projects via GraphQL/Security Graph.
+- [Corey Haines Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents: CRO, copywriting, SEO, analytics and growth engineering, packaged as reusable Agent Skills.
 - [Cronanalytics](https://github.com/8bit64k/cronalytics) - plugin for Hermes Agent (a framework for autonomous agents) that calculates how much your cron jobs cost: tokens, money, success/failure of runs, for each job
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design) - 38 editorial diagram types for Claude Code, Codex and Pi: self-contained HTML+SVG, no shadows and no "Mermaid junk heap". Beautiful diagrams from code.
 - [Drex Agent Skills](https://github.com/nace-ai/drex-agent-skills) - Claude Code/OpenCode skills that teach agents to make yes/no, choice and score decisions with calibrated probabilities via Drex; local scan or hosted API.
@@ -727,6 +728,7 @@
 - [HyperFrames Motion Reel Skill](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill) - Claude Code skill that turns a one-line theme into a beat-synced, render-ready HyperFrames+GSAP video (120 BPM / 60 FPS presets); English and Japanese docs; MIT.
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) - a skill for coding agents: action first, numbered steps, no fluff or preamble
 - [Impeccable](https://github.com/pbakaus/impeccable) - skill for beautiful frontend
+- [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) - Thirteen Claude skills that run an Instagram account: Reels from 26 scored hook formulas, viral research, caption linting and a humanizer; free, MIT.
 - [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) - set of ready-made "professional profiles" for Claude
 - [Last 30 Days Skill](https://github.com/mvanhorn/last30days-skill) - AI agent that researches any topic on Reddit, X, YouTube, HN, Polymarket and the web, and synthesizes a weighted summary
 - [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) - Claude Code and Codex skills for LinkedIn: write posts, comments and replies, audit drafts and plan content; every draft awaits approval before publishing.
@@ -752,6 +754,7 @@
 - [Remotion Motion Graphics Skills](https://github.com/Liamrjohnston/remotion-motion-graphics-skill) - Four skills producing broadcast-quality Remotion motion graphics: kinetic text, workflow diagrams, cinematic camera moves, terminal demos; guided intake, QA, render; MIT.
 - [ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) - 20 Claude Code skills for careers: ATS optimization of resumes, cover letters, interview preparation, salary negotiation.
 - [Reverse Skill](https://github.com/zhaoxuya520/reverse-skill) - A skill-router pack for reversing/pentesting/security: AI task routing + a self-loading toolchain + a self-evolving knowledge base. For Claude Code, Kiro, Cursor, Cline.
+- [Ryze Marketing Skills](https://github.com/irinabuht12-oss/marketing-skills) - 49 free marketing skills for Claude Code and claude.ai: Google Ads, Meta Ads, SEO and AI visibility, plus the Ryze Google Ads and Meta Ads MCP servers.
 - [Scroll World](https://github.com/oso95/scroll-world) - Agent skill that builds scroll-scrubbed fly-through landing pages for any brand or industry.
 - [Security Guidance](https://code.claude.com/docs/en/security-guidance) - makes Claude check its own code for vulnerabilities while writing it and fix the problems in the same session
 - [Skill Issue](https://skill-issue.in/) - Ranked library of agent skills (SKILL.md files) curated by actual usage with per-domain stats; filter by design, frontend, backend, motion graphics and more; account only for favorites.
