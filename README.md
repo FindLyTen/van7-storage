@@ -1,3 +1,5 @@
+![banner](docs/banner.png)
+
 # VAN7 Storage
 
 ![Catalog banner](assets/banner.svg)
