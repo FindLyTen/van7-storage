@@ -17,13 +17,13 @@
 - [7-Zip](https://www.7-zip.org) - File archiver for Windows; high compression, open source.
 - [compressO](https://github.com/codeforreal1/compressO) - free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss
 - [Compressor.io](https://compressor.io) - Image optimization; JPEG and PNG compressor, web.
-- [Convertio](https://convertio.co) - File converter; online file conversion, web.
+- [Convertio](https://convertio.co) - Online file converter for 300+ formats covering documents, images, audio, video, archives and ebooks.
 - [gifsicle](https://github.com/kohler/gifsicle) - Create, manipulate and optimize GIF images; GitHub repo.
 - [HatchZip](https://github.com/xevrion/hatchzip) - Archive extractor that unpacks huge zip/rar/7z/tar archives in place, shrinking the archive as files hatch, so only free space for the output is needed; CLI hz with right-click menu; MIT/Apache-2.0.
 - [ImageOptim](https://imageoptim.com) - Image optimization HTTP API; for web servers.
 - [Kraken.io](https://kraken.io) - Image optimizer; JPG, PNG, WebP, GIF, SVG, AVIF, HEIC, PDF.
-- [pngquant](https://pngquant.org) - Lossy PNG compressor; command-line tool.
-- [ResizeImage](https://resize-image.net) - Online image resizer; resize images, web.
+- [pngquant](https://pngquant.org) - Lossy PNG compressor for the command line: shrinks PNG files by 50-70% while keeping full alpha transparency.
+- [ResizeImage](https://resize-image.net) - Online image resizer: crop and scale photos for social networks and websites directly in the browser.
 - [Shutter Encoder](https://www.shutterencoder.com) - Video encoder and converter; free desktop app, multiplatform.
 - [Squoosh](https://squoosh.app) - Image compression web app; browser-based image optimizer.
 - [SVGO](https://github.com/svg/svgo) - SVG optimizer for Node.js and CLI; GitHub repo.
@@ -39,11 +39,11 @@
 - [Openverse](https://openverse.org) - Open-licensed images and audio search; CC media, web.
 - [Pexels](https://www.pexels.com) - Free stock photos and videos; CC0 media, web.
 - [Photopea](https://www.photopea.com) - Browser-based image editor supporting PSD, XD, Sketch and Figma files without installation.
-- [Pixabay](https://pixabay.com) - Free stock images, vectors and music; web.
+- [Pixabay](https://pixabay.com) - Free stock photos, illustrations, vectors and video clips with a permissive licence, plus a public API for developers.
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Practical image and video super-resolution: upscales blurry footage to sharp high resolution with pretrained GAN models, including a video pipeline.
 - [rembg](https://github.com/danielgatis/rembg) - One-line background removal for images: Python CLI, library and HTTP server with many pretrained models; runs locally, no cloud and no green screen.
 - [Sharp](https://sharp.pixelplumbing.com/) - High-performance Node.js image processing: fast resize, crop, rotate and convert for JPEG, PNG, WebP and TIFF in pipelines.
-- [SVG](https://github.com/glincker/thesvg) - a huge pack of SVG images
+- [SVG](https://github.com/glincker/thesvg) - Open SVG library of 7600+ brand and cloud logos, searchable and available via npm, CDN, CLI and React components.
 - [Unsplash](https://unsplash.com) - Free stock photography; high-resolution photos, web.
 ↑ [back to top](#)
 
@@ -72,7 +72,7 @@
 
 ## Torrents & Downloads
 - [Adobe After Effects 2025](https://rutracker.org/forum/viewtopic.php?t=6680652) - Professional motion design and visual effects (free, rutracker)
-- [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) - a collection of pirated content
+- [Awesome Piracy](https://github.com/Igglybuff/awesome-piracy) - Curated list of piracy and warez resources for media, software and books, grouped by category.
 - [Cliply](https://github.com/Cliply/Cliply) - Small desktop video downloader (macOS/Windows): YouTube/TikTok/Pinterest, MP3/M4A, trimming, playlists, download queue, yt-dlp auto-update. EN/RU.
 - [cobalt](https://github.com/imputnet/cobalt) - Media downloader: paste a public link and get the file; self-hostable API and web UI, no ads or trackers; Node.js; AGPL-3.0.
 - [JDownloader](https://jdownloader.org) - Desktop download manager; file-hosting sites, open source.
@@ -90,7 +90,7 @@
 - [Clipchamp](https://app.clipchamp.com/) - Free video editor and video maker from Microsoft with a web app: edit video, audio and images from scratch or start from templates.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Professional video editing, color grading, VFX and audio post-production suite with a free edition.
 - [Demucs](https://github.com/facebookresearch/demucs) - Music source separation from Meta: splits a track into vocals, drums, bass and other stems using hybrid spectrogram and waveform models.
-- [Descript](https://descript.com/) - AI video and podcast editor.
+- [Descript](https://descript.com/) - AI video and podcast editor: edit audio and video by editing the transcript, with studio sound, filler removal and captions.
 - [Donkey](https://github.com/DonkeyCut/Donkey) - An open-source analog of CapCut: a fast video editor for short videos with similar UX; tracks, effects, export without a watermark.
 - [FFmpeg](https://ffmpeg.org) - Command-line toolkit to record, convert, stream and filter audio and video in any format.
 - [ffmpeg-webCLI](https://github.com/tejaswigowda/ffmpeg-webCLI) - A video editor right in the browser on ffmpeg.wasm: trimming, encoding and video processing without uploading to a server; everything is computed locally on WebAssembly.
@@ -106,7 +106,7 @@
 - [Openreel](https://github.com/Augani/openreel-video) - free open-source video editor that works right in the browser, with no program installation and without uploading video to the cloud
 - [Palmier Pro](https://github.com/palmier-io/palmier-pro) - free video editor for Mac, but with a twist: you can work together with an AI agent (Claude, Cursor, etc.) right on the timeline.
 - [PeakCut](https://github.com/haziqahmedqasmi/PeakCut) - Self-hosted AI clipping for long videos and live streams: finds the best moments and cuts shorts automatically, bring your own AI key.
-- [PreenCut](https://github.com/roothch/PreenCut) - Video cutting
+- [PreenCut](https://github.com/roothch/PreenCut) - AI-powered video retrieval and clipping: describe what you need and the tool finds and cuts the matching fragments from long footage.
 - [pyvideotrans](https://github.com/jianchang512/pyvideotrans) - Translates videos between languages by generating subtitles and dubbed audio via speech-to-text and text-to-speech, then re-encodes the video.
 - [Recordly](https://github.com/webadderall/Recordly) - beautiful screen recording with animations, no editing
 - [Reelfolio](https://reelfolio.io) - Turn screenshots and screen recordings into polished portfolio showreels: 245+ motion styles, drag-and-drop editor, cloud render in 16:9, 9:16 and square; freemium.

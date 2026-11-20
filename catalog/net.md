@@ -19,7 +19,7 @@
 - [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) - CPU and system information utility; Windows desktop.
 - [Glances](https://github.com/nicolargo/glances) - Cross-platform system monitor in Python: CPU/RAM/disks/network/processes/Docker in one TUI, web UI, API and export to StatsD/CSV; like top, for all OSes.
 - [GPU-Z](https://www.techpowerup.com/gpuz) - Graphics card information utility; Windows desktop.
-- [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - full real-time hardware monitoring
+- [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - Free hardware monitoring for Windows: real-time temperatures, fan speeds, voltages, load and clock speeds with graphs.
 - [Netscanner](https://github.com/Chleba/netscanner) - A network scanner and diagnostic tool in the terminal with a modern TUI: ARP scan, ping, packet analysis, OUI lookup, Wi-Fi diagnostics. Rust.
 - [NtWarden](https://github.com/mrT4ntr4/NtWarden) - program for Windows that shows what is really going on inside the system "under the hood": which processes are running, which drivers are loaded, which network connections are open, etc.
 - [OpenHardwareMonitor](https://github.com/HardwareMonitor/OpenHardwareMonitor) - free open-source program for Windows. Shows the temperature of the processor, graphics card, hard drives, fan speeds and voltages in real time
@@ -32,19 +32,19 @@
 - [AnyDesk](https://anydesk.com) - Remote desktop software; cross-platform remote access, app.
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) - Creates outbound-only tunnels that expose local services without opening ports.
 - [Cloudflared](https://github.com/cloudflare/cloudflared) - Cloudflare Tunnel client: expose local services without opening ports or a public IP, with Zero Trust access policies.
-- [KDE Connect](https://kdeconnect.kde.org/) - links a PC and a phone into one whole system
+- [KDE Connect](https://kdeconnect.kde.org/) - Connects phone and computer: shared notifications, clipboard, file transfer, remote input and media control over the local network.
 - [LinuxPlay](https://github.com/Techlm77/LinuxPlay) - This is a remote access program: you connect from your Windows computer to a Linux one, with the screen, sound and mouse transmitted with minimal latency, as for network gaming.
 - [NetBird](https://github.com/netbirdio/netbird) - Identity-based Zero Trust networking over peer-to-peer WireGuard: connect people, machines and AI agents across any network; self-hostable, open source.
 - [RustDesk](https://rustdesk.com) - Open-source remote desktop; self-hosted server option.
 - [Tailscale](https://tailscale.com) - WireGuard-based mesh VPN for connecting devices and servers with identity-based access.
 - [TeamViewer](https://www.teamviewer.com) - Remote access and support platform; app and web.
-- [TigerVNC](https://github.com/TigerVNC/tigervnc/releases/tag/v1.16.2) - Classic VNC server for Linux remote desktop
+- [TigerVNC](https://github.com/TigerVNC/tigervnc/releases/tag/v1.16.2) - High-performance multi-platform VNC server and client for remote desktop access to Linux and Windows machines.
 - [Tor Browser](https://www.torproject.org) - Privacy-focused browser that routes traffic through the Tor network.
 - [ZeroTier](https://www.zerotier.com) - Software-defined networking that creates virtual Layer 2 networks between devices.
 ↑ [back to top](#)
 
 ## Traffic & Firewall
-- [Ad Guard Home](https://github.com/AdguardTeam/Adguardhome) - Ad blocking at the provider level
+- [Ad Guard Home](https://github.com/AdguardTeam/Adguardhome) - Network-wide DNS server that blocks ads and trackers for every device in the house, with per-client rules and statistics.
 - [AdBlock](https://getadblock.com/) - Popular browser extension blocking ads, pop-ups and YouTube ads; free, accepts donations.
 - [AdBlocker Ultimate](https://adblockultimate.net/) - Browser extension and desktop apps blocking all ads, trackers, malware domains, no acceptable-ads whitelist; free, open-source core.
 - [AdGuard](https://adguard.com/) - Cross-platform ad blocking: Windows/Mac apps, Android, browser extensions, DNS filtering; free core with paid tiers.
@@ -55,7 +55,7 @@
 - [ExpressVPN](https://www.expressvpn.com) - VPN service; privacy VPN, speed-focused, subscription.
 - [firewalld](https://firewalld.org/) - Linux firewall daemon with zones and D-Bus API, frontend for nftables; default in Fedora/RHEL; free, GPL.
 - [Ghostery](https://www.ghostery.com/) - Privacy extension and browser: blocks trackers and ads, shows tracker profiles per site; free with paid tiers.
-- [Glasswire](https://www.glasswire.com/) - network monitoring
+- [Glasswire](https://www.glasswire.com/) - Personal firewall and network monitor for Windows: see which apps talk to the internet, block hosts and review traffic history.
 - [Gufw](https://gufw.org/) - Graphical firewall UI for ufw on Ubuntu/desktop Linux; free, GPL.
 - [hBlock](https://github.com/hectorm/hblock) - Configurable script that builds a hosts file from blocklists for ad/tracking domains; free, MIT.
 - [I2P](https://i2p.net/en/) - Decentralized anonymous network layer encrypting traffic through volunteer operated nodes
@@ -78,11 +78,11 @@
 - [Pi-hole](https://pi-hole.net/) - Network-level ad and tracker blocking DNS server for your LAN with web dashboard; free, EUPL.
 - [PortCheck](https://github.com/JamiKettunen/PortCheck) - Simple Windows GUI to check IPv4 TCP ports on a host: editable target IP, adjustable timeout with F1-F4 hotkeys, single exe; C# WinForms; MIT.
 - [Privacy Badger](https://privacybadger.org/) - EFF extension that learns and blocks invisible trackers, no allowlists; free, GPL.
-- [Private Internet Access](https://www.privateinternetaccess.com) - VPN service; privacy VPN, subscription.
+- [Private Internet Access](https://www.privateinternetaccess.com) - Privacy VPN with open-source clients: encrypted traffic, servers in many countries, port forwarding and independent audits.
 - [Privoxy](https://www.privoxy.org/) - Non-caching privacy-enhancing web proxy: filters ads, headers, cookies; free, GPL.
 - [ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) - An open-source analog of Proxifier in C: redirects any TCP/UDP traffic on Windows/macOS/Linux into an HTTP/SOCKS5 proxy. Forces any applications through a proxy.
 - [Shadowsocks for Windows](https://github.com/shadowsocks/shadowsocks-windows) - Classic SOCKS5 proxy client for bypassing blocks: encrypted traffic, server configs, QR import. Open-source C#.
-- [Simple Wall](https://github.com/henrypp/simplewall) - Blocking internet access for specific sites
+- [Simple Wall](https://github.com/henrypp/simplewall) - Front end for Windows Filtering Platform: block outgoing connections per application and rule out unwanted network activity.
 - [Sniffnet](https://github.com/GyulyVGC/sniffnet) - complete monitoring of my computer's network traffic
 - [SoftEther VPN](https://www.softether.org/) - Multi-protocol VPN server: SSL-VPN, L2TP, OpenVPN clones; university project; free, Apache-2.0.
 - [SpoofDPI](https://github.com/xvzc/spoofdpi) - A simple and fast anti-censorship tool in Go: bypasses providers' DPI (deep packet inspection) with a single binary.

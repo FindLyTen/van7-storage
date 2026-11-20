@@ -980,21 +980,21 @@
  "items": [
   {
    "cat": "devices_emu",
-   "desc": "phone emulator",
+   "desc": "Android emulator for Windows: run mobile games and apps on PC with key mapping, multi-instance support and high frame rates.",
    "id": 1,
    "name": "LD Player",
    "url": "https://www.ldplayer.net/"
   },
   {
    "cat": "devices_emu",
-   "desc": "control a phone from a computer",
+   "desc": "Desktop GUI for scrcpy: mirror and control an Android phone from a computer with mouse, keyboard, file transfer and screen recording.",
    "id": 2,
    "name": "Escrpy",
    "url": "https://github.com/viarotel-org/escrcpy"
   },
   {
    "cat": "chat_num",
-   "desc": "online SMS service",
+   "desc": "Virtual phone numbers from many countries to receive SMS for account verification and testing without a physical SIM.",
    "id": 3,
    "name": "OnlineSim",
    "url": "https://onlinesim.io/v2/numbers/"
@@ -1008,42 +1008,42 @@
   },
   {
    "cat": "infra_cloud",
-   "desc": "photo storage on Cloudflare",
+   "desc": "Serverless file and image hosting built on Cloudflare: personal cloud drive, direct links and Telegram bot uploads, no server needed.",
    "id": 5,
    "name": "CloudFlare ImgBed",
    "url": "https://github.com/MarSeventh/CloudFlare-ImgBed"
   },
   {
    "cat": "infra_cloud",
-   "desc": "MEGA drive, free 20GB",
+   "desc": "Encrypted cloud storage with 20GB free: file sync and sharing, chat and video meetings, end-to-end encrypted and usable in the browser.",
    "id": 6,
    "name": "MEGA",
    "url": "https://mega.io/ru/"
   },
   {
    "cat": "infra_cloud",
-   "desc": "free terabyte",
+   "desc": "Cloud storage with a free 1TB tier: upload, back up and share large files from phone or desktop, plus online file transfer.",
    "id": 7,
    "name": "TeraBox",
    "url": "https://www.terabox.com/russian"
   },
   {
    "cat": "infra_domain",
-   "desc": "free crappy domains and subdomains",
+   "desc": "Free domain and subdomain giveaway from Stackryze: claim a free hostname for a personal project, portfolio or test site.",
    "id": 8,
    "name": "FreeDomains",
    "url": "https://github.com/stackryze/FreeDomains"
   },
   {
    "cat": "infra_domain",
-   "desc": "free DNS addresses",
+   "desc": "Free dynamic DNS and subdomains from afraid.org: point your own hostname at a home server or dynamic IP address.",
    "id": 9,
    "name": "FreeDNS",
    "url": "https://freedns.afraid.org/"
   },
   {
    "cat": "auto_browser",
-   "desc": "orchestrated browser action automation",
+   "desc": "Browser automation bridge and multi-instance orchestrator with stealth injection and a real-time dashboard for controlling many tabs.",
    "id": 10,
    "name": "PinchTab",
    "url": "https://github.com/pinchtab/pinchtab"
@@ -1057,7 +1057,7 @@
   },
   {
    "cat": "infra_host",
-   "desc": "local self-hosted hosting",
+   "desc": "Self-hosted deployment tool that works like Vercel but for Docker Compose stacks: push and get HTTPS, logs and rollbacks on your own box.",
    "id": 12,
    "name": "DevPush",
    "url": "https://github.com/hunvreus/devpush"
@@ -1071,28 +1071,28 @@
   },
   {
    "cat": "chat_mail",
-   "desc": "temporary email for receiving SMS",
+   "desc": "Disposable email inbox: get a temporary address, receive mail instantly and skip spam when testing signups or downloads.",
    "id": 14,
    "name": "Temp Mail",
    "url": "https://temp-mail.org/en/"
   },
   {
    "cat": "infra_mon",
-   "desc": "Website monitoring and alerts",
+   "desc": "Self-hosted uptime monitor with beautiful status pages: HTTP, TCP and ping checks, notifications and history for all your services.",
    "id": 15,
    "name": "UpTime Kuma",
    "url": "https://github.com/louislam/uptime-kuma"
   },
   {
    "cat": "design_fonts",
-   "desc": "quality fonts",
+   "desc": "Free font library from Indian Type Foundry: quality display and text typefaces with a licence that allows commercial use.",
    "id": 16,
    "name": "FontsShare",
    "url": "https://www.fontshare.com/"
   },
   {
    "cat": "design_3d",
-   "desc": "A set of 3D designs",
+   "desc": "Browser-based 3D design tool: model, animate and texture scenes with real-time collaboration and AI agents, then export for the web.",
    "id": 17,
    "name": "Spline Design",
    "url": "https://spline.design/"
@@ -1120,21 +1120,21 @@
   },
   {
    "cat": "design_ui",
-   "desc": "research of modern designs and copying them",
+   "desc": "Design research library: browse real product interfaces and patterns by element to copy proven layouts into your own work.",
    "id": 21,
    "name": "Lazyweb",
    "url": "https://www.lazyweb.com/"
   },
   {
    "cat": "osint_lists",
-   "desc": "General knowledge about OSINT and services",
+   "desc": "Curated mega-list of OSINT tools and services organised by category, the standard starting point for open-source intelligence work.",
    "id": 22,
    "name": "Awesome OSINT",
    "url": "https://github.com/jivoi/awesome-osint"
   },
   {
    "cat": "win_act",
-   "desc": "picking Windows activation keys",
+   "desc": "Open-source Windows and Office activator using HWID, Ohook, TSforge and online KMS methods, with troubleshooting notes.",
    "id": 23,
    "name": "MAS",
    "url": "https://github.com/massgravel/microsoft-activation-scripts"
@@ -1155,7 +1155,7 @@
   },
   {
    "cat": "osint_nick",
-   "desc": "searches social networks by username",
+   "desc": "Hunts social media accounts by username across hundreds of networks and prints every profile it finds for that handle.",
    "id": 26,
    "name": "Sherlock",
    "url": "https://github.com/sherlock-project/sherlock"
@@ -1197,35 +1197,35 @@
   },
   {
    "cat": "win_clean",
-   "desc": "search for files on your own PC",
+   "desc": "Instant file search for Windows: indexes NTFS filenames and folders so results appear as you type, with regular expressions and filters.",
    "id": 32,
    "name": "Everything",
    "url": "https://www.voidtools.com/ru-ru/"
   },
   {
    "cat": "win_clean",
-   "desc": "disk analysis and cleanup",
+   "desc": "Fastest disk space analyzer for Windows: reads the NTFS master file table directly and shows what takes space in a treemap.",
    "id": 33,
    "name": "WizTree",
    "url": "https://diskanalyzer.com/"
   },
   {
    "cat": "win_act",
-   "desc": "key picking and activation",
+   "desc": "Portable KMS activation tool for Windows and Office editions, with a simple interface and no installation required.",
    "id": 34,
    "name": "KMS Auto ++",
    "url": "https://kmsauto.org/"
   },
   {
    "cat": "infra_vps_mgmt",
-   "desc": "VPS status monitoring",
+   "desc": "Self-hosted personal dashboard: status checks, widgets, themes and an icon editor to keep every service and link on one page.",
    "id": 35,
    "name": "Dashy",
    "url": "https://github.com/Lissy93/dashy"
   },
   {
    "cat": "infra_vps_mgmt",
-   "desc": "SSH manager, terminal, VPS file manager",
+   "desc": "Windows toolbox for admins: tabbed SSH and SFTP, X11 forwarding, RDP and VNC clients plus a remote file browser in one app.",
    "id": 36,
    "name": "MobaXTerm",
    "url": "https://mobaxterm.mobatek.net/download-home-edition.html"
@@ -1246,7 +1246,7 @@
   },
   {
    "cat": "win_tune",
-   "desc": "similar to WinUtil",
+   "desc": "Windows optimisation app: debloat, tune services, privacy settings and customise the system with reversible presets.",
    "id": 39,
    "name": "Winhance",
    "url": "https://github.com/memstechtips/Winhance"
@@ -1260,7 +1260,7 @@
   },
   {
    "cat": "media_video",
-   "desc": "Video cutting",
+   "desc": "AI-powered video retrieval and clipping: describe what you need and the tool finds and cuts the matching fragments from long footage.",
    "id": 41,
    "name": "PreenCut",
    "url": "https://github.com/roothch/PreenCut"
@@ -1274,14 +1274,14 @@
   },
   {
    "cat": "chat_msg",
-   "desc": "offline messaging",
+   "desc": "Offline mesh messenger that works over Bluetooth between nearby devices with no internet, accounts or phone numbers.",
    "id": 43,
    "name": "BitChat",
    "url": "https://bitchat.free/"
   },
   {
    "cat": "auto_acc",
-   "desc": "Automation of Gmail account creation",
+   "desc": "Selenium bot that creates Gmail accounts in bulk, useful for automation testing of signup flows rather than personal use.",
    "id": 44,
    "name": "Auto Gmail Creator",
    "url": "https://github.com/ai-to-ai/Auto-Gmail-Creator"
@@ -1309,14 +1309,14 @@
   },
   {
    "cat": "hack_tools",
-   "desc": "General hacking tools",
+   "desc": "Penetration testing framework that bundles a large collection of offensive security scripts and tools behind one menu.",
    "id": 48,
    "name": "F Society",
    "url": "https://github.com/Manisso/fsociety"
   },
   {
    "cat": "hack_phish",
-   "desc": "phishing for camera shots",
+   "desc": "Phishing page that captures webcam snapshots from a visitor who opens a link, used to demonstrate camera privacy risks.",
    "id": 49,
    "name": "CamFish",
    "url": "https://github.com/firidon/CamFish"
@@ -1330,35 +1330,35 @@
   },
   {
    "cat": "net_traffic",
-   "desc": "network monitoring",
+   "desc": "Personal firewall and network monitor for Windows: see which apps talk to the internet, block hosts and review traffic history.",
    "id": 51,
    "name": "Glasswire",
    "url": "https://www.glasswire.com/"
   },
   {
    "cat": "net_traffic",
-   "desc": "Blocking internet access for specific sites",
+   "desc": "Front end for Windows Filtering Platform: block outgoing connections per application and rule out unwanted network activity.",
    "id": 52,
    "name": "Simple Wall",
    "url": "https://github.com/henrypp/simplewall"
   },
   {
    "cat": "osint_mail",
-   "desc": "where an email is used",
+   "desc": "Checks which websites and services an email address is registered on, including sites with forgotten password flows.",
    "id": 53,
    "name": "holehe",
    "url": "https://github.com/megadose/holehe"
   },
   {
    "cat": "osint_fw",
-   "desc": "Any internet leads",
+   "desc": "Automated OSINT platform: hundreds of modules gather threat intelligence and map your external attack surface.",
    "id": 54,
    "name": "Spider Foot",
    "url": "https://github.com/smicallef/spiderfoot"
   },
   {
    "cat": "net_traffic",
-   "desc": "Ad blocking at the provider level",
+   "desc": "Network-wide DNS server that blocks ads and trackers for every device in the house, with per-client rules and statistics.",
    "id": 55,
    "name": "Ad Guard Home",
    "url": "https://github.com/AdguardTeam/Adguardhome"
@@ -1400,14 +1400,14 @@
   },
   {
    "cat": "media_img",
-   "desc": "a huge pack of SVG images",
+   "desc": "Open SVG library of 7600+ brand and cloud logos, searchable and available via npm, CDN, CLI and React components.",
    "id": 61,
    "name": "SVG",
    "url": "https://github.com/glincker/thesvg"
   },
   {
    "cat": "hack_ddos",
-   "desc": "Server stress-testing tool",
+   "desc": "Denial-of-service stress testing script that floods a target with traffic, intended for testing your own infrastructure only.",
    "id": 62,
    "name": "DDOS Ripper",
    "url": "https://github.com/palahsu/DDoS-Ripper"
@@ -1449,7 +1449,7 @@
   },
   {
    "cat": "design_maps",
-   "desc": "Beautiful stylish maps",
+   "desc": "Map components built on MapLibre GL and styled with Tailwind CSS, compatible with shadcn/ui and easy to theme.",
    "id": 68,
    "name": "Mapcn",
    "url": "https://www.mapcn.dev/"
@@ -1505,14 +1505,14 @@
   },
   {
    "cat": "auto_selfhost",
-   "desc": "local cool converter for a thousand formats",
+   "desc": "Self-hosted online file converter supporting 1000+ formats for images, documents, audio, video and archives with no upload limits.",
    "id": 77,
    "name": "Convert X",
    "url": "https://github.com/C4illin/ConvertX"
   },
   {
    "cat": "ai_voice",
-   "desc": "a good voice changer",
+   "desc": "Voice changer for Windows that modifies the microphone signal in real time for calls, games and streaming.",
    "id": 79,
    "name": "Clownfish",
    "url": "https://clownfish-translator.com/voicechanger/"
@@ -1526,14 +1526,14 @@
   },
   {
    "cat": "biz_trade",
-   "desc": "an AI for financial market analysis",
+   "desc": "Foundation model for financial market data: forecasts price series and volatility from candlestick history.",
    "id": 81,
    "name": "Kronos",
    "url": "https://github.com/shiyu-coder/Kronos"
   },
   {
    "cat": "biz_trade",
-   "desc": "financial terminal",
+   "desc": "Open-source finance terminal: market analytics, investment research, economic data and portfolio tools in one desktop app.",
    "id": 82,
    "name": "Fincept Terminal",
    "url": "https://github.com/Fincept-Corporation/FinceptTerminal"
@@ -1561,7 +1561,7 @@
   },
   {
    "cat": "ai_lists",
-   "desc": "a selection of free AIs",
+   "desc": "Curated list of 80+ free AI services for chat, image, video, voice and APIs, with notes on what each one offers.",
    "id": 86,
    "name": "No Cost AI",
    "url": "https://github.com/zebbern/no-cost-ai"
@@ -1610,7 +1610,7 @@
   },
   {
    "cat": "ai_memory",
-   "desc": "AI memory",
+   "desc": "Opinionated agent memory setup for OpenClaw and Hermes agents: structured notes and retrieval so an assistant keeps context across runs.",
    "id": 93,
    "name": "GBrain",
    "url": "https://github.com/garrytan/gbrain"
@@ -1624,7 +1624,7 @@
   },
   {
    "cat": "ai_voice",
-   "desc": "Cloning any voice and voiceover in real time",
+   "desc": "Clones a voice from about five seconds of audio and generates arbitrary speech in real time with speaker embeddings.",
    "id": 95,
    "name": "Real Time Voice Cloning",
    "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning"
@@ -1638,7 +1638,7 @@
   },
   {
    "cat": "biz_fund",
-   "desc": "European fund for early-stage founders",
+   "desc": "European talent investor that funds individuals before they have a company, then helps them find a co-founder and reach Silicon Valley.",
    "id": 97,
    "name": "Joinef",
    "url": "https://www.joinef.com/"
@@ -1666,7 +1666,7 @@
   },
   {
    "cat": "life_md",
-   "desc": "Comparing prices for services in Moldova",
+   "desc": "Moldova service comparison: car inspection stations, mortgages, internet providers and insurance offers side by side.",
    "id": 101,
    "name": "Libra.md",
    "url": "https://libra.md/ro/"
@@ -1680,7 +1680,7 @@
   },
   {
    "cat": "life_md",
-   "desc": "Moldovan travel agency: tour selection",
+   "desc": "Moldovan group travel agency: curated tours and authentic trips to popular destinations, bookable online.",
    "id": 103,
    "name": "WowLife",
    "url": "https://wowlife.travel/"
@@ -1694,7 +1694,7 @@
   },
   {
    "cat": "life_md",
-   "desc": "Moldovan tourism portal",
+   "desc": "Moldovan tourism portal with holiday offers and resort information for travellers from Moldova.",
    "id": 105,
    "name": "BosforTur",
    "url": "https://bosfortur.md/index.html"
@@ -1708,21 +1708,21 @@
   },
   {
    "cat": "life_md",
-   "desc": "Moldovan travel agency",
+   "desc": "Moldovan travel agency with tour packages and holiday offers, booking by phone or online.",
    "id": 107,
    "name": "Teletur",
    "url": "https://teletur.md/index.php/ro/"
   },
   {
    "cat": "life_travel_w",
-   "desc": "Search for tours and trips worldwide",
+   "desc": "Travel search for cheap trips and deals worldwide: compare offers for tours, flights and getaways in one place.",
    "id": 108,
    "name": "TrypCom",
    "url": "https://www.tryp.com/en"
   },
   {
    "cat": "chat_bots",
-   "desc": "crypto wallet tracker",
+   "desc": "Telegram bot that tracks crypto wallets and tokens, sending alerts about transactions and price moves.",
    "id": 109,
    "name": "Wiso Tracker",
    "url": "https://t.co/xxB3ElFC6Q"
@@ -1806,7 +1806,7 @@
   },
   {
    "cat": "osint_phone",
-   "desc": "Doxing by phone number via open sources",
+   "desc": "OSINT tool that collects public information about a phone number from open sources, including linked accounts and leaks.",
    "id": 122,
    "name": "PhoneDox",
    "url": "https://github.com/Alcatraz2033/Phone-dox"
@@ -1848,21 +1848,21 @@
   },
   {
    "cat": "edu_lib",
-   "desc": "scientific publications",
+   "desc": "Free access to scientific papers: paste a DOI, URL or title and read the full text of paywalled articles.",
    "id": 128,
    "name": "Sci Hub",
    "url": "https://sci-hub.se"
   },
   {
    "cat": "edu_lib",
-   "desc": "University lectures",
+   "desc": "Directory of free educational media: online courses, audiobooks, textbooks, language lessons and films from universities and archives.",
    "id": 129,
    "name": "OpenCulture",
    "url": "https://openculture.com"
   },
   {
    "cat": "edu_lib",
-   "desc": "Shadow library: books, articles, magazines",
+   "desc": "Shadow library with millions of books, comics and scientific articles available for direct download in several formats.",
    "id": 130,
    "name": "LibGen",
    "url": "https://libgen.is"
@@ -1883,7 +1883,7 @@
   },
   {
    "cat": "ai_local",
-   "desc": "local AI with Claude's logic",
+   "desc": "Local-first desktop workbench for Claude Code and AI agents: multi-agent collaboration, git worktrees, diff review, skill marketplace and remote access.",
    "id": 133,
    "name": "CC haha",
    "url": "https://github.com/NanmiCoder/cc-haha"
@@ -1904,21 +1904,21 @@
   },
   {
    "cat": "auto_selfhost",
-   "desc": "Local useful tools for the browser",
+   "desc": "Collection of 152 browser tools in 17 languages: images, text, converters and utilities processed locally with no uploads or accounts.",
    "id": 136,
    "name": "Browsery Tools",
    "url": "https://github.com/aghyad97/browserytools"
   },
   {
    "cat": "chat_mail",
-   "desc": "temporary gmail",
+   "desc": "Temporary email and disposable Gmail addresses generated without registration, for signups that should not see your inbox.",
    "id": 137,
    "name": "Mail Ticking",
    "url": "https://www.mailticking.com/"
   },
   {
    "cat": "net_remote",
-   "desc": "Classic VNC server for Linux remote desktop",
+   "desc": "High-performance multi-platform VNC server and client for remote desktop access to Linux and Windows machines.",
    "id": 138,
    "name": "TigerVNC",
    "url": "https://github.com/TigerVNC/tigervnc/releases/tag/v1.16.2"
@@ -1939,7 +1939,7 @@
   },
   {
    "cat": "media_down",
-   "desc": "a collection of pirated content",
+   "desc": "Curated list of piracy and warez resources for media, software and books, grouped by category.",
    "id": 141,
    "name": "Awesome Piracy",
    "url": "https://github.com/Igglybuff/awesome-piracy"
@@ -1953,14 +1953,14 @@
   },
   {
    "cat": "auto_home",
-   "desc": "a convenient recipe manager",
+   "desc": "Self-hosted recipe manager and meal planner: import recipes from URLs, plan weeks, build shopping lists, REST API and multi-user support.",
    "id": 143,
    "name": "Mealie",
    "url": "https://github.com/mealie-recipes/mealie"
   },
   {
    "cat": "design_anim",
-   "desc": "beautiful animations and motion for websites",
+   "desc": "Collection of essential UI transitions for web apps, ready to copy or apply through a coding agent skill.",
    "id": 144,
    "name": "Transition Dev",
    "url": "https://transitions.dev"
@@ -1974,63 +1974,63 @@
   },
   {
    "cat": "dev_api",
-   "desc": "The most complete catalog of public APIs",
+   "desc": "Collective list of free public APIs across dozens of categories, with auth and HTTPS flags for each entry.",
    "id": 146,
    "name": "Public APIS",
    "url": "https://github.com/public-apis/public-apis"
   },
   {
    "cat": "design_ui",
-   "desc": "400+ of the best design tools in one list",
+   "desc": "Curated list of 400+ design tools and plugins for UI, graphics, prototyping, testing and handoff.",
    "id": 147,
    "name": "Awesome Design Tools",
    "url": "https://github.com/goabstract/Awesome-Design-Tools"
   },
   {
    "cat": "design_icons",
-   "desc": "animated icons",
+   "desc": "Library of 263 animated React icons built with Motion: preview hover animations, search by keyword and install with the shadcn CLI.",
    "id": 148,
    "name": "Its Hover",
    "url": "https://www.itshover.com/icons"
   },
   {
    "cat": "design_icons",
-   "desc": "5000+ SVG icons in a consistent style, free",
+   "desc": "Free open-source SVG icon set with 6500+ icons: adjustable size, colour and stroke, packaged for React, Vue, Figma and more.",
    "id": 149,
    "name": "Tabler Icons",
    "url": "https://tabler.io/icons"
   },
   {
    "cat": "design_icons",
-   "desc": "a big icon pack",
+   "desc": "Large icon library with 60,000+ icons across 10 styles and 59 categories, available as packages for designers and developers.",
    "id": 150,
    "name": "Huge Icons",
    "url": "https://hugeicons.com/"
   },
   {
    "cat": "ai_local",
-   "desc": "local Claude",
+   "desc": "21B Qwen3.5 fine-tune with an abliterated Claude Opus 4.6 persona, distributed as GGUF for running locally with llama.cpp.",
    "id": 151,
    "name": "Claude Opus 4.6 Qwen",
    "url": "https://huggingface.co/DavidAU/Qwen3.5-21B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking"
   },
   {
    "cat": "life_travel_w",
-   "desc": "cheap flights",
+   "desc": "Flight and travel search with a map interface: compare cheap flights, hotels and car hire across many providers.",
    "id": 152,
    "name": "Kiwi",
    "url": "https://www.kiwi.com/en/"
   },
   {
    "cat": "infra_mon",
-   "desc": "website analytics",
+   "desc": "Lightweight open-source web analytics: cookieless page views, referrers and goals with a clean dashboard and full data ownership.",
    "id": 153,
    "name": "Plausible",
    "url": "https://plausible.io/"
   },
   {
    "cat": "win_tune",
-   "desc": "removing the built-in AI in Windows",
+   "desc": "Script that removes built-in Windows AI features such as Copilot, Recall and AI actions through a simple menu.",
    "id": 154,
    "name": "Remove Windows AI",
    "url": "https://github.com/zoicware/RemoveWindowsAI"
@@ -2044,7 +2044,7 @@
   },
   {
    "cat": "osint_fw",
-   "desc": "an analog of the Palantir system",
+   "desc": "Open-source intelligence dashboard in the spirit of Palantir: real-time maps and feeds for global monitoring and investigations.",
    "id": 156,
    "name": "Osiris",
    "url": "https://github.com/simplifaisoul/osiris"
@@ -2058,7 +2058,7 @@
   },
   {
    "cat": "osint_fw",
-   "desc": "Interactive map-reference of all OSINT tools",
+   "desc": "Interactive map of OSINT tools: pick a category such as email, phone or social media and follow links to the right resource.",
    "id": 158,
    "name": "OSINT Framework",
    "url": "https://osintframework.com/"
@@ -2086,21 +2086,21 @@
   },
   {
    "cat": "devices_os",
-   "desc": "a light Linux OS similar to macOS",
+   "desc": "Lightweight Linux distribution with an elegant macOS-like desktop, aiming to be fast and simple for everyday use.",
    "id": 162,
    "name": "Lingmo OS",
    "url": "https://lingmo.org/"
   },
   {
    "cat": "devices_android",
-   "desc": "installer for Android",
+   "desc": "Modern Android APK installer with split APK support, silent install through Shizuku and malware scanning via VirusTotal.",
    "id": 163,
    "name": "Universal Installer",
    "url": "https://github.com/pass-with-high-score/universal-installer"
   },
   {
    "cat": "devices_android",
-   "desc": "Android device cleaner",
+   "desc": "Thorough Android cleaning tool: finds leftover files, caches and duplicate data, with system and app level cleaning.",
    "id": 164,
    "name": "Sdmaid Se",
    "url": "https://github.com/d4rken-org/sdmaid-se"
@@ -2121,21 +2121,21 @@
   },
   {
    "cat": "devices_emu",
-   "desc": "Android emulator for automation",
+   "desc": "Android device control platform for automation: WebRTC screen streaming, UI and OCR automation, Frida hooks and proxy control.",
    "id": 167,
    "name": "Lamda",
    "url": "https://github.com/firerpa/lamda"
   },
   {
    "cat": "life_travel_w",
-   "desc": "cheap buses across all of Europe",
+   "desc": "Budget intercity bus network across Europe, North America and Asia with hundreds of thousands of daily connections.",
    "id": 168,
    "name": "FlixBus",
    "url": "https://global.flixbus.com/"
   },
   {
    "cat": "life_sport",
-   "desc": "picking exercises based on your info",
+   "desc": "Exercise database that shows movements by muscle group and available equipment, with written steps and video demonstrations.",
    "id": 169,
    "name": "MuscleWiki",
    "url": "https://musclewiki.com/ru-ru"
@@ -2149,21 +2149,21 @@
   },
   {
    "cat": "infra_vps_rent",
-   "desc": "German hoster: VPS, servers, domains",
+   "desc": "German hosting provider for domains, mail, websites, VPS and dedicated servers with EU data centres.",
    "id": 171,
    "name": "Strato.nl",
    "url": "https://www.strato.nl/"
   },
   {
    "cat": "infra_vps_rent",
-   "desc": "Budget VPS in Europe for personal projects",
+   "desc": "Budget VPS provider in Europe aimed at personal projects and small services, with simple monthly plans.",
    "id": 172,
    "name": "Euronodes",
    "url": "https://euronodes.com/"
   },
   {
    "cat": "infra_vps_rent",
-   "desc": "German VPS with hourly billing",
+   "desc": "German KVM and dedicated server rental with hourly billing, DDoS protection and hardware in Frankfurt.",
    "id": 173,
    "name": "Detalix.eu",
    "url": "https://datalix.eu/"
@@ -2177,14 +2177,14 @@
   },
   {
    "cat": "infra_vps_rent",
-   "desc": "Very cheap German VPS and servers",
+   "desc": "Cheap German hosting: VPS, root servers, web hosting and domains with EU locations and frequent promotions.",
    "id": 175,
    "name": "NetCup",
    "url": "https://www.netcup.com/en"
   },
   {
    "cat": "infra_vps_rent",
-   "desc": "Dutch VPS hosting for any tasks",
+   "desc": "Dutch VPS hosting for small and medium projects with straightforward plans and EU-based data centres.",
    "id": 176,
    "name": "HostingByDesign",
    "url": "https://hostingby.design/"
@@ -2205,7 +2205,7 @@
   },
   {
    "cat": "infra_domain",
-   "desc": "price comparer for specific domains",
+   "desc": "Compares domain registration and renewal prices across registrars so you can see the cheapest options per TLD.",
    "id": 179,
    "name": "Tldes",
    "url": "https://tldes.com/cheapest-domains"
@@ -2219,7 +2219,7 @@
   },
   {
    "cat": "infra_domain",
-   "desc": "Domain registrar and related services",
+   "desc": "Domain registrar and DNS platform with cheap first-year prices, free WHOIS privacy and email hosting add-ons.",
    "id": 181,
    "name": "Spaceship",
    "url": "https://www.spaceship.com/"
@@ -2233,21 +2233,21 @@
   },
   {
    "cat": "infra_domain",
-   "desc": "The largest domain registrar in the world",
+   "desc": "ICANN-accredited domain registrar with low renewal prices, free WHOIS privacy and DNS management tools.",
    "id": 183,
    "name": "Namesilo",
    "url": "https://www.namesilo.com/"
   },
   {
    "cat": "infra_domain",
-   "desc": "Cheap domains without hidden fees",
+   "desc": "Domain registrar with cheap registration and renewal, free WHOIS privacy, API and no hidden upsells.",
    "id": 184,
    "name": "Porkbun",
    "url": "https://porkbun.com/"
   },
   {
    "cat": "infra_domain",
-   "desc": "Domains at cost + free WHOIS privacy",
+   "desc": "Domain registration at wholesale cost with free WHOIS privacy, managed from the Cloudflare dashboard.",
    "id": 185,
    "name": "Cloudflare Registrar",
    "url": "https://domains.cloudflare.com/"
@@ -2268,7 +2268,7 @@
   },
   {
    "cat": "infra_mon",
-   "desc": "monitoring of applications and servers",
+   "desc": "Open observability platform: dashboards and alerts over metrics, logs, traces and profiles from one UI, self-hosted or cloud.",
    "id": 188,
    "name": "Grafana",
    "url": "https://grafana.com/"
@@ -2296,28 +2296,28 @@
   },
   {
    "cat": "win_clean",
-   "desc": "similar to WizTree",
+   "desc": "Open-source disk usage analyzer for Windows: treemap view of folders and files plus statistics to find what fills the drive.",
    "id": 194,
    "name": "WinDirStat",
    "url": "https://windirstat.net/"
   },
   {
    "cat": "win_clean",
-   "desc": "full disk monitoring",
+   "desc": "HDD and SSD health monitor: reads SMART attributes, temperatures and hours of use, warning about failing drives.",
    "id": 195,
    "name": "Crystal Disk Info",
    "url": "https://crystalmark.info/en/software/crystaldiskinfo/"
   },
   {
    "cat": "net_remote",
-   "desc": "links a PC and a phone into one whole system",
+   "desc": "Connects phone and computer: shared notifications, clipboard, file transfer, remote input and media control over the local network.",
    "id": 196,
    "name": "KDE Connect",
    "url": "https://kdeconnect.kde.org/"
   },
   {
    "cat": "net_hw",
-   "desc": "full real-time hardware monitoring",
+   "desc": "Free hardware monitoring for Windows: real-time temperatures, fan speeds, voltages, load and clock speeds with graphs.",
    "id": 197,
    "name": "Libre Hardware Monitor",
    "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor"
@@ -2338,21 +2338,21 @@
   },
   {
    "cat": "osint_leak",
-   "desc": "whether an email has appeared in leaks",
+   "desc": "Data breach search service: check whether an email or domain appears in known leaks and subscribe to future notifications.",
    "id": 200,
    "name": "HaveIBeenPwned",
    "url": "https://haveibeenpwned.com/"
   },
   {
    "cat": "osint_lists",
-   "desc": "resources and tools for cybersecurity",
+   "desc": "Curated list of cybersecurity tools and learning resources grouped by offence, defence, forensics and research.",
    "id": 201,
    "name": "Cyber Sources",
    "url": "https://github.com/bst04/cybersources"
   },
   {
    "cat": "infra_domain",
-   "desc": "Domain registrar and DNS hosting",
+   "desc": "Domain registrar with DNS hosting, email, SSL and VPN add-ons, known for cheap first-year and student offers.",
    "id": 202,
    "name": "NameCheap",
    "url": "https://www.namecheap.com/"
@@ -2366,7 +2366,7 @@
   },
   {
    "cat": "infra_cloud",
-   "desc": "all my clouds managed in one place",
+   "desc": "Cloud-agnostic file manager for people and teams using several storage providers: browse, search and move files between clouds.",
    "id": 204,
    "name": "DriveBase",
    "url": "https://github.com/drivebase/drivebase"
@@ -2380,35 +2380,35 @@
   },
   {
    "cat": "design_anim",
-   "desc": "loading animations, etc.",
+   "desc": "Free open-source loading animations as copy-paste HTML or drop-in web components, compatible with any modern framework.",
    "id": 206,
    "name": "UIBall",
    "url": "https://uiball.com/ldrs/"
   },
   {
    "cat": "design_fonts",
-   "desc": "fonts for websites",
+   "desc": "Free display and text fonts for websites, aimed at studios and designers looking for distinctive typefaces.",
    "id": 207,
    "name": "Uncut.wtf",
    "url": "https://uncut.wtf/"
   },
   {
    "cat": "infra_mon",
-   "desc": "powerful IT infrastructure monitoring",
+   "desc": "Enterprise-class open-source monitoring for networks and applications: agents and agentsless checks, triggers, alerts and dashboards.",
    "id": 208,
    "name": "Zabbix",
    "url": "https://www.zabbix.com/"
   },
   {
    "cat": "infra_mon",
-   "desc": "server hardware monitoring",
+   "desc": "Self-hosted uptime and infrastructure monitor: tracks server hardware, response times, incidents and status pages with notifications.",
    "id": 209,
    "name": "Checkmate",
    "url": "https://github.com/bluewave-labs/Checkmate"
   },
   {
    "cat": "chat_mail",
-   "desc": "Disposable emails for sign-ups without spam",
+   "desc": "Disposable burner email addresses created in one click, with a browser extension and forwarding, to keep your real inbox clean.",
    "id": 210,
    "name": "BurnMail",
    "url": "https://burnermail.io/"
@@ -2422,14 +2422,14 @@
   },
   {
    "cat": "design_ui",
-   "desc": "design templates",
+   "desc": "Gallery of delightful micro-interactions and design details from real products, collected for UI inspiration.",
    "id": 212,
    "name": "Design Spells",
    "url": "https://designspells.com/"
   },
   {
    "cat": "design_ui",
-   "desc": "design assets",
+   "desc": "Subscription library of web design assets: illustrations, 3D scenes and UI kits updated every week.",
    "id": 213,
    "name": "StoryTale",
    "url": "https://storytale.io/browse"
@@ -2443,7 +2443,7 @@
   },
   {
    "cat": "ai_skills",
-   "desc": "Official Anthropic skills for Claude",
+   "desc": "Official Anthropic Agent Skills repository: reusable skills for documents, slides, PDFs and design tasks that work in Claude Code.",
    "id": 215,
    "name": "Anthropics Skills",
    "url": "https://github.com/anthropics/skills/tree/main/skills"
@@ -2478,28 +2478,28 @@
   },
   {
    "cat": "ai_avatar",
-   "desc": "real-time face swap",
+   "desc": "Real-time face swap and one-click deepfake video from a single photo, running locally on GPU.",
    "id": 220,
    "name": "Deep Live Cam",
    "url": "https://github.com/hacksider/Deep-Live-Cam"
   },
   {
    "cat": "infra_host",
-   "desc": "html css lightweight hosting",
+   "desc": "Static site hosting straight from a GitHub repository: push and your HTML, CSS and assets are published with HTTPS.",
    "id": 221,
    "name": "Github Pages",
    "url": "https://pages.github.com/"
   },
   {
    "cat": "infra_host",
-   "desc": "static html css",
+   "desc": "Frontend platform for building and deploying sites and apps: Git or agent based workflows, serverless functions, edge CDN and previews.",
    "id": 222,
    "name": "Netlify",
    "url": "https://www.netlify.com/"
   },
   {
    "cat": "infra_host",
-   "desc": "also static html css",
+   "desc": "Cloudflare's platform for full-stack frontend apps: static assets on the edge, preview deployments and Workers integration.",
    "id": 223,
    "name": "Cloudflare Pages",
    "url": "https://pages.cloudflare.com/"
@@ -2555,7 +2555,7 @@
   },
   {
    "cat": "games_mods",
-   "desc": "Mod for realistic dense traffic for GTA SA",
+   "desc": "Mod for GTA San Andreas that increases traffic density for a more realistic and busy city.",
    "id": 232,
    "name": "GTA SA High Traffic Mode",
    "url": "https://www.gta-modding.com/area/file-1004-high-traffic-mod.html"
@@ -2583,7 +2583,7 @@
   },
   {
    "cat": "hack_pentest",
-   "desc": "website vulnerability scanner",
+   "desc": "Web application security scanner from Google's lcamtuf: crawls a site and reports injection, XSS and other vulnerabilities.",
    "id": 236,
    "name": "Skipfish",
    "url": "https://github.com/spinkham/skipfish"
@@ -2751,7 +2751,7 @@
   },
   {
    "cat": "ai_skills",
-   "desc": "skill for beautiful frontend",
+   "desc": "Design vocabulary skill for coding agents: steer output with polish and bolder commands, audit and catch AI slop before shipping.",
    "id": 260,
    "name": "Impeccable",
    "url": "https://github.com/pbakaus/impeccable"
@@ -2828,14 +2828,14 @@
   },
   {
    "cat": "ai_agents",
-   "desc": "AI platform for security testing in Go",
+   "desc": "AI-native cybersecurity platform written in Go: governed execution of security operations with evidence capture and memory.",
    "id": 271,
    "name": "CyberStrikeAI",
    "url": "https://github.com/Ed1s0nZ/CyberStrikeAI"
   },
   {
    "cat": "auto_selfhost",
-   "desc": "huge curated list of self-hosted software",
+   "desc": "Huge curated list of free software that you can host on your own servers, grouped by category with alternatives to SaaS.",
    "id": 273,
    "name": "Awesome Selfhosted",
    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
@@ -2856,7 +2856,7 @@
   },
   {
    "cat": "biz_shop",
-   "desc": "Store of digital goods and keys",
+   "desc": "Marketplace for buying and selling social media accounts with listings, prices and seller reviews for major platforms.",
    "id": 276,
    "name": "HStore",
    "url": "https://hstore.site/"
@@ -2996,7 +2996,7 @@
   },
   {
    "cat": "osint_video",
-   "desc": "Tool for reverse video search",
+   "desc": "Reverse video search: upload or link a clip, trace its origin, detect deepfakes and get forensic evidence.",
    "id": 297,
    "name": "trace My Clip",
    "url": "https://www.tracemyclip.com/#"
@@ -3066,14 +3066,14 @@
   },
   {
    "cat": "games_srv",
-   "desc": "Legendary network of Minecraft servers",
+   "desc": "Minecraft minigame server network with casual PvP and party games, historically one of the largest servers.",
    "id": 307,
    "name": "Mineplex",
    "url": "https://mineplex.com/"
   },
   {
    "cat": "auto_parse",
-   "desc": "web scraper/parser for AI agents",
+   "desc": "Open-source crawler built for LLM pipelines: turns pages into clean markdown for RAG, with a hosted API and browser rendering.",
    "id": 308,
    "name": "Crawl4AI",
    "url": "https://github.com/unclecode/crawl4ai"
@@ -3143,7 +3143,7 @@
   },
   {
    "cat": "games_mods",
-   "desc": "Hardcore Stalker mod with full survival",
+   "desc": "Community hub for the S.T.A.L.K.E.R. Anomaly mod: news, guides, addons and modpacks in one place.",
    "id": 318,
    "name": "Stalker Anomaly",
    "url": "https://anomalymod.com/"
@@ -3164,7 +3164,7 @@
   },
   {
    "cat": "games_mods",
-   "desc": "One of the best RPG Minecraft modpacks",
+   "desc": "Minecraft RPG modpack built around exploration, dungeons and progression, one of the most popular CurseForge packs.",
    "id": 321,
    "name": "Prominence 2: Hasturian Era",
    "url": "https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era"
@@ -3248,42 +3248,42 @@
   },
   {
    "cat": "life_md",
-   "desc": "Family vacations and tours from Moldova",
+   "desc": "Moldovan travel agency for family holidays in Bulgaria, Turkey, Greece and Montenegro, with online hotel booking.",
    "id": 333,
    "name": "Family Tur",
    "url": "https://familytur.md/"
   },
   {
    "cat": "design_ui",
-   "desc": "Theme and CSS customization for Claude Code",
+   "desc": "Theme editor for shadcn/ui: tweak design tokens visually, preview components and copy the CSS for Tailwind v4 projects.",
    "id": 334,
    "name": "TweakCN",
    "url": "https://tweakcn.com/"
   },
   {
    "cat": "design_ui",
-   "desc": "Retro-style UI components for the web",
+   "desc": "Retro and neubrutalism UI component library for React and Next.js: components, blocks, templates and themes.",
    "id": 335,
    "name": "RetroUI",
    "url": "https://retroui.dev/"
   },
   {
    "cat": "design_ui",
-   "desc": "Modern smooth UI components",
+   "desc": "Animated React components with smooth Motion transitions, drop-in compatible with shadcn/ui and Tailwind CSS.",
    "id": 336,
    "name": "SmoothUI",
    "url": "https://smoothui.dev/"
   },
   {
    "cat": "design_ui",
-   "desc": "Minimalist UI components",
+   "desc": "Registry of minimalist React components built with TypeScript, Tailwind and Motion, installable with the shadcn CLI.",
    "id": 337,
    "name": "UI Unlumen",
    "url": "https://ui.unlumen.com/"
   },
   {
    "cat": "design_ui",
-   "desc": "150+ animated components for React",
+   "desc": "Animated React components and page templates for landing pages, built on Tailwind CSS and Motion.",
    "id": 338,
    "name": "MagicUI Design",
    "url": "https://magicui.design/"
@@ -3353,7 +3353,7 @@
   },
   {
    "cat": "biz_realty",
-   "desc": "Japan's largest real estate database",
+   "desc": "Japanese real estate portal: rental and purchase listings, market prices and agency search across Japan.",
    "id": 349,
    "name": "AtHome Japan",
    "url": "https://www.athome.co.jp/"
@@ -3374,7 +3374,7 @@
   },
   {
    "cat": "ai_local",
-   "desc": "Chat with top Qwen models from Alibaba",
+   "desc": "Official chat interface for Alibaba's Qwen models: text, vision and reasoning modes, with API access from the same account.",
    "id": 352,
    "name": "Qwen",
    "url": "https://chat.qwen.ai/"
@@ -3465,7 +3465,7 @@
   },
   {
    "cat": "ai_local",
-   "desc": "New-generation open LLM from Moonshot",
+   "desc": "Moonshot AI's open frontier model presented as a GitHub repository with weights, technical report and inference instructions.",
    "id": 365,
    "name": "Kimi K3",
    "url": "https://github.com/MoonshotAI/Kimi-K3"
@@ -3521,7 +3521,7 @@
   },
   {
    "cat": "biz_shop",
-   "desc": "Giant Chinese marketplace",
+   "desc": "Chinese online marketplace with hundreds of millions of listings: clothing, electronics, home goods and digital top-ups.",
    "id": 373,
    "name": "TaoBao",
    "url": "https://www.taobao.com/"
@@ -3556,7 +3556,7 @@
   },
   {
    "cat": "edu_arch",
-   "desc": "Open index of scholarly works and citations",
+   "desc": "Open index of scholarly works: search half a billion papers with authors, institutions, citations and topics, free API.",
    "id": 378,
    "name": "Open Alex",
    "url": "https://openalex.org/"
@@ -3619,21 +3619,21 @@
   },
   {
    "cat": "design_anim",
-   "desc": "Lightweight JS animation library for the web",
+   "desc": "Lightweight JavaScript animation library: timelines, easing and SVG morphing for web interfaces with a small footprint.",
    "id": 387,
    "name": "Anime.js",
    "url": "https://animejs.com/"
   },
   {
    "cat": "design_ui",
-   "desc": "Popular components on top of Tailwind CSS",
+   "desc": "Tailwind CSS component library with semantic class names, built-in themes and ready UI blocks for fast layouts.",
    "id": 388,
    "name": "Daisy UI",
    "url": "https://daisyui.com/?lang=en"
   },
   {
    "cat": "design_ui",
-   "desc": "Copy-paste UI components for React",
+   "desc": "Free open-source React component library for AI apps, built with Tailwind, Motion and shadcn/ui, installed per component.",
    "id": 389,
    "name": "Kokonut UI",
    "url": "https://kokonutui.com/"
@@ -12747,14 +12747,14 @@
   },
   {
    "cat": "dev_tools",
-   "desc": "TypeScript and Node.js ORM for databases.",
+   "desc": "TypeScript ORM for Node.js: type-safe queries, migrations, introspection and a visual data browser for SQL databases.",
    "id": "it_1793732750647460790",
    "name": "Prisma",
    "url": "https://www.prisma.io"
   },
   {
    "cat": "dev_tools",
-   "desc": "TypeScript ORM for SQL databases.",
+   "desc": "TypeScript ORM for SQL databases with a SQL-like query builder, migrations and zero dependencies at runtime.",
    "id": "it_1793732750647599480",
    "name": "Drizzle ORM",
    "url": "https://drizzle.team"
@@ -12768,7 +12768,7 @@
   },
   {
    "cat": "dev_tools",
-   "desc": "Authentication library for web frameworks.",
+   "desc": "Authentication library for web frameworks: OAuth providers, sessions, JWT and database adapters for Next.js and others.",
    "id": "it_1793732750647995762",
    "name": "Auth.js",
    "url": "https://authjs.dev"
@@ -13594,7 +13594,7 @@
   },
   {
    "cat": "biz_trade",
-   "desc": "Open-source financial large language models.",
+   "desc": "Open-source financial large language models and data pipelines for sentiment, forecasting and trading research on Hugging Face.",
    "id": "it_1794671930221496591",
    "name": "FinGPT",
    "url": "https://github.com/AI4Finance-Foundation/FinGPT"
@@ -13622,7 +13622,7 @@
   },
   {
    "cat": "ai_agents",
-   "desc": "Telegram-native AI assistant.",
+   "desc": "Telegram-native AI assistant that automates tasks, manages workflows and connects to 200+ apps from a chat.",
    "id": "it_1794671930221496595",
    "name": "Mira",
    "url": "https://mira.tg/"
@@ -13643,7 +13643,7 @@
   },
   {
    "cat": "media_video",
-   "desc": "AI video and podcast editor.",
+   "desc": "AI video and podcast editor: edit audio and video by editing the transcript, with studio sound, filler removal and captions.",
    "id": "it_1794671930221496598",
    "name": "Descript",
    "url": "https://descript.com/"
@@ -15862,7 +15862,7 @@
   },
   {
    "cat": "biz_jobs",
-   "desc": "Remote job board; remote role listings.",
+   "desc": "Remote job board with hand-screened listings across programming, design, marketing, support and other remote categories.",
    "id": "it_1794698792932225405",
    "name": "We Work Remotely",
    "url": "https://weworkremotely.com"
@@ -16163,7 +16163,7 @@
   },
   {
    "cat": "life_sport",
-   "desc": "Nike workouts and training plans; app, free.",
+   "desc": "Nike Training Club: 185+ free workouts and training plans, from bodyweight sessions to full gym programmes, in the app.",
    "id": "it_1794698792932225448",
    "name": "Nike Training Club",
    "url": "https://www.nike.com/ntc-app"
@@ -16191,7 +16191,7 @@
   },
   {
    "cat": "life_sport",
-   "desc": "NHS beginner running plan; website and app.",
+   "desc": "NHS beginner running plan that takes you from walking to 5K over nine weeks with three sessions per week.",
    "id": "it_1794698792932225452",
    "name": "Couch to 5K",
    "url": "https://www.nhs.uk/live-well/exercise/couch-to-5k-week-by-week"
@@ -16296,7 +16296,7 @@
   },
   {
    "cat": "games_claim",
-   "desc": "GOG store; DRM-free PC games, web.",
+   "desc": "DRM-free game store: buy and download PC, Mac and Linux games without copy protection, with offline installers and cloud saves.",
    "id": "it_1794698792932225467",
    "name": "GOG",
    "url": "https://www.gog.com"
@@ -16352,7 +16352,7 @@
   },
   {
    "cat": "games_claim",
-   "desc": "Game key store; bundles and Steam keys, web.",
+   "desc": "Game key store with bundles and discounts on Steam, Epic and console keys, plus mystery bundles.",
    "id": "it_1794698792932225475",
    "name": "Fanatical",
    "url": "https://www.fanatical.com"
@@ -16422,7 +16422,7 @@
   },
   {
    "cat": "media_comp",
-   "desc": "Lossy PNG compressor; command-line tool.",
+   "desc": "Lossy PNG compressor for the command line: shrinks PNG files by 50-70% while keeping full alpha transparency.",
    "id": "it_1794698792932225485",
    "name": "pngquant",
    "url": "https://pngquant.org"
@@ -16478,7 +16478,7 @@
   },
   {
    "cat": "design_fonts",
-   "desc": "Font library; free and open fonts, web.",
+   "desc": "Library of free and open licensed fonts to download and use in web and print projects.",
    "id": "it_1794698831724161727",
    "name": "Font Library",
    "url": "https://fontlibrary.org"
@@ -16499,7 +16499,7 @@
   },
   {
    "cat": "design_fonts",
-   "desc": "Free font downloads; web font library.",
+   "desc": "Free web font library with ready CDN links: browse fonts, copy the CSS and use them straight in a page.",
    "id": "it_1794698831724161730",
    "name": "CDNFonts",
    "url": "https://fonts.cdnfonts.com"
@@ -16513,14 +16513,14 @@
   },
   {
    "cat": "design_fonts",
-   "desc": "Free fonts; 170,000 fonts to download, web.",
+   "desc": "Free font archive with 170,000+ typefaces, licence filters, previews and direct downloads for designers.",
    "id": "it_1794698831724161732",
    "name": "FontSpace",
    "url": "https://www.fontspace.com"
   },
   {
    "cat": "design_fonts",
-   "desc": "Font archive and downloads; free fonts, web.",
+   "desc": "Free font collection with open-source alternatives to popular commercial typefaces and research articles about them.",
    "id": "it_1794698831724161733",
    "name": "FontsArena",
    "url": "https://fontsarena.com"
@@ -16786,7 +16786,7 @@
   },
   {
    "cat": "edu_res",
-   "desc": "Free encyclopedia; wiki articles, web.",
+   "desc": "Free online encyclopedia with millions of articles written and edited by volunteers, available in hundreds of languages.",
    "id": "it_1794698831724161771",
    "name": "Wikipedia",
    "url": "https://www.wikipedia.org"
@@ -16982,7 +16982,7 @@
   },
   {
    "cat": "chat_bots",
-   "desc": "AI agent platform for product teams; web.",
+   "desc": "Open-source framework for conversational AI: train NLU models, define dialogue flows and deploy assistants on your own infrastructure.",
    "id": "it_1794698831724161799",
    "name": "Rasa",
    "url": "https://rasa.com"
@@ -17010,14 +17010,14 @@
   },
   {
    "cat": "chat_clients",
-   "desc": "Messaging and calls; app and web.",
+   "desc": "Messaging and calling app with end-to-end encrypted chats, group calls and desktop clients for staying in touch.",
    "id": "it_1794698831724161803",
    "name": "Viber",
    "url": "https://www.viber.com"
   },
   {
    "cat": "chat_clients",
-   "desc": "Encrypted messaging; app and web.",
+   "desc": "End-to-end encrypted messenger and calling app for mobile, desktop and web with groups and media sharing.",
    "id": "it_1794698831724161804",
    "name": "WhatsApp",
    "url": "https://www.whatsapp.com"
@@ -17045,7 +17045,7 @@
   },
   {
    "cat": "chat_clients",
-   "desc": "Messenger; encrypted chats, app and web.",
+   "desc": "Cloud messenger with bots, channels, secret chats and a full API, plus desktop and web clients.",
    "id": "it_1794698831724161808",
    "name": "Telegram",
    "url": "https://telegram.org"
@@ -17094,21 +17094,21 @@
   },
   {
    "cat": "infra_vps_rent",
-   "desc": "Cloud computing and web hosting; web.",
+   "desc": "European cloud provider: VPS, dedicated servers, web hosting, domains and public cloud with 80+ reversible services.",
    "id": "it_1794698831724161815",
    "name": "OVHcloud",
    "url": "https://www.ovhcloud.com"
   },
   {
    "cat": "osint_photo",
-   "desc": "View, edit and remove image EXIF data; web.",
+   "desc": "Browser-based EXIF viewer and editor: inspect, change or strip photo metadata locally without uploading the file.",
    "id": "it_1794698831724161816",
    "name": "ExifData",
    "url": "https://exifdata.com"
   },
   {
    "cat": "osint_photo",
-   "desc": "Image forensics; photo analysis, web.",
+   "desc": "Image forensics tool: error level analysis and metadata checks to spot edited or manipulated photos.",
    "id": "it_1794698831724161817",
    "name": "FotoForensics",
    "url": "https://fotoforensics.com"
@@ -17150,14 +17150,14 @@
   },
   {
    "cat": "life_md",
-   "desc": "Moldova news portal; news and articles, web.",
+   "desc": "Moldovan news portal with daily news, articles, interviews and classifieds, one of the most read sites in the country.",
    "id": "it_1794698839498295349",
    "name": "Point.md",
    "url": "https://point.md"
   },
   {
    "cat": "life_md",
-   "desc": "Moldova news and information; web.",
+   "desc": "Information portal about Moldova: news, culture, travel and practical guides for visitors and locals.",
    "id": "it_1794698839498295350",
    "name": "Moldova.org",
    "url": "https://www.moldova.org"
@@ -17199,14 +17199,14 @@
   },
   {
    "cat": "ai_avatar",
-   "desc": "AI video generator; Colossyan Creator, web.",
+   "desc": "AI video generator with realistic actors and avatars: turn a script into a presenter video in dozens of languages.",
    "id": "it_1794698839498295356",
    "name": "Colossyan",
    "url": "https://www.colossyan.com"
   },
   {
    "cat": "ai_avatar",
-   "desc": "AI video creation with 2,000+ voices; web.",
+   "desc": "Turns text, scripts or blog posts into videos with 2000+ AI voices in 80+ languages, no camera or editing needed.",
    "id": "it_1794698839498295357",
    "name": "Fliki",
    "url": "https://fliki.ai"
@@ -17297,7 +17297,7 @@
   },
   {
    "cat": "media_comp",
-   "desc": "Online image resizer; resize images, web.",
+   "desc": "Online image resizer: crop and scale photos for social networks and websites directly in the browser.",
    "id": "it_1794698839498295370",
    "name": "ResizeImage",
    "url": "https://resize-image.net"
@@ -17374,7 +17374,7 @@
   },
   {
    "cat": "net_traffic",
-   "desc": "VPN service; privacy VPN, subscription.",
+   "desc": "Privacy VPN with open-source clients: encrypted traffic, servers in many countries, port forwarding and independent audits.",
    "id": "it_1794698839498295381",
    "name": "Private Internet Access",
    "url": "https://www.privateinternetaccess.com"
@@ -17416,14 +17416,14 @@
   },
   {
    "cat": "dev_edit",
-   "desc": "Neovim; Vim-based code editor, CLI.",
+   "desc": "Hyperextensible Vim-based text editor: modal editing, Lua configuration, built-in LSP and Treesitter support.",
    "id": "it_1794698839498295387",
    "name": "Neovim",
    "url": "https://neovim.io"
   },
   {
    "cat": "dev_edit",
-   "desc": "GNOME text editor; desktop editor for Linux.",
+   "desc": "GNOME text editor for Linux: simple GUI editor with syntax highlighting and plugin support for everyday editing.",
    "id": "it_1794698839498295388",
    "name": "Gedit",
    "url": "https://wiki.gnome.org/Apps/Gedit"
@@ -17465,14 +17465,14 @@
   },
   {
    "cat": "dev_tools",
-   "desc": "GitHub CLI; GitHub from the command line.",
+   "desc": "GitHub CLI: work with issues, pull requests, releases and Actions from the terminal, with scripting support.",
    "id": "it_1794698839498295394",
    "name": "GitHub CLI",
    "url": "https://cli.github.com"
   },
   {
    "cat": "infra_vps_rent",
-   "desc": "VPS cloud provider; cloud servers, web.",
+   "desc": "Cloud VPS provider with configurable CPU, RAM and disk: managed servers in multiple data centres with hourly billing.",
    "id": "it_1794698839498295395",
    "name": "Kamatera",
    "url": "https://www.kamatera.com"
@@ -17528,7 +17528,7 @@
   },
   {
    "cat": "games_srv",
-   "desc": "Game server management panel; GitHub repo.",
+   "desc": "Open-source game server management panel for Minecraft, Source and other games, aimed at small networks and self-hosting.",
    "id": "it_1794698839498295403",
    "name": "PufferPanel",
    "url": "https://github.com/pufferpanel/pufferpanel"
@@ -17542,7 +17542,7 @@
   },
   {
    "cat": "chat_clients",
-   "desc": "IRCCloud; IRC client, web and app.",
+   "desc": "Modern IRC client with a cloud bouncer: stays connected while you are offline, with web and mobile apps and notifications.",
    "id": "it_1794698839498295405",
    "name": "IRCCloud",
    "url": "https://www.irccloud.com"
@@ -17570,7 +17570,7 @@
   },
   {
    "cat": "games_lib",
-   "desc": "Video game database; game data and API, web.",
+   "desc": "Video game database and API: covers, release data, genres, platforms and ratings for building game catalogues.",
    "id": "it_1794698839498295409",
    "name": "IGDB",
    "url": "https://www.igdb.com"
@@ -17626,14 +17626,14 @@
   },
   {
    "cat": "biz_shop",
-   "desc": "Website builder for businesses; web.",
+   "desc": "Website builder with hosting, domains, business tools and marketing built in, aimed at small businesses and creators.",
    "id": "it_1794698839498295417",
    "name": "Wix",
    "url": "https://www.wix.com"
   },
   {
    "cat": "biz_shop",
-   "desc": "Website builder; create websites, web.",
+   "desc": "Website builder with designer templates, an AI site generator, ecommerce and blogging for portfolios and businesses.",
    "id": "it_1794698839498295418",
    "name": "Squarespace",
    "url": "https://www.squarespace.com"
@@ -17654,14 +17654,14 @@
   },
   {
    "cat": "dev_edit",
-   "desc": "nano text editor; CLI editor.",
+   "desc": "Small terminal text editor with syntax highlighting, search, undo and spell checking, preinstalled on most Linux systems.",
    "id": "it_1794698839498295421",
    "name": "GNU nano",
    "url": "https://www.nano-editor.org"
   },
   {
    "cat": "media_comp",
-   "desc": "File converter; online file conversion, web.",
+   "desc": "Online file converter for 300+ formats covering documents, images, audio, video, archives and ebooks.",
    "id": "it_1794698839498295422",
    "name": "Convertio",
    "url": "https://convertio.co"
@@ -17675,7 +17675,7 @@
   },
   {
    "cat": "life_sport",
-   "desc": "Free workout videos; fitness routines, web.",
+   "desc": "Free full-length home workout videos and progressive training programmes for every level, no equipment required.",
    "id": "it_1794698839498295424",
    "name": "FitnessBlender",
    "url": "https://www.fitnessblender.com"
@@ -17731,7 +17731,7 @@
   },
   {
    "cat": "media_img",
-   "desc": "Free stock images, vectors and music; web.",
+   "desc": "Free stock photos, illustrations, vectors and video clips with a permissive licence, plus a public API for developers.",
    "id": "it_1794698839498295432",
    "name": "Pixabay",
    "url": "https://pixabay.com"
@@ -17745,14 +17745,14 @@
   },
   {
    "cat": "chat_mail",
-   "desc": "Email service; web mail, Google account.",
+   "desc": "Google's email service with 15GB shared storage, powerful search, filters, labels and integrations with the Google account.",
    "id": "it_1794698839498295434",
    "name": "Gmail",
    "url": "https://www.google.com/gmail/"
   },
   {
    "cat": "chat_mail",
-   "desc": "Outlook email; web mail, Microsoft account.",
+   "desc": "Microsoft's webmail and calendar with a shared inbox, aliases, rules and Office integration.",
    "id": "it_1794698839498295435",
    "name": "Outlook.com",
    "url": "https://outlook.live.com"
@@ -17766,7 +17766,7 @@
   },
   {
    "cat": "design_icons",
-   "desc": "Lucide; clean consistent icon set, web.",
+   "desc": "Consistent open-source icon set with 1600+ clean SVG icons, available for React, Vue, Svelte and as web fonts.",
    "id": "it_1794698839498295437",
    "name": "Lucide",
    "url": "https://lucide.dev"
@@ -17780,14 +17780,14 @@
   },
   {
    "cat": "design_icons",
-   "desc": "Bootstrap Icons; free icon toolkit, web.",
+   "desc": "Official Bootstrap icon library: free, high quality SVG icons that work with any framework, with an npm package.",
    "id": "it_1794698839498295439",
    "name": "Bootstrap Icons",
    "url": "https://icons.getbootstrap.com"
   },
   {
    "cat": "design_icons",
-   "desc": "Font Awesome; icon toolkit, web.",
+   "desc": "The internet's icon library: thousands of icons and styles, with a free tier, kits and frameworks support.",
    "id": "it_1794698839498295440",
    "name": "Font Awesome",
    "url": "https://fontawesome.com"
@@ -17808,7 +17808,7 @@
   },
   {
    "cat": "games_mods",
-   "desc": "Game mods platform; mods and addons, web.",
+   "desc": "Mod platform for Minecraft, Skyrim, Sims and other games: browse, install and update mods and modpacks.",
    "id": "it_1794698839498295443",
    "name": "CurseForge",
    "url": "https://www.curseforge.com"

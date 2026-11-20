@@ -24,9 +24,9 @@
 - [Landbot](https://landbot.io) - AI agent and chatbot builder for WhatsApp and web; web platform.
 - [ManyChat](https://manychat.com) - Chatbot builder for WhatsApp, Instagram and Messenger; web platform.
 - [OpenWA](https://github.com/rmyndharis/OpenWA) - Free self-hosted WhatsApp API gateway: deploy on your own server for full WhatsApp control without paid services or vendor lock-in.
-- [Rasa](https://rasa.com) - AI agent platform for product teams; web.
+- [Rasa](https://rasa.com) - Open-source framework for conversational AI: train NLU models, define dialogue flows and deploy assistants on your own infrastructure.
 - [tiktok to youtube bot](https://github.com/Magerko/tiktok-to-youtube-bot) - Telegram bot that watches specified TikTok accounts and, when new videos appear, can automatically repost them to YouTube
-- [Wiso Tracker](https://t.co/xxB3ElFC6Q) - crypto wallet tracker
+- [Wiso Tracker](https://t.co/xxB3ElFC6Q) - Telegram bot that tracks crypto wallets and tokens, sending alerts about transactions and price moves.
 ↑ [back to top](#)
 
 ## Clients
@@ -37,7 +37,7 @@
 - [Google Chat](https://www.google.com/chat) - Team messaging; Google Workspace chat, app and web.
 - [Google Meet](https://meet.google.com) - Video conferencing; online meetings, Google Workspace.
 - [Inbox Zero](https://github.com/elie222/inbox-zero) - Open-source AI email assistant: auto-drafts replies in your style, bulk archive and unsubscribe, cold-email blocker, analytics and hourly digest; self-host with Docker.
-- [IRCCloud](https://www.irccloud.com) - IRCCloud; IRC client, web and app.
+- [IRCCloud](https://www.irccloud.com) - Modern IRC client with a cloud bouncer: stays connected while you are offline, with web and mobile apps and notifications.
 - [Jami](https://jami.net) - Private and secure messenger; peer-to-peer, app.
 - [Jitsi](https://jitsi.org) - Free video conferencing; open-source meetings, web and app.
 - [Legcord](https://github.com/legcord/legcord) - Modder's Discord client: plugins, themes, privacy
@@ -47,11 +47,11 @@
 - [Skype](https://www.skype.com) - Free online meetings and video calls; app and web.
 - [Slack](https://slack.com) - Team chat and productivity platform; workspace messaging, app.
 - [Superhuman](https://superhuman.com/) - Fast email client with AI features for inbox and calendar management.
-- [Telegram](https://telegram.org) - Messenger; encrypted chats, app and web.
+- [Telegram](https://telegram.org) - Cloud messenger with bots, channels, secret chats and a full API, plus desktop and web clients.
 - [Vencord](https://vencord.dev/) - a Discord client with cool design and features
-- [Viber](https://www.viber.com) - Messaging and calls; app and web.
+- [Viber](https://www.viber.com) - Messaging and calling app with end-to-end encrypted chats, group calls and desktop clients for staying in touch.
 - [WeChat](https://www.wechat.com) - Messaging, calls and services; app, over 1 billion users.
-- [WhatsApp](https://www.whatsapp.com) - Encrypted messaging; app and web.
+- [WhatsApp](https://www.whatsapp.com) - End-to-end encrypted messenger and calling app for mobile, desktop and web with groups and media sharing.
 - [xMatrix](https://github.com/LambdaLabsHQ/xmatrix) - Group chat for humans and coding agents: mention @claude/@codex etc and the agent starts on your machine in your repo; web, desktop, mobile apps + Rust CLI; FSL-1.1-ALv2.
 - [Zoom](https://zoom.us) - Video conferencing platform; meetings and calls, app and web.
 ↑ [back to top](#)
@@ -71,7 +71,7 @@
 
 ## Messengers
 - [Beeper](https://www.beeper.com) - Universal chat app that unifies WhatsApp, Telegram, Signal, Slack and others in one inbox.
-- [BitChat](https://bitchat.free/) - offline messaging
+- [BitChat](https://bitchat.free/) - Offline mesh messenger that works over Bluetooth between nearby devices with no internet, accounts or phone numbers.
 - [Element](https://element.io) - Matrix client and collaboration suite for encrypted messaging, calls and rooms.
 - [Matrix](https://matrix.org/) - Open protocol for secure decentralised real-time communication: federated chat, bridges to other networks and self-hostable homeservers.
 - [Mattermost](https://mattermost.com/) - Open-source messenger for teams: a Slack alternative, channels, CI/CD integrations, self-host.
@@ -85,14 +85,14 @@
 ## Temporary Email
 - [Boomlify](https://boomlify.com/ru/gmail-temp-mail) - A pack of temporary Gmail addresses for mass registrations
 - [Botmail](https://botmail.pro/) - Email service for AI agents: agent claims an address via POST /v1/claim, owner approves, then send/receive/reply over MCP, REST API or CLI (npx botmail); spam checks; SaaS, free tier.
-- [BurnMail](https://burnermail.io/) - Disposable emails for sign-ups without spam
+- [BurnMail](https://burnermail.io/) - Disposable burner email addresses created in one click, with a browser extension and forwarding, to keep your real inbox clean.
 - [Cloudflare Temp Email](https://github.com/dreamhunter2333/cloudflare_temp_email) - Temporary email on Cloudflare workers: your own domains, receiving emails, API, free self-host.
-- [Gmail](https://www.google.com/gmail/) - Email service; web mail, Google account.
-- [Mail Ticking](https://www.mailticking.com/) - temporary gmail
+- [Gmail](https://www.google.com/gmail/) - Google's email service with 15GB shared storage, powerful search, filters, labels and integrations with the Google account.
+- [Mail Ticking](https://www.mailticking.com/) - Temporary email and disposable Gmail addresses generated without registration, for signups that should not see your inbox.
 - [Mailspring](https://www.getmailspring.com) - Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.
-- [Outlook.com](https://outlook.live.com) - Outlook email; web mail, Microsoft account.
+- [Outlook.com](https://outlook.live.com) - Microsoft's webmail and calendar with a shared inbox, aliases, rules and Office integration.
 - [Proton](https://proton.me/) - Encrypted email, calendar, drive and VPN suite from Switzerland with end-to-end encryption and no ad tracking.
-- [Temp Mail](https://temp-mail.org/en/) - temporary email for receiving SMS
+- [Temp Mail](https://temp-mail.org/en/) - Disposable email inbox: get a temporary address, receive mail instantly and skip spam when testing signups or downloads.
 - [Thunderbird](https://www.thunderbird.net) - Free open-source email, calendar and news client for Windows, macOS and Linux.
 - [Tutanota](https://tutanota.com) - Secure email, calendar and contacts; encrypted, web.
 ↑ [back to top](#)
@@ -104,7 +104,7 @@
 - [Google Voice](https://voice.google.com) - Google VoIP service; phone number, calls and SMS, Google account.
 - [Grizzly SMS](https://grizzlysms.com) - Virtual phone numbers for SMS reception; web shop.
 - [Hushed](https://hushed.com) - Temporary and second phone numbers; app for calls and texting.
-- [OnlineSim](https://onlinesim.io/v2/numbers/) - online SMS service
+- [OnlineSim](https://onlinesim.io/v2/numbers/) - Virtual phone numbers from many countries to receive SMS for account verification and testing without a physical SIM.
 - [SMS-Activate](https://sms-activate.guru) - SMS activation service; virtual numbers for account verification.
 - [SMS-Man](https://sms-man.com) - SMS verification service; virtual numbers for OTP, web.
 - [SMSPool](https://sms-pool.net) - SMS verification pool; virtual numbers for verification codes.

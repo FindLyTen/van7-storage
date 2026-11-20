@@ -76,7 +76,7 @@
 - [Archive.org](https://archive.org) - Internet archive: a time machine for billions of pages
 - [Common Crawl](https://commoncrawl.org/) - Petabytes of crawled web pages for analysis and datasets
 - [GDELT Project](https://www.gdeltproject.org/) - Global database of events from world news in real time
-- [Open Alex](https://openalex.org/) - Open index of scholarly works and citations
+- [Open Alex](https://openalex.org/) - Open index of scholarly works: search half a billion papers with authors, institutions, citations and topics, free API.
 - [Our World in Data](https://ourworldindata.org/) - Interactive charts of data on the world's global problems
 ↑ [back to top](#)
 
@@ -102,13 +102,13 @@
 - [Anki](https://apps.ankiweb.net/) - Spaced-repetition flashcard program that schedules reviews so you remember more with less study time; shared decks and sync.
 - [Booklist](https://basecase.vc/booklist) - more than 11 thousand books that are most often recommended around the world
 - [Gutenberg](https://gutenberg.org) - 70,000+ freely available books, including Russian ones
-- [LibGen](https://libgen.is) - Shadow library: books, articles, magazines
+- [LibGen](https://libgen.is) - Shadow library with millions of books, comics and scientific articles available for direct download in several formats.
 - [Logseq](https://logseq.com/) - Local knowledge base with an outliner structure and backlinks (an analog of Roam/later Obsidian). Markdown files, graphs, daily notes, plugins.
 - [Open Library](https://openlibrary.org) - Internet Archive project to catalogue every book, with borrowing and an open API.
-- [OpenCulture](https://openculture.com) - University lectures
+- [OpenCulture](https://openculture.com) - Directory of free educational media: online courses, audiobooks, textbooks, language lessons and films from universities and archives.
 - [OpenStax](https://openstax.org) - Free open textbooks; college and school textbooks, web.
 - [Readwise](https://readwise.io/) - Resurfaces your highlights and annotations from books, articles and podcasts, with daily review and export to your note tools.
-- [Sci Hub](https://sci-hub.se) - scientific publications
+- [Sci Hub](https://sci-hub.se) - Free access to scientific papers: paste a DOI, URL or title and read the full text of paywalled articles.
 - [Smithsonian](https://www.si.edu/) - encyclopedias, exhibitions and 5 million educational resources of the Smithsonian Institution
 - [Wikisource](https://wikisource.org) - Free library of source texts transcribed and maintained by volunteers.
 ↑ [back to top](#)
@@ -139,7 +139,7 @@
 - [statsmodels](https://www.statsmodels.org/stable/index.html) - Python statistics library: regressions, time series (ARIMA), hypothesis tests, econometrics.
 - [TimesFM](https://github.com/google-research/timesfm) - Google model for time series forecasting (timeseries)
 - [W3Schools](https://www.w3schools.com/) - Web development tutorials with try-it-yourself editors for HTML, CSS, JS, SQL, Python; free with paid certificates.
-- [Wikipedia](https://www.wikipedia.org) - Free encyclopedia; wiki articles, web.
+- [Wikipedia](https://www.wikipedia.org) - Free online encyclopedia with millions of articles written and edited by volunteers, available in hundreds of languages.
 - [Zotero](https://www.zotero.org/) - Free reference manager: collect, organise, cite and share research sources, with browser connectors and Word/LaTeX integration.
 ↑ [back to top](#)
 

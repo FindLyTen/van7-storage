@@ -24,7 +24,7 @@
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Community MCP plugin to control Blender 3D with any LLM: modeling, materials, assets, AI model generation. Not affiliated with Blender Foundation.
 - [Pacdora](https://www.pacdora.com/) - design of covers for packages, bottles, packaging, etc.
 - [Sand3D](https://sandflow.ai/sand3d/) - 3D library of 100K open-source objects written as code (Sand3D); dataset on Hugging Face, GitHub library, meshes for Blender, three.js and glTF.
-- [Spline Design](https://spline.design/) - A set of 3D designs
+- [Spline Design](https://spline.design/) - Browser-based 3D design tool: model, animate and texture scenes with real-time collaboration and AI agents, then export for the web.
 - [three.js](https://github.com/mrdoob/three.js) - JavaScript 3D library for WebGL/WebGPU rendering, supporting AR/VR, canvas, SVG, and WebAudio in browsers.
 - [TRELLIS](https://github.com/microsoft/TRELLIS) - Microsoft's model and code for generating 3D assets from text or images.
 ↑ [back to top](#)
@@ -32,7 +32,7 @@
 ## Animations
 - [60fps Design](https://60fps.design/) - Collection of sites with smooth 60fps animations: examples of award-winning motion, scroll and hover effect patterns.
 - [Amicro](https://github.com/Subhan-code/Amicro--Micro-transitions-) - A collection of premium React micro-interactions: transitions and card components on Motion. Installed via CLI (npx add) as in shadcn.
-- [Anime.js](https://animejs.com/) - Lightweight JS animation library for the web
+- [Anime.js](https://animejs.com/) - Lightweight JavaScript animation library: timelines, easing and SVG morphing for web interfaces with a small footprint.
 - [DesignBookmark Motion](https://designbookmark.com/motion) - Gallery of animated UI components, each with a copyable prompt for AI coding agents; web.
 - [GSAP UI](https://gsap.com/ui/) - GSAP UI animation plugins for web interfaces including Flip, Draggable and SplitText
 - [Jitter](https://jitter.video/) - Web based collaborative motion design tool with AI generated animations
@@ -44,50 +44,50 @@
 - [MotionIn Design](https://motionin.design) - Premium physics-based interactive web sections: cursor-responsive hero, portfolio and product showcase layouts with copy-paste prompts for AI builders; free and paid.
 - [OriginKit](https://www.originkit.dev/) - free library of ready-made animated elements for websites
 - [Rive](https://rive.app/) - Real time 2D and 3D design and animation engine with editor, CLI and open source runtimes
-- [Transition Dev](https://transitions.dev) - beautiful animations and motion for websites
-- [UIBall](https://uiball.com/ldrs/) - loading animations, etc.
+- [Transition Dev](https://transitions.dev) - Collection of essential UI transitions for web apps, ready to copy or apply through a coding agent skill.
+- [UIBall](https://uiball.com/ldrs/) - Free open-source loading animations as copy-paste HTML or drop-in web components, compatible with any modern framework.
 ↑ [back to top](#)
 
 ## Fonts
 - [1001Fonts](https://www.1001fonts.com) - Free font downloads; curated font library since 2001.
 - [Adobe Fonts](https://fonts.adobe.com) - Adobe font library; web and desktop fonts, subscription.
-- [CDNFonts](https://fonts.cdnfonts.com) - Free font downloads; web font library.
+- [CDNFonts](https://fonts.cdnfonts.com) - Free web font library with ready CDN links: browse fonts, copy the CSS and use them straight in a page.
 - [DaFont](https://www.dafont.com) - Fonts to download; categorized free fonts, web.
-- [Font Library](https://fontlibrary.org) - Font library; free and open fonts, web.
+- [Font Library](https://fontlibrary.org) - Library of free and open licensed fonts to download and use in web and print projects.
 - [FontMeme](https://fontmeme.com) - Fonts and typography resource; text effects and font generator.
-- [FontsArena](https://fontsarena.com) - Font archive and downloads; free fonts, web.
+- [FontsArena](https://fontsarena.com) - Free font collection with open-source alternatives to popular commercial typefaces and research articles about them.
 - [Fontsource](https://fontsource.org) - Self-hostable open-source fonts packaged as npm and CDN imports.
-- [FontSpace](https://www.fontspace.com) - Free fonts; 170,000 fonts to download, web.
+- [FontSpace](https://www.fontspace.com) - Free font archive with 170,000+ typefaces, licence filters, previews and direct downloads for designers.
 - [Fontsquirrel](https://www.fontsquirrel.com) - Free fonts; quality free and commercial fonts, web.
-- [FontsShare](https://www.fontshare.com/) - quality fonts
+- [FontsShare](https://www.fontshare.com/) - Free font library from Indian Type Foundry: quality display and text typefaces with a licence that allows commercial use.
 - [Google Fonts](https://fonts.google.com) - Library of open-source fonts with a CSS API and downloadable font families.
 - [MyFonts](https://www.myfonts.com) - Font marketplace; buy and download fonts, web.
 - [Typewolf](https://www.typewolf.com) - Typography recommendations; font examples in use, web.
-- [Uncut.wtf](https://uncut.wtf/) - fonts for websites
+- [Uncut.wtf](https://uncut.wtf/) - Free display and text fonts for websites, aimed at studios and designers looking for distinctive typefaces.
 ↑ [back to top](#)
 
 ## Icons
 - [Aria Icons](https://icons.leularia.com/) - Search engine for 400k+ icons from dozens of libraries (Line/Filled/Animated): stroke/color/size customization, SVG export, MCP server, favorites.
-- [Bootstrap Icons](https://icons.getbootstrap.com) - Bootstrap Icons; free icon toolkit, web.
+- [Bootstrap Icons](https://icons.getbootstrap.com) - Official Bootstrap icon library: free, high quality SVG icons that work with any framework, with an npm package.
 - [Developer Icons](https://github.com/xandemon/developer-icons) - A set of brand/technology icons for dev projects and landing pages (React package).
 - [DiceBear](https://www.dicebear.com/) - An avatar generator: hundreds of styles, API and local use, HTTP + libraries.
 - [Feather Icons](https://feathericons.com) - Minimal vector icons; open-source icon set, web.
-- [Font Awesome](https://fontawesome.com) - Font Awesome; icon toolkit, web.
+- [Font Awesome](https://fontawesome.com) - The internet's icon library: thousands of icons and styles, with a free tier, kits and frameworks support.
 - [Heroicons Animated](https://www.heroicons-animated.com/) - Animated Heroicons by Steve Schoger: CSS/Lottie animations for the classic icons of the Tailwind ecosystem.
-- [Huge Icons](https://hugeicons.com/) - a big icon pack
-- [Its Hover](https://www.itshover.com/icons) - animated icons
+- [Huge Icons](https://hugeicons.com/) - Large icon library with 60,000+ icons across 10 styles and 59 categories, available as packages for designers and developers.
+- [Its Hover](https://www.itshover.com/icons) - Library of 263 animated React icons built with Motion: preview hover animations, search by keyword and install with the shadcn CLI.
 - [Kitbitz](https://kitbitz.art/) - A library of 2000+ free hand-drawn illustrations for websites and presentations.
-- [Lucide](https://lucide.dev) - Lucide; clean consistent icon set, web.
+- [Lucide](https://lucide.dev) - Consistent open-source icon set with 1600+ clean SVG icons, available for React, Vue, Svelte and as web fonts.
 - [Moving Icons](https://www.movingicons.dev/) - Library of animated icons: 1400+ icons with Lottie/SVG/RIV animations, search by style, drag into Figma.
 - [Rune Icons](https://github.com/Nexvyn/runeicons) - 900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.
-- [Tabler Icons](https://tabler.io/icons) - 5000+ SVG icons in a consistent style, free
+- [Tabler Icons](https://tabler.io/icons) - Free open-source SVG icon set with 6500+ icons: adjustable size, colour and stroke, packaged for React, Vue, Figma and more.
 ↑ [back to top](#)
 
 ## Maps
 - [Google Maps Platform](https://mapsplatform.google.com/) - Google APIs and SDKs for maps, routing, places, geocoding, and geospatial analytics.
 - [Leaflet](https://leafletjs.com) - Lightweight open-source JavaScript library for interactive maps.
 - [Mapbox](https://www.mapbox.com) - Mapping platform with vector tiles, geocoding, directions and static map APIs.
-- [Mapcn](https://www.mapcn.dev/) - Beautiful stylish maps
+- [Mapcn](https://www.mapcn.dev/) - Map components built on MapLibre GL and styled with Tailwind CSS, compatible with shadcn/ui and easy to theme.
 - [MapLibre](https://maplibre.org) - Open-source fork of Mapbox GL for rendering vector maps in web and mobile apps.
 - [OpenFreeMap](https://openfreemap.org/) - Free maps for the web with no limits or API keys: open-source stack, your own hosting or their CDN, MapLibre styles. A Mapbox alternative.
 - [Terrascope](https://github.com/a-shygun/Terrascope) - Interactive world map for the terminal: countries, place names, live aircraft, city weather, radar overlay, earthquakes and day/night bands; Python curses with Unicode Braille; pip or brew.
@@ -123,14 +123,14 @@
 ## UI Libraries
 - [A2UI](https://github.com/a2ui-project/a2ui) - Open standard letting agents generate rich user interfaces: agent sends declarative JSON describing UI intent, client renders with native Flutter, Angular or Lit components; Apache-2.0.
 - [Astryx](https://github.com/meta/astryx) - Meta's open-source design system, fully customizable and built agent-ready: components and tokens an AI agent can understand and apply consistently.
-- [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools) - 400+ of the best design tools in one list
+- [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools) - Curated list of 400+ design tools and plugins for UI, graphics, prototyping, testing and handoff.
 - [Base44](https://base44.com/) - No-code AI platform that turns prompts into working web apps and websites.
 - [Bubble](https://bubble.io) - No-code AI app builder for creating web applications without writing code.
 - [Builder.io](https://www.builder.io) - Visual Copilot AI tool for converting designs to production code.
 - [CTA Gallery](https://www.cta.gallery/) - A gallery of working CTA elements and sections for website conversion
-- [Daisy UI](https://daisyui.com/?lang=en) - Popular components on top of Tailwind CSS
+- [Daisy UI](https://daisyui.com/?lang=en) - Tailwind CSS component library with semantic class names, built-in themes and ready UI blocks for fast layouts.
 - [dembrandt](https://github.com/dembrandt/dembrandt) - You give it a link to any site, and within seconds the program "takes apart" its design into components (colors, fonts, spacing, logo) and outputs it all as ready-made values you can use in your own project.
-- [Design Spells](https://designspells.com/) - design templates
+- [Design Spells](https://designspells.com/) - Gallery of delightful micro-interactions and design details from real products, collected for UI inspiration.
 - [Design Systems One](https://www.designsystems.one/) - Catalog of company design systems: patterns, tokens, components — references for your own UI.
 - [DESIGN.md](https://github.com/google-labs-code/design.md) - Format specification from Google Labs for describing a visual identity to coding agents, giving them a persistent structured understanding of a design system.
 - [Ecomm Design](https://ecomm.design/) - Gallery of real e-commerce sites: hundreds of examples of product cards, checkouts, landing pages with category filters. Reference for store design.
@@ -140,23 +140,23 @@
 - [Game UI Database](https://www.gameuidatabase.com/index.php) - Reference gallery of 79000+ game UI screenshots and videos for UI and UX designers
 - [GradientDeck UI](https://ui.gradientdeck.com/) - Design references from real websites: colors, typography, spacing, components and rules your AI agent can follow. Built for Claude Code, Codex and Cursor.
 - [Inkscape](https://inkscape.org) - Vector graphics editor; open-source SVG editor, desktop.
-- [Kokonut UI](https://kokonutui.com/) - Copy-paste UI components for React
-- [Lazyweb](https://www.lazyweb.com/) - research of modern designs and copying them
+- [Kokonut UI](https://kokonutui.com/) - Free open-source React component library for AI apps, built with Tailwind, Motion and shadcn/ui, installed per component.
+- [Lazyweb](https://www.lazyweb.com/) - Design research library: browse real product interfaces and patterns by element to copy proven layouts into your own work.
 - [Liquid Glass Design](https://liquidglassdesign.com/) - Resource on “liquid glass” style design (Apple's glassmorphism 2.0): collection of CSS effects, examples, tools for iOS 26 style.
 - [Magic MCP](https://github.com/21st-dev/magic-mcp) - MCP server that puts v0-style UI generation inside Cursor, Claude Code or Windsurf: search 10000+ React/Tailwind components, generate UI and publish your own.
 - [Magic UI](https://github.com/magicuidesign/magicui) - UI library for design engineers: animated components and effects you copy and paste into React and Tailwind apps; free and open source.
-- [MagicUI Design](https://magicui.design/) - 150+ animated components for React
+- [MagicUI Design](https://magicui.design/) - Animated React components and page templates for landing pages, built on Tailwind CSS and Motion.
 - [MotionSites Claude Skill](https://github.com/Motionsites-AI/claude-skill) - Free Claude skill from MotionSites that makes the agent build award-level, cinematic landing pages with motion instead of generic AI layouts.
 - [Penpot](https://penpot.app/) - Open-source design platform for UI/UX: prototypes, design systems, works in the browser, self-host — a Figma alternative.
 - [QuickLiquid](https://github.com/amarnath3003/quickLiquid) - Apple-style liquid glass for React/vanilla JS: SVG background refraction, rim-lighting, chromatic dispersion, spring gestures, droplet merging. Map caching, CSS fallback for non-Chromium.
 - [React Bits](https://github.com/DavidHDev/react-bits) - extensive collection of animated, interactive and fully customizable React components designed for creating memorable websites
-- [RetroUI](https://retroui.dev/) - Retro-style UI components for the web
+- [RetroUI](https://retroui.dev/) - Retro and neubrutalism UI component library for React and Next.js: components, blocks, templates and themes.
 - [Sketch](https://www.sketch.com) - Vector design tool for macOS; UI design and prototyping, app.
 - [Skiper UI](https://skiper-ui.com/) - a library of free UI components for React and Next.js
-- [SmoothUI](https://smoothui.dev/) - Modern smooth UI components
-- [StoryTale](https://storytale.io/browse) - design assets
-- [TweakCN](https://tweakcn.com/) - Theme and CSS customization for Claude Code
-- [UI Unlumen](https://ui.unlumen.com/) - Minimalist UI components
+- [SmoothUI](https://smoothui.dev/) - Animated React components with smooth Motion transitions, drop-in compatible with shadcn/ui and Tailwind CSS.
+- [StoryTale](https://storytale.io/browse) - Subscription library of web design assets: illustrations, 3D scenes and UI kits updated every week.
+- [TweakCN](https://tweakcn.com/) - Theme editor for shadcn/ui: tweak design tokens visually, preview components and copy the CSS for Tailwind v4 projects.
+- [UI Unlumen](https://ui.unlumen.com/) - Registry of minimalist React components built with TypeScript, Tailwind and Motion, installable with the shadcn CLI.
 - [Uizard](https://uizard.io) - AI UI design tool; wireframes and prototypes from text, web.
 - [Universe IO](https://uiverse.io/) - A library of open-source UI components: buttons, cards, toggles
 - [v0](https://v0.dev) - AI web app builder by Vercel that generates React code from prompts.

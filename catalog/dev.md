@@ -22,7 +22,7 @@
 - [Fiddler](https://www.telerik.com/fiddler) - Telerik HTTP debugging proxy: capture, inspect and replay traffic; free classic edition plus paid Pro.
 - [Insomnia](https://insomnia.rest/) - Desktop REST and GraphQL API client by Kong with environments and code generation; free tier plus paid.
 - [Postman](https://www.postman.com/) - API platform: request builder, collections, automated testing, mock servers; free tier plus paid plans.
-- [Public APIS](https://github.com/public-apis/public-apis) - The most complete catalog of public APIs
+- [Public APIS](https://github.com/public-apis/public-apis) - Collective list of free public APIs across dozens of categories, with auth and HTTPS flags for each entry.
 - [RapidAPI](https://rapidapi.com/) - API marketplace to discover, test and subscribe to thousands of APIs from one account; freemium.
 - [Swagger](https://swagger.io/) - OpenAPI toolset: spec editor, codegen, UI documentation for REST APIs; free open-source tools plus paid hub.
 ↑ [back to top](#)
@@ -51,7 +51,7 @@
 - [Apache JMeter](https://jmeter.apache.org) - Apache load testing tool for web, API and database performance tests with GUI and CLI modes.
 - [ArcticDB](https://github.com/man-group/ArcticDB) - High-performance serverless DataFrame database for the Python data science ecosystem.
 - [asdf](https://asdf-vm.com) - Version manager for runtimes; CLI tool, many languages.
-- [Auth.js](https://authjs.dev) - Authentication library for web frameworks.
+- [Auth.js](https://authjs.dev) - Authentication library for web frameworks: OAuth providers, sessions, JWT and database adapters for Next.js and others.
 - [AWS Emulator](https://github.com/aws/aws-emulator) - Local emulator of AWS APIs for offline development and testing without calling AWS.
 - [Bazel](https://bazel.build) - Google's open-source build and test system for large multi-language monorepos with caching.
 - [Better-T-Stack](https://www.better-t-stack.dev/) - CLI for scaffolding end-to-end type-safe TypeScript projects with best practices and customizable stacks.
@@ -70,14 +70,14 @@
 - [Dependabot](https://docs.github.com/en/code-security/dependabot) - GitHub's dependency update and security alert service that opens automated pull requests.
 - [direnv](https://direnv.net) - Environment variable switcher per directory; shell tool.
 - [Docusaurus](https://docusaurus.io) - React-based documentation site generator with versioning, search and i18n.
-- [Drizzle ORM](https://drizzle.team) - TypeScript ORM for SQL databases.
+- [Drizzle ORM](https://drizzle.team) - TypeScript ORM for SQL databases with a SQL-like query builder, migrations and zero dependencies at runtime.
 - [dsh-go-usage](https://github.com/shsr07/dsh-go-usage) - dsh-go-usage: DeepSeek Harness web plugin showing OpenCode GO subscription usage (rolling, weekly, monthly) as a corner widget. MIT.
 - [E2B](https://e2b.dev/) - Isolated cloud machines for AI agents to run code, browse, and use tools.
 - [ESLint](https://eslint.org) - Pluggable linter for JavaScript and TypeScript with configurable rules and autofix.
 - [Firecracker](https://firecracker-microvm.github.io/) - Open-source microVM virtualization (KVM) for secure, fast serverless workloads; underlies AWS Lambda microVMs. Apache 2.0.
 - [Forgejo](https://forgejo.org) - Git forge; self-hosted Git hosting, open source.
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) - List of free software development services and cloud tiers.
-- [GitHub CLI](https://cli.github.com) - GitHub CLI; GitHub from the command line.
+- [GitHub CLI](https://cli.github.com) - GitHub CLI: work with issues, pull requests, releases and Actions from the terminal, with scripting support.
 - [GitKraken](https://www.gitkraken.com) - Git client for desktop; Git GUI, cross-platform.
 - [GitLab CI/CD](https://docs.gitlab.com/ci/) - GitLab's built-in pipelines: YAML jobs, runners, environments and deployment controls.
 - [GitLens](https://www.gitlens.com) - Git extension for VS Code; blame, history, file explorer, web.
@@ -110,7 +110,7 @@
 - [Poetry](https://python-poetry.org) - Python dependency management and packaging tool with lock files and virtualenv handling.
 - [pre-commit](https://pre-commit.com) - Framework for managing and running git hooks defined in a YAML config.
 - [Prettier](https://prettier.io) - Opinionated code formatter for JavaScript, TypeScript, CSS, Markdown and more.
-- [Prisma](https://www.prisma.io) - TypeScript and Node.js ORM for databases.
+- [Prisma](https://www.prisma.io) - TypeScript ORM for Node.js: type-safe queries, migrations, introspection and a visual data browser for SQL databases.
 - [ProjectAtlas](https://github.com/styler-ai/ProjectAtlas) - Local repository map CLI and MCP server giving coding agents purposes, sources, symbols, and dependencies.
 - [Publii](https://getpublii.com/) - Free open-source desktop CMS for static websites; write locally, publish to any host.
 - [Quarkdown](https://quarkdown.com/) - Markdown superset with LaTeX power for authoring documents, reports, wikis, and slides.
@@ -160,13 +160,13 @@
 - [Eclipse IDE](https://www.eclipse.org/ide/) - Open-source Java and polyglot IDE platform with plugin ecosystem; free, Eclipse Foundation.
 - [Flutter](https://flutter.dev/) - Google UI framework for cross-platform apps (iOS/Android/web/desktop) with a single codebase in Dart, hot reload and a rich set of widgets.
 - [GDB](https://www.sourceware.org/gdb/) - GNU debugger for C/C++ and other languages: breakpoints, stepping, inspection; free, GPL.
-- [Gedit](https://wiki.gnome.org/Apps/Gedit) - GNOME text editor; desktop editor for Linux.
+- [Gedit](https://wiki.gnome.org/Apps/Gedit) - GNOME text editor for Linux: simple GUI editor with syntax highlighting and plugin support for everyday editing.
 - [Git](https://git-scm.com/) - Distributed version control system: branches, remotes, tagging; CLI plus GUI clients; free, GPL.
 - [GitHub Copilot](https://github.com/features/copilot) - AI coding assistant in VS Code/JetBrains/neovim: completions, chat, agent mode; free tier with limited completions plus paid plans.
 - [GitLab](https://about.gitlab.com/) - DevOps platform: Git hosting, CI/CD pipelines, issues, container registry; free tier plus paid plans and self-hosted CE.
 - [GNU Emacs](https://www.gnu.org/software/emacs/) - Extensible, customizable real-time editor with Lisp core and thousands of packages; free, GPL.
 - [GNU Make](https://www.gnu.org/software/make/) - Standard build automation tool reading Makefiles; preinstalled almost everywhere; free, GPL.
-- [GNU nano](https://www.nano-editor.org) - nano text editor; CLI editor.
+- [GNU nano](https://www.nano-editor.org) - Small terminal text editor with syntax highlighting, search, undo and spell checking, preinstalled on most Linux systems.
 - [Google Colab](https://colab.research.google.com/) - Hosted Jupyter notebooks in the browser with free GPUs/TPUs and built-in AI assistance; Google account, free tier plus Pro.
 - [Gradle](https://gradle.org/) - Build automation for JVM, Android and multi-language projects: incremental builds, dependency cache; free, Apache-2.0.
 - [Helix](https://helix-editor.com) - Helix editor; modal terminal text editor, CLI.
@@ -180,7 +180,7 @@
 - [Mocha](https://mochajs.org/) - Flexible JavaScript test framework for Node and browser with reporter ecosystem; free, MIT.
 - [MongoDB](https://www.mongodb.com/) - Document database with JSON-like storage, aggregation pipeline, Atlas cloud; free self-hosted, paid Atlas.
 - [MySQL](https://www.mysql.com/) - Widely used open-source relational database; Community edition free, paid Enterprise.
-- [Neovim](https://neovim.io) - Neovim; Vim-based code editor, CLI.
+- [Neovim](https://neovim.io) - Hyperextensible Vim-based text editor: modal editing, Lua configuration, built-in LSP and Treesitter support.
 - [Notepad++](https://notepad-plus-plus.org/) - Windows text and source code editor with tabs, macros and plugin library; free, GPL.
 - [Octotree](https://www.octotree.io/) - Browser extension: a file tree of a GitHub repository on the side — navigate someone else's code without cloning.
 - [Onlook](https://www.onlook.com/) - Free local-first editor where designers craft experiences in code.

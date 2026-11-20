@@ -24,7 +24,7 @@
 ## By Email
 - [Email Hunter](https://github.com/tifo234123/email-hunter) - OSINT email reconnaissance: finds password leaks, social profiles, domains, GitHub; gives compromise risk assessment.
 - [EmailRep](https://emailrep.io/) - Email reputation scoring API: spam, breach and social/professional presence indicators per address; free queries, paid higher rates.
-- [holehe](https://github.com/megadose/holehe) - where an email is used
+- [holehe](https://github.com/megadose/holehe) - Checks which websites and services an email address is registered on, including sites with forgotten password flows.
 - [Holehe Online](https://holehe.org/) - Hosted version of the holehe email checker: verifies on which platforms an address is registered; free, no account.
 - [Hunter.io](https://hunter.io/) - Finds and verifies professional email addresses for a domain: domain search, patterns, verifier; free tier and API.
 - [Mail Tester](https://www.mail-tester.com/) - Deliverability check: get a test address, send a message, view spam score plus SPF/DKIM/DMARC analysis; free, no account.
@@ -36,7 +36,7 @@
 
 ## By Phone Number
 - [GhostTrack](https://github.com/HunxByts/GhostTrack) - OSINT by number: carrier, geo, linked accounts
-- [PhoneDox](https://github.com/Alcatraz2033/Phone-dox) - Doxing by phone number via open sources
+- [PhoneDox](https://github.com/Alcatraz2033/Phone-dox) - OSINT tool that collects public information about a phone number from open sources, including linked accounts and leaks.
 - [PhoneInfoga](https://github.com/sundowndev/phoneinfoga) - Open-source Go phone OSINT: country, carrier, line type; scanners query APIs, directories, search engines (VoIP, reputation, social). Web UI, REST API, Docker. GPL-3.0. Unmaintained; no tracking.
 - [PhoneNumber-OSINT](https://github.com/spider863644/PhoneNumber-OSINT) - An OSINT tool for gathering information by phone number: carrier, region, leaks and linked accounts.
 - [Search Phone](https://github.com/HackUnderway/SearchPhone) - A simple terminal script: you enter a phone number, and through a third-party service (RapidAPI) it returns all the available information about it (carrier, region, etc.).
@@ -44,8 +44,8 @@
 
 ## By Photo
 - [Baidu Graph](https://graph.baidu.com) - Baidu image search: reverse image search by upload; free web.
-- [ExifData](https://exifdata.com) - View, edit and remove image EXIF data; web.
-- [FotoForensics](https://fotoforensics.com) - Image forensics; photo analysis, web.
+- [ExifData](https://exifdata.com) - Browser-based EXIF viewer and editor: inspect, change or strip photo metadata locally without uploading the file.
+- [FotoForensics](https://fotoforensics.com) - Image forensics tool: error level analysis and metadata checks to spot edited or manipulated photos.
 - [Lenso.ai](https://lenso.ai) - AI reverse image search with face match; image lookup, web.
 - [Netryx Astra V2](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool) - AI image geolocation tool matching photos against street-view panorama indexes to find GPS coordinates
 - [PimEyes](https://pimeyes.com/en) - Search for a person by photo across photos from the whole internet
@@ -59,7 +59,7 @@
 ## By Username
 - [Maigret](https://github.com/soxoj/maigret) - Powerful OSINT by nickname: checks an account on 3000+ sites and pulls extra info from the profiles found. From the Sherlock maintainer.
 - [Namechk](https://namechk.com/) - Checks a username across hundreds of social networks and domain TLDs for availability and existing profiles; free web tool.
-- [Sherlock](https://github.com/sherlock-project/sherlock) - searches social networks by username
+- [Sherlock](https://github.com/sherlock-project/sherlock) - Hunts social media accounts by username across hundreds of networks and prints every profile it finds for that handle.
 - [Social Analyzer](https://github.com/qeeqbox/social-analyzer) - Profiling a person by usernames across 100+ social networks
 - [Tookie OSINT](https://github.com/Alfredredbird/tookie-osint) - you enter a username (nickname), and the tool checks a bunch of sites and finds all accounts with that name, an analog of the well-known Sherlock.
 - [Userrecon](https://github.com/wishihab/userrecon) - a simple script that checks the same nickname on 75+ sites at once; the repository is now abandoned (archived, no longer updated).
@@ -70,15 +70,15 @@
 - [Bing Visual Search](https://www.bing.com/images/searchbyimage) - Bing visual search; reverse image and visual search, web.
 - [Filmot](https://filmot.com) - YouTube subtitle search; find videos by spoken words, web.
 - [Reality Defender](https://realitydefender.ai) - Deepfake and AI-generated media detection; enterprise platform.
-- [trace My Clip](https://www.tracemyclip.com/#) - Tool for reverse video search
+- [trace My Clip](https://www.tracemyclip.com/#) - Reverse video search: upload or link a clip, trace its origin, detect deepfakes and get forensic evidence.
 - [Trace.moe](https://trace.moe) - Anime scene search from screenshot; video frame lookup, web.
 - [Yandex Video Search](https://yandex.com/video/search) - Yandex video search; video search engine, web.
 ↑ [back to top](#)
 
 ## Collections
-- [Awesome OSINT](https://github.com/jivoi/awesome-osint) - General knowledge about OSINT and services
+- [Awesome OSINT](https://github.com/jivoi/awesome-osint) - Curated mega-list of OSINT tools and services organised by category, the standard starting point for open-source intelligence work.
 - [Awesome OSINT Arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) - This is a big list of 1100+ tools for OSINT (open-source intelligence)
-- [Cyber Sources](https://github.com/bst04/cybersources) - resources and tools for cybersecurity
+- [Cyber Sources](https://github.com/bst04/cybersources) - Curated list of cybersecurity tools and learning resources grouped by offence, defence, forensics and research.
 - [Dorks Collections List](https://github.com/cipher387/Dorks-collections-list) - Curated search dorks by platform/topic (Google, Shodan, Censys, GitHub, admin panels, SQLi, cloud, logs, CMS, bug bounty, LinkedIn X-ray) plus dork files for AWS, Azure, CCTV. No license.
 - [OSINT Catalog](https://osint-catalog.org/) - Large catalog of OSINT tools with filters by category, type and access: search by people, dorks, ports, bots. Has a graph and legal reference.
 - [OSINT Observer](https://osint.juanmathewsrebellosantos.com/) - Interactive map of OSINT services by category
@@ -99,12 +99,12 @@
 - [IntelTrace](https://github.com/Gowtham-Darkseid/IntelTrace) - OSINT doxxing tool: input email/phone/username, collects leaks/social/location from open sources, outputs risk-assessed report.
 - [Maltego](https://www.maltego.com/) - Graph-based OSINT: visualizing connections between people, domains, companies
 - [Mimik](https://github.com/westpoint-io/mimik) - An OSINT tool: collection and analysis of public data on a target, modular structure.
-- [OSINT Framework](https://osintframework.com/) - Interactive map-reference of all OSINT tools
+- [OSINT Framework](https://osintframework.com/) - Interactive map of OSINT tools: pick a category such as email, phone or social media and follow links to the right resource.
 - [OSINT Stividor](https://github.com/okpulse/osint-stividor) - Autonomous OSINT system that builds a dossier from a chain of leads
-- [Osiris](https://github.com/simplifaisoul/osiris) - an analog of the Palantir system
+- [Osiris](https://github.com/simplifaisoul/osiris) - Open-source intelligence dashboard in the spirit of Palantir: real-time maps and feeds for global monitoring and investigations.
 - [Seeker](https://github.com/thewhiteh4t/seeker) - Precise geolocation of a target via a specially generated link
 - [ShadowBroker](https://github.com/BigBodyCobain/Shadowbroker) - OSINT framework for full profiling of a person from open sources
-- [Spider Foot](https://github.com/smicallef/spiderfoot) - Any internet leads
+- [Spider Foot](https://github.com/smicallef/spiderfoot) - Automated OSINT platform: hundreds of modules gather threat intelligence and map your external attack surface.
 - [TorBot](https://github.com/DedSecInside/TorBot) - This is a crawler (link collector) for sites on the dark web (the Tor network, .onion addresses): you give it a link, and it "crawls" the site, collects linked URLs and builds a clear tree of connections from them.
 - [Torch](https://torchsearchengine.com/) - Classic darknet search engine: an index of Tor onion sites, the simplest interface with nothing extra.
 - [Uncover](https://github.com/projectdiscovery/uncover) - Search for exposed devices and services via Shodan, Censys, Fofa
@@ -131,7 +131,7 @@
 - [Aleph](https://aleph.occrp.org) - OCCRP investigative data platform; public records and documents search, web.
 - [DeHashed](https://dehashed.com/) - Search engine over huge collections of leaks: email, nickname, phone, IP — shows what has been exposed in leaked databases.
 - [GitGraber](https://github.com/hisxo/gitgraber) - Real-time GitHub monitoring for leaks: credit cards, tokens, API keys — catches secrets in the live data stream.
-- [HaveIBeenPwned](https://haveibeenpwned.com/) - whether an email has appeared in leaks
+- [HaveIBeenPwned](https://haveibeenpwned.com/) - Data breach search service: check whether an email or domain appears in known leaks and subscribe to future notifications.
 - [Intelligence X](https://intelx.io/) - Search engine for leaks, data dumps and the dark web
 - [LeakCheck](https://leakcheck.io/) - Checking email/username/phone against leak databases
 - [LeakIX](https://leakix.net/) - Search engine for open services and leaks: finds unsecured DBs, admin panels and compromised hosts on the internet.

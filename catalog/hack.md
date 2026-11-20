@@ -25,7 +25,7 @@
 ↑ [back to top](#)
 
 ## DDoS
-- [DDOS Ripper](https://github.com/palahsu/DDoS-Ripper) - Server stress-testing tool
+- [DDOS Ripper](https://github.com/palahsu/DDoS-Ripper) - Denial-of-service stress testing script that floods a target with traffic, intended for testing your own infrastructure only.
 - [Hping](https://github.com/antirez/hping) - Console TCP/UDP packet generator for testing networks
 ↑ [back to top](#)
 
@@ -184,7 +184,7 @@
 - [ScopeWeaver](https://github.com/cskwork/scopeweaver) - LLM multi-agent autonomous pentest (ARTEX): planner/worker agents over shared graphs, traffic proxy, tool-approval gate. Go+Next.js+PostgreSQL, needs LLM key. AGPL-3.0; personal study only.
 - [Shannon](https://github.com/KeygraphHQ/shannon) - Autonomous AI pentester for authorized web/API testing: reads your source code, maps attack paths and runs POC exploits to prove findings; CLI agent; AGPL-3.0.
 - [Shodan MCP](https://github.com/w0h1v/mcp-shodan) - Internet device/IP lookup, banners, CVE intel via Shodan API: server free, real use needs $49 membership; community, moderately active.
-- [Skipfish](https://github.com/spinkham/skipfish) - website vulnerability scanner
+- [Skipfish](https://github.com/spinkham/skipfish) - Web application security scanner from Google's lcamtuf: crawls a site and reports injection, XSS and other vulnerabilities.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection combine: detects the DB type, dumps tables, reads files, gets a shell. The standard in web pentesting.
 - [Strix](https://github.com/usestrix/strix) - autonomous AI agents for pentesting: they run code themselves, look for vulnerabilities (SQLi, XSS, SSRF, IDOR, etc.) and prove them with a real working exploit, not just a warning
 - [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) - An autonomous red-team platform from plinius: a multi-agent meta-harness for offensive security; agents plan and carry out attacks on their own.
@@ -196,7 +196,7 @@
 ↑ [back to top](#)
 
 ## Phishing
-- [CamFish](https://github.com/firidon/CamFish) - phishing for camera shots
+- [CamFish](https://github.com/firidon/CamFish) - Phishing page that captures webcam snapshots from a visitor who opens a link, used to demonstrate camera privacy risks.
 - [DockDroid](https://github.com/sickcodes/dock-droid) - Android in Docker: an isolated sandbox for testing
 - [GoPhish](https://getgophish.com/) - Open-source phishing simulation framework: campaigns, landing pages, tracking; for authorized security awareness testing only; free, MIT.
 - [ZPhisher](https://github.com/htr-tech/zphisher) - A set of phishing pages of popular services for testing on people
@@ -206,7 +206,7 @@
 - [Aperi'Solve](https://www.aperisolve.com/) - Free online steganography analyzer: layer and bit-plane extraction plus zsteg, steghide, binwalk, exiftool, foremost and outguess on PNG, JPG, GIF, BMP, TIFF, WebP.
 - [APK Reverse](https://github.com/newliver666/apk-reverse) - Tool for reverse engineering Android apps: APK unpacking, decompilation, code and resource analysis.
 - [Binwalk](https://github.com/refirmlabs/binwalk) - A firmware analysis tool: finds embedded file systems, signatures and images inside binaries. A classic of firmware reversing, now in Rust.
-- [F Society](https://github.com/Manisso/fsociety) - General hacking tools
+- [F Society](https://github.com/Manisso/fsociety) - Penetration testing framework that bundles a large collection of offensive security scripts and tools behind one menu.
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) - A legendary reverse engineering framework from the NSA: disassembler + decompiler, analysis of binaries of any architecture, scripts in Java/Python. A standard for RE and malware analysis. Current version 12.1.3.
 - [Kong RE](https://github.com/amruth-sn/kong) - “Agentic reverse engineer”: LLM orchestration of binary analysis via Ghidra — recovers names/types/structures in obfuscated binaries in minutes instead of days.
 - [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Interactive intercepting HTTPS proxy in Python: TLS cert spoofing, replay, scripting, mitmdump CLI and mitmweb UI, HAR export; TLS-capable debugging of HTTP traffic; MIT.

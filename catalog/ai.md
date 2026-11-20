@@ -36,7 +36,7 @@
 - [engram](https://github.com/Gentleman-Programming/engram) - Persistent memory layer for AI agents built by Gentleman-Programming.
 - [FAISS](https://github.com/facebookresearch/faiss) - Meta's C++/Python library for fast similarity search and clustering of dense vectors (GPU support); classic engine behind RAG and semantic search; MIT.
 - [fastText](https://github.com/facebookresearch/fastText) - Library for efficient text classification and word embeddings from Meta: trains on huge corpora in minutes, supports 150+ languages.
-- [GBrain](https://github.com/garrytan/gbrain) - AI memory
+- [GBrain](https://github.com/garrytan/gbrain) - Opinionated agent memory setup for OpenClaw and Hermes agents: structured notes and retrieval so an assistant keeps context across runs.
 - [Google Knowledge Catalog](https://github.com/GoogleCloudPlatform/knowledge-catalog) - Tools and examples for Google Cloud Knowledge Catalog (formerly Dataplex): AI data catalog, knowledge graph, metadata and context for AI agents.
 - [GraphRAG](https://github.com/microsoft/graphrag) - Graph-based RAG pipeline: LLM extracts entities and relationships into a knowledge graph for global and local question answering; Python CLI; pip install graphrag; MIT.
 - [Haystack](https://github.com/deepset-ai/haystack) - deepset Python framework for building RAG pipelines and LLM applications: pipelines, retrievers, agents, integrations with vector DBs.
@@ -125,7 +125,7 @@
 - [CowAgent](https://github.com/zhayujie/CowAgent) - Open-source personal AI assistant and agent harness: plans tasks, runs tools and skills, self-evolves with memory and knowledge; multi-agent, multi-model, multi-channel; MIT.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous AI agents in crews: role-based collaboration, tasks, tools, flows and hierarchical processes; Python; MIT.
 - [Cua AI](https://cua.ai/) - powerful Computer Use agent that can work with applications almost like a real user
-- [CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) - AI platform for security testing in Go
+- [CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) - AI-native cybersecurity platform written in Go: governed execution of security operations with evidence capture and memory.
 - [Dataroom](https://dataroom.hanxiao.io/) - autonomous AI researcher that assembles a structured folder of data on any topic you give it
 - [Deep Agents](https://github.com/langchain-ai/deepagents) - LangChain framework for deep agents: planning, memory, long-running tasks.
 - [DeepChecks](https://deepchecks.com/) - Testing and validation suite for ML and LLM systems: dozens of built-in checks for data integrity, model performance and RAG pipelines, in notebooks and CI.
@@ -182,7 +182,7 @@
 - [Microsoft Copilot](https://copilot.microsoft.com/) - Microsoft's AI assistant (web + Windows): chat, web search, image generation, file analysis; free with Microsoft account.
 - [Minitap mobile-use](https://github.com/minitap-ai/mobile-use) - AI agent controlling Android or iOS phones in natural language: accessibility-tree UI automation, app data scraping, MCP server mode; Docker quickstart (Android), Python; Apache-2.0.
 - [Minke](https://github.com/lencx/Minke) - Local-first desktop agent workspace on DeepSeek Harness: shared browser, files, terminal, plugins, remote PWA; Electron/Node; macOS/Windows/Linux; Apache-2.0.
-- [Mira](https://mira.tg/) - Telegram-native AI assistant.
+- [Mira](https://mira.tg/) - Telegram-native AI assistant that automates tasks, manages workflows and connects to 200+ apps from a chat.
 - [MiroMindAI](https://github.com/MiroMindAI) - AI research org: reasoning language models and deep-research agents (MiroMind-M1, MiroThinker, MiroFlow).
 - [MLflow](https://github.com/mlflow/mlflow) - AI engineering platform: experiment tracking, tracing, LLM evaluation, prompt registry and optimization, AI gateway for model access; Python SDK; Apache-2.0.
 - [Mobile-Agent (Tongyi Lab)](https://github.com/X-PLUG/MobileAgent) - GUI agent family by Alibaba Tongyi Lab: phone and computer use with GUI-Owl models, multimodal screen understanding, planning and reflection loops; Python; MIT.
@@ -547,11 +547,11 @@
 
 ## Avatars & Deepfakes
 - [Captions](https://www.captions.ai) - AI video editor and captioning; mobile and web app.
-- [Colossyan](https://www.colossyan.com) - AI video generator; Colossyan Creator, web.
+- [Colossyan](https://www.colossyan.com) - AI video generator with realistic actors and avatars: turn a script into a presenter video in dozens of languages.
 - [D-ID](https://www.d-id.com) - AI avatar video platform; talking-head video generation, web.
-- [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam) - real-time face swap
+- [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam) - Real-time face swap and one-click deepfake video from a single photo, running locally on GPU.
 - [Duix Avatar](https://github.com/duixcom/Duix-Avatar) - This is a digital human builder: you upload a person's video and voice, and the program clones their appearance and voice and makes them speak any text, all offline, without sending data to the internet.
-- [Fliki](https://fliki.ai) - AI video creation with 2,000+ voices; web.
+- [Fliki](https://fliki.ai) - Turns text, scripts or blog posts into videos with 2000+ AI voices in 80+ languages, no camera or editing needed.
 - [HeyGen](https://www.heygen.com) - AI videos with personal avatar; web platform.
 - [LatentSync](https://github.com/bytedance/LatentSync) - Lip sync from ByteDance based on Stable Diffusion: syncs lips in a video with any audio track; quality dubbing and talking avatars.
 - [LongCat Video](https://github.com/meituan-longcat/LongCat-Video) - text-to-video, image-to-video and video continuation
@@ -631,7 +631,7 @@
 - [LMArena](https://lmarena.ai/) - Public arena where users compare AI models side by side blind test; free; community leaderboard of models and image/video arena.
 - [MCP.so](https://mcp.so/) - Community MCP directory: servers, clients, CLI, skills, agents with rankings, categories, tags, search, trending feed. Submit by repo URL; listings live after review. Setup guides included.
 - [Monid Rankings](https://monid.ai/rankings) - Live ranking of AI tools and API endpoints by real agent transaction volume: weekly and monthly most-used and fastest-growing lists; web only.
-- [No Cost AI](https://github.com/zebbern/no-cost-ai) - a selection of free AIs
+- [No Cost AI](https://github.com/zebbern/no-cost-ai) - Curated list of 80+ free AI services for chat, image, video, voice and APIs, with notes on what each one offers.
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - Collection: example code and guides for common tasks with the OpenAI API (RAG, embeddings, function calling, evals); mostly Python notebooks; MIT.
 - [PitchWall](https://pitchwall.co/) - discover new AI products every day; curated AI innovations; for AI users; free
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - Guide and reference: papers, learning guides, lectures and tools on prompting LLMs (zero-shot, CoT, RAG, agents); 13 languages, web version promptingguide.ai; MIT.
@@ -648,9 +648,9 @@
 - [Bonsai 27B](https://huggingface.co/collections/prism-ml/bonsai-27b) - Bonsai 27B is a heavily compressed (down to 1-2 bit) language model with 27 billion parameters that can run locally, including right in the browser.
 - [Can I Run AI](https://www.canirun.ai/) - site that detects your computer's hardware and tells you which AI models you can run locally
 - [Candle](https://github.com/huggingface/candle) - Minimalist ML framework for Rust: run models like LLMs, Whisper and image pipelines natively with GPU support and no Python runtime.
-- [CC haha](https://github.com/NanmiCoder/cc-haha) - local AI with Claude's logic
+- [CC haha](https://github.com/NanmiCoder/cc-haha) - Local-first desktop workbench for Claude Code and AI agents: multi-agent collaboration, git worktrees, diff review, skill marketplace and remote access.
 - [Claude](https://claude.ai/) - Anthropic's Claude assistant for chat, writing, coding, analysis, and agentic tasks, with free tier.
-- [Claude Opus 4.6 Qwen](https://huggingface.co/DavidAU/Qwen3.5-21B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking) - local Claude
+- [Claude Opus 4.6 Qwen](https://huggingface.co/DavidAU/Qwen3.5-21B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking) - 21B Qwen3.5 fine-tune with an abliterated Claude Opus 4.6 persona, distributed as GGUF for running locally with llama.cpp.
 - [Clef (Cloudflare)](https://huggingface.co/Cloudflare/clef) - 27B multimodal decision model (Cloudflare): reads state (text/JSON/images/video) + question schema, outputs option probabilities in one pass. No free text/parsing. Apache-2.0, Clef-Flash variant.
 - [Colibri](https://github.com/JustVugg/colibri) - this is a program that lets you run a gigantic AI model (744 billion parameters, normally requiring a server costing millions) on an ordinary laptop with 25 GB of memory.
 - [DeepSeek](https://www.deepseek.com/) - DeepSeek's official site for its models and AI assistant, with chat and developer resources.
@@ -665,7 +665,7 @@
 - [Hy-MT2](https://github.com/Tencent-Hunyuan/Hy-MT2) - Multilingual translation model family: 1.8B, 7B and 30B-A3B MoE, 33 languages, instruction following, GGUF/FP8, on-device quantization; HuggingFace/ModelScope; Apache-2.0.
 - [imajev-4b](https://huggingface.co/mohit67890/imajev-4b) - Small open model (4B, Apache-2.0) for business decisions from photos: checks photos against records, compares two photos, gives probabilities and an honest “don't know”. Local, MLX/PyTorch.
 - [Jan](https://github.com/janhq/jan) - Open-source desktop alternative to ChatGPT that runs models 100% offline on your computer, with a local API server and model hub.
-- [Kimi K3](https://github.com/MoonshotAI/Kimi-K3) - New-generation open LLM from Moonshot
+- [Kimi K3](https://github.com/MoonshotAI/Kimi-K3) - Moonshot AI's open frontier model presented as a GitHub repository with weights, technical report and inference instructions.
 - [Kimi K3 in C](https://github.com/FareedKhan-dev/kimi-k3-in-c) - Implementation of the Kimi K3 LLM in pure C: weight parser, inference, tokenizer — learn how LLMs work inside without frameworks.
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - Single-file GGUF inference app with a KoboldAI web UI: zero install, runs LLMs, image and speech models on CPU or GPU.
 - [LeRobot](https://github.com/huggingface/lerobot) - End-to-end learning for real-world robotics: datasets, pretrained policies, simulation environments and hardware integrations to make robot AI accessible.
@@ -689,7 +689,7 @@
 - [Phi](https://azure.microsoft.com/en-us/products/phi/) - Microsoft's Phi family of small language models for efficient generative AI, available in Azure AI Foundry.
 - [Project Maya](https://github.com/mw00/project-maya) - Runs 321B GLM-5.3-Flash MoE locally on 1-2 NVIDIA GPUs (Linux); tiered expert caching across GPU/RAM/NVMe. OpenAI/Anthropic-compatible API server + browser dashboard. Needs ~32GB RAM, 100GB NVMe. MIT.
 - [PyTorch](https://pytorch.org/) - Open-source deep learning framework: tensors, autograd and GPU acceleration with a library ecosystem for training and deploying models.
-- [Qwen](https://chat.qwen.ai/) - Chat with top Qwen models from Alibaba
+- [Qwen](https://chat.qwen.ai/) - Official chat interface for Alibaba's Qwen models: text, vision and reasoning modes, with API access from the same account.
 - [Qwen3.6-27B AEON Ultimate Uncensored](https://github.com/AEON-7/Qwen3.6-27B-AEON-Ultimate-Uncensored-DFlash) - A fully uncensored Qwen3.6-27B (abliteration) with DFlash speculative decoding and NVFP4 quantization: 6 variants for DGX Spark and regular graphics cards, docker-compose out of the box.
 - [Qwen3.8-27B Defiance Uncensored](https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF) - Uncensored Qwen3.8-27B GGUF (IQ4_XS 15.7 GB, Q6_K_P 25.9 GB), 40 selectable modes via chat template, MTP draft file for llama.cpp. 24 GB GPU for IQ4_XS. Apache-2.0.
 - [SGLang](https://github.com/sgl-project/sglang) - Serving framework for LLMs and vision models with structured output and RadixAttention cache reuse.
@@ -737,7 +737,7 @@
 - [AI Job Search](https://github.com/MadsLorentzen/ai-job-search) - ready-made template/framework for job searching, built on top of Claude Code
 - [AI Website Cloner](https://github.com/JCodesMore/ai-website-cloner-template) - ready-made template for Claude Code that clones someone else's website "like carbon copy"
 - [Animation Principles Skills](https://github.com/dylantarre/animation-principles) - Marketplace of 144 Claude Code skills teaching Disney's 12 principles of animation and their application across UI, games, loading states and complex sequences; markdown skills; MIT.
-- [Anthropics Skills](https://github.com/anthropics/skills/tree/main/skills) - Official Anthropic skills for Claude
+- [Anthropics Skills](https://github.com/anthropics/skills/tree/main/skills) - Official Anthropic Agent Skills repository: reusable skills for documents, slides, PDFs and design tasks that work in Claude Code.
 - [Autoskills](https://github.com/midudev/autoskills) - a single command npx autoskills that scans your project, detects the technology stack (React, Next.js, Supabase, Stripe, Tailwind and 40+ more technologies) and automatically installs suitable AI skills
 - [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) - huge catalog of 1000+ ready-made "skills" for AI agents
 - [Awesome DSH Plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) - A collection of plugins for DeepSeek Harness (dsh): extends the harness with skills and tools from the community.
@@ -777,7 +777,7 @@
 - [HTML Anything](https://github.com/nexu-io/html-anything) - Agentic HTML editor: 75 skills x 9 formats (magazine, deck, poster, tweet, prototype, report). Sandbox preview, one-click PNG/HTML/social export, no API key.
 - [HyperFrames Motion Reel Skill](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill) - Claude Code skill that turns a one-line theme into a beat-synced, render-ready HyperFrames+GSAP video (120 BPM / 60 FPS presets); English and Japanese docs; MIT.
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) - a skill for coding agents: action first, numbered steps, no fluff or preamble
-- [Impeccable](https://github.com/pbakaus/impeccable) - skill for beautiful frontend
+- [Impeccable](https://github.com/pbakaus/impeccable) - Design vocabulary skill for coding agents: steer output with polish and bolder commands, audit and catch AI slop before shipping.
 - [Instagram Agent Skill](https://github.com/Jakeschincariol/instagram-agent-skill) - Thirteen Claude skills that run an Instagram account: Reels from 26 scored hook formulas, viral research, caption linting and a humanizer; free, MIT.
 - [Knowledge Work Plugins](https://github.com/anthropics/knowledge-work-plugins) - set of ready-made "professional profiles" for Claude
 - [Last 30 Days Skill](https://github.com/mvanhorn/last30days-skill) - AI agent that researches any topic on Reddit, X, YouTube, HN, Polymarket and the web, and synthesizes a weighted summary
@@ -839,7 +839,7 @@
 - [Bark](https://github.com/suno-ai/bark) - Text-prompted generative audio model: speech, music, sound effects and laughter with multilingual voices and speaker prompts.
 - [Cartesia](https://cartesia.ai) - Real-time voice AI platform with low-latency text-to-speech and speech-to-text APIs for voice agents.
 - [Chatterbox](https://github.com/resemble-ai/chatterbox) - State-of-the-art open-source text-to-speech from Resemble AI: voice cloning and synthesis that runs fully locally without a cloud API.
-- [Clownfish](https://clownfish-translator.com/voicechanger/) - a good voice changer
+- [Clownfish](https://clownfish-translator.com/voicechanger/) - Voice changer for Windows that modifies the microphone signal in real time for calls, games and streaming.
 - [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) - Speech enhancement framework: real-time noise suppression for full-band 48 kHz audio with deep filtering; deep-filter CLI and LADSPA/PipeWire virtual mic plugin; Rust; MIT OR Apache-2.0.
 - [Deepgram](https://deepgram.com) - Speech-to-text, text-to-speech and voice agent APIs with streaming and multilingual models.
 - [ElevenLabs](https://elevenlabs.io) - Voice AI platform: text-to-speech, voice cloning, dubbing and conversational agents via API.
@@ -850,7 +850,7 @@
 - [Handy](https://github.com/cjpais/Handy) - Offline speech-to-text desktop app: hotkey dictation into any text field with local Whisper models, recording history, custom vocabularies, cross-platform; Tauri; MIT.
 - [Kokoro TTS](https://github.com/hexgrad/kokoro) - Small open-weight TTS model with 82M parameters that runs fast on CPU and GPU while keeping natural sounding voices.
 - [Qwen Live Translate](https://omni.qwen.ai/live-translate) - Online real-time translation of calls/speech from Qwen (omni.qwen.ai) — live transcription and translation of a conversation.
-- [Real Time Voice Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) - Cloning any voice and voiceover in real time
+- [Real Time Voice Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) - Clones a voice from about five seconds of audio and generates arbitrary speech in real time with speaker embeddings.
 - [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Voice conversion toolkit: train a voice model from under 10 minutes of audio and convert singing or speech while keeping the performance.
 - [Speechmatics](https://www.speechmatics.com) - Speech-to-text APIs for real-time and batch transcription with broad language and accent coverage.
 - [Suno](https://suno.com/) - AI music generator: describe a song and get vocals plus instruments in seconds, with style control and commercial plans.

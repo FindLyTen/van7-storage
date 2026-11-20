@@ -16,7 +16,7 @@
 - [Other](#other) (8)
 
 ## Accounts & Mail
-- [Auto Gmail Creator](https://github.com/ai-to-ai/Auto-Gmail-Creator) - Automation of Gmail account creation
+- [Auto Gmail Creator](https://github.com/ai-to-ai/Auto-Gmail-Creator) - Selenium bot that creates Gmail accounts in bulk, useful for automation testing of signup flows rather than personal use.
 - [Gmail Account Creator](https://github.com/ShadowHackrs/gmail-account-creator) - Auto-creation of Google accounts (second option)
 - [Grok Register](https://github.com/xinxinshuhao-create/grok-register) - Automatic registration of x.ai (Grok) accounts: SSO extraction, OAuth Device Flow and an account auto-replenishment daemon.
 - [HStora](https://hstora.com/) - Digital-goods marketplace: social media accounts, software keys, gift cards, subscriptions and AI accounts from verified sellers with secure checkout and buyer protection.
@@ -44,7 +44,7 @@
 - [Lightpanda](https://github.com/lightpanda-io/browser) - headless browser written from scratch in Zig specifically for AI agents and automation, not a fork of Chrome/WebKit
 - [Midscene](https://github.com/web-infra-dev/midscene) - AI-vision E2E testing: natural-language steps and assertions for web, Android and desktop UIs, YAML cases and Agent APIs, Playwright/Puppeteer support; npm @midscene/web; MIT.
 - [Opera](https://www.opera.com/) - Chromium browser with built-in ad blocker, free VPN and messengers; free with paid features.
-- [PinchTab](https://github.com/pinchtab/pinchtab) - orchestrated browser action automation
+- [PinchTab](https://github.com/pinchtab/pinchtab) - Browser automation bridge and multi-instance orchestrator with stealth injection and a real-time dashboard for controlling many tabs.
 - [Polar](https://polarbrowser.com/) - AI browser for macOS and Windows where tasks like research, recruiting, sales, ops and running a business run automatically, including quick and hours-long scheduled workflows; commercial.
 - [Puppeteer](https://github.com/puppeteer/puppeteer) - JavaScript API to control Chrome and Firefox: automation, scraping, screenshots and PDF generation over the DevTools protocol.
 - [Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer) - Records your browser network traffic while you click a site, then AI writes ready-to-use client code for the hidden API.
@@ -78,7 +78,7 @@
 - [Botasaurus](https://github.com/omkarcloud/botasaurus) - Python wrapper for Selenium that slips past most bot detection: patches webdriver flag, randomizes fingerprints, stealth navigation and cookies, headless or headed; pip install; MIT.
 - [Bright Data](https://brightdata.com) - Web data platform: proxy networks, scraping APIs and structured datasets for public web data.
 - [Context (scraping API)](https://www.context.dev/) - Scraping API for agents: pages to clean markdown plus prebuilt parsers (Google Maps, app stores, Instagram, TikTok, G2, contacts); API key, zero data retention.
-- [Crawl4AI](https://github.com/unclecode/crawl4ai) - web scraper/parser for AI agents
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source crawler built for LLM pipelines: turns pages into clean markdown for RAG, with a hosted API and browser rendering.
 - [Crawlee](https://github.com/apify/crawlee) - Web scraping and browser automation library for Node.js: queues, retries, proxy rotation and headless browser crawling at scale.
 - [Design Oracle](https://github.com/jomvick/design-oracle) - Screenshot a site, get design breakdown (colors, fonts, components) as ready-to-paste Tailwind config or React code.
 - [Diffbot](https://www.diffbot.com/) - Knowledge-graph and extraction API: turns web pages into structured article, product, person and company data at scale.
@@ -111,13 +111,13 @@
 - [AppFlowy](https://appflowy.com/) - Open-source Notion alternative: documents, databases, AI, local data.
 - [Apprise](https://github.com/caronc/apprise) - A Python library for push notifications to ~100 services (Telegram, Discord, Slack, ntfy, email, SMS...) through a single URL syntax. pip install apprise, has a CLI.
 - [Authelia](https://github.com/authelia/authelia) - Authelia: self-hosted SSO and multi-factor authentication portal for web apps via reverse proxy; OpenID Connect, WebAuthn passkeys, TOTP. Apache-2.0.
-- [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - huge curated list of self-hosted software
+- [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) - Huge curated list of free software that you can host on your own servers, grouped by category with alternatives to SaaS.
 - [Bagisto](https://bagisto.com/en/) - Open-source Laravel eCommerce platform for building marketplaces, mobile apps, blockchain, and headless commerce.
 - [Brightbean Studio](https://github.com/brightbeanxyz/brightbean-studio) - Open-source self-hostable social media management platform: schedule, publish, and manage content across platforms from one dashboard.
-- [Browsery Tools](https://github.com/aghyad97/browserytools) - Local useful tools for the browser
+- [Browsery Tools](https://github.com/aghyad97/browserytools) - Collection of 152 browser tools in 17 languages: images, text, converters and utilities processed locally with no uploads or accounts.
 - [Cal.com](https://cal.com/) - Open-source meeting scheduler: slot links, calendar integrations, self-host.
 - [CapRover](https://github.com/caprover/caprover) - Scalable PaaS on top of Docker and nginx: one-click apps, automatic HTTPS, clustering and a CLI, a Heroku-like server you own.
-- [Convert X](https://github.com/C4illin/ConvertX) - local cool converter for a thousand formats
+- [Convert X](https://github.com/C4illin/ConvertX) - Self-hosted online file converter supporting 1000+ formats for images, documents, audio, video and archives with no upload limits.
 - [Directus](https://directus.com) - Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.
 - [Dokploy](https://github.com/dokploy/dokploy) - Self-hosted alternative to Vercel, Netlify and Heroku: deploy Docker apps and databases with Git integration, TLS and monitoring.
 - [Dovecot](https://www.dovecot.org/) - Open-source IMAP/POP3 mail server with high performance, full-text search, Sieve; free, MIT/LGPL mix.
@@ -167,7 +167,7 @@
 ## Smart Home
 - [ESPHome](https://esphome.io/) - Turns ESP32, ESP8266 and RP2040 boards into smart home devices from YAML configs, with OTA updates and native Home Assistant integration.
 - [Home assistant](https://github.com/home-assistant) - self-hosted smart home software with a ton of integrations
-- [Mealie](https://github.com/mealie-recipes/mealie) - a convenient recipe manager
+- [Mealie](https://github.com/mealie-recipes/mealie) - Self-hosted recipe manager and meal planner: import recipes from URLs, plan weeks, build shopping lists, REST API and multi-user support.
 ↑ [back to top](#)
 
 ## Other

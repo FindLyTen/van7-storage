@@ -45,7 +45,7 @@
 - [PCAPdroid](https://github.com/emanuele-f/PCAPdroid) - Android app capturing device traffic to PCAP without root: per-app filtering, DNS blocking, malware detection; GPL-3.0.
 - [Proton VPN](https://protonvpn.com/) - Swiss VPN by Proton: no-logs audited, secure core servers; open-source apps; free tier plus paid.
 - [Read You](https://f-droid.org/packages/me.ash.reader/) - Material You RSS reader for Android with local and self-hosted accounts (FreshRSS, Google Reader API); GPL-3.0.
-- [Sdmaid Se](https://github.com/d4rken-org/sdmaid-se) - Android device cleaner
+- [Sdmaid Se](https://github.com/d4rken-org/sdmaid-se) - Thorough Android cleaning tool: finds leftover files, caches and duplicate data, with system and app level cleaning.
 - [Seeneva](https://github.com/Seeneva/seeneva-reader-android) - Smart comic book reader for Android: metadata extraction, ML-powered page analysis; open source; GPL-3.0.
 - [Shelter](https://github.com/achalmgucker/Shelter) - a virtual machine on Android, duplicating apps
 - [Simple Keyboard (Fossify)](https://github.com/FossifyOrg/Keyboard) - Minimal FOSS keyboard without internet permission, F-Droid; continuation of Simple Keyboard after Simple Mobile Tools was sold in 2023; GPL-3.0.
@@ -53,7 +53,7 @@
 - [StrykerOSS](https://github.com/zalexdev/strykerapp) - free mobile pentest kit for rooted Android, combining Nmap, Metasploit, Nuclei, Hydra, SearchSploit and other heavy tools in a single interface
 - [Tor Browser for Android](https://www.torproject.org/download/android/) - Official Tor browser build for Android: onion routing, anti-fingerprinting; free.
 - [Tuta](https://tuta.com/) - Encrypted email and calendar service (ex Tutanota): E2EE mail, aliases, anonymous signup; free tier plus paid.
-- [Universal Installer](https://github.com/pass-with-high-score/universal-installer) - installer for Android
+- [Universal Installer](https://github.com/pass-with-high-score/universal-installer) - Modern Android APK installer with split APK support, silent install through Shizuku and malware scanning via VirusTotal.
 - [Vanilla Music](https://f-droid.org/packages/ch.blinkenlights.android.vanilla/) - Minimal FOSS music player for Android playing local files, no ads; GPL-3.0.
 - [VLC for Android](https://code.videolan.org/videolan/vlc-android) - Open-source media player: all codecs, streams, subtitles; Android version of VLC; free.
 - [Voice](https://f-droid.org/packages/de.ph1b.audiobook/) - Open-source audiobook player for Android: chapters, playback speed, sync; GPL-3.0.
@@ -68,10 +68,10 @@
 - [BlueStacks](https://www.bluestacks.com) - Android emulator for PC; games and apps on Windows and Mac.
 - [Cemu](https://cemu.info/) - Wii U emulator for Windows: runs most of the library, upscaling to 4K.
 - [Docker Android](https://github.com/budtmo/docker-android) - Android emulator in Docker: a full Android with VNC/noVNC access, video stream, ADB. For testing apps, bots and automation in the cloud.
-- [Escrpy](https://github.com/viarotel-org/escrcpy) - control a phone from a computer
+- [Escrpy](https://github.com/viarotel-org/escrcpy) - Desktop GUI for scrcpy: mirror and control an Android phone from a computer with mouse, keyboard, file transfer and screen recording.
 - [KytyPS5](https://github.com/KytyPS5/KytyPS5) - Open-source PS5 translation layer (Windows/Linux/macOS), Kyty fork. Vulkan 1.3, shader recompiler, Qt 6 launcher. GPL-2.0, active; boots Unreal/Unity/custom titles.
-- [Lamda](https://github.com/firerpa/lamda) - Android emulator for automation
-- [LD Player](https://www.ldplayer.net/) - phone emulator
+- [Lamda](https://github.com/firerpa/lamda) - Android device control platform for automation: WebRTC screen streaming, UI and OCR automation, Frida hooks and proxy control.
+- [LD Player](https://www.ldplayer.net/) - Android emulator for Windows: run mobile games and apps on PC with key mapping, multi-instance support and high frame rates.
 - [MEmu](https://www.memuplay.com) - Android emulator for PC; games and apps on Windows and Mac.
 - [NoxPlayer](https://www.bignox.com) - Android emulator for PC; games, fast and smooth.
 - [RetroArch](https://www.retroarch.com/) - Multi-emulator of retro consoles: one interface for dozens of platforms (NES, SNES, PS1...), shaders, netplay.
@@ -82,7 +82,7 @@
 - [Debian](https://www.debian.org) - The universal operating system; free OS, many architectures.
 - [Fedora](https://fedoraproject.org) - Fedora Linux; community Linux distribution, web.
 - [Lineage OS](https://lineageos.org/) - a very light and convenient Linux OS for smartphones
-- [Lingmo OS](https://lingmo.org/) - a light Linux OS similar to macOS
+- [Lingmo OS](https://lingmo.org/) - Lightweight Linux distribution with an elegant macOS-like desktop, aiming to be fast and simple for everyday use.
 - [Qubes OS](https://www.qubes-os.org) - Security-oriented desktop OS that isolates workloads in separate virtual machines.
 - [Tails](https://tails.net) - Amnesic live Linux system that routes traffic through Tor and leaves no trace on disk.
 - [Ubuntu](https://ubuntu.com) - Enterprise Linux for open source innovation; OS download.
