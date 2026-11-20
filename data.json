@@ -18694,6 +18694,146 @@
    "id": "it_17951285681726",
    "name": "MotionSites Claude Skill",
    "url": "https://github.com/Motionsites-AI/claude-skill"
+  },
+  {
+   "cat": "net_remote",
+   "desc": "Identity-based Zero Trust networking over peer-to-peer WireGuard: connect people, machines and AI agents across any network; self-hostable, open source.",
+   "id": "it_17951827471071",
+   "name": "NetBird",
+   "url": "https://github.com/netbirdio/netbird"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Rewrite an app in Rust one piece at a time, checking each step against the original's recorded behavior; works for CLIs, HTTP servers and libraries in TS, Python, C, Go.",
+   "id": "it_17951827471072",
+   "name": "rust-anything",
+   "url": "https://github.com/erkamyaman/rust-anything"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Network diagnostics in the terminal: inspect traffic, connections and network behaviour live; built with Rust.",
+   "id": "it_17951827471073",
+   "name": "netwatch",
+   "url": "https://github.com/matthart1983/netwatch"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Free online steganography analyzer: layer and bit-plane extraction plus zsteg, steghide, binwalk, exiftool, foremost and outguess on PNG, JPG, GIF, BMP, TIFF, WebP.",
+   "id": "it_17951827471074",
+   "name": "Aperi'Solve",
+   "url": "https://www.aperisolve.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "DeFi swap aggregator that routes trades across 18+ chains to find the best rates, with wallet, limit orders and API access.",
+   "id": "it_17951827471075",
+   "name": "1inch",
+   "url": "https://1inch.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Decentralized perpetuals trading platform: order books and perpetual futures on-chain with self-custody, pro trading tools and API.",
+   "id": "it_17951827471076",
+   "name": "dYdX",
+   "url": "https://www.dydx.xyz/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Solana's onchain finance hub: token swaps with best routing, perps, lending, DCA and limit orders in one interface with API.",
+   "id": "it_17951827471077",
+   "name": "Jupiter",
+   "url": "https://jup.ag/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Decentralized peer-to-peer exchange built on Monero and Tor for private trading without KYC or a central operator.",
+   "id": "it_17951827471078",
+   "name": "Haveno",
+   "url": "https://haveno.exchange/"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "Chromium with Google integration removed: no background calls to Google services, hardened defaults, still a normal browser build for desktop.",
+   "id": "it_17951827471079",
+   "name": "ungoogled-chromium",
+   "url": "https://github.com/ungoogled-software/ungoogled-chromium"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "Privacy-focused hardened Firefox fork for Android with telemetry stripped, built as a user-first browser; read-only mirror of the GitLab repo.",
+   "id": "it_179518274710710",
+   "name": "IronFox",
+   "url": "https://github.com/ironfox-oss/IronFox"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "End-to-end encrypted photo storage that is open source and self-hostable: cross-platform apps, 10GB free tier, no plaintext on the server.",
+   "id": "it_179518274710711",
+   "name": "Ente",
+   "url": "https://ente.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.",
+   "id": "it_179518274710712",
+   "name": "Monero",
+   "url": "https://www.getmonero.org/"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Onion router built on the LLARP protocol for anonymous internet access: routes traffic through a decentralized relay network instead of Tor.",
+   "id": "it_179518274710713",
+   "name": "Lokinet",
+   "url": "https://lokinet.org/"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "End-to-end encrypted IPv6 overlay network: a decentralized mesh that connects devices and spans worlds without central coordination.",
+   "id": "it_179518274710714",
+   "name": "Yggdrasil Network",
+   "url": "https://yggdrasil-network.github.io/"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Noise-generating mixnet that shields IP addresses and traffic patterns from network observers; can be integrated into any blockchain, wallet or app.",
+   "id": "it_179518274710715",
+   "name": "Nym Mixnet",
+   "url": "https://nym.com/mixnet"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Decentralized bitcoin exchange: open-source desktop app to buy and sell BTC for fiat or altcoins peer-to-peer, no central server and no KYC.",
+   "id": "it_179518274710716",
+   "name": "Bisq",
+   "url": "https://bisq.network/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.",
+   "id": "it_179518274710717",
+   "name": "PancakeSwap",
+   "url": "https://pancake.xyz/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Interactive visualizer that shows how common Git commands affect the commit graph, making branches, merges and rebase easier to understand.",
+   "id": "it_179518274710718",
+   "name": "Visualizing Git",
+   "url": "https://github.com/git-school/visualizing-git"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Interactive Git learning game: play cards to run real Git commands and see the repository graph change, for beginners and teams.",
+   "id": "it_179518274710719",
+   "name": "Oh My Git!",
+   "url": "https://github.com/git-learning-game/oh-my-git"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Source of Google Chrome's guidance pack that keeps coding agents up to date with current web platform best practices and APIs.",
+   "id": "it_179518274710720",
+   "name": "Modern Web Guidance",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
   }
  ]
 }

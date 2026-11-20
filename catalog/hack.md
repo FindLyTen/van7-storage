@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 193**
+**Items in this section: 194**
 
 ## Contents
 - [Brute Force](#brute-force) (6)
@@ -12,7 +12,7 @@
 - [Defense](#defense) (113)
 - [Pentest](#pentest) (46)
 - [Phishing](#phishing) (4)
-- [Tools](#tools) (9)
+- [Tools](#tools) (10)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -202,6 +202,7 @@
 ↑ [back to top](#)
 
 ## Tools
+- [Aperi'Solve](https://www.aperisolve.com/) - Free online steganography analyzer: layer and bit-plane extraction plus zsteg, steghide, binwalk, exiftool, foremost and outguess on PNG, JPG, GIF, BMP, TIFF, WebP.
 - [APK Reverse](https://github.com/newliver666/apk-reverse) - Tool for reverse engineering Android apps: APK unpacking, decompilation, code and resource analysis.
 - [Binwalk](https://github.com/refirmlabs/binwalk) - A firmware analysis tool: finds embedded file systems, signatures and images inside binaries. A classic of firmware reversing, now in Rust.
 - [F Society](https://github.com/Manisso/fsociety) - General hacking tools

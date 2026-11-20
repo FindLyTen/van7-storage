@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 83**
+**Items in this section: 88**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (12)
-- [Remote Access](#remote-access) (10)
-- [Traffic & Firewall](#traffic--firewall) (52)
+- [Remote Access](#remote-access) (11)
+- [Traffic & Firewall](#traffic--firewall) (56)
 - [Wi-Fi](#wi-fi) (8)
 - [Other](#other) (1)
 
@@ -33,6 +33,7 @@
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) - Creates outbound-only tunnels that expose local services without opening ports.
 - [KDE Connect](https://kdeconnect.kde.org/) - links a PC and a phone into one whole system
 - [LinuxPlay](https://github.com/Techlm77/LinuxPlay) - This is a remote access program: you connect from your Windows computer to a Linux one, with the screen, sound and mouse transmitted with minimal latency, as for network gaming.
+- [NetBird](https://github.com/netbirdio/netbird) - Identity-based Zero Trust networking over peer-to-peer WireGuard: connect people, machines and AI agents across any network; self-hostable, open source.
 - [RustDesk](https://rustdesk.com) - Open-source remote desktop; self-hosted server option.
 - [Tailscale](https://tailscale.com) - WireGuard-based mesh VPN for connecting devices and servers with identity-based access.
 - [TeamViewer](https://www.teamviewer.com) - Remote access and support platform; app and web.
@@ -60,12 +61,15 @@
 - [IPVanish](https://www.ipvanish.com) - VPN service; privacy and antivirus, subscription.
 - [Libreswan](https://libreswan.org/) - IPsec implementation for Linux, fork of Openswan/FreeS/WAN, IKEv2; free, GPL.
 - [Lockdown Privacy](https://lockdownprivacy.com/) - Firewall and VPN app blocking trackers network-wide on iOS/macOS/Android; free with premium tiers.
+- [Lokinet](https://lokinet.org/) - Onion router built on the LLARP protocol for anonymous internet access: routes traffic through a decentralized relay network instead of Tor.
 - [MyIP](https://github.com/jason5ng32/myip) - everything about your IP in one window: address, geo, DNS, WebRTC leaks, speed and access to services
 - [netsniff-ng](https://github.com/netsniff-ng/netsniff-ng) - High-speed packet crafting and analyzer toolkit for Linux (zero-copy); free, GPL.
+- [netwatch](https://github.com/matthart1983/netwatch) - Network diagnostics in the terminal: inspect traffic, connections and network behaviour live; built with Rust.
 - [NextDNS](https://nextdns.io) - Cloud DNS resolver with ad and tracker blocking, parental controls and query logs.
 - [nftables](https://netfilter.org/projects/nftables/) - Linux kernel packet filtering framework replacing iptables: tables, chains, sets; free, GPL.
 - [ngrep](https://github.com/jpr5/ngrep) - grep for network traffic: regex matching against pcap interfaces and files; free, free license.
 - [NoScript](https://noscript.net/) - Firefox/Chromium extension allowing active content only on trusted sites: XSS and clickjacking protection; free, GPL.
+- [Nym Mixnet](https://nym.com/mixnet) - Noise-generating mixnet that shields IP addresses and traffic patterns from network observers; can be integrated into any blockchain, wallet or app.
 - [OpenSnitch](https://github.com/evilsocket/opensnitch) - Interactive application firewall for Linux (eBPF): per-connection allow/deny prompts; GPL-3.0.
 - [OpenVPN](https://openvpn.net/) - Mature TLS VPN client/server; Access Server paid, Community Edition free; core OSS under GPL.
 - [oproxy](https://github.com/sauravrao637/oproxy) - local proxy tool for developers: it intercepts HTTP/HTTPS/SOCKS5 traffic, shows requests and responses, and lets you replace or edit them (mocks, delays, redirects)
@@ -94,6 +98,7 @@
 - [Windscribe](https://windscribe.com) - VPN and ad blocker; free and paid tiers, web.
 - [WireGuard](https://www.wireguard.com/) - Modern fast VPN with small codebase and cryptokey routing; in-kernel since Linux 5.6; free, GPL/MIT mix.
 - [Wireshark](https://github.com/wireshark/wireshark) - Standard network traffic analyzer: deep dissection of hundreds of protocols, live capture, filters, follow stream. Detail view of any packet.
+- [Yggdrasil Network](https://yggdrasil-network.github.io/) - End-to-end encrypted IPv6 overlay network: a decentralized mesh that connects devices and spans worlds without central coordination.
 ↑ [back to top](#)
 
 ## Wi-Fi

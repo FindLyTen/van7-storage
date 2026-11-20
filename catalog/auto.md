@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 128**
+**Items in this section: 131**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
-- [Browser](#browser) (28)
+- [Browser](#browser) (30)
 - [PC Control](#pc-control) (9)
 - [Scraping](#scraping) (24)
-- [Self-hosted Tools](#self-hosted-tools) (52)
+- [Self-hosted Tools](#self-hosted-tools) (53)
 - [Smart Home](#smart-home) (2)
 - [Other](#other) (7)
 
@@ -39,6 +39,7 @@
 - [EGO Lite](https://github.com/citrolabs/ego-lite) - Desktop browser for AI agents: web automation runs with your logged-in browser state shared with the agent; Mac/Windows app; MIT; 20k+ stars.
 - [Epic Privacy Browser](https://www.epicbrowser.com/) - Privacy-focused Chromium build: always-on private proxy option, no browsing history, tracker fingerprinting protection; free.
 - [Figranium](https://github.com/figranium/figranium) - A visual builder of browser automations: you assemble a workflow from blocks and then trigger it via API. Playwright under the hood, no code.
+- [IronFox](https://github.com/ironfox-oss/IronFox) - Privacy-focused hardened Firefox fork for Android with telemetry stripped, built as a user-first browser; read-only mirror of the GitLab repo.
 - [LibreWolf](https://librewolf.net/) - Firefox fork focused on privacy, security and freedom with telemetry and data collection removed
 - [Lightpanda](https://github.com/lightpanda-io/browser) - headless browser written from scratch in Zig specifically for AI agents and automation, not a fork of Chrome/WebKit
 - [Midscene](https://github.com/web-infra-dev/midscene) - AI-vision E2E testing: natural-language steps and assertions for web, Android and desktop UIs, YAML cases and Agent APIs, Playwright/Puppeteer support; npm @midscene/web; MIT.
@@ -51,6 +52,7 @@
 - [Steel Browser](https://github.com/steel-dev/steel-browser) - Headless browser with a built-in API for automation and agents
 - [Swell](https://github.com/ivantacca/swell) - Minimal Gecko browser with fully isolated spaces (own cookies, passwords, extensions per space) in one window; alpha, macOS/Linux; MPL-2.0.
 - [Tandem Browser](https://github.com/hydro13/tandem-browser) - An AI-Human symbiotic browser: the human and the agent (Claude Code/Codex) surf the web as one entity; the agent sees the same page and helps in real time. Electron, local.
+- [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Chromium with Google integration removed: no background calls to Google services, hardened defaults, still a normal browser build for desktop.
 - [Vivaldi](https://vivaldi.com/) - Highly customizable Chromium browser: tabs, notes, built-in ad blocker and mail; free on desktop, Android.
 - [Zen Browser](https://zen-browser.app/) - Firefox-based privacy browser with vertical tabs, workspaces and compact mode; free, MPL-2.0.
 ↑ [back to top](#)
@@ -109,6 +111,7 @@
 - [Convert X](https://github.com/C4illin/ConvertX) - local cool converter for a thousand formats
 - [Directus](https://directus.com) - Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.
 - [Dovecot](https://www.dovecot.org/) - Open-source IMAP/POP3 mail server with high performance, full-text search, Sieve; free, MIT/LGPL mix.
+- [Ente](https://ente.com/) - End-to-end encrypted photo storage that is open source and self-hostable: cross-platform apps, 10GB free tier, no plaintext on the server.
 - [Exim](https://www.exim.org/) - Flexible message transfer agent with rich routing/rewrite configuration, Debian default MTA; free, GPL.
 - [FreshRSS](https://freshrss.org/index.html) - Free self hosted RSS and Atom feed aggregator
 - [Gitea](https://github.com/go-gitea/gitea) - Painless self-hosted all-in-one software development service: Git hosting, code review, team collaboration, package registry and CI/CD in one lightweight Go binary; MIT.

@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 106**
+**Items in this section: 108**
 
 ## Contents
 - [Collections](#collections) (10)
-- [Courses](#courses) (38)
+- [Courses](#courses) (40)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
 - [Libraries](#libraries) (10)
@@ -59,6 +59,7 @@
 - [Memrise](https://www.memrise.com) - Language learning; authentic practice, app and web.
 - [MIT OpenCourseWare](https://ocw.mit.edu) - MIT's free archive of course materials: lecture notes, videos, assignments and exams.
 - [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) - Classic open machine learning course from Open Data Science: articles, assignments, Kaggle inboxes. Russian/English.
+- [Oh My Git!](https://github.com/git-learning-game/oh-my-git) - Interactive Git learning game: play cards to run real Git commands and see the repository graph change, for beginners and teams.
 - [Open Culture](https://www.openculture.com/freeonlinecourses) - giant catalog of educational programs from Harvard, MIT, Oxford and other elite universities
 - [OSSU Computer Science](https://github.com/ossu/computer-science) - Free self taught computer science curriculum using online courses from leading universities
 - [PostNauka](https://postnauka.org/) - Russian-language lectures and articles by scientists: science, society, philosophy
@@ -67,6 +68,7 @@
 - [System Design Primer](https://github.com/donnemartin/system-design-primer) - Open-source study guide for designing large-scale systems: scalable architecture principles, system design interview prep, flashcards and organized resources; multi-language.
 - [The School of Life](https://www.theschooloflife.com/) - emotional literacy: relationships, work, everyday philosophy
 - [Udemy](https://www.udemy.com/) - the largest online course platform: from programming to design, frequent sales
+- [Visualizing Git](https://github.com/git-school/visualizing-git) - Interactive visualizer that shows how common Git commands affect the commit graph, making branches, merges and rebase easier to understand.
 ↑ [back to top](#)
 
 ## Data Archives
