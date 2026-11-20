@@ -30,9 +30,9 @@
 - [AWS Free Tier](https://aws.amazon.com/free/) - AWS free tier program with free usage of core cloud services and trial offers for new accounts.
 - [AWS Lambda](https://aws.amazon.com/lambda/) - Amazon serverless functions: event-driven code without servers, pay per millisecond of execution. Cheap for small tasks, 15 min limits.
 - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/) - Official Microsoft command-line tool to manage Azure resources; free tool, Azure usage costs apply.
-- [Bitdeer AI](https://bitdeer.ai) - NVIDIA GPU cloud and AI infrastructure platform
-- [BunnyCDN](https://bunnycdn.com) - CDN content delivery network; pay-as-you-go, web.
-- [Clerk](https://clerk.com) - User authentication and user management platform.
+- [Bitdeer AI](https://bitdeer.ai) - GPU cloud for training and deploying AI workloads on NVIDIA hardware, with managed clusters and scheduling.
+- [BunnyCDN](https://bunnycdn.com) - Pay-as-you-go CDN with edge storage, video streaming, optimiser and DNS, focused on low prices.
+- [Clerk](https://clerk.com) - Authentication and user management platform for React, Next.js and other frameworks with prebuilt UI components.
 - [Cloudflare](https://www.cloudflare.com) - CDN, DDoS protection and developer platform; free and paid tiers, web.
 - [Cloudflare Durable Objects](https://developers.cloudflare.com/durable-objects/) - Stateful serverless primitives: single-instance coordination, storage and WebSockets for AI agents and real-time apps on the edge.
 - [CloudFlare ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - Serverless file and image hosting built on Cloudflare: personal cloud drive, direct links and Telegram bot uploads, no server needed.
@@ -49,7 +49,7 @@
 - [DigitalOcean](https://digitalocean.com) - Cloud platform with compute, GPU instances and managed services
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
 - [DriveBase](https://github.com/drivebase/drivebase) - Cloud-agnostic file manager for people and teams using several storage providers: browse, search and move files between clouds.
-- [Fastly](https://www.fastly.com) - Edge cloud platform; content delivery and security, web.
+- [Fastly](https://www.fastly.com) - Edge cloud platform for content delivery, caching, image optimisation and web application security.
 - [Flux](https://github.com/fluxcd/flux2) - GitOps continuous delivery for Kubernetes: reconciles cluster state from Git and OCI artifacts with automatic drift correction.
 - [Flux CD](https://fluxcd.io) - GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.
 - [GMI Cloud](https://gmicloud.ai) - AI cloud for GPU compute, inference and agents on NVIDIA infrastructure
@@ -115,14 +115,14 @@
 ## Domains
 - [Cloudflare Registrar](https://domains.cloudflare.com/) - Domain registration at wholesale cost with free WHOIS privacy, managed from the Cloudflare dashboard.
 - [Domain Searcher App](https://github.com/vasilytrofimchuk/domainsearcher-app) - AI domain name generator: describe your startup idea, get available names rated by length, sound, memorability.
-- [Dynadot](https://www.dynadot.com/ru) - Registrar with a clear API and a domain auction
+- [Dynadot](https://www.dynadot.com/ru) - ICANN-accredited registrar with 800+ TLDs, transparent pricing, a clean API and an active domain auction marketplace.
 - [FreeDNS](https://freedns.afraid.org/) - Free dynamic DNS and subdomains from afraid.org: point your own hostname at a home server or dynamic IP address.
 - [FreeDomains](https://github.com/stackryze/FreeDomains) - Free domain and subdomain giveaway from Stackryze: claim a free hostname for a personal project, portfolio or test site.
-- [GoDaddy](https://www.godaddy.com/en-ph) - Registrar with minimal prices from the creators of NameCheap
+- [GoDaddy](https://www.godaddy.com/en-ph) - Large domain registrar and hosting provider: domains, websites, email and SSL with frequent first-year discounts.
 - [NameCheap](https://www.namecheap.com/) - Domain registrar with DNS hosting, email, SSL and VPN add-ons, known for cheap first-year and student offers.
 - [Namesilo](https://www.namesilo.com/) - ICANN-accredited domain registrar with low renewal prices, free WHOIS privacy and DNS management tools.
-- [Nicnames](https://nicnames.com/en) - Search for available domains and brand synonyms
-- [OVH Domains](https://www.ovhcloud.com/en/domains/) - The largest European registrar and hosting provider
+- [Nicnames](https://nicnames.com/en) - Domain registrar with search for available names, brand alternatives and straightforward DNS management.
+- [OVH Domains](https://www.ovhcloud.com/en/domains/) - Domain registration from one of Europe's largest hosting providers, covering hundreds of TLDs with free basic protection.
 - [Porkbun](https://porkbun.com/) - Domain registrar with cheap registration and renewal, free WHOIS privacy, API and no hidden upsells.
 - [Spaceship](https://www.spaceship.com/) - Domain registrar and DNS platform with cheap first-year prices, free WHOIS privacy and email hosting add-ons.
 - [Tldes](https://tldes.com/cheapest-domains) - Compares domain registration and renewal prices across registrars so you can see the cheapest options per TLD.
@@ -146,7 +146,7 @@
 - [Koyeb](https://www.koyeb.com) - Deployment platform for containers, GPU workloads and databases with global edge routing.
 - [Netlify](https://www.netlify.com/) - Frontend platform for building and deploying sites and apps: Git or agent based workflows, serverless functions, edge CDN and previews.
 - [NGINX](https://nginx.org) - High-performance web server, reverse proxy and load balancer with a module ecosystem.
-- [NGrok](https://ngrok.com/) - Tunnel a local port to a public URL in a second
+- [NGrok](https://ngrok.com/) - Tunnel a local port to a public HTTPS URL in seconds: webhooks, demos and remote access to services behind NAT or a firewall.
 - [Railway](https://railway.com) - Cloud platform for deploying apps and databases from a repo or Docker image.
 - [Rathole](https://github.com/rathole-org/rathole) - A lightweight and very fast reverse proxy for bypassing NAT, written in Rust; an open alternative to frp and ngrok. Minimal resources, encryption via the Noise protocol.
 - [Render](https://render.com) - Unified cloud for web services, static sites, cron jobs and managed databases.
@@ -154,7 +154,7 @@
 - [tunnl.gg](https://tunnl.gg/) - Free localhost tunnel exposing a local port over HTTPS via SSH, with stable URLs tied to an SSH key.
 - [Val Town](https://www.val.town) - Platform for writing and deploying small TypeScript or Python functions with cron and HTTP triggers.
 - [Vercel](https://vercel.com/) - Hosting for frontend and serverless functions with auto-deploy from Git
-- [Wispbyte](https://wispbyte.com/client/) - Free game server hosting: Minecraft, Rust, etc.
+- [Wispbyte](https://wispbyte.com/client/) - Free game server hosting for Minecraft, Rust, ARK and other games, with a web panel and scheduled restarts.
 ↑ [back to top](#)
 
 ## Monitoring
@@ -178,7 +178,7 @@
 - [Grafana Pyroscope](https://github.com/grafana/pyroscope) - Continuous profiling database from Grafana: stores and queries CPU, memory and other profiles at scale; v2 writes profiles straight to object storage; integrates with Grafana dashboards.
 - [Grafana Tempo](https://grafana.com/oss/tempo/) - Distributed tracing backend that stores traces in object storage and integrates with Grafana.
 - [Healthchecks MCP](https://github.com/ni-c/healthchecks-mcp) - Cron/heartbeat liveness monitoring MCP: agent sees when a bot stops reporting; free, self-hostable; community, active.
-- [HomeDashboard](https://github.com/demencia89/HomeDashboard) - Web dashboard for monitoring Linux devices via ssh
+- [HomeDashboard](https://github.com/demencia89/HomeDashboard) - Lightweight self-hosted dashboard that monitors Linux servers over SSH and shows CPU, memory, disk and services.
 - [Homelable](https://github.com/Pouzor/homelable) - Homelab visualizer: network diagram, live status (ping, HTTP, TCP, SSH, Prometheus), nmap, Zigbee2MQTT, Z-Wave JS UI, Proxmox imports, canvas, Live View + MCP. Docker/LXC. MIT.
 - [Honeycomb](https://www.honeycomb.io) - Observability platform for high-cardinality traces, metrics and logs with query-driven debugging.
 - [Icinga](https://icinga.com/) - Open-source monitoring system: checks, notifications, Icinga DB, director config; free, GPL.
@@ -236,24 +236,24 @@
 - [OpenFGA](https://github.com/openfga/openfga) - Fine-grained authorization engine based on Google Zanzibar: HTTP/gRPC APIs, PostgreSQL/MySQL/SQLite storage, multi-language SDKs, CLI, playground; CNCF project, Go; Apache-2.0.
 - [SpiceDB](https://github.com/authzed/spicedb) - Authorization database inspired by Google Zanzibar: scalable fine-grained permissions, relationships as data, consistent permission checks; Go; Apache-2.0.
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) - Lightweight self-hosted Bitwarden server (Rust): passwords, TOTP, syncing across all clients.
-- [Contabo](https://contabo.com/en/) - Cheap VPS and dedicated servers in Europe/USA
+- [Contabo](https://contabo.com/en/) - Budget European and US hosting: VPS, VDS and dedicated servers with generous resources and low monthly prices.
 - [Detalix.eu](https://datalix.eu/) - German KVM and dedicated server rental with hourly billing, DDoS protection and hardware in Frankfurt.
 - [Euronodes](https://euronodes.com/) - Budget VPS provider in Europe aimed at personal projects and small services, with simple monthly plans.
-- [Hetzner](https://www.hetzner.com) - Dedicated servers, cloud and hosting from Germany; web.
+- [Hetzner](https://www.hetzner.com) - German hosting with cheap cloud servers, dedicated machines and storage in EU data centres.
 - [HostingByDesign](https://hostingby.design/) - Dutch VPS hosting for small and medium projects with straightforward plans and EU-based data centres.
-- [Hostinger](https://www.hostinger.com) - Website builder and hosting; bring your idea online, web.
-- [IONOS](https://www.ionos.com) - Hosting provider; websites, domains and servers, web.
+- [Hostinger](https://www.hostinger.com) - Web hosting and site builder with shared, VPS and cloud plans plus a built-in AI website generator.
+- [IONOS](https://www.ionos.com) - European hosting provider for websites, domains, servers and cloud with German data centres.
 - [Kamatera](https://www.kamatera.com) - Cloud VPS provider with configurable CPU, RAM and disk: managed servers in multiple data centres with hourly billing.
-- [Linode](https://www.linode.com) - VPS and cloud hosting; Linux virtual servers, web.
+- [Linode](https://www.linode.com) - Linux virtual machines and cloud hosting from Akamai with predictable pricing and a simple API.
 - [NetCup](https://www.netcup.com/en) - Cheap German hosting: VPS, root servers, web hosting and domains with EU locations and frequent promotions.
 - [OVHcloud](https://www.ovhcloud.com) - European cloud provider: VPS, dedicated servers, web hosting, domains and public cloud with 80+ reversible services.
-- [Servarica](https://servarica.com/) - VPS with DDoS protection and anonymous registration
+- [Servarica](https://servarica.com/) - Canadian provider of KVM VPS and dedicated servers since 2010, with DDoS protection and privacy-friendly signup.
 - [Strato.nl](https://www.strato.nl/) - German hosting provider for domains, mail, websites, VPS and dedicated servers with EU data centres.
-- [UpCloud](https://upcloud.com) - Cloud hosting provider; VPS and managed databases, web.
+- [UpCloud](https://upcloud.com) - European cloud hosting with fast NVMe VPS, managed databases and an API-first control panel.
 - [Dashy](https://github.com/Lissy93/dashy) - Self-hosted personal dashboard: status checks, widgets, themes and an icon editor to keep every service and link on one page.
 - [Foreman](https://github.com/theforeman/foreman) - Open-source server lifecycle management platform: configuration, orchestration, provisioning (Puppet), auditing. A classic for fleets of Linux machines.
 - [Homelab Hub](https://github.com/RaidOwl/homelab-hub) - Self-hosted homelab tracker: hardware, VMs, services, storage, networks, shares (NFS/SMB/iSCSI) with auto paths. Interactive graph (Cytoscape.js), tree, markdown docs, JSON export/import.
 - [MobaXTerm](https://mobaxterm.mobatek.net/download-home-edition.html) - Windows toolbox for admins: tabbed SSH and SFTP, X11 forwarding, RDP and VNC clients plus a remote file browser in one app.
-- [PatchMon](https://github.com/PatchMon/PatchMon) - Monitoring of vulnerabilities in WordPress plugins and themes
-- [RS top](https://github.com/ruiiiijiiiiang/rs-top) - TUI monitor of Linux server resources in real time
+- [PatchMon](https://github.com/PatchMon/PatchMon) - Linux patch management and automation platform that tracks pending updates and packages across your fleet.
+- [RS top](https://github.com/ruiiiijiiiiang/rs-top) - Terminal UI that monitors CPU, memory, disks, network and processes on remote Linux servers in real time over SSH.
 ↑ [back to top](#)

@@ -52,7 +52,7 @@
 - [Monero](https://www.getmonero.org/) - Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.
 - [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
-- [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connect AI agents to Solana protocols, runs locally.
+- [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connects AI agents to Solana protocols for swaps, transfers, token launches, NFTs and DeFi actions.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
 - [The Graph](https://thegraph.com) - Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.
 ↑ [back to top](#)
@@ -60,16 +60,16 @@
 ## Jobs
 - [CareerBuilder](https://www.careerbuilder.com) - Job board and career site; job postings and applications, web.
 - [Contra](https://contra.com) - Professional network for independent work; freelance hiring platform.
-- [Dice](https://dice.com) - Tech job board; IT and engineering job listings.
+- [Dice](https://dice.com) - Tech-focused job board with IT and engineering openings, salary estimates and career resources.
 - [Fiverr](https://www.fiverr.com) - Freelance services marketplace; fixed-price gigs, web platform.
 - [Glassdoor](https://www.glassdoor.com) - Employer reviews and job listings; salaries and interviews, web.
 - [Indeed](https://www.indeed.com) - Job search aggregator; employer and candidate job postings, web.
-- [Jooble](https://jooble.org) - Job search engine; aggregator of job postings.
+- [Jooble](https://jooble.org) - Job search engine that aggregates postings from thousands of sites by title, location and salary.
 - [LinkedIn Jobs](https://www.linkedin.com/jobs) - Professional job board; job postings and applications via LinkedIn.
-- [Monster](https://www.monster.com) - Job board; job postings and career resources, web.
+- [Monster](https://www.monster.com) - Job board and career site with listings, resume tools and salary data across industries.
 - [openradar](https://github.com/MikhailSagalaev/openradar) - Open base of job vacancies and freelance orders from boards, RSS and Telegram; self-hosted shared hub with browser extension, MCP server and Python SDK.
-- [PeoplePerHour](https://www.peopleperhour.com) - Freelance marketplace; hourly and fixed-price projects.
-- [RemoteOK](https://remoteok.com) - Remote job board; programming, design and sales roles.
+- [PeoplePerHour](https://www.peopleperhour.com) - Freelance marketplace for hourly and fixed-price projects across design, development, writing and marketing.
+- [RemoteOK](https://remoteok.com) - Remote job board with curated listings for programming, design, marketing and support roles.
 - [SimplyHired](https://www.simplyhired.com) - Job search aggregator; listings from job boards and company sites.
 - [Toptal](https://www.toptal.com) - Freelance talent marketplace; top freelancers and developers, web.
 - [treg Jobs API](https://treg.to/jobs-api) - Job data API for agents: search open roles across Greenhouse, Lever and Ashby boards, rank fit against a resume, find the hiring manager and check posted pay; pay per call plus open source.
@@ -121,7 +121,7 @@
 - [Postiz](https://github.com/gitroomhq/postiz-app) - Open-source social media scheduler: post scheduling, analytics, all platforms, self-host.
 - [Quora](https://www.quora.com/) - Question-and-answer platform where people ask and answer questions on any topic; useful for audience and question research, content ideas and community answers.
 - [RankInPublic](https://rankinpublic.xyz/) - launch SaaS in weekly tournaments; get backlinks, traffic, votes; for SaaS founders; free and paid
-- [Redboost](https://redboost.com.ua/ru/) - Boosting likes, followers and views on social networks
+- [Redboost](https://redboost.com.ua/ru/) - Service that boosts likes, followers, views and reactions on Instagram, TikTok, Telegram and YouTube with tiered pricing.
 - [SaaSCity](https://saascity.io/) - SaaS directory and launch platform on a live map; browse and vote SaaS and AI tools; for founders; free
 - [SaaSHub](https://saashub.com/) - software alternatives and startups directory; compare SaaS products; for buyers and founders; free listing
 - [ScrollLaunch](https://scrolllaunch.com/) - Product Hunt alternative for indie makers; weekly launches and dofollow pages; for indie makers; free; backlinks
@@ -159,51 +159,51 @@
 - [Lemon Squeezy](https://www.lemonsqueezy.com) - Merchant of record for digital products: checkout, subscriptions, license keys and tax handling.
 - [Mollie](https://www.mollie.com) - European payment service provider with a REST API for cards, wallets and local payment methods.
 - [Paddle](https://www.paddle.com) - Merchant of record for software: payments, subscriptions, invoicing and tax compliance with an API.
-- [PayPal](https://www.paypal.com) - Online payments; personal and business payment service, web.
+- [PayPal](https://www.paypal.com) - Online payment service for sending money and accepting payments on websites and apps.
 - [PayPal Developer](https://developer.paypal.com) - PayPal developer portal: Orders, Subscriptions and Payouts REST APIs, SDKs and sandbox.
 - [Paystack](https://paystack.com) - African payments API for cards, transfers, subscriptions and virtual accounts.
 - [Plaid](https://plaid.com) - Bank data API for account linking, balances, transactions and identity verification.
 - [Razorpay](https://razorpay.com) - Indian payments platform with APIs for payments, subscriptions, payouts and route.
 - [Recurly](https://recurly.com) - Subscription management and recurring billing platform with a REST API and hosted pages.
-- [Revolut](https://www.revolut.com) - Banking and finance app; accounts, cards, transfers, app.
+- [Revolut](https://www.revolut.com) - Digital banking app with multi-currency accounts, cards, transfers, trading and budgeting tools.
 - [Square Developers](https://developer.squareup.com) - Square developer platform: Payments, Orders, Catalog and Terminal APIs with SDKs and sandbox.
-- [Stripe](https://stripe.com) - Online payment processing platform for internet businesses.
-- [Wise](https://wise.com) - International money transfer; multi-currency account, web.
+- [Stripe](https://stripe.com) - Payment platform for internet businesses: accept payments, manage subscriptions, billing, invoicing and payouts.
+- [Wise](https://wise.com) - International money transfer and multi-currency account service with transparent low fees.
 ↑ [back to top](#)
 
 ## Real Estate
 - [AtHome Japan](https://www.athome.co.jp/) - Japanese real estate portal: rental and purchase listings, market prices and agency search across Japan.
 - [Cian](https://www.cian.ru) - Russian real estate listings; apartments for sale and rent, web.
-- [HousingAnywhere](https://housinganywhere.com) - Student and mid-term rental platform; housing listings, web.
+- [HousingAnywhere](https://housinganywhere.com) - Rental platform for students and expats with mid-term housing listings across European cities.
 - [Idealista](https://www.idealista.com) - Real estate portal for Spain and Southern Europe; sales and rentals, web.
-- [Immowelt](https://www.immowelt.de) - German real estate portal; properties for sale and rent, web.
+- [Immowelt](https://www.immowelt.de) - German real estate portal with listings for sale and rent, price trends and neighbourhood info.
 - [Micro Real Estate](https://github.com/microrealestate/microrealestate) - Free rental property management for landlords: apartments, tenants, agreements from templates, rent tracking, tenant communication docs.
-- [Realtor.com](https://www.realtor.com) - US real estate listings; homes for sale and rent, web.
-- [Rightmove](https://www.rightmove.co.uk) - UK property portal; homes for sale and rent, web.
+- [Realtor.com](https://www.realtor.com) - US real estate portal with listings for sale and rent, price history and neighbourhood data.
+- [Rightmove](https://www.rightmove.co.uk) - UK property portal with homes for sale and to rent, sold prices and area guides.
 ↑ [back to top](#)
 
 ## Shops
-- [eBay](https://www.ebay.com) - eBay marketplace; auctions and fixed-price sales, web.
+- [eBay](https://www.ebay.com) - Global marketplace for auctions and fixed-price sales of new and used goods.
 - [Gumroad](https://gumroad.com) - Creator commerce platform; sell digital products and memberships.
 - [HStore](https://hstore.site/) - Marketplace for buying and selling social media accounts with listings, prices and seller reviews for major platforms.
 - [OpenCart](https://www.opencart.com) - Open-source shopping cart; online store solution, self-hosted.
-- [PrestaShop](https://www.prestashop.com) - E-commerce platform; online store, self-hosted.
-- [Shopify](https://www.shopify.com) - E-commerce platform; online store builder, web.
+- [PrestaShop](https://www.prestashop.com) - Open-source ecommerce platform for self-hosted stores with a large module marketplace and multi-store support.
+- [Shopify](https://www.shopify.com) - Ecommerce platform for building and running online stores with payments, inventory, marketing and analytics.
 - [Squarespace](https://www.squarespace.com) - Website builder with designer templates, an AI site generator, ecommerce and blogging for portfolios and businesses.
 - [TaoBao](https://www.taobao.com/) - Chinese online marketplace with hundreds of millions of listings: clothing, electronics, home goods and digital top-ups.
 - [Wix](https://www.wix.com) - Website builder with hosting, domains, business tools and marketing built in, aimed at small businesses and creators.
-- [WooCommerce](https://woocommerce.com) - WordPress e-commerce plugin; online store, self-hosted.
+- [WooCommerce](https://woocommerce.com) - Open-source WordPress plugin that turns a site into a full online store with products, payments and shipping.
 ↑ [back to top](#)
 
 ## Startup Funds
-- [500.co](https://500.co/) - A global VC fund with offices around the world
+- [500.co](https://500.co/) - Global venture capital firm, formerly 500 Startups, investing in early-stage founders with a global outlook across many markets.
 - [Antler](https://www.antler.co/) - A global venture studio: assembles teams and builds startups from scratch
 - [AWS Activate](https://aws.amazon.com/startups/credits/) - AWS startup program offering credits, technical support, and partner resources for eligible startups.
 - [Crunchbase](https://crunchbase.com/) - private company data and funding insights; for investors and founders; free and paid; AI-powered predictions
 - [Joinef](https://www.joinef.com/) - European talent investor that funds individuals before they have a company, then helps them find a co-founder and reach Silicon Valley.
 - [Microsoft for Startups](https://www.microsoft.com/en-us/startups) - Microsoft program for startups with Azure credits, AI tools, and go-to-market support.
-- [PitchBook](https://pitchbook.com) - Private market data; research and tools, web.
-- [Seed Camp](https://seedcamp.com/) - London early-stage investment fund for European startups
+- [PitchBook](https://pitchbook.com) - Private market data platform with company, investor, fund and deal information for venture research.
+- [Seed Camp](https://seedcamp.com/) - London-based pre-seed fund and accelerator that backs European founders from day one with capital, mentorship and network.
 - [SMERGERS](https://www.smergers.com/) - online platform that connects owners of small and medium-sized businesses with investors, buyers and M&A advisors around the world
 - [Wellfound](https://wellfound.com/) - startup jobs and AI recruiting platform; post jobs and hire talent; for startups and job seekers; free and paid
 - [YCombinator](https://www.ycombinator.com/) - Legendary accelerator: Airbnb, Dropbox, Stripe came out of here
@@ -211,26 +211,26 @@
 
 ## Tenders & Procurement
 - [AusTender](https://www.tenders.gov.au) - Australian government procurement; tenders and contracts, web.
-- [Contracts Finder](https://www.contractsfinder.service.gov.uk) - UK public sector tender finder; government contracts, web.
-- [EBRD Procurement](https://www.ebrd.com/work-with-us/procurement.html) - EBRD procurement; tender notices and contracts, web.
-- [EU Funding and Tenders](https://ec.europa.eu/info/funding-and-tenders_en) - EU funding and tender portal; grants and procurements, web.
-- [GeBIZ Singapore](https://www.gebiz.gov.sg) - Singapore government e-procurement; tenders and quotes, web.
+- [Contracts Finder](https://www.contractsfinder.service.gov.uk) - UK government service for finding public sector tender opportunities and awarded contracts.
+- [EBRD Procurement](https://www.ebrd.com/work-with-us/procurement.html) - Procurement portal of the European Bank for Reconstruction and Development with tender notices and policy documents.
+- [EU Funding and Tenders](https://ec.europa.eu/info/funding-and-tenders_en) - European Commission portal for grants, calls for proposals and procurement opportunities.
+- [GeBIZ Singapore](https://www.gebiz.gov.sg) - Singapore government e-procurement portal where suppliers trade with public agencies.
 - [India CPPP](https://eprocure.gov.in) - India central public procurement portal; government tenders, web.
 - [MTender](https://mtender.gov.md/ru/tenders) - Moldova's public procurement: tenders, auctions and contracts in open access
-- [PROZorro](https://prozorro.gov.ua) - Ukrainian public procurement system; tender notices, web.
+- [PROZorro](https://prozorro.gov.ua) - Ukrainian public procurement platform where state tenders and auctions are published openly.
 - [SAM.gov](https://sam.gov) - US federal procurement; government tenders and registrations, web.
-- [TED](https://ted.europa.eu) - EU public procurement journal; tender notices, web.
+- [TED](https://ted.europa.eu) - EU Tenders Electronic Daily: the official journal publishing European public procurement notices.
 - [UNGM](https://www.ungm.org) - UN Global Marketplace; UN tenders and vendor registration, web.
 ↑ [back to top](#)
 
 ## Trading
 - [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) - Agentic Commerce Protocol: OpenAI and Stripe open standard connecting buyers, AI agents and merchants for checkout, payment handlers and orders; spec, RFCs; Apache-2.0.
 - [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) - AI-powered hedge fund framework for trading decisions, educational purposes.
-- [AI Trader](https://github.com/HKUDS/AI-Trader) - Multi-agent platform for financial market analysis from HKU
+- [AI Trader](https://github.com/HKUDS/AI-Trader) - Agent-native trading research platform from HKU: multiple LLM agents analyse markets and run fully automated strategies.
 - [Alpaca](https://alpaca.markets) - Developer-first brokerage API for stocks, options and crypto trading plus market data.
 - [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) - MCP server for Alpaca Trading API: natural-language trading operations over stocks, options and crypto, portfolio and market data tools for Claude and Cursor; MIT.
 - [Alpha Vantage](https://www.alphavantage.co) - Market data API for stocks, forex, crypto and economic indicators with JSON and CSV output.
-- [Alpha Vantage MCP](https://github.com/alphavantage/alpha_vantage_mcp) - MCP server for Alpha Vantage financial market data.
+- [Alpha Vantage MCP](https://github.com/alphavantage/alpha_vantage_mcp) - MCP server exposing Alpha Vantage market data: quotes, fundamentals and technical indicators to agents.
 - [AP2](https://github.com/google-agentic-commerce/AP2) - Agent Payments Protocol: open spec plus Python SDK and samples for secure AI-agent payments with verifiable credentials and mandates; Google ADK demos; Apache-2.0.
 - [Aperture (L402)](https://github.com/lightninglabs/aperture) - L402 reverse proxy: sells HTTP API access per request over Lightning, with macaroon tokens and optional MPP payment scheme; Go binary or Docker; MIT.
 - [ATAS](https://atas.net/) - Volume analysis and order flow trading platform for futures, cryptocurrency and stocks
@@ -261,8 +261,8 @@
 - [hftbacktest](https://github.com/nkaz001/hftbacktest) - High-frequency trading backtesting library in Python/C++; open source, own strategy and market data required.
 - [HookScreener](https://hookscreener.com/) - Crypto order-book terminal streaming trades from 10 exchanges in real time.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source framework to build and deploy high-frequency crypto trading bots on 130+ exchanges: market making, arbitrage, backtesting and dashboard; Python; Apache-2.0.
-- [Hyperliquid Python SDK](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Python SDK for trading with the Hyperliquid API.
-- [Jesse](https://github.com/jesse-ai/jesse) - Advanced crypto trading bot written in Python.
+- [Hyperliquid Python SDK](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Official Python SDK for trading on Hyperliquid: orders, positions, market data and websocket streams.
+- [Jesse](https://github.com/jesse-ai/jesse) - Advanced crypto trading bot framework in Python: strategy definition, backtesting, optimisation and live trading.
 - [Kalshi](https://kalshi.com/) - Regulated US prediction market exchange; trade event contracts on economic and world events; real money.
 - [Kraken API](https://docs.kraken.com/api/) - Official Kraken REST and WebSocket API docs for market data, trading and funding.
 - [Kronos](https://github.com/shiyu-coder/Kronos) - Foundation model for financial market data: forecasts price series and volatility from candlestick history.
@@ -284,11 +284,11 @@
 - [OpenStock](https://github.com/Open-Dev-Society/OpenStock) - free open-source alternative to paid stock market tracking services (like expensive terminals such as Bloomberg, only a simple version)
 - [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) - SDK for agent frameworks (OpenAI Agents SDK, LangChain, Vercel AI SDK, MCP) to call PayPal APIs: invoice, dispute, shipment and balance tools; npm, TypeScript; Apache-2.0.
 - [PokieTicker](https://github.com/owengetinfo-design/PokieTicker) - service that shows a stock chart (candles) and next to it the news, to understand "why the price moved that way"
-- [Polygon MCP](https://github.com/polygon-io/mcp_polygon) - MCP server for Polygon financial market data.
+- [Polygon MCP](https://github.com/polygon-io/mcp_polygon) - MCP server that gives AI agents access to financial market data through Massive, for research and trading workflows.
 - [PolyHistorical](https://polyhistorical.com/) - Historical order-book data API for Polymarket backtesting: BTC/ETH/SOL UP/DOWN depth snapshots, Binance BTC spot/futures depth (Pro), strategy replay on resolved markets; REST API with tiered pricing.
-- [Polymarket Agents](https://github.com/Polymarket/agents) - Official Polymarket AI agents for autonomous trading
+- [Polymarket Agents](https://github.com/Polymarket/agents) - Official Polymarket AI agents framework for building autonomous prediction-market trading strategies.
 - [Polymarket Insider Tracker](https://github.com/pselamy/polymarket-insider-tracker) - Detects suspicious trading on Polymarket: polls public trades, profiles wallets on Polygon, scores risk with ML plus heuristics, alerts to Discord/Telegram; Python, uv, Docker, Postgres, Redis; MIT.
-- [polyterm](https://github.com/NYTEMODEONLY/polyterm) - terminal (CLI + TUI) analytics tool for Polymarket
+- [polyterm](https://github.com/NYTEMODEONLY/polyterm) - Terminal UI and CLI for Polymarket: browse markets, track positions and analyse prices without leaving the shell.
 - [Quant Data](https://quantdata.us/) - Real-time options order flow and market data platform; paid subscription for traders.
 - [Quant Trading](https://github.com/je-suis-tm/quant-trading) - Collection of quant strategies and scripts (je-suis-tm): pairs, statistical arbitrage, backtests in Python.
 - [QuantConnect](https://www.quantconnect.com) - Algorithmic trading platform with backtesting, data library and live trading in Python and C#.
@@ -310,7 +310,7 @@
 - [VeighNa (vnpy)](https://github.com/vnpy/vnpy) - Open trading platform in Python: broker/exchange connectors, backtesting, live trading, CTA strategies — the de facto standard for quant trading in China and beyond.
 - [x402](https://github.com/x402-foundation/x402) - Open payment protocol built on HTTP 402: charge APIs and AI agents in stablecoins or fiat across many chains; TypeScript, Python and Go SDKs; npm/pip; Apache-2.0.
 - [Xero MCP Server](https://github.com/XeroAPI/xero-mcp-server) - MCP server for the Xero accounting API: OAuth2 custom connections, contacts, chart of accounts and invoice management; Node.js 18+, npm; MIT.
-- [Yahoo Finance MCP](https://github.com/Alex2Yang97/yahoo-finance-mcp) - MCP server for Yahoo Finance stock market data.
+- [Yahoo Finance MCP](https://github.com/Alex2Yang97/yahoo-finance-mcp) - MCP server that serves Yahoo Finance stock data: prices, history and company info for agent workflows.
 - [yfinance](https://github.com/ranaroussi/yfinance) - Python library for downloading Yahoo Finance market data: quotes, options, fundamentals — the standard for trading scripts and backtests.
 - [ZeroSum](https://zerosum.so/) - crypto and prediction markets: analytics, copy trading, portfolios
 ↑ [back to top](#)
