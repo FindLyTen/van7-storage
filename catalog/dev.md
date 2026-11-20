@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 212**
+**Items in this section: 216**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (87)
+- [Developer Tools](#developer-tools) (91)
 - [Editors](#editors) (67)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
@@ -61,6 +61,7 @@
 - [Buildkite](https://buildkite.com) - CI/CD platform that runs builds on your own agents with pipelines defined in YAML.
 - [Chapar](https://github.com/chapar-rest/chapar) - Fast native API client for REST, gRPC, WebSocket, and GraphQL; local-first Postman alternative.
 - [CircleCI](https://circleci.com) - Cloud CI/CD service with configurable pipelines, parallelism and Docker support.
+- [Codacy](https://www.codacy.com/) - Automated code review platform: static analysis, security checks, coverage and quality gates on every pull request.
 - [Codeberg](https://codeberg.org) - Git forge based on Forgejo; Git hosting and code review, web.
 - [CodeRabbit](https://www.coderabbit.ai/) - Independent AI code review with PR triage, change explanations, and continuous security monitoring.
 - [csp](https://github.com/Point72/csp) - High-performance reactive stream processing library in C++ and Python for event-driven realtime and simulation workloads.
@@ -95,7 +96,9 @@
 - [k9s](https://k9scli.io) - Terminal UI to browse and manage Kubernetes clusters, pods, logs and events.
 - [LazyGit](https://github.com/jesseduffield/lazygit) - Simple terminal UI for git commands; GitHub repo.
 - [Lens](https://lenshq.io) - Kubernetes IDE for managing clusters, workloads and logs, now with AI agent controls.
+- [Linear](https://linear.app/) - Issue tracker and product planning tool built for speed and keyboard-first workflows, with cycles, roadmaps and AI-assisted triage.
 - [Litestar](https://github.com/litestar-org/litestar) - High-performance opinionated ASGI framework for Python focused on APIs: fast data validation, dependency injection, ORM integration, auth primitives and plugins.
+- [Locust](https://locust.io/) - Open-source load testing tool: define user behaviour in Python and swarm your system with millions of simulated users, with a web UI.
 - [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) - Material Design theme for MkDocs documentation sites with search, tabs and plugins.
 - [Next.js](https://nextjs.org) - React framework for building production web applications.
 - [Nix](https://nixos.org) - Purely functional package manager and reproducible build system behind NixOS.
@@ -133,6 +136,7 @@
 - [Unleash](https://www.getunleash.io) - Feature flag service with an open-source core, gradual rollouts and A/B experimentation.
 - [uv](https://docs.astral.sh/uv/) - Rust-based Python package and project manager that replaces pip, venv and pip-tools.
 - [Vite](https://vite.dev) - Fast frontend build tool and development server.
+- [Woodpecker](https://woodpecker-ci.org/) - Simple self-hosted CI/CD engine with pipelines defined in YAML, supporting GitHub, GitLab, Gitea and Forgejo without vendor lock-in.
 - [Wrangler](https://github.com/cloudflare/workers-sdk) - CLI for Cloudflare Workers: scaffold, run locally, test and deploy Workers, Pages and bindings from the terminal.
 ↑ [back to top](#)
 

@@ -4,16 +4,16 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 140**
+**Items in this section: 145**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (32)
 - [PC Control](#pc-control) (9)
-- [Scraping](#scraping) (28)
-- [Self-hosted Tools](#self-hosted-tools) (55)
+- [Scraping](#scraping) (30)
+- [Self-hosted Tools](#self-hosted-tools) (57)
 - [Smart Home](#smart-home) (3)
-- [Other](#other) (7)
+- [Other](#other) (8)
 
 ## Accounts & Mail
 - [Auto Gmail Creator](https://github.com/ai-to-ai/Auto-Gmail-Creator) - Automation of Gmail account creation
@@ -90,6 +90,7 @@
 - [Maxun](https://github.com/getmaxun/maxun) - Open-source no-code scraper: record actions in the browser → a robot that scrapes sites on a schedule, API access to the data, self-host.
 - [Mimic](https://github.com/littledivy/mimic) - Python tool captures app traffic (mitmproxy iOS, cURL/HAR web) to Claude generates Python API client with Session class reusing auth. Fails on cert pinning/DPoP. For own accounts. MIT.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) - Stealth scraper that bypasses anti-bot protections and blocks
+- [Oxylabs](https://oxylabs.io/) - Web data APIs and premium proxy network with 177M+ IPs: scraping, SERP and ecommerce data for AI agents and applications at scale.
 - [Proxy Pool](https://github.com/jhao104/proxy_pool) - A Python proxy pool for scraping: automatically collects free proxies, checks them and serves the working ones via API. A classic for Scrapy crawlers.
 - [proxy-scraper](https://github.com/maximilianfeix/proxy-scraper) - Python CLI and MCP server that collects public HTTP/SOCKS proxies, runs up to four live checks and keeps per-check results; uvx/pip; Python 3.9-3.14; MIT.
 - [Reddrix](https://github.com/Coding-Doctor-Omar/reddrix) - Async Python Reddit scraper, no API key: posts, comments, profiles, keyword and domain search, 24+ fields, proxy rotation, optional Camoufox. pip install reddrix, MIT.
@@ -100,6 +101,7 @@
 - [TrendShift](https://trendshift.io/) - The site tracks trending repositories in real time
 - [Twikit](https://github.com/d60/twikit) - Twitter/X scraper in Python without the official API: tweets, profiles, search — via internal endpoints.
 - [Video Scraping APIs](https://github.com/cporter202/video-scraping-apis) - A set of APIs for video scraping: metadata, engagement stats and public data from YouTube, TikTok, Instagram and other platforms.
+- [Zyte](https://www.zyte.com/) - All-in-one web scraping platform with automatic extraction, ban handling and managed data delivery for large crawling projects.
 ↑ [back to top](#)
 
 ## Self-hosted Tools
@@ -129,6 +131,7 @@
 - [Inngest](https://www.inngest.com) - Durable execution platform for background jobs, workflows and step functions with retries and scheduling.
 - [iRedMail](https://iredmail.org/) - Shell script installing a full mail server (Postfix, Dovecot, SOGo, Rspamd) on major distros; free core plus paid Pro.
 - [It's a Plan](https://itsaplan.dev/) - Self-hosted open-source issue tracker where people and AI agents share the same board, AGPL-3.0.
+- [Jellyfin](https://jellyfin.org/) - Volunteer-built free media server: stream your films, shows, music and photos to any device from your own hardware, no accounts or fees.
 - [Kestra](https://kestra.io) - Declarative, language-agnostic orchestration platform for scheduled data and automation workflows.
 - [Mail-in-a-Box](https://mailinabox.email/) - Turn-key mail server on Ubuntu: Postfix, Dovecot, Nextcloud, DNS, TLS automation in one script; free, CC0/code public domain.
 - [Mailcow](https://mailcow.email/) - Dockerized mail server suite: Postfix, Dovecot, Rspamd, SOGo webmail, admin UI; free, GPL.
@@ -147,6 +150,7 @@
 - [Paperless NGX](https://github.com/paperless-ngx/paperless-ngx) - system for turning paper documents into a smart searchable archive
 - [Payload CMS](https://payloadcms.com) - Open-source headless CMS and app framework for Next.js with code-first schema and REST/GraphQL APIs.
 - [Pipedream](https://github.com/PipedreamHQ/pipedream) - Event-driven workflow platform: triggers (HTTP, row, GitHub, Slack) + prebuilt/custom Node/Python/Go/Bash steps, 1000+ integrations. Hosted free tier; repo holds components, roadmap, docs.
+- [Plex](https://www.plex.tv/) - Media server and streaming hub: organise your own library, stream to any device with transcoding, plus free ad-supported channels.
 - [PocketBase](https://pocketbase.io) - Single-binary open-source backend: SQLite database, auth, file storage, realtime API and admin UI.
 - [Poste.io](https://poste.io/) - Complete mail server in a single Docker container: web administration, webmail, antivirus, antispam; free tier plus paid.
 - [Postfix](https://www.postfix.org/) - Standard open-source SMTP mail transfer agent: routing, aliases, policy filters; free, IBM Public License.
@@ -168,6 +172,7 @@
 
 ## Other
 - [1C Enterprise Agent Toolkit](https://github.com/Muredsa/1C-Enterprise-Agent-Toolkit) - an AI agent and toolkit for 1C: automation of configuration, customization and data exchange of 1C:Enterprise through agent scenarios
+- [Calendly](https://calendly.com/) - Scheduling automation: share a link instead of emailing back and forth, with routing, payments, reminders and calendar sync.
 - [IFTTT](https://ifttt.com) - If This Then That; app and service automation, web.
 - [opencode-notifier](https://www.npmjs.com/package/opencode-notifier) - OpenCode plugin for desktop/sound alerts on permission, completion, errors; free, no key; community.
 - [opencode-scheduler](https://www.npmjs.com/package/opencode-scheduler) - OpenCode plugin for recurring scheduled jobs via systemd/cron: run tasks on schedule; free, no key; active community.

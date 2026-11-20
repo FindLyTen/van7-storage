@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 267**
+**Items in this section: 272**
 
 ## Contents
-- [CRM](#crm) (13)
+- [CRM](#crm) (15)
 - [Crypto & Wallets](#crypto--wallets) (17)
 - [Jobs](#jobs) (19)
-- [Marketing & SEO](#marketing--seo) (64)
+- [Marketing & SEO](#marketing--seo) (67)
 - [Payments](#payments) (19)
 - [Real Estate](#real-estate) (8)
 - [Shops](#shops) (10)
@@ -20,6 +20,7 @@
 - [Other](#other) (6)
 
 ## CRM
+- [Attio](https://attio.com/) - Data-driven CRM for revenue teams: build pipeline, enrich records automatically and run workflows around accounts and deals.
 - [Chatwoot](https://www.chatwoot.com/) - Open-source customer support: shared inbox for live chat, email, WhatsApp, social, voice. Captain AI agent answers from help center, macros, automations, chat widget, API. Self-host or cloud.
 - [Contrack](https://github.com/arvarik/contrack) - Personal CRM: merges Apple/Google/LinkedIn contacts, dedupes, AI enriches (Gemini/OpenAI/Anthropic), suggests reconnections. Timelines, Pulse, map, natural-language search. React/Express/TS/SQLite; Docker/npm. AGPL-3.0.
 - [crm](https://github.com/trycompai/crm) - open CRM system where the main "engine" is not a database but an AI agent: it searches for information about clients, checks it and writes it to the database on its own, instead of a human entering everything by hand.
@@ -28,6 +29,7 @@
 - [Ever Gauzy](https://github.com/ever-co/ever-gauzy) - Open-source ERP/CRM: projects, HR, billing, inventory; a single platform for business.
 - [GoHighLevel](https://www.gohighlevel.com/) - All-in-one sales and marketing platform that agencies can white-label and resell to clients.
 - [Gr8r Studio](https://github.com/gr8rstudio/gr8r-studio) - Self-hosted project management workspace: dashboard, inbox, tasks, projects with board/list/table/calendar/timeline, members, teams; plain JS + Vite; license not stated.
+- [HubSpot](https://www.hubspot.com/) - Customer platform combining CRM with marketing, sales and support hubs, automation and reporting in one suite with a free tier.
 - [LobbyStack](https://github.com/lobbystack/lobbystack) - Open-source AI receptionist software for handling phone calls, texts, and appointment booking.
 - [Odoo](https://www.odoo.com) - Open-source ERP suite with CRM, sales, accounting, inventory and an XML-RPC/JSON-RPC API.
 - [Plane](https://plane.so) - Open-source project and issue tracker with cycles, modules and a self-hosted option.
@@ -85,6 +87,7 @@
 - [Aura++](https://auraplusplus.com/) - one-click product launch platform; get featured, badges, backlinks; for makers; free and paid; launch blog post
 - [Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation) - Collection of lead generation tools and strategies: scrapers, email search, data enrichment.
 - [Awesome Open-Source SEO](https://github.com/ZensInk/awesome-open-source-seo) - Curated list: only open-source self-hostable SEO tools (crawlers, audits, rank trackers, analytics, GEO/llms.txt, agent skills); badges auto-refreshed monthly; CC0.
+- [Beehiiv](https://www.beehiiv.com/) - Newsletter platform for creators and publishers: grow, publish and monetise an audience with referrals, ads and paid subscriptions.
 - [BetaList](https://betalist.com/) - upcoming startups directory; early access to tomorrow's startups; for founders; free discovery; email newsletter
 - [Better Launch](https://betterlaunch.co/) - post your product and get discovered; for builders and founders; free; community of early adopters
 - [Buffer MCP](https://mcp.buffer.com/mcp) - Official Buffer MCP: drafts/schedules posts to 10 channels (FB, IG, TikTok, YouTube, LinkedIn, X, etc.); free plan 3 channels, OAuth, no API key; official.
@@ -101,9 +104,11 @@
 - [GEO Optimizer](https://github.com/Auriti-Labs/geo-optimizer-skill) - software to get AI to surface your sites in response to queries
 - [Google Keyword Planner](https://business.google.com/en-all/ad-tools/keyword-planner/) - Free keyword research tool inside Google Ads: related keyword ideas, search volume and its trend, bid estimates and click/impression forecasts. Requires a Google Ads account with at least one campaign, in Expert Mode.
 - [Google Trends](https://trends.google.com/trends/) - Free Google tool for exploring search interest in terms and topics by time, region and popularity, with a Trending Now view of what people searched for in the last 24 hours.
+- [Kit](https://kit.com/) - Email marketing for creators, formerly ConvertKit: visual automations, landing pages, commerce and newsletter growth tools.
 - [Launch Llama](https://tools.launchllama.co/) - free startup launch platform; submit and promote your startup; for founders; permanent free listing; backlinks
 - [LeadHunt](https://leadhunt.info/) - Business lead generation platform with verified contact data, CRM, pipelines and voice agents; connect your own API keys.
 - [LinkedIn MCP](https://github.com/mcp-layer/linkedin-mcp-server) - LinkedIn posting via official REST API (no official LinkedIn MCP): free-ish, LinkedIn app/OAuth; official API = safe; avoid cookie wrappers.
+- [Mailchimp](https://mailchimp.com/) - Email marketing and automation platform: campaigns, segmentation, journeys and CRM features driven by customer behaviour data.
 - [Marketing for Founders](https://github.com/EdoStra/Marketing-for-Founders) - Curated link list for getting the first 10/100/1000 users: launch sites, SEO, AEO/GEO, Reddit, cold outreach, email, pricing, landing pages, validation. CC-BY-SA-4.0.
 - [Matomo](https://matomo.org/) - Open-source web analytics — a private replacement for Google Analytics: visits, goals, funnels, self-host.
 - [Microlaunch](https://microlaunch.net/) - launch platform for makers and startups; launch, get feedback, make first sales; for makers; free and paid

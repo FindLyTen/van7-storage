@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 108**
+**Items in this section: 111**
 
 ## Contents
 - [Collections](#collections) (10)
 - [Courses](#courses) (40)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
-- [Libraries](#libraries) (10)
-- [Research](#research) (26)
+- [Libraries](#libraries) (12)
+- [Research](#research) (27)
 - [Other](#other) (1)
 
 ## Collections
@@ -99,6 +99,7 @@
 ↑ [back to top](#)
 
 ## Libraries
+- [Anki](https://apps.ankiweb.net/) - Spaced-repetition flashcard program that schedules reviews so you remember more with less study time; shared decks and sync.
 - [Booklist](https://basecase.vc/booklist) - more than 11 thousand books that are most often recommended around the world
 - [Gutenberg](https://gutenberg.org) - 70,000+ freely available books, including Russian ones
 - [LibGen](https://libgen.is) - Shadow library: books, articles, magazines
@@ -106,6 +107,7 @@
 - [Open Library](https://openlibrary.org) - Internet Archive project to catalogue every book, with borrowing and an open API.
 - [OpenCulture](https://openculture.com) - University lectures
 - [OpenStax](https://openstax.org) - Free open textbooks; college and school textbooks, web.
+- [Readwise](https://readwise.io/) - Resurfaces your highlights and annotations from books, articles and podcasts, with daily review and export to your note tools.
 - [Sci Hub](https://sci-hub.se) - scientific publications
 - [Smithsonian](https://www.si.edu/) - encyclopedias, exhibitions and 5 million educational resources of the Smithsonian Institution
 - [Wikisource](https://wikisource.org) - Free library of source texts transcribed and maintained by volunteers.
@@ -138,6 +140,7 @@
 - [TimesFM](https://github.com/google-research/timesfm) - Google model for time series forecasting (timeseries)
 - [W3Schools](https://www.w3schools.com/) - Web development tutorials with try-it-yourself editors for HTML, CSS, JS, SQL, Python; free with paid certificates.
 - [Wikipedia](https://www.wikipedia.org) - Free encyclopedia; wiki articles, web.
+- [Zotero](https://www.zotero.org/) - Free reference manager: collect, organise, cite and share research sources, with browser connectors and Word/LaTeX integration.
 ↑ [back to top](#)
 
 ## Other
