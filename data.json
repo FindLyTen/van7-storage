@@ -21081,6 +21081,111 @@
    "id": "it_1795193252789011",
    "name": "AICoin",
    "url": "https://www.aicoin.com/"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Caps the maximum output volume per Windows playback device so loud scenes, ads and games cannot jump above the level you set.",
+   "id": "it_1795194880700000",
+   "name": "SoundLock",
+   "url": "https://www.3appes.com/en/sound-lock"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Windows audio loudness equalizer that evens out quiet dialogue and loud effects in films, games and streams in real time.",
+   "id": "it_1795194880700001",
+   "name": "Wale",
+   "url": "https://github.com/catright/Wale"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Google's Windows desktop app: a keyboard shortcut opens AI Mode, Lens and screen sharing, and searches apps and files on your PC.",
+   "id": "it_1795194880700002",
+   "name": "Google App",
+   "url": "https://search.google/google-app/desktop"
+  },
+  {
+   "cat": "win_clean",
+   "desc": "Transparent community-powered CCleaner alternative for Windows with a WinUI interface, junk cleanup, startup and app management.",
+   "id": "it_1795194880700003",
+   "name": "FluentCleaner",
+   "url": "https://github.com/builtbybel/FluentCleaner"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Cross-platform task manager for Windows, macOS and Linux that shows why a computer is slow: per-app CPU, memory, disk and network use.",
+   "id": "it_1795194880700004",
+   "name": "TMOG",
+   "url": "https://tmog.org"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Windows system monitor that keeps long-term history of CPU, memory, disk, temperature and GPU load and controls what runs on the PC.",
+   "id": "it_1795194880700005",
+   "name": "AppControl",
+   "url": "https://www.appcontrol.com"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Native task manager replacement written in C with a Direct3D interface, fast process lists, performance graphs and detailed per-process data.",
+   "id": "it_1795194880700006",
+   "name": "TaskSlinger",
+   "url": "https://taskslinger.net"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Customisable desktop island for Windows with music controls, focus timer, live lyrics and a built-in AI companion.",
+   "id": "it_1795194880700007",
+   "name": "NabyScape",
+   "url": "https://github.com/BillyNabil/nabyscape"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Offline drag-and-drop file converter for Windows and Linux: images, PDF, Word, Excel, video, audio and e-books without uploading anything.",
+   "id": "it_1795194880700008",
+   "name": "Filee",
+   "url": "https://filee.sh"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Screen recorder that turns plain recordings into polished demos with automatic zooms, styled backgrounds and an editable cursor.",
+   "id": "it_1795194880700009",
+   "name": "OpenScreen",
+   "url": "https://getopenscreen.com"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Tiny internet radio player for Windows that lives entirely in the system tray, with station search and quick switching.",
+   "id": "it_1795194880700010",
+   "name": "Traydio",
+   "url": "https://github.com/TheJoeFin/Traydio"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Automatically copies any text you select to the clipboard, so Ctrl+C is never needed when collecting snippets and quotes.",
+   "id": "it_1795194880700011",
+   "name": "AutoCopy",
+   "url": "https://github.com/MartyFiles/AutoCopy"
+  },
+  {
+   "cat": "media_comp",
+   "desc": "Graphical shell for FFmpeg that converts, compresses and cuts media files through presets instead of long command lines.",
+   "id": "it_1795194880700012",
+   "name": "FFToolBox",
+   "url": "https://github.com/MartyFiles/FFToolBox"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Community hub for Stable Diffusion, Flux and video models: browse checkpoints and LoRAs, read prompts and generate images in the browser.",
+   "id": "it_1795194880700013",
+   "name": "Civitai",
+   "url": "https://civitai.com"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "Recovers deleted, formatted or lost files from Windows and macOS disks, USB drives, memory cards and SSDs with preview before restore.",
+   "id": "it_1795194880700014",
+   "name": "4DDiG Data Recovery",
+   "url": "https://4ddig.tenorshare.com"
   }
  ]
 }

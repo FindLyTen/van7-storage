@@ -4,20 +4,22 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 93**
+**Items in this section: 96**
 
 ## Contents
-- [Compression](#compression) (14)
+- [Compression](#compression) (16)
 - [Images](#images) (17)
 - [OCR](#ocr) (20)
 - [Torrents & Downloads](#torrents--downloads) (11)
-- [Video Editing](#video-editing) (31)
+- [Video Editing](#video-editing) (32)
 
 ## Compression
 - [7-Zip](https://www.7-zip.org) - Free open-source file archiver for Windows with high compression ratios and support for many formats.
 - [compressO](https://github.com/codeforreal1/compressO) - free program for compressing videos and images (for Windows/Mac/Linux). You drop in a heavy video file and get the same one back several times smaller, with minimal quality loss
 - [Compressor.io](https://compressor.io) - Online image compressor for JPEG, PNG, SVG and GIF with before and after comparison.
 - [Convertio](https://convertio.co) - Online file converter for 300+ formats covering documents, images, audio, video, archives and ebooks.
+- [FFToolBox](https://github.com/MartyFiles/FFToolBox) - Graphical shell for FFmpeg that converts, compresses and cuts media files through presets instead of long command lines.
+- [Filee](https://filee.sh) - Offline drag-and-drop file converter for Windows and Linux: images, PDF, Word, Excel, video, audio and e-books without uploading anything.
 - [gifsicle](https://github.com/kohler/gifsicle) - Command-line tool to create, edit, optimise and inspect GIF animations, including frame-level operations.
 - [HatchZip](https://github.com/xevrion/hatchzip) - Archive extractor that unpacks huge zip/rar/7z/tar archives in place, shrinking the archive as files hatch, so only free space for the output is needed; CLI hz with right-click menu; MIT/Apache-2.0.
 - [ImageOptim](https://imageoptim.com) - HTTP API for image optimisation on web servers, compressing uploads on the fly.
@@ -108,6 +110,7 @@
 - [OpenCut](https://github.com/OpenCut-app/OpenCut) - Open-source CapCut alternative: a browser-based video editor with timeline, effects and local-first storage, no subscription.
 - [OpenMontage](https://github.com/calesthio/OpenMontage) - open-source system that turns your AI coding assistant (Claude Code, Cursor, etc.) into a whole video production studio
 - [Openreel](https://github.com/Augani/openreel-video) - free open-source video editor that works right in the browser, with no program installation and without uploading video to the cloud
+- [OpenScreen](https://getopenscreen.com) - Screen recorder that turns plain recordings into polished demos with automatic zooms, styled backgrounds and an editable cursor.
 - [Palmier Pro](https://github.com/palmier-io/palmier-pro) - free video editor for Mac, but with a twist: you can work together with an AI agent (Claude, Cursor, etc.) right on the timeline.
 - [PeakCut](https://github.com/haziqahmedqasmi/PeakCut) - Self-hosted AI clipping for long videos and live streams: finds the best moments and cuts shorts automatically, bring your own AI key.
 - [PreenCut](https://github.com/roothch/PreenCut) - AI-powered video retrieval and clipping: describe what you need and the tool finds and cuts the matching fragments from long footage.
