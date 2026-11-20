@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 210**
+**Items in this section: 212**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (85)
+- [Developer Tools](#developer-tools) (87)
 - [Editors](#editors) (67)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
@@ -103,6 +103,7 @@
 - [NVM](https://github.com/nvm-sh/nvm) - Node Version Manager: POSIX bash script to install and switch between multiple active Node.js versions per user and shell.
 - [Nx](https://nx.dev) - Monorepo build system with task graph caching, generators and affected-project runs.
 - [OpenWiki](https://github.com/langchain-ai/openwiki) - CLI that writes and maintains agent documentation for your codebase.
+- [PlatformIO](https://platformio.org/) - Cross-platform embedded development ecosystem: build, test and upload firmware for hundreds of boards with a unified CLI and IDE integration.
 - [Poetry](https://python-poetry.org) - Python dependency management and packaging tool with lock files and virtualenv handling.
 - [pre-commit](https://pre-commit.com) - Framework for managing and running git hooks defined in a YAML config.
 - [Prettier](https://prettier.io) - Opinionated code formatter for JavaScript, TypeScript, CSS, Markdown and more.
@@ -121,6 +122,7 @@
 - [shadcn/ui](https://ui.shadcn.com) - Reusable React components built with Tailwind CSS.
 - [Sourcegraph](https://sourcegraph.com) - Code search and navigation across repositories, with an API for agents and editors.
 - [Sourcetree](https://www.sourcetreeapp.com) - Git desktop client; Git and Mercurial GUI, Windows and Mac.
+- [Storybook](https://storybook.js.org/) - Frontend workshop for building UI components and pages in isolation: develop, test and document components with addons for a11y, visual and interaction tests.
 - [Streamlit](https://streamlit.io/) - Python framework for data and AI apps: turn scripts into shareable web apps in minutes, positioned as an agent-native app framework.
 - [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework for rapid UI development.
 - [Testcontainers](https://testcontainers.com) - Library that spins up throwaway Docker containers for databases and services in tests.

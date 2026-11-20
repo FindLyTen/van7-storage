@@ -9,6 +9,7 @@
 {"id":"it_1794698831724161794","name":"Power Automate","url":"https://powerautomate.microsoft.com","desc":"Microsoft cloud automation; workflows across apps and services, web.","cat":"auto"},
 {"id":"it_1794698839498295384","name":"Zapier","url":"https://zapier.com","desc":"App automation platform; workflows and integrations, web.","cat":"auto"},
 {"id":"it_1793207870015050","name":"Zapier MCP","url":"https://mcp.zapier.com","desc":"Universal adapter MCP: ~8,000 apps (posting, sheets, mail, etc.); freemium limited free, paid for real volume; very active.","cat":"auto"},
+{"id":"it_179518565942810","name":"ESPHome","url":"https://esphome.io/","desc":"Turns ESP32, ESP8266 and RP2040 boards into smart home devices from YAML configs, with OTA updates and native Home Assistant integration.","cat":"auto_home"},
 {"id":227,"name":"Home assistant","url":"https://github.com/home-assistant","desc":"self-hosted smart home software with a ton of integrations","cat":"auto_home"},
 {"id":143,"name":"Mealie","url":"https://github.com/mealie-recipes/mealie","desc":"a convenient recipe manager","cat":"auto_home"},
 {"id":"it_17927071830882","name":"Activepieces","url":"https://github.com/activepieces/activepieces","desc":"Open source no-code automation, Zapier replacement: flow builder, 280+ integrations, pieces in TypeScript, MCP support, self-host or cloud; MIT core.","cat":"auto_selfhost"},

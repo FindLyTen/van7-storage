@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2633,
+ "items_total": 2644,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 796,
+   "count": 798,
    "subsections": [
     {
      "id": "ai_memory",
@@ -43,7 +43,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 151
+     "count": 153
     },
     {
      "id": "ai_avatar",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 139,
+   "count": 140,
    "subsections": [
     {
      "id": "auto_acc",
@@ -119,7 +119,7 @@
     {
      "id": "auto_home",
      "name": "Smart Home",
-     "count": 2
+     "count": 3
     }
    ],
    "json": "catalog/auto.json",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 210,
+   "count": 212,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,7 +293,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 85
+     "count": 87
     },
     {
      "id": "dev_edit",
@@ -324,7 +324,7 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 73,
+   "count": 74,
    "subsections": [
     {
      "id": "devices_android",
@@ -344,7 +344,7 @@
     {
      "id": "devices_vm",
      "name": "Virtual Machines",
-     "count": 6
+     "count": 7
     }
    ],
    "json": "catalog/devices.json",
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 195,
+   "count": 196,
    "subsections": [
     {
      "id": "hack_brute",
@@ -416,7 +416,7 @@
     {
      "id": "hack_tools",
      "name": "Tools",
-     "count": 10
+     "count": 11
     }
    ],
    "json": "catalog/hack.json",
@@ -535,7 +535,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 85,
+   "count": 89,
    "subsections": [
     {
      "id": "media_comp",
@@ -545,7 +545,7 @@
     {
      "id": "media_img",
      "name": "Images",
-     "count": 12
+     "count": 14
     },
     {
      "id": "media_ocr",
@@ -560,7 +560,7 @@
     {
      "id": "media_video",
      "name": "Video Editing",
-     "count": 29
+     "count": 31
     }
    ],
    "json": "catalog/media.json",

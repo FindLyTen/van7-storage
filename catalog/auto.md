@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 139**
+**Items in this section: 140**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
@@ -12,7 +12,7 @@
 - [PC Control](#pc-control) (9)
 - [Scraping](#scraping) (28)
 - [Self-hosted Tools](#self-hosted-tools) (55)
-- [Smart Home](#smart-home) (2)
+- [Smart Home](#smart-home) (3)
 - [Other](#other) (7)
 
 ## Accounts & Mail
@@ -161,6 +161,7 @@
 ↑ [back to top](#)
 
 ## Smart Home
+- [ESPHome](https://esphome.io/) - Turns ESP32, ESP8266 and RP2040 boards into smart home devices from YAML configs, with OTA updates and native Home Assistant integration.
 - [Home assistant](https://github.com/home-assistant) - self-hosted smart home software with a ton of integrations
 - [Mealie](https://github.com/mealie-recipes/mealie) - a convenient recipe manager
 ↑ [back to top](#)

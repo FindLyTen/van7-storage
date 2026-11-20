@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 796**
+**Items in this section: 798**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
@@ -13,7 +13,7 @@
 - [AI Search](#ai-search) (22)
 - [AI Security](#ai-security) (19)
 - [AI Video](#ai-video) (44)
-- [API & MCP](#api--mcp) (151)
+- [API & MCP](#api--mcp) (153)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (38)
 - [Collections](#collections) (39)
@@ -497,6 +497,7 @@
 - [OpenCode Zen](https://opencode.ai/zen) - Curated model set for coding agents from the OpenCode team: models tested and benchmarked for agent use, transparent per-request pricing with zero markup, monthly spend limits; proprietary SaaS.
 - [Outlines](https://github.com/dottxt-ai/outlines) - Structured generation for language models: constrain output with regex, JSON schema and grammars so the model can only produce valid values.
 - [Oxylabs Web API MCP](https://github.com/oxylabs/web-api-mcp) - Oxylabs Web API MCP server: search, scrape to Markdown/JSON/screenshot, async polling, target scrapers, token-aware output; Python 3.10+, self-host; MIT.
+- [Perplexity API](https://docs.perplexity.ai/) - Perplexity API platform: Search, Agent, Embeddings and research APIs with real-time web grounding for your own applications.
 - [Phone Harness MCP](https://github.com/phone-harness/mcp) - Phone Harness MCP: MCP server to control cloud iPhones and Android emulators: screen, tap, type, swipe, launch apps; OAuth sign-in, paid devices.
 - [pi-anyrouter](https://github.com/xifan2333/pi-anyrouter) - Pi provider extension adapting requests to client-specific shapes accepted by Any_router Claude Code and Codex Responses Lite routes
 - [pi-free](https://github.com/apmantza/pi-free) - Pi extension registering 20+ free/freemium model providers (Kilo, Cline, LLM7, AnyAPI, Qoder...) with free-only filter and auto-fallback between free models
@@ -512,6 +513,7 @@
 - [Replicate](https://replicate.com) - Cloud API that runs thousands of open-source models for image, video, audio and text via one interface.
 - [Resend MCP](https://github.com/resend/resend-mcp) - Official Resend MCP server: send emails and manage domains and audiences from AI agents; Resend API key required; TypeScript; MIT.
 - [Roblox Studio MCP](https://github.com/chrrxs/robloxstudio-mcp) - MCP server for Roblox Studio: debug live games, run Luau, control playtests, capture screenshots, logs, memory and profiler data from AI agents.
+- [SambaNova](https://sambanova.ai/) - AI platform for very fast inference and fine-tuning on custom chips, with an OpenAI-compatible API aimed at agentic workloads.
 - [Search Console MCP (AminForou)](https://github.com/AminForou/mcp-gsc) - Search Console MCP: queries, countries, devices, sitemap, indexing status; free, Google OAuth; active (updated Sep 2026), Python/uvx.
 - [Search Console MCP (Suganthan)](https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP) - Search Console MCP with 29 SEO tools: quick wins, content decay, CTR benchmarks, image audit; free, Google OAuth; very active (v2.5, Aug 2026).
 - [Semgrep MCP](https://github.com/semgrep/mcp) - Security scanning MCP for code diffs: finds vulnerabilities in PRs and local changes; freemium with free tier; official Semgrep, active.

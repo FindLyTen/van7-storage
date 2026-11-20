@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 85**
+**Items in this section: 89**
 
 ## Contents
 - [Compression](#compression) (14)
-- [Images](#images) (12)
+- [Images](#images) (14)
 - [OCR](#ocr) (20)
 - [Torrents & Downloads](#torrents--downloads) (10)
-- [Video Editing](#video-editing) (29)
+- [Video Editing](#video-editing) (31)
 
 ## Compression
 - [7-Zip](https://www.7-zip.org) - File archiver for Windows; high compression, open source.
@@ -33,6 +33,7 @@
 ## Images
 - [Devault ASCII](https://devault-ascii.pages.dev/ascii-generator/) - Browser ASCII art generator: converts images and videos into ASCII, braille, halftone dots, dither or brick mosaics; runs client-side, free account to export without watermark.
 - [Exif](https://github.com/AryanVBW/Exif) - Metadata extraction, editing and removal tool for images, video, audio and documents
+- [ImageMagick](https://imagemagick.org/) - Open-source suite for creating, editing, converting and manipulating images in 200+ formats, usable from the command line and many languages.
 - [Krita](https://krita.org) - Open-source digital painting application for illustrators, with brush engines and 2D animation support.
 - [OpenCV](https://github.com/opencv/opencv) - Open-source computer vision and image processing library with C++ core, deep learning modules, and bindings.
 - [Openverse](https://openverse.org) - Open-licensed images and audio search; CC media, web.
@@ -41,6 +42,7 @@
 - [Pixabay](https://pixabay.com) - Free stock images, vectors and music; web.
 - [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) - Practical image and video super-resolution: upscales blurry footage to sharp high resolution with pretrained GAN models, including a video pipeline.
 - [rembg](https://github.com/danielgatis/rembg) - One-line background removal for images: Python CLI, library and HTTP server with many pretrained models; runs locally, no cloud and no green screen.
+- [Sharp](https://sharp.pixelplumbing.com/) - High-performance Node.js image processing: fast resize, crop, rotate and convert for JPEG, PNG, WebP and TIFF in pipelines.
 - [SVG](https://github.com/glincker/thesvg) - a huge pack of SVG images
 - [Unsplash](https://unsplash.com) - Free stock photography; high-resolution photos, web.
 ↑ [back to top](#)
@@ -95,6 +97,7 @@
 - [FunClip](https://github.com/modelscope/FunClip) - Open-source local video clipping tool: FunASR/Paraformer speech recognition with timestamps and speaker labels, LLM-assisted clip selection, SRT subtitles, Gradio UI; Python; MIT.
 - [HandBrake](https://handbrake.fr) - Open-source video transcoder with presets for converting media to modern codecs.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Free open-source AI video editor from HeyGen: describe a video and get a real editable project you can change down to the frame.
+- [Kdenlive](https://kdenlive.org/) - KDE Non-Linear Video Editor: open-source multi-track editing with proxy workflow, effects and title tools on Linux, Windows, macOS and BSD.
 - [LosslessCut](https://github.com/mifi/lossless-cut) - Swiss army knife of lossless video and audio editing: cut and trim without re-encoding, fast segment export on top of ffmpeg; Windows, macOS, Linux.
 - [OBS Studio](https://obsproject.com) - Open-source software for live streaming and screen recording with scenes and filters.
 - [OpenChatCut](https://github.com/0xsline/OpenChatCut) - Local-first open-source AI video editor: multitrack timeline, Remotion render, Agent Skills and MCP so Codex or Claude Code edits and exports real projects; Electron, React; AGPL-3.0.
@@ -108,6 +111,7 @@
 - [Recordly](https://github.com/webadderall/Recordly) - beautiful screen recording with animations, no editing
 - [Reelfolio](https://reelfolio.io) - Turn screenshots and screen recordings into polished portfolio showreels: 245+ motion styles, drag-and-drop editor, cloud render in 16:9, 9:16 and square; freemium.
 - [Remotion](https://github.com/remotion-dev/remotion) - Make videos programmatically with React: write components as frames and render MP4 files; used for captions, data videos and automated motion graphics.
+- [Shotcut](https://shotcut.org/) - Free open-source cross-platform video editor for Windows, macOS and Linux with a wide format support and no import required.
 - [Subtitle Edit](https://www.nikse.dk/subtitleedit) - Free subtitle editor: synchronization, OCR from hardsubs, translation, 300+ formats. Windows.
 - [Video Editor](https://github.com/trykimu/videoeditor) - video editor with an AI assistant via Remotion
 - [WolfCut (Concat)](https://github.com/jub0t/WolfCut) - Free open-source CapCut replacement: multi-track video editing, auto-subtitles (whisper locally), TTS, no watermark — Rust, fully offline, Win/macOS/Linux/Android.
