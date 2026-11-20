@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,887 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,891 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2887-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2891-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -35,7 +35,7 @@ Raw URLs to fetch:
 |---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 799 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 148 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 291 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 295 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 82 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 219 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
@@ -53,14 +53,10 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Developer Tools / Development](catalog/dev.md#developer-tools) (91) · [Trading / Business](catalog/biz.md#trading) (89) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Trading / Business](catalog/biz.md#trading) (93) · [Developer Tools / Development](catalog/dev.md#developer-tools) (91) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
 
 ## Recently added
 
-- [SoundLock](https://www.3appes.com/en/sound-lock) - Caps the maximum output volume per Windows playback device so loud scenes, ads and games cannot jump above the level you set.
-- [Wale](https://github.com/catright/Wale) - Windows audio loudness equalizer that evens out quiet dialogue and loud effects in films, games and streams in real time.
-- [Google App](https://search.google/google-app/desktop) - Google's Windows desktop app: a keyboard shortcut opens AI Mode, Lens and screen sharing, and searches apps and files on your PC.
-- [FluentCleaner](https://github.com/builtbybel/FluentCleaner) - Transparent community-powered CCleaner alternative for Windows with a WinUI interface, junk cleanup, startup and app management.
 - [TMOG](https://tmog.org) - Cross-platform task manager for Windows, macOS and Linux that shows why a computer is slow: per-app CPU, memory, disk and network use.
 - [AppControl](https://www.appcontrol.com) - Windows system monitor that keeps long-term history of CPU, memory, disk, temperature and GPU load and controls what runs on the PC.
 - [TaskSlinger](https://taskslinger.net) - Native task manager replacement written in C with a Direct3D interface, fast process lists, performance graphs and detailed per-process data.
@@ -72,6 +68,10 @@ Raw URLs to fetch:
 - [FFToolBox](https://github.com/MartyFiles/FFToolBox) - Graphical shell for FFmpeg that converts, compresses and cuts media files through presets instead of long command lines.
 - [Civitai](https://civitai.com) - Community hub for Stable Diffusion, Flux and video models: browse checkpoints and LoRAs, read prompts and generate images in the browser.
 - [4DDiG Data Recovery](https://4ddig.tenorshare.com) - Recovers deleted, formatted or lost files from Windows and macOS disks, USB drives, memory cards and SSDs with preview before restore.
+- [MetaTrader 5](https://www.metatrader5.com/en) - Free multi-asset trading terminal for forex and exchange markets with technical analysis, EAs and MQL5 algorithmic trading.
+- [TrendSpider](https://trendspider.com/) - Charting and automated technical analysis platform: dynamic price levels, multi-timeframe scans, backtesting and trading bots.
+- [Forex Tester](https://forextester.com/) - Market simulator that replays historical forex and stock data tick by tick so you can backtest manual strategies without risk.
+- [Portfolio Visualizer](https://www.portfoliovisualizer.com/) - Online portfolio analysis: backtesting, Monte Carlo simulation, tactical allocation, optimisation and factor regression for investors.
 
 ## How to read an entry
 
