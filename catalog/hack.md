@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 195**
+**Items in this section: 196**
 
 ## Contents
 - [Brute Force](#brute-force) (6)
@@ -12,7 +12,7 @@
 - [Defense](#defense) (114)
 - [Pentest](#pentest) (46)
 - [Phishing](#phishing) (4)
-- [Tools](#tools) (10)
+- [Tools](#tools) (11)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -211,6 +211,7 @@
 - [Kong RE](https://github.com/amruth-sn/kong) - “Agentic reverse engineer”: LLM orchestration of binary analysis via Ghidra — recovers names/types/structures in obfuscated binaries in minutes instead of days.
 - [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Interactive intercepting HTTPS proxy in Python: TLS cert spoofing, replay, scripting, mitmdump CLI and mitmweb UI, HAR export; TLS-capable debugging of HTTP traffic; MIT.
 - [REA](https://github.com/morluto/rea) - AI agent for reverse engineering: connects to Hopper/Ghidra via MCP and analyzes apps without source code — native binaries, Electron, .NET, websites. Shows evidence and helps rebuild a feature for your own project.
+- [Semgrep](https://semgrep.dev/) - Developer-friendly application security platform that scans source code for real security issues, with SAST, SCA and secrets detection rules.
 - [StegoForge](https://github.com/Nour833/StegoForge) - A steganography and digital forensics toolkit: hiding and extracting data in images, audio, video, documents and network packets + 11 engines for detecting hidden payloads.
 - [x64dbg MCP Server](https://github.com/duty1g/x64dbg-mcp-server) - Native MCP plugin for x64dbg: exposes debugger over HTTP; AI sets breakpoints, steps code, reads memory, dumps registers. Reversing/malware analysis with Claude.
 ↑ [back to top](#)

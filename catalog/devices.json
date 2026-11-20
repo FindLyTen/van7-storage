@@ -8,6 +8,7 @@
 {"id":"it_1794698839498295366","name":"QEMU","url":"https://www.qemu.org","desc":"QEMU; open-source machine emulator and virtualizer.","cat":"devices_vm"},
 {"id":31,"name":"Virtual Box","url":"https://www.virtualbox.org/","desc":"Virtualization classic: run any OS on your own computer","cat":"devices_vm"},
 {"id":"it_1794698839498295365","name":"VMware","url":"https://www.vmware.com","desc":"VMware by Broadcom; enterprise cloud and virtualization, web.","cat":"devices_vm"},
+{"id":"it_17951856594289","name":"WSL","url":"https://learn.microsoft.com/en-us/windows/wsl/","desc":"Windows Subsystem for Linux: run a real Linux kernel and distros inside Windows with filesystem and network integration and no VM overhead.","cat":"devices_vm"},
 {"id":"it_1794698839498295363","name":"Arch Linux","url":"https://archlinux.org","desc":"Arch Linux; simple lightweight Linux distribution.","cat":"devices_os"},
 {"id":"it_1794698839498295362","name":"Debian","url":"https://www.debian.org","desc":"The universal operating system; free OS, many architectures.","cat":"devices_os"},
 {"id":"it_1794698839498295364","name":"Fedora","url":"https://fedoraproject.org","desc":"Fedora Linux; community Linux distribution, web.","cat":"devices_os"},

@@ -19408,6 +19408,83 @@
    "id": "it_179518553498454",
    "name": "Google AI Studio",
    "url": "https://aistudio.google.com/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Frontend workshop for building UI components and pages in isolation: develop, test and document components with addons for a11y, visual and interaction tests.",
+   "id": "it_17951856594281",
+   "name": "Storybook",
+   "url": "https://storybook.js.org/"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "AI platform for very fast inference and fine-tuning on custom chips, with an OpenAI-compatible API aimed at agentic workloads.",
+   "id": "it_17951856594282",
+   "name": "SambaNova",
+   "url": "https://sambanova.ai/"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "Perplexity API platform: Search, Agent, Embeddings and research APIs with real-time web grounding for your own applications.",
+   "id": "it_17951856594283",
+   "name": "Perplexity API",
+   "url": "https://docs.perplexity.ai/"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free open-source cross-platform video editor for Windows, macOS and Linux with a wide format support and no import required.",
+   "id": "it_17951856594284",
+   "name": "Shotcut",
+   "url": "https://shotcut.org/"
+  },
+  {
+   "cat": "media_video",
+   "desc": "KDE Non-Linear Video Editor: open-source multi-track editing with proxy workflow, effects and title tools on Linux, Windows, macOS and BSD.",
+   "id": "it_17951856594285",
+   "name": "Kdenlive",
+   "url": "https://kdenlive.org/"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Open-source suite for creating, editing, converting and manipulating images in 200+ formats, usable from the command line and many languages.",
+   "id": "it_17951856594286",
+   "name": "ImageMagick",
+   "url": "https://imagemagick.org/"
+  },
+  {
+   "cat": "media_img",
+   "desc": "High-performance Node.js image processing: fast resize, crop, rotate and convert for JPEG, PNG, WebP and TIFF in pipelines.",
+   "id": "it_17951856594287",
+   "name": "Sharp",
+   "url": "https://sharp.pixelplumbing.com/"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Developer-friendly application security platform that scans source code for real security issues, with SAST, SCA and secrets detection rules.",
+   "id": "it_17951856594288",
+   "name": "Semgrep",
+   "url": "https://semgrep.dev/"
+  },
+  {
+   "cat": "devices_vm",
+   "desc": "Windows Subsystem for Linux: run a real Linux kernel and distros inside Windows with filesystem and network integration and no VM overhead.",
+   "id": "it_17951856594289",
+   "name": "WSL",
+   "url": "https://learn.microsoft.com/en-us/windows/wsl/"
+  },
+  {
+   "cat": "auto_home",
+   "desc": "Turns ESP32, ESP8266 and RP2040 boards into smart home devices from YAML configs, with OTA updates and native Home Assistant integration.",
+   "id": "it_179518565942810",
+   "name": "ESPHome",
+   "url": "https://esphome.io/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Cross-platform embedded development ecosystem: build, test and upload firmware for hundreds of boards with a unified CLI and IDE integration.",
+   "id": "it_179518565942811",
+   "name": "PlatformIO",
+   "url": "https://platformio.org/"
   }
  ]
 }

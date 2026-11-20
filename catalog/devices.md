@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 73**
+**Items in this section: 74**
 
 ## Contents
 - [Android](#android) (47)
 - [Emulators](#emulators) (12)
 - [Operating Systems](#operating-systems) (8)
-- [Virtual Machines](#virtual-machines) (6)
+- [Virtual Machines](#virtual-machines) (7)
 
 ## Android
 - [Aegis](https://f-droid.org/packages/com.beemdevelopment.aegis/) - FOSS two-factor app for Android: TOTP/HOTP, encrypted vault, backups; GPL-3.0.
@@ -95,4 +95,5 @@
 - [QEMU](https://www.qemu.org) - QEMU; open-source machine emulator and virtualizer.
 - [Virtual Box](https://www.virtualbox.org/) - Virtualization classic: run any OS on your own computer
 - [VMware](https://www.vmware.com) - VMware by Broadcom; enterprise cloud and virtualization, web.
+- [WSL](https://learn.microsoft.com/en-us/windows/wsl/) - Windows Subsystem for Linux: run a real Linux kernel and distros inside Windows with filesystem and network integration and no VM overhead.
 ↑ [back to top](#)
