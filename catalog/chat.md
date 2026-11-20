@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) ← | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 80**
+**Items in this section: 82**
 
 ## Contents
 - [Bots & API](#bots--api) (11)
 - [Clients](#clients) (24)
 - [Mailing](#mailing) (10)
-- [Messengers](#messengers) (9)
-- [Temporary Email](#temporary-email) (11)
+- [Messengers](#messengers) (10)
+- [Temporary Email](#temporary-email) (12)
 - [Virtual Numbers](#virtual-numbers) (14)
 - [Other](#other) (1)
 
@@ -73,6 +73,7 @@
 - [Beeper](https://www.beeper.com) - Universal chat app that unifies WhatsApp, Telegram, Signal, Slack and others in one inbox.
 - [BitChat](https://bitchat.free/) - offline messaging
 - [Element](https://element.io) - Matrix client and collaboration suite for encrypted messaging, calls and rooms.
+- [Matrix](https://matrix.org/) - Open protocol for secure decentralised real-time communication: federated chat, bridges to other networks and self-hostable homeservers.
 - [Mattermost](https://mattermost.com/) - Open-source messenger for teams: a Slack alternative, channels, CI/CD integrations, self-host.
 - [MTProxyMax](https://github.com/SamNet-dev/MTProxyMax) - Script manages Telegram MTProto proxies (telemt Rust in Docker): menu, CLI, admin bot, per-user secrets with IP/quota/expiry, traffic stats, FakeTLS, chaining, bandwidth shaping, backups. Bash 4.2+, root. MIT.
 - [Rocket.Chat](https://rocket.chat) - Open-source team messaging platform with channels, video calls, bots and a REST API.
@@ -90,6 +91,7 @@
 - [Mail Ticking](https://www.mailticking.com/) - temporary gmail
 - [Mailspring](https://www.getmailspring.com) - Desktop email client for macOS, Windows and Linux with unified inbox, snooze and tracking.
 - [Outlook.com](https://outlook.live.com) - Outlook email; web mail, Microsoft account.
+- [Proton](https://proton.me/) - Encrypted email, calendar, drive and VPN suite from Switzerland with end-to-end encryption and no ad tracking.
 - [Temp Mail](https://temp-mail.org/en/) - temporary email for receiving SMS
 - [Thunderbird](https://www.thunderbird.net) - Free open-source email, calendar and news client for Windows, macOS and Linux.
 - [Tutanota](https://tutanota.com) - Secure email, calendar and contacts; encrypted, web.

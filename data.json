@@ -19485,6 +19485,139 @@
    "id": "it_179518565942811",
    "name": "PlatformIO",
    "url": "https://platformio.org/"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "Web data APIs and premium proxy network with 177M+ IPs: scraping, SERP and ecommerce data for AI agents and applications at scale.",
+   "id": "it_17951857560401",
+   "name": "Oxylabs",
+   "url": "https://oxylabs.io/"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "All-in-one web scraping platform with automatic extraction, ban handling and managed data delivery for large crawling projects.",
+   "id": "it_17951857560402",
+   "name": "Zyte",
+   "url": "https://www.zyte.com/"
+  },
+  {
+   "cat": "biz_mkt",
+   "desc": "Newsletter platform for creators and publishers: grow, publish and monetise an audience with referrals, ads and paid subscriptions.",
+   "id": "it_17951857560403",
+   "name": "Beehiiv",
+   "url": "https://www.beehiiv.com/"
+  },
+  {
+   "cat": "biz_mkt",
+   "desc": "Email marketing and automation platform: campaigns, segmentation, journeys and CRM features driven by customer behaviour data.",
+   "id": "it_17951857560404",
+   "name": "Mailchimp",
+   "url": "https://mailchimp.com/"
+  },
+  {
+   "cat": "biz_mkt",
+   "desc": "Email marketing for creators, formerly ConvertKit: visual automations, landing pages, commerce and newsletter growth tools.",
+   "id": "it_17951857560405",
+   "name": "Kit",
+   "url": "https://kit.com/"
+  },
+  {
+   "cat": "biz_crm",
+   "desc": "Customer platform combining CRM with marketing, sales and support hubs, automation and reporting in one suite with a free tier.",
+   "id": "it_17951857560406",
+   "name": "HubSpot",
+   "url": "https://www.hubspot.com/"
+  },
+  {
+   "cat": "biz_crm",
+   "desc": "Data-driven CRM for revenue teams: build pipeline, enrich records automatically and run workflows around accounts and deals.",
+   "id": "it_17951857560407",
+   "name": "Attio",
+   "url": "https://attio.com/"
+  },
+  {
+   "cat": "auto",
+   "desc": "Scheduling automation: share a link instead of emailing back and forth, with routing, payments, reminders and calendar sync.",
+   "id": "it_17951857560408",
+   "name": "Calendly",
+   "url": "https://calendly.com/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Issue tracker and product planning tool built for speed and keyboard-first workflows, with cycles, roadmaps and AI-assisted triage.",
+   "id": "it_17951857560409",
+   "name": "Linear",
+   "url": "https://linear.app/"
+  },
+  {
+   "cat": "edu_res",
+   "desc": "Free reference manager: collect, organise, cite and share research sources, with browser connectors and Word/LaTeX integration.",
+   "id": "it_179518575604010",
+   "name": "Zotero",
+   "url": "https://www.zotero.org/"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Spaced-repetition flashcard program that schedules reviews so you remember more with less study time; shared decks and sync.",
+   "id": "it_179518575604011",
+   "name": "Anki",
+   "url": "https://apps.ankiweb.net/"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Resurfaces your highlights and annotations from books, articles and podcasts, with daily review and export to your note tools.",
+   "id": "it_179518575604012",
+   "name": "Readwise",
+   "url": "https://readwise.io/"
+  },
+  {
+   "cat": "chat_mail",
+   "desc": "Encrypted email, calendar, drive and VPN suite from Switzerland with end-to-end encryption and no ad tracking.",
+   "id": "it_179518575604013",
+   "name": "Proton",
+   "url": "https://proton.me/"
+  },
+  {
+   "cat": "chat_msg",
+   "desc": "Open protocol for secure decentralised real-time communication: federated chat, bridges to other networks and self-hostable homeservers.",
+   "id": "it_179518575604014",
+   "name": "Matrix",
+   "url": "https://matrix.org/"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "Volunteer-built free media server: stream your films, shows, music and photos to any device from your own hardware, no accounts or fees.",
+   "id": "it_179518575604015",
+   "name": "Jellyfin",
+   "url": "https://jellyfin.org/"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "Media server and streaming hub: organise your own library, stream to any device with transcoding, plus free ad-supported channels.",
+   "id": "it_179518575604016",
+   "name": "Plex",
+   "url": "https://www.plex.tv/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Simple self-hosted CI/CD engine with pipelines defined in YAML, supporting GitHub, GitLab, Gitea and Forgejo without vendor lock-in.",
+   "id": "it_179518575604017",
+   "name": "Woodpecker",
+   "url": "https://woodpecker-ci.org/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Automated code review platform: static analysis, security checks, coverage and quality gates on every pull request.",
+   "id": "it_179518575604018",
+   "name": "Codacy",
+   "url": "https://www.codacy.com/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Open-source load testing tool: define user behaviour in Python and swarm your system with millions of simulated users, with a web UI.",
+   "id": "it_179518575604019",
+   "name": "Locust",
+   "url": "https://locust.io/"
   }
  ]
 }
