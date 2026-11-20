@@ -16,9 +16,9 @@
 ## Hardware Monitoring
 - [Autoruns](https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns) - utility for Windows. Shows everything that starts automatically at system startup: programs, services, browser extensions. Helps find and disable what is unnecessary or malicious
 - [Cores](https://github.com/Levminer/cores) - beautiful hardware monitoring app (CPU, GPU, RAM, temperatures) with an emphasis on visual design. Convenient for those who care about aesthetics, not just numbers
-- [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) - CPU and system information utility; Windows desktop.
+- [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) - Windows utility that reports detailed CPU, motherboard, memory and benchmark information.
 - [Glances](https://github.com/nicolargo/glances) - Cross-platform system monitor in Python: CPU/RAM/disks/network/processes/Docker in one TUI, web UI, API and export to StatsD/CSV; like top, for all OSes.
-- [GPU-Z](https://www.techpowerup.com/gpuz) - Graphics card information utility; Windows desktop.
+- [GPU-Z](https://www.techpowerup.com/gpuz) - Lightweight Windows tool showing GPU model, clocks, temperatures, sensors and BIOS details.
 - [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - Free hardware monitoring for Windows: real-time temperatures, fan speeds, voltages, load and clock speeds with graphs.
 - [Netscanner](https://github.com/Chleba/netscanner) - A network scanner and diagnostic tool in the terminal with a modern TUI: ARP scan, ping, packet analysis, OUI lookup, Wi-Fi diagnostics. Rust.
 - [NtWarden](https://github.com/mrT4ntr4/NtWarden) - program for Windows that shows what is really going on inside the system "under the hood": which processes are running, which drivers are loaded, which network connections are open, etc.
@@ -29,15 +29,15 @@
 ↑ [back to top](#)
 
 ## Remote Access
-- [AnyDesk](https://anydesk.com) - Remote desktop software; cross-platform remote access, app.
+- [AnyDesk](https://anydesk.com) - Remote desktop software with low-latency connections for support and remote work across platforms.
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) - Creates outbound-only tunnels that expose local services without opening ports.
 - [Cloudflared](https://github.com/cloudflare/cloudflared) - Cloudflare Tunnel client: expose local services without opening ports or a public IP, with Zero Trust access policies.
 - [KDE Connect](https://kdeconnect.kde.org/) - Connects phone and computer: shared notifications, clipboard, file transfer, remote input and media control over the local network.
 - [LinuxPlay](https://github.com/Techlm77/LinuxPlay) - This is a remote access program: you connect from your Windows computer to a Linux one, with the screen, sound and mouse transmitted with minimal latency, as for network gaming.
 - [NetBird](https://github.com/netbirdio/netbird) - Identity-based Zero Trust networking over peer-to-peer WireGuard: connect people, machines and AI agents across any network; self-hostable, open source.
-- [RustDesk](https://rustdesk.com) - Open-source remote desktop; self-hosted server option.
+- [RustDesk](https://rustdesk.com) - Open-source remote desktop with a self-hosted server option, an alternative to TeamViewer and AnyDesk.
 - [Tailscale](https://tailscale.com) - WireGuard-based mesh VPN for connecting devices and servers with identity-based access.
-- [TeamViewer](https://www.teamviewer.com) - Remote access and support platform; app and web.
+- [TeamViewer](https://www.teamviewer.com) - Remote access and support platform for connecting to computers, servers and mobile devices.
 - [TigerVNC](https://github.com/TigerVNC/tigervnc/releases/tag/v1.16.2) - High-performance multi-platform VNC server and client for remote desktop access to Linux and Windows machines.
 - [Tor Browser](https://www.torproject.org) - Privacy-focused browser that routes traffic through the Tor network.
 - [ZeroTier](https://www.zerotier.com) - Software-defined networking that creates virtual Layer 2 networks between devices.
@@ -50,16 +50,16 @@
 - [AdGuard](https://adguard.com/) - Cross-platform ad blocking: Windows/Mac apps, Android, browser extensions, DNS filtering; free core with paid tiers.
 - [Brim](https://www.brimdata.io/) - Desktop network analysis app: query PCAP and Zeek logs with Zed language (ZNG); free, BSD-3.
 - [Cloudflare Diagnostics](https://try.cloudflare.com/) - Online network diagnostics from Cloudflare: traceroute by AS, DNS resolution, port checks, WARP status — in the browser with no installation.
-- [DNS Server](https://github.com/TechnitiumSoftware/DnsServer) - network-wide ad blocking + protection from ISP tracking
-- [DPI Checkers](https://github.com/hyperion-cs/dpi-checkers) - checking whether an internet provider blocks sites
-- [ExpressVPN](https://www.expressvpn.com) - VPN service; privacy VPN, speed-focused, subscription.
+- [DNS Server](https://github.com/TechnitiumSoftware/DnsServer) - Self-hosted DNS server with ad blocking, encrypted DNS protocols, per-client rules and detailed query logging.
+- [DPI Checkers](https://github.com/hyperion-cs/dpi-checkers) - Test suite that checks whether your internet provider blocks websites, throttles traffic or inspects connections, with per-country results.
+- [ExpressVPN](https://www.expressvpn.com) - VPN service focused on speed and streaming with servers in more than 100 countries.
 - [firewalld](https://firewalld.org/) - Linux firewall daemon with zones and D-Bus API, frontend for nftables; default in Fedora/RHEL; free, GPL.
 - [Ghostery](https://www.ghostery.com/) - Privacy extension and browser: blocks trackers and ads, shows tracker profiles per site; free with paid tiers.
 - [Glasswire](https://www.glasswire.com/) - Personal firewall and network monitor for Windows: see which apps talk to the internet, block hosts and review traffic history.
 - [Gufw](https://gufw.org/) - Graphical firewall UI for ufw on Ubuntu/desktop Linux; free, GPL.
 - [hBlock](https://github.com/hectorm/hblock) - Configurable script that builds a hosts file from blocklists for ad/tracking domains; free, MIT.
 - [I2P](https://i2p.net/en/) - Decentralized anonymous network layer encrypting traffic through volunteer operated nodes
-- [IPVanish](https://www.ipvanish.com) - VPN service; privacy and antivirus, subscription.
+- [IPVanish](https://www.ipvanish.com) - VPN service with a no-logs policy, many locations and antivirus add-ons.
 - [Libreswan](https://libreswan.org/) - IPsec implementation for Linux, fork of Openswan/FreeS/WAN, IKEv2; free, GPL.
 - [Lockdown Privacy](https://lockdownprivacy.com/) - Firewall and VPN app blocking trackers network-wide on iOS/macOS/Android; free with premium tiers.
 - [Lokinet](https://lokinet.org/) - Onion router built on the LLARP protocol for anonymous internet access: routes traffic through a decentralized relay network instead of Tor.
@@ -83,20 +83,20 @@
 - [ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) - An open-source analog of Proxifier in C: redirects any TCP/UDP traffic on Windows/macOS/Linux into an HTTP/SOCKS5 proxy. Forces any applications through a proxy.
 - [Shadowsocks for Windows](https://github.com/shadowsocks/shadowsocks-windows) - Classic SOCKS5 proxy client for bypassing blocks: encrypted traffic, server configs, QR import. Open-source C#.
 - [Simple Wall](https://github.com/henrypp/simplewall) - Front end for Windows Filtering Platform: block outgoing connections per application and rule out unwanted network activity.
-- [Sniffnet](https://github.com/GyulyVGC/sniffnet) - complete monitoring of my computer's network traffic
+- [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Cross-platform app that monitors your network traffic in real time: per-connection throughput, hosts and geolocation.
 - [SoftEther VPN](https://www.softether.org/) - Multi-protocol VPN server: SSL-VPN, L2TP, OpenVPN clones; university project; free, Apache-2.0.
 - [SpoofDPI](https://github.com/xvzc/spoofdpi) - A simple and fast anti-censorship tool in Go: bypasses providers' DPI (deep packet inspection) with a single binary.
 - [Squid](https://www.squid-cache.org/) - Caching and forwarding HTTP proxy with ACLs, SSL bump, ICAP; free, GPL.
 - [StevenBlack Hosts](https://github.com/StevenBlack/hosts) - Curated hosts file consolidating several sources to block ads, malware and fake news domains; free, MIT.
 - [strongSwan](https://www.strongswan.org/) - IPsec-based VPN solution for Linux with IKEv1/v2, EAP, PKI; free, GPL.
-- [Surfshark](https://surfshark.com) - VPN service; VPN and antivirus, subscription.
-- [tcpdump](https://www.tcpdump.org/) - Classic CLI packet analyzer with libpcap filters; free, BSD.
+- [Surfshark](https://surfshark.com) - VPN service with unlimited devices, ad blocking and identity protection features.
+- [tcpdump](https://www.tcpdump.org/) - Classic command-line packet capture and analysis tool built on libpcap, with rich filter expressions for traffic inspection.
 - [Termshark](https://termshark.io/) - Terminal UI for tshark: Wireshark-style packet browsing in the console; free, MIT.
 - [uBlock Origin](https://github.com/gorhill/uBlock) - Efficient wide-spectrum content blocker with low CPU/memory usage, filter lists; free, GPL-3.0.
 - [ufw](https://launchpad.net/ufw) - Uncomplicated Firewall: simple CLI front-end for iptables/ufw frontends, default in Ubuntu; free, GPL.
 - [Vopono](https://github.com/jamesmcm/vopono) - Run applications through VPN tunnels using temporary Linux network namespaces
 - [VyOS](https://vyos.dev/) - Open-source network OS: routing, firewall, VPN on x86 and cloud; free rolling release plus paid LTS; GPL.
-- [Windscribe](https://windscribe.com) - VPN and ad blocker; free and paid tiers, web.
+- [Windscribe](https://windscribe.com) - VPN and tracker blocker with a generous free tier and configurable privacy controls.
 - [WireGuard](https://www.wireguard.com/) - Modern fast VPN with small codebase and cryptokey routing; in-kernel since Linux 5.6; free, GPL/MIT mix.
 - [Wireshark](https://github.com/wireshark/wireshark) - Standard network traffic analyzer: deep dissection of hundreds of protocols, live capture, filters, follow stream. Detail view of any packet.
 - [Yggdrasil Network](https://yggdrasil-network.github.io/) - End-to-end encrypted IPv6 overlay network: a decentralized mesh that connects devices and spans worlds without central coordination.

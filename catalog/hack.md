@@ -16,17 +16,17 @@
 - [Other](#other) (13)
 
 ## Brute Force
-- [Hashcat](https://hashcat.net/hashcat/) - brute-forcing passwords of zips, folders, etc. via hash files
+- [Hashcat](https://hashcat.net/hashcat/) - Advanced password recovery tool with GPU acceleration and hundreds of hash modes, the industry standard for cracking.
 - [Hydra (THC)](https://github.com/vanhauser-thc/thc-hydra) - Network login brute-forcer over protocols: SSH, FTP, HTTP forms, RDP, SMB, MySQL and dozens of others. Parallel, fast, a pentest standard.
 - [John the Ripper](https://www.openwall.com/john/) - Classic hash brute-forcer: hundreds of Unix/Windows/DB/archive formats, wordlist/rules/GPU modes. Jumbo build.
 - [Medusa](https://github.com/jmk-foofus/medusa) - Parallel modular login brute-forcer for many protocols; free, GPL-2.0; for authorized testing.
-- [Ncrack](https://nmap.org/ncrack/) - High-speed network authentication cracker; CLI tool.
-- [Ophcrack](https://ophcrack.sourceforge.io/) - Windows password cracker using rainbow tables; free, GPL.
+- [Ncrack](https://nmap.org/ncrack/) - High-speed network authentication cracker for SSH, RDP, FTP, Telnet and other protocols, from the Nmap project.
+- [Ophcrack](https://ophcrack.sourceforge.io/) - Windows password cracker that recovers LM and NTLM hashes using rainbow tables, with a live CD edition.
 ↑ [back to top](#)
 
 ## DDoS
 - [DDOS Ripper](https://github.com/palahsu/DDoS-Ripper) - Denial-of-service stress testing script that floods a target with traffic, intended for testing your own infrastructure only.
-- [Hping](https://github.com/antirez/hping) - Console TCP/UDP packet generator for testing networks
+- [Hping](https://github.com/antirez/hping) - Command-line TCP and UDP packet generator for testing firewalls, port scanning and crafting custom handshakes.
 ↑ [back to top](#)
 
 ## Defense
@@ -87,7 +87,7 @@
 - [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.
 - [logwatch](https://sourceforge.net/projects/logwatch/) - Perl log analyzer sending daily summaries of system logs by mail; free, GPL-like.
 - [Lynis](https://cisofy.com/lynis/) - Security auditing and hardening tool for UNIX-like systems: compliance checks, suggestions; free, GPL-3.0.
-- [MinerSearch](https://github.com/BlendLog/MinerSearch) - Finding and removing hidden miners on Windows
+- [MinerSearch](https://github.com/BlendLog/MinerSearch) - Windows utility that finds and kills silent crypto miners, checking running processes, scheduler tasks and known miner signatures.
 - [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) - Web application firewall engine (v2 Apache, v3 lib) with SecRules; trustwave->OWASP; free, Apache-2.0.
 - [Nessus](https://www.tenable.com/products/nessus) - Tenable vulnerability scanner: 100k+ plugins, config audits; free Essentials for home, paid Pro.
 - [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) - Network forensic analysis tool parsing PCAP: files, credentials, sessions, OS fingerprint; free community plus paid pro.
@@ -197,7 +197,7 @@
 
 ## Phishing
 - [CamFish](https://github.com/firidon/CamFish) - Phishing page that captures webcam snapshots from a visitor who opens a link, used to demonstrate camera privacy risks.
-- [DockDroid](https://github.com/sickcodes/dock-droid) - Android in Docker: an isolated sandbox for testing
+- [DockDroid](https://github.com/sickcodes/dock-droid) - Runs Android inside Docker with QEMU and X11 forwarding: an isolated, reproducible sandbox for mobile testing and CI.
 - [GoPhish](https://getgophish.com/) - Open-source phishing simulation framework: campaigns, landing pages, tracking; for authorized security awareness testing only; free, MIT.
 - [ZPhisher](https://github.com/htr-tech/zphisher) - A set of phishing pages of popular services for testing on people
 ↑ [back to top](#)

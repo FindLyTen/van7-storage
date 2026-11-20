@@ -18,12 +18,12 @@
 ↑ [back to top](#)
 
 ## Cleanup & Files
-- [BleachBit](https://www.bleachbit.org/) - open-source program for cleaning disks on a PC
+- [BleachBit](https://www.bleachbit.org/) - Open-source disk cleaner and privacy tool for Windows and Linux: wipes caches, logs, free space and shreds files.
 - [Crystal Disk Info](https://crystalmark.info/en/software/crystaldiskinfo/) - HDD and SSD health monitor: reads SMART attributes, temperatures and hours of use, warning about failing drives.
 - [disktree](https://github.com/tobi/disktree) - Rust disk analyzer: nested treemap of home dir/whole disk by real usage. Keyboard/mouse nav, mark for removal, review before delete (trash default). Linux/macOS/Windows. MIT.
 - [Everything](https://www.voidtools.com/ru-ru/) - Instant file search for Windows: indexes NTFS filenames and folders so results appear as you type, with regular expressions and filters.
 - [LibreOffice](https://www.libreoffice.org/) - Free office suite: Writer/Calc/Impress/Draw — a replacement for Word/Excel/PowerPoint, open formats.
-- [Localsend](https://localsend.org/ru) - file transfer between devices over a local WiFi network
+- [Localsend](https://localsend.org/ru) - Cross-platform app that sends files and text between nearby devices over local Wi-Fi without accounts or the internet.
 - [NanaZip](https://github.com/M2Team/Nanazip) - Modern archiver for Windows (successor to 7-Zip, lzma): app store, Win11 context menu, support for all formats.
 - [Revo Uninstaller](https://www.revouninstaller.com/ru/) - program for uninstalling applications on Windows. Unlike the standard uninstaller, it finds and removes "leftovers": residual files and registry entries
 - [TreeSize](https://www.jam-software.com/treesize) - program shows what takes up disk space. Builds a folder tree by size, so you can immediately see where the gigabytes of junk are
@@ -35,17 +35,17 @@
 - [OO ShutUp10](https://www.oo-software.com/en/shutup10) - Windows antispy tool; disables telemetry and tracking, desktop.
 - [Remove Windows AI](https://github.com/zoicware/RemoveWindowsAI) - Script that removes built-in Windows AI features such as Copilot, Recall and AI actions through a simple menu.
 - [Tron](https://github.com/bmrf/tron) - Automatic repair and cleanup of Windows: kills malware, cleans junk, debloats the system with one script.
-- [Winaero](https://winaero.com) - Windows tweaking and customization; software and tweaks, web.
+- [Winaero](https://winaero.com) - Collection of Windows tweaking tools and registry tweaks with a UI for hidden system settings.
 - [Winhance](https://github.com/memstechtips/Winhance) - Windows optimisation app: debloat, tune services, privacy settings and customise the system with reversible presets.
 - [WinUtil](https://github.com/christitustech/winutil) - lets you customize Windows to your liking, remove unneeded features and enable the Windows features you need
 ↑ [back to top](#)
 
 ## Other
-- [Balena Etcher](https://etcher.balena.io) - Flashes OS images to SD cards and USB drives, desktop.
+- [Balena Etcher](https://etcher.balena.io) - Cross-platform tool that flashes OS images to SD cards and USB drives with verification.
 - [Ninite](https://ninite.com/) - Software installer site: pick apps, one Ninite per-app installer updates them without toolbars and bloatware; free tier and Pro for business management; proprietary web service.
 - [PortableApps](https://portableapps.com) - Portable Windows apps store; software for USB and cloud drives.
-- [Rufus](https://rufus.ie) - Bootable USB creator; writes ISO images to USB, Windows.
-- [Ventoy](https://www.ventoy.net) - Bootable USB tool; boots ISOs directly from USB.
+- [Rufus](https://rufus.ie) - Small Windows utility that writes ISO images to USB drives to create bootable installers.
+- [Ventoy](https://www.ventoy.net) - Creates a bootable USB that boots ISO files directly, so you can keep many images on one stick.
 - [Windows Media Creation Tool](https://www.microsoft.com/en-us/software-download/windows11) - Windows 11 installation media creator; download from Microsoft.
-- [Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-sandbox/windows-sandbox-overview) - Isolated desktop environment for testing; built into Windows.
+- [Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-sandbox/windows-sandbox-overview) - Disposable isolated desktop built into Windows for safely running untrusted applications.
 ↑ [back to top](#)

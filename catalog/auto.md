@@ -17,7 +17,7 @@
 
 ## Accounts & Mail
 - [Auto Gmail Creator](https://github.com/ai-to-ai/Auto-Gmail-Creator) - Selenium bot that creates Gmail accounts in bulk, useful for automation testing of signup flows rather than personal use.
-- [Gmail Account Creator](https://github.com/ShadowHackrs/gmail-account-creator) - Auto-creation of Google accounts (second option)
+- [Gmail Account Creator](https://github.com/ShadowHackrs/gmail-account-creator) - Automation script that creates Google accounts in bulk, useful for testing signup and onboarding flows.
 - [Grok Register](https://github.com/xinxinshuhao-create/grok-register) - Automatic registration of x.ai (Grok) accounts: SSO extraction, OAuth Device Flow and an account auto-replenishment daemon.
 - [HStora](https://hstora.com/) - Digital-goods marketplace: social media accounts, software keys, gift cards, subscriptions and AI accounts from verified sellers with secure checkout and buyer protection.
 - [Proton Mail](https://proton.me/mail) - Encrypted email service by Proton: end-to-end encryption on web/iOS/Android, paid plans add custom domains and storage.
@@ -28,7 +28,7 @@
 - [agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI from Vercel Labs built for AI agents: the agent opens a page, clicks through it and verifies the design itself.
 - [AIPex](https://github.com/AIPexStudio/AIPex) - Open-source AI browser automation agent as an extension: lives in your Chrome without separate browsers and subscriptions, BYOK keys, MCP bridge for Claude Code/Cursor. An alternative to Claude Chrome/Atlas.
 - [Archify](https://github.com/tt-a1i/archify) - An archive of browser history and open tabs into a local database, search through the past.
-- [Bardeen](https://www.bardeen.com) - Browser automation for workflows; extension and web.
+- [Bardeen](https://www.bardeen.com) - Browser automation extension that scrapes pages and runs repetitive workflows across web apps.
 - [Brave](https://brave.com/) - Privacy browser with Shields ad/tracker blocking and optional Brave Rewards; free, Chromium-based.
 - [Browser Use](https://github.com/browser-use/browser-use) - This is a tool that gives AI hands to control a browser: it opens sites, clicks, fills in forms and extracts data on its own, just from a text command.
 - [Browserbase](https://www.browserbase.com) - Cloud browser infrastructure for agents: headless Chrome sessions, proxies, stealth and session replay.
@@ -61,19 +61,19 @@
 
 ## PC Control
 - [ClickClickClick](https://github.com/instavm/clickclickclick) - Autonomous control of Android and a computer through any LLM (local or cloud): the agent clicks, types and works with the UI by itself.
-- [Listary](https://www.listary.com) - File search and app launcher; Windows desktop.
+- [Listary](https://www.listary.com) - Windows file search and app launcher that finds files and folders instantly from any window.
 - [Muxin](https://github.com/LumaryLabsLLC/muxin) - Hub for all your machines: agent sessions, live desktops, file/clipboard sync, GitHub, self-hosted runners, health; MCP server for agents; GPUI app; Apache-2.0.
-- [Open Interprener](https://github.com/OpenInterpreter/open-interpreter) - Local AI that executes code and commands on your computer
-- [Pocket Paw](https://github.com/pocketpaw/pocketpaw) - A personal AI assistant that lives right on the device
-- [PowerToys](https://github.com/microsoft/PowerToys) - Windows utilities; Microsoft PowerToys, GitHub repo.
+- [Open Interprener](https://github.com/OpenInterpreter/open-interpreter) - Local coding agent for open models such as Kimi and GLM that executes code and shell commands on your own computer.
+- [Pocket Paw](https://github.com/pocketpaw/pocketpaw) - Self-hosted personal AI assistant with a desktop installer and a multi-agent command centre, running on your own hardware.
+- [PowerToys](https://github.com/microsoft/PowerToys) - Microsoft's set of Windows utilities: window layouts, launcher, colour picker, OCR and bulk rename.
 - [Screen Pipe](https://github.com/screenpipe/screenpipe) - Continuous screen recording with AI search across everything seen
-- [ShareX](https://getsharex.com) - Screenshot and file sharing tool; open source, Windows.
+- [ShareX](https://getsharex.com) - Open-source Windows tool for screenshots, screen recording, annotation and one-click sharing.
 - [UI Tars Desktop](https://github.com/bytedance/UI-TARS-desktop) - GUI agent from ByteDance: AI controls the computer with eyes and a mouse
 ↑ [back to top](#)
 
 ## Scraping
 - [Apify](https://fluyeporlaweb.com/herramientas/apify/) - Web scraping and browser automation platform: Actors store, cloud runs, residential/datacenter proxies, API; free plan with $5 usage, paid from $19/month; hosted.
-- [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - A selection of tools, frameworks and articles about scraping
+- [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - Curated list of libraries, tools and API services for web scraping, parsing and data processing in many languages.
 - [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) - Classic Python library for parsing HTML and XML: navigates, searches and extracts data from markup, forgiving of broken pages.
 - [Botasaurus](https://github.com/omkarcloud/botasaurus) - Python wrapper for Selenium that slips past most bot detection: patches webdriver flag, randomizes fingerprints, stealth navigation and cookies, headless or headed; pip install; MIT.
 - [Bright Data](https://brightdata.com) - Web data platform: proxy networks, scraping APIs and structured datasets for public web data.
@@ -85,20 +85,20 @@
 - [Facebook Scraper](https://github.com/kevinzg/facebook-scraper) - Facebook scraper in Python: pages, posts, groups without the official API.
 - [Firecrawl](https://www.firecrawl.dev/) - Web data API for AI agents: search, scrape, map, crawl, interact; Markdown, JSON, screenshots; Python/Node/CLI SDKs; hosted free tier; AGPL-3.0.
 - [Google Map Scraper](https://github.com/zohaibbashir/Google-Maps-Scrapper) - Scraping businesses, addresses and phone numbers from Google Maps
-- [Google News Scraper](https://github.com/oxylabs/google-news-scraper) - Collecting news from Google News for any queries
+- [Google News Scraper](https://github.com/oxylabs/google-news-scraper) - API that pulls recent Google News results for any query: headlines, sources, links and publication times in JSON.
 - [katana](https://github.com/projectdiscovery/katana) - Next-generation crawling and spidering framework: standard and headless modes, JavaScript rendering, automatic form filling, scope control, ML page classification, JSON output; Go 1.26+; MIT.
 - [Maxun](https://github.com/getmaxun/maxun) - Open-source no-code scraper: record actions in the browser → a robot that scrapes sites on a schedule, API access to the data, self-host.
 - [Mimic](https://github.com/littledivy/mimic) - Python tool captures app traffic (mitmproxy iOS, cURL/HAR web) to Claude generates Python API client with Session class reusing auth. Fails on cert pinning/DPoP. For own accounts. MIT.
-- [Obscura](https://github.com/h4ckf0r0day/obscura) - Stealth scraper that bypasses anti-bot protections and blocks
+- [Obscura](https://github.com/h4ckf0r0day/obscura) - Stealth headless browser for AI agents and scraping: bypasses anti-bot protections and fingerprint checks while rendering pages.
 - [Oxylabs](https://oxylabs.io/) - Web data APIs and premium proxy network with 177M+ IPs: scraping, SERP and ecommerce data for AI agents and applications at scale.
 - [Proxy Pool](https://github.com/jhao104/proxy_pool) - A Python proxy pool for scraping: automatically collects free proxies, checks them and serves the working ones via API. A classic for Scrapy crawlers.
 - [proxy-scraper](https://github.com/maximilianfeix/proxy-scraper) - Python CLI and MCP server that collects public HTTP/SOCKS proxies, runs up to four live checks and keeps per-check results; uvx/pip; Python 3.9-3.14; MIT.
 - [Reddrix](https://github.com/Coding-Doctor-Omar/reddrix) - Async Python Reddit scraper, no API key: posts, comments, profiles, keyword and domain search, 24+ fields, proxy rotation, optional Camoufox. pip install reddrix, MIT.
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - AI scraping: an LLM builds scraping pipelines from a prompt, supports many sources.
-- [Scrapling](https://github.com/D4Vinci/Scrapling) - Self-healing scraper: adapts to layout changes
+- [Scrapling](https://github.com/D4Vinci/Scrapling) - Web scraping framework with self-healing selectors that adapt when a site layout changes, from a single request to a full crawl.
 - [Scrapy](https://github.com/scrapy/scrapy) - A powerful Python framework for industrial-scale website scraping
 - [Trafilatura](https://github.com/adbar/trafilatura) - Python and CLI tool to gather text and metadata from the web: crawling, scraping, boilerplate removal and clean plain text extraction.
-- [TrendShift](https://trendshift.io/) - The site tracks trending repositories in real time
+- [TrendShift](https://trendshift.io/) - Tracks trending GitHub repositories as they start rising, an alternative to GitHub Trending with earlier signals.
 - [Twikit](https://github.com/d60/twikit) - Twitter/X scraper in Python without the official API: tweets, profiles, search — via internal endpoints.
 - [Video Scraping APIs](https://github.com/cporter202/video-scraping-apis) - A set of APIs for video scraping: metadata, engagement stats and public data from YouTube, TikTok, Instagram and other platforms.
 - [Zyte](https://www.zyte.com/) - All-in-one web scraping platform with automatic extraction, ban handling and managed data delivery for large crawling projects.
@@ -123,7 +123,7 @@
 - [Dovecot](https://www.dovecot.org/) - Open-source IMAP/POP3 mail server with high performance, full-text search, Sieve; free, MIT/LGPL mix.
 - [Ente](https://ente.com/) - End-to-end encrypted photo storage that is open source and self-hostable: cross-platform apps, 10GB free tier, no plaintext on the server.
 - [Exim](https://www.exim.org/) - Flexible message transfer agent with rich routing/rewrite configuration, Debian default MTA; free, GPL.
-- [FreshRSS](https://freshrss.org/index.html) - Free self hosted RSS and Atom feed aggregator
+- [FreshRSS](https://freshrss.org/index.html) - Self-hosted RSS and Atom feed aggregator: lightweight, fast, with API, mobile clients and multi-user support.
 - [Gitea](https://github.com/go-gitea/gitea) - Painless self-hosted all-in-one software development service: Git hosting, code review, team collaboration, package registry and CI/CD in one lightweight Go binary; MIT.
 - [Haraka](https://haraka.github.io/) - High-performance extensible SMTP server written in Node.js with plugin architecture; free, MIT.
 - [Huginn](https://github.com/huginn/huginn) - Agents that monitor and act on your behalf; self-hosted, GitHub repo.
@@ -166,17 +166,17 @@
 
 ## Smart Home
 - [ESPHome](https://esphome.io/) - Turns ESP32, ESP8266 and RP2040 boards into smart home devices from YAML configs, with OTA updates and native Home Assistant integration.
-- [Home assistant](https://github.com/home-assistant) - self-hosted smart home software with a ton of integrations
+- [Home assistant](https://github.com/home-assistant) - Self-hosted home automation hub with thousands of device integrations, local control, automations and dashboards.
 - [Mealie](https://github.com/mealie-recipes/mealie) - Self-hosted recipe manager and meal planner: import recipes from URLs, plan weeks, build shopping lists, REST API and multi-user support.
 ↑ [back to top](#)
 
 ## Other
 - [1C Enterprise Agent Toolkit](https://github.com/Muredsa/1C-Enterprise-Agent-Toolkit) - an AI agent and toolkit for 1C: automation of configuration, customization and data exchange of 1C:Enterprise through agent scenarios
 - [Calendly](https://calendly.com/) - Scheduling automation: share a link instead of emailing back and forth, with routing, payments, reminders and calendar sync.
-- [IFTTT](https://ifttt.com) - If This Then That; app and service automation, web.
+- [IFTTT](https://ifttt.com) - Automation service that connects 1000+ apps with simple if-this-then-that applets and webhooks.
 - [opencode-notifier](https://www.npmjs.com/package/opencode-notifier) - OpenCode plugin for desktop/sound alerts on permission, completion, errors; free, no key; community.
 - [opencode-scheduler](https://www.npmjs.com/package/opencode-scheduler) - OpenCode plugin for recurring scheduled jobs via systemd/cron: run tasks on schedule; free, no key; active community.
 - [Power Automate](https://powerautomate.microsoft.com) - Microsoft cloud automation; workflows across apps and services, web.
-- [Zapier](https://zapier.com) - App automation platform; workflows and integrations, web.
+- [Zapier](https://zapier.com) - Automation platform connecting 9000+ apps with multi-step workflows, filters and AI steps.
 - [Zapier MCP](https://mcp.zapier.com) - Universal adapter MCP: ~8,000 apps (posting, sheets, mail, etc.); freemium limited free, paid for real volume; very active.
 ↑ [back to top](#)
