@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 218**
+**Items in this section: 219**
 
 ## Contents
-- [Cloud](#cloud) (62)
+- [Cloud](#cloud) (63)
 - [Databases](#databases) (22)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (26)
@@ -52,6 +52,7 @@
 - [Google Cloud Free](https://cloud.google.com/free) - Google Cloud free trial and always-free tier with credits and limited usage of core products.
 - [Google Cloud SDK](https://cloud.google.com/sdk) - CLI tools and libraries for Google Cloud (gcloud, gsutil, bq); free tool, GCP usage costs apply.
 - [Google Compute Engine](https://cloud.google.com/products/compute) - Google Cloud virtual machines: per-second billing, preemptible instances at up to 90% discount, free egress tier of 200GB. A VPS in the Google cloud.
+- [HF Jobs](https://huggingface.co/docs/huggingface_hub/guides/jobs) - Run scripts and batch jobs on Hugging Face infrastructure with managed GPUs: schedule training, evaluation or data jobs without own servers.
 - [IBM Cloud Free Tier](https://www.ibm.com/products/cloud/free) - IBM Cloud account tier with always-free products and a starting credit for paid services.
 - [Jenkins](https://www.jenkins.io/) - Self-hosted automation server: CI/CD pipelines with plugin ecosystem; free, MIT.
 - [K3s](https://k3s.io) - Lightweight certified Kubernetes distribution packaged as a single binary for edge and small servers.
