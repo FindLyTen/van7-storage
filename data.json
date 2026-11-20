@@ -21186,6 +21186,34 @@
    "id": "it_1795194880700014",
    "name": "4DDiG Data Recovery",
    "url": "https://4ddig.tenorshare.com"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Free multi-asset trading terminal for forex and exchange markets with technical analysis, EAs and MQL5 algorithmic trading.",
+   "id": "it_1795198427906000",
+   "name": "MetaTrader 5",
+   "url": "https://www.metatrader5.com/en"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Charting and automated technical analysis platform: dynamic price levels, multi-timeframe scans, backtesting and trading bots.",
+   "id": "it_1795198427906001",
+   "name": "TrendSpider",
+   "url": "https://trendspider.com/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Market simulator that replays historical forex and stock data tick by tick so you can backtest manual strategies without risk.",
+   "id": "it_1795198427906002",
+   "name": "Forex Tester",
+   "url": "https://forextester.com/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Online portfolio analysis: backtesting, Monte Carlo simulation, tactical allocation, optimisation and factor regression for investors.",
+   "id": "it_1795198427906003",
+   "name": "Portfolio Visualizer",
+   "url": "https://www.portfoliovisualizer.com/"
   }
  ]
 }

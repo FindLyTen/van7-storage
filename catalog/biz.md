@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 291**
+**Items in this section: 295**
 
 ## Contents
 - [CRM](#crm) (15)
@@ -16,7 +16,7 @@
 - [Shops](#shops) (10)
 - [Startup Funds](#startup-funds) (11)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (89)
+- [Trading](#trading) (93)
 - [Other](#other) (6)
 
 ## CRM
@@ -274,6 +274,7 @@
 - [Finnhub](https://finnhub.io) - Stock market API for real-time quotes, fundamentals, earnings, news and alternative data.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Financial reinforcement learning library for trading decision-making.
 - [FINSABER](https://github.com/waylonli/FINSABER) - Research code and data for KDD 2026 paper on LLM-based financial investing strategies; Python.
+- [Forex Tester](https://forextester.com/) - Market simulator that replays historical forex and stock data tick by tick so you can backtest manual strategies without risk.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) - Python crypto trading bot: backtesting, dry-run, FreqAI strategy optimization, Telegram/WebUI, major spot/futures exchanges; Python 3.12+; GPL-3.0.
 - [Google Ads MCP](https://github.com/googleads/google-ads-mcp) - Official Google Ads MCP: READ-ONLY campaign data (metrics, budgets, statuses); cannot change anything by design; Google Cloud OAuth + Ads account; official.
 - [gs-quant](https://github.com/goldmansachs/gs-quant) - Python toolkit for quantitative finance, derivative pricing, trading strategies, and risk management.
@@ -291,6 +292,7 @@
 - [Massive (ex-Polygon.io)](https://massive.com) - Stock, options and forex market data API with REST and WebSocket access, formerly Polygon.io.
 - [MaverickMCP](https://github.com/wshobson/maverick-mcp) - Local stock-market MCP server: Yahoo Finance data, technical analysis, screeners, portfolio tracking, watchlists and Python backtesting in a local database; MIT.
 - [Meta Ads MCP](https://mcp.facebook.com/ads) - Official Meta Ads MCP (open beta): Facebook+Instagram campaigns read+write, 29 tools + CLI; free beta, Meta Business OAuth; official Meta.
+- [MetaTrader 5](https://www.metatrader5.com/en) - Free multi-asset trading terminal for forex and exchange markets with technical analysis, EAs and MQL5 algorithmic trading.
 - [model-trader](https://github.com/tonbistudio/model-trader) - framework that turns the "thinking" of a real trader (from his videos, articles, tweets) into a trading bot
 - [MotiveWave](https://motivewave.com/) - Cross platform trading platform with order flow, Elliott Wave and DOM analysis tools
 - [mppx](https://github.com/wevm/mppx) - TypeScript SDK for the Machine Payments Protocol: server charges, client auto-pay on HTTP 402, sessions and SSE streaming; Tempo and Stripe SPT; npm; MIT.
@@ -308,6 +310,7 @@
 - [Polymarket Agents](https://github.com/Polymarket/agents) - Official Polymarket AI agents framework for building autonomous prediction-market trading strategies.
 - [Polymarket Insider Tracker](https://github.com/pselamy/polymarket-insider-tracker) - Detects suspicious trading on Polymarket: polls public trades, profiles wallets on Polygon, scores risk with ML plus heuristics, alerts to Discord/Telegram; Python, uv, Docker, Postgres, Redis; MIT.
 - [polyterm](https://github.com/NYTEMODEONLY/polyterm) - Terminal UI and CLI for Polymarket: browse markets, track positions and analyse prices without leaving the shell.
+- [Portfolio Visualizer](https://www.portfoliovisualizer.com/) - Online portfolio analysis: backtesting, Monte Carlo simulation, tactical allocation, optimisation and factor regression for investors.
 - [Quant Data](https://quantdata.us/) - Real-time options order flow and market data platform; paid subscription for traders.
 - [Quant Trading](https://github.com/je-suis-tm/quant-trading) - Collection of quant strategies and scripts (je-suis-tm): pairs, statistical arbitrage, backtests in Python.
 - [QuantConnect](https://www.quantconnect.com) - Algorithmic trading platform with backtesting, data library and live trading in Python and C#.
@@ -323,6 +326,7 @@
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent trading framework (Tauric Research): analyst/bull/bear/trader agents debate and make trade decisions.
 - [TradingView API](https://github.com/Mathieu2301/TradingView-API) - Unofficial TradingView API in Python: screeners, charts, technical analysis, market data.
 - [TradingView MCP](https://github.com/atilaahmettaner/tradingview-mcp) - MCP server for TradingView market data: quotes, technical indicators, screeners and backtesting for MCP clients across stocks, crypto, forex, futures; MIT.
+- [TrendSpider](https://trendspider.com/) - Charting and automated technical analysis platform: dynamic price levels, multi-timeframe scans, backtesting and trading bots.
 - [Twelve Data](https://twelvedata.com) - Market data API for stocks, ETFs, forex, crypto and technical indicators.
 - [UCP](https://github.com/Universal-Commerce-Protocol/ucp) - Universal Commerce Protocol: open spec for agentic commerce, product discovery, checkout sessions and orders between platforms, businesses and payment providers; Apache-2.0.
 - [vectorbt](https://github.com/polakowo/vectorbt) - Vectorized backtesting library for Python; open source, works with pandas and crypto/exchange data.

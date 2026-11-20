@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2887,
+ "items_total": 2891,
  "categories_total": 122,
  "sections": [
   {
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 291,
+   "count": 295,
    "subsections": [
     {
      "id": "biz_crm",
@@ -180,7 +180,7 @@
     {
      "id": "biz_trade",
      "name": "Trading",
-     "count": 89
+     "count": 93
     }
    ],
    "json": "catalog/biz.json",
