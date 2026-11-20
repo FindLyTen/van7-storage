@@ -19618,6 +19618,573 @@
    "id": "it_179518575604019",
    "name": "Locust",
    "url": "https://locust.io/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast Go port scanner focused on reliability and simplicity, built to chain with other ProjectDiscovery recon tools for host discovery.",
+   "id": "it_1795191432753000",
+   "name": "Naabu",
+   "url": "https://github.com/projectdiscovery/naabu"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Multi-purpose DNS toolkit in Go: run bulk queries through user-supplied resolvers to enumerate records, subdomains and takeovers.",
+   "id": "it_1795191432753001",
+   "name": "dnsx",
+   "url": "https://github.com/projectdiscovery/dnsx"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Community-curated library of YAML templates for the Nuclei engine, covering CVEs, misconfigurations, panels and default credentials.",
+   "id": "it_1795191432753002",
+   "name": "Nuclei Templates",
+   "url": "https://github.com/projectdiscovery/nuclei-templates"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Modern port scanner in Rust that finds all open ports in seconds and pipes results straight into Nmap for service detection.",
+   "id": "it_1795191432753003",
+   "name": "RustScan",
+   "url": "https://github.com/bee-san/RustScan"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast single-packet network scanner for internet-wide surveys and research, able to probe the whole IPv4 space quickly.",
+   "id": "it_1795191432753004",
+   "name": "ZMap",
+   "url": "https://github.com/zmap/zmap"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Official Python library and command-line client for the Shodan API: search hosts, banners, exploits and network alerts.",
+   "id": "it_1795191432753005",
+   "name": "Shodan CLI",
+   "url": "https://github.com/achillean/shodan-python"
+  },
+  {
+   "cat": "osint_fw",
+   "desc": "Very fast OSINT crawler that extracts URLs, emails, keys, PDFs, social accounts and endpoints from a target website.",
+   "id": "it_1795191432753006",
+   "name": "Photon",
+   "url": "https://github.com/s0md3v/Photon"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fetches known URLs for a domain from AlienVault OTX, the Wayback Machine and Common Crawl to widen the testing surface.",
+   "id": "it_1795191432753007",
+   "name": "gau",
+   "url": "https://github.com/lc/gau"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast recursive content discovery tool in Rust that brute-forces directories and files, with filtering and automatic recursion.",
+   "id": "it_1795191432753008",
+   "name": "feroxbuster",
+   "url": "https://github.com/epi052/feroxbuster"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Web path scanner that brute-forces directories, files and extensions on web servers, with wordlists, recursion and reports.",
+   "id": "it_1795191432753009",
+   "name": "dirsearch",
+   "url": "https://github.com/maurosoria/dirsearch"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Web application fuzzer for brute-forcing paths, parameters, headers and authentication, replacing payload markers in requests.",
+   "id": "it_1795191432753010",
+   "name": "WFuzz",
+   "url": "https://github.com/xmendez/wfuzz"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "HTTP parameter discovery suite that finds hidden GET and POST parameters of a web application by fuzzing responses.",
+   "id": "it_1795191432753011",
+   "name": "Arjun",
+   "url": "https://github.com/s0md3v/Arjun"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Mines URLs with parameters from web archives to build a clean target list for bug hunting, fuzzing and further probing.",
+   "id": "it_1795191432753012",
+   "name": "ParamSpider",
+   "url": "https://github.com/devanshbatham/ParamSpider"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Simple, fast Go web crawler for quickly discovering endpoints, links, forms and JavaScript assets in a web application.",
+   "id": "it_1795191432753013",
+   "name": "hakrawler",
+   "url": "https://github.com/hakluke/hakrawler"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Subdomain takeover checker in Go that flags dangling DNS records pointing to unclaimed cloud and SaaS services.",
+   "id": "it_1795191432753014",
+   "name": "Subjack",
+   "url": "https://github.com/haccer/subjack"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Multi-cloud OSINT tool that enumerates public resources, buckets and storage in AWS, Azure and Google Cloud by company keyword.",
+   "id": "it_1795191432753015",
+   "name": "CloudEnum",
+   "url": "https://github.com/initstring/cloud_enum"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Scans for misconfigured and publicly writable S3 buckets across S3-compatible APIs, reporting permissions per bucket.",
+   "id": "it_1795191432753016",
+   "name": "S3Scanner",
+   "url": "https://github.com/sa7mon/S3Scanner"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Advanced XSS scanner with payload generation, context analysis, WAF detection and crawler, aimed at reflected and DOM flaws.",
+   "id": "it_1795191432753017",
+   "name": "XSStrike",
+   "url": "https://github.com/s0md3v/XSStrike"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Open-source XSS scanner and utility built for automation: parameter analysis, DOM-based detection and verification of findings.",
+   "id": "it_1795191432753018",
+   "name": "dalfox",
+   "url": "https://github.com/hahwul/dalfox"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Automated all-in-one OS command injection exploitation tool that detects, verifies and exploits injection flaws in requests.",
+   "id": "it_1795191432753019",
+   "name": "Commix",
+   "url": "https://github.com/commixproject/commix"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Web vulnerability scanner in Python that audits deployed web apps for injections, XSS, file disclosure and misconfigurations.",
+   "id": "it_1795191432753020",
+   "name": "Wapiti",
+   "url": "https://github.com/wapiti-scanner/wapiti"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Next-generation web fingerprinter that identifies CMS, servers, frameworks, libraries and versions of a site from its responses.",
+   "id": "it_1795191432753021",
+   "name": "WhatWeb",
+   "url": "https://github.com/urbanadventurer/WhatWeb"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "CMS detection and exploitation suite that fingerprints WordPress, Joomla, Drupal and 180+ other engines, with version lookups.",
+   "id": "it_1795191432753022",
+   "name": "CMSeeK",
+   "url": "https://github.com/Tuhinshubhra/CMSeeK"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Browser Exploitation Framework: hooks browsers and uses them as beachheads to run modules and map client-side attack surface.",
+   "id": "it_1795191432753023",
+   "name": "BeEF",
+   "url": "https://github.com/beefproject/beef"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Automated NoSQL database enumeration and injection exploitation tool for MongoDB and other NoSQL backends.",
+   "id": "it_1795191432753024",
+   "name": "NoSQLMap",
+   "url": "https://github.com/codingo/NoSQLMap"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Automatic SSRF fuzzer and exploitation tool with modules for port scanning, cloud metadata access and internal service abuse.",
+   "id": "it_1795191432753025",
+   "name": "SSRFmap",
+   "url": "https://github.com/swisskyrepo/SSRFmap"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Proof-of-concept generator of payloads that exploit unsafe Java object deserialization, with gadget chains for common libraries.",
+   "id": "it_1795191432753026",
+   "name": "ysoserial",
+   "url": "https://github.com/frohoff/ysoserial"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Deserialization payload generator for .NET formatters such as BinaryFormatter, LosFormatter, ObjectStateFormatter and Json.NET.",
+   "id": "it_1795191432753027",
+   "name": "ysoserial.net",
+   "url": "https://github.com/pwntester/ysoserial.net"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "C# data collector for BloodHound that maps Active Directory users, groups, sessions and ACL paths for attack path analysis.",
+   "id": "it_1795191432753028",
+   "name": "SharpHound",
+   "url": "https://github.com/SpecterOps/SharpHound"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "PowerSploit post-exploitation framework with PowerShell recon, privilege escalation and persistence modules for Windows and AD.",
+   "id": "it_1795191432753029",
+   "name": "PowerView",
+   "url": "https://github.com/PowerShellMafia/PowerSploit"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Extracts plaintext passwords, hashes, PINs and Kerberos tickets from Windows memory and performs pass-the-hash and golden ticket attacks.",
+   "id": "it_1795191432753030",
+   "name": "Mimikatz",
+   "url": "https://github.com/gentilkiwi/mimikatz"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "C# toolkit for raw Kerberos interaction on Windows: kerberoasting, AS-REP roasting, ticket requests, renewal and delegation abuse.",
+   "id": "it_1795191432753031",
+   "name": "Rubeus",
+   "url": "https://github.com/GhostPack/Rubeus"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Enumerates and abuses Active Directory Certificate Services: finds vulnerable templates and escalates through certificate requests.",
+   "id": "it_1795191432753032",
+   "name": "Certipy",
+   "url": "https://github.com/ly4k/Certipy"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "LLMNR, NBT-NS and mDNS poisoner with rogue HTTP, SMB, MSSQL, FTP and LDAP servers that captures NTLMv1/v2 hashes on a LAN.",
+   "id": "it_1795191432753033",
+   "name": "Responder",
+   "url": "https://github.com/lgandx/Responder"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Exploits default IPv6 behaviour on Windows networks by running a rogue DHCPv6 and DNS server to relay credentials via WPAD.",
+   "id": "it_1795191432753034",
+   "name": "mitm6",
+   "url": "https://github.com/dirkjanm/mitm6"
+  },
+  {
+   "cat": "hack_brute",
+   "desc": "Performs Kerberos pre-auth bruteforcing to enumerate valid Active Directory accounts and spray passwords without lockouts.",
+   "id": "it_1795191432753035",
+   "name": "Kerbrute",
+   "url": "https://github.com/ropnop/kerbrute"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Active Directory security assessment tool that scores risk, maps trusts and privilege paths and reports quick hardening wins.",
+   "id": "it_1795191432753036",
+   "name": "PingCastle",
+   "url": "https://github.com/netwrix/pingcastle"
+  },
+  {
+   "cat": "hack_brute",
+   "desc": "Custom word list generator that spider a target site and builds a password list from the words, metadata and author names found.",
+   "id": "it_1795191432753037",
+   "name": "CeWL",
+   "url": "https://github.com/digininja/CeWL"
+  },
+  {
+   "cat": "hack_brute",
+   "desc": "Wordlist generator that produces password candidates from a character set, fixed patterns and length ranges, with on-the-fly output.",
+   "id": "it_1795191432753038",
+   "name": "Crunch",
+   "url": "https://github.com/crunchsec/crunch"
+  },
+  {
+   "cat": "hack_brute",
+   "desc": "Common User Passwords Profiler that builds targeted password lists interactively from personal details about the victim.",
+   "id": "it_1795191432753039",
+   "name": "CUPP",
+   "url": "https://github.com/Mebus/cupp"
+  },
+  {
+   "cat": "net_wifi",
+   "desc": "Converts Wi-Fi capture files into hash files for Hashcat or John the Ripper, handling PMKID, handshakes and beacon data.",
+   "id": "it_1795191432753040",
+   "name": "hcxtools",
+   "url": "https://github.com/ZerBea/hcxtools"
+  },
+  {
+   "cat": "net_wifi",
+   "desc": "Rogue access point framework for Wi-Fi auditing: clones a target SSID and serves phishing pages that capture network credentials.",
+   "id": "it_1795191432753041",
+   "name": "Wifiphisher",
+   "url": "https://github.com/wifiphisher/wifiphisher"
+  },
+  {
+   "cat": "net_wifi",
+   "desc": "Multi-use bash script for auditing wireless networks: handshake capture, evil twin, WPS attacks and PMKID, all from one menu.",
+   "id": "it_1795191432753042",
+   "name": "Airgeddon",
+   "url": "https://github.com/v1s1t0r1sh3r3/airgeddon"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Adversary emulation framework with implant generation, mTLS and WireGuard C2 channels, multiplayer server and BOF support.",
+   "id": "it_1795191432753043",
+   "name": "Sliver",
+   "url": "https://github.com/BishopFox/sliver"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Modern post-exploitation C2 framework with a Qt team server, Demon agent, sleep obfuscation and in-memory .NET execution.",
+   "id": "it_1795191432753044",
+   "name": "Havoc",
+   "url": "https://github.com/HavocFramework/Havoc"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Collaborative, multi-platform red teaming framework with a web UI, modular agents and support for many C2 profiles.",
+   "id": "it_1795191432753045",
+   "name": "Mythic",
+   "url": "https://github.com/its-a-feature/Mythic"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast TCP and UDP tunnel over HTTP with a client and server pair, used for pivoting into segmented networks through proxies.",
+   "id": "it_1795191432753046",
+   "name": "Chisel",
+   "url": "https://github.com/jpillora/chisel"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Tunnelling and pivoting tool that uses a TUN interface and an agent, giving simple routing into internal networks without proxychains.",
+   "id": "it_1795191432753047",
+   "name": "Ligolo-ng",
+   "url": "https://github.com/nicocha30/ligolo-ng"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Framework that generates payloads and shellcode designed to bypass antivirus, with multiple backdoors and injection methods.",
+   "id": "it_1795191432753048",
+   "name": "Veil",
+   "url": "https://github.com/Veil-Framework/Veil"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Dynamic shellcode injection tool that backdoors legitimate Windows executables, mostly used to test AV detection.",
+   "id": "it_1795191432753049",
+   "name": "Shellter",
+   "url": "https://www.shellterproject.com/homepage"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Privilege escalation awesome scripts suite: LinPEAS and WinPEAS enumerate a host for paths to local admin or SYSTEM.",
+   "id": "it_1795191432753050",
+   "name": "PEASS-ng",
+   "url": "https://github.com/peass-ng/PEASS-ng"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Curated list of Unix binaries that can bypass local security restrictions, useful for escaping shells and escalating privileges.",
+   "id": "it_1795191432753051",
+   "name": "GTFOBins",
+   "url": "https://gtfobins.org"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Catalogue of Windows binaries, scripts and libraries that can be abused for execution, download and bypass of security controls.",
+   "id": "it_1795191432753052",
+   "name": "LOLBAS",
+   "url": "https://lolbas-project.github.io"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "All-in-one mobile app security framework: static and dynamic analysis of Android, iOS and Windows apps, with API scanning and reports.",
+   "id": "it_1795191432753053",
+   "name": "MobSF",
+   "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Runtime mobile exploration toolkit powered by Frida: bypass SSL pinning, dump storage and inspect app internals on a device.",
+   "id": "it_1795191432753054",
+   "name": "Objection",
+   "url": "https://github.com/sensepost/objection"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Free reverse engineering platform built on rizin with a Qt GUI, decompiler, debugger and graph view for binaries.",
+   "id": "it_1795191432753055",
+   "name": "Cutter",
+   "url": "https://github.com/rizinorg/cutter"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "CTF framework and exploit development library in Python: remote tubes, ELF and ROP helpers, shellcode assembly and GDB integration.",
+   "id": "it_1795191432753056",
+   "name": "Pwntools",
+   "url": "https://github.com/Gallopsled/pwntools"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "State-of-the-art coverage-guided fuzzer with QEMU and Unicorn modes, custom mutators and persistent mode for fast bug hunting.",
+   "id": "it_1795191432753057",
+   "name": "AFL++",
+   "url": "https://github.com/AFLplusplus/AFLplusplus"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "GDB and LLDB plugin for exploit development and reverse engineering with memory views, heap analysis and context displays.",
+   "id": "it_1795191432753058",
+   "name": "pwndbg",
+   "url": "https://github.com/pwndbg/pwndbg"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": ".NET debugger and assembly editor for decompiling, editing and debugging .NET binaries without source code.",
+   "id": "it_1795191432753059",
+   "name": "dnSpy",
+   "url": "https://github.com/dnSpy/dnSpy"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Ultimate packer for executables: compresses Windows, Linux and macOS binaries, often used to shrink or obfuscate malware samples.",
+   "id": "it_1795191432753060",
+   "name": "UPX",
+   "url": "https://github.com/upx/upx"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "AWS exploitation framework with modules for enumeration, privilege escalation, persistence and data exfiltration in cloud accounts.",
+   "id": "it_1795191432753061",
+   "name": "Pacu",
+   "url": "https://github.com/RhinoSecurityLabs/pacu"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Multi-cloud security auditing tool that collects configuration from AWS, Azure, GCP and Kubernetes and reports risky settings.",
+   "id": "it_1795191432753062",
+   "name": "ScoutSuite",
+   "url": "https://github.com/nccgroup/ScoutSuite"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Open-source cloud security platform with hundreds of checks for AWS, Azure, GCP and Kubernetes, mapped to CIS and compliance standards.",
+   "id": "it_1795191432753063",
+   "name": "Prowler",
+   "url": "https://github.com/prowler-cloud/prowler"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Hunts for security weaknesses in Kubernetes clusters, probing the API server, kubelet, etcd and exposed dashboards.",
+   "id": "it_1795191432753064",
+   "name": "kube-hunter",
+   "url": "https://github.com/aquasecurity/kube-hunter"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Checks whether Kubernetes is deployed according to CIS benchmark best practices, with automated jobs and JSON reports.",
+   "id": "it_1795191432753065",
+   "name": "kube-bench",
+   "url": "https://github.com/aquasecurity/kube-bench"
+  },
+  {
+   "cat": "hack_phish",
+   "desc": "Man-in-the-middle phishing framework that proxies a real login page and captures credentials together with session cookies to bypass MFA.",
+   "id": "it_1795191432753066",
+   "name": "Evilginx",
+   "url": "https://github.com/kgretzky/evilginx2"
+  },
+  {
+   "cat": "hack_phish",
+   "desc": "Reverse proxy phishing tool that relays traffic to the genuine site and harvests credentials and tokens, including 2FA codes.",
+   "id": "it_1795191432753067",
+   "name": "Modlishka",
+   "url": "https://github.com/drk1wi/Modlishka"
+  },
+  {
+   "cat": "hack_phish",
+   "desc": "TrustedSec SET: menu-driven framework for phishing, credential harvesting, payload delivery and social engineering attacks.",
+   "id": "it_1795191432753068",
+   "name": "Social-Engineer Toolkit",
+   "url": "https://github.com/trustedsec/social-engineer-toolkit"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Medium-interaction SSH and Telnet honeypot that logs brute-force attempts, commands and uploaded files from attackers.",
+   "id": "it_1795191432753069",
+   "name": "Cowrie",
+   "url": "https://github.com/cowrie/cowrie"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "All-in-one multi honeypot platform that deploys many sensors with Docker, Elasticsearch, Kibana and live attack maps.",
+   "id": "it_1795191432753070",
+   "name": "T-Pot",
+   "url": "https://github.com/telekom-security/tpotce"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Swiss army knife for pentesting Windows networks: SMB, WinRM, LDAP and MSSQL spraying, command execution and credential dumping.",
+   "id": "it_1795191432753071",
+   "name": "CrackMapExec",
+   "url": "https://github.com/byt3bl33d3r/CrackMapExec"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Large list of payloads and bypass techniques for web security, pentesting and CTFs, organised by vulnerability class.",
+   "id": "it_1795191432753072",
+   "name": "PayloadsAllTheThings",
+   "url": "https://github.com/swisskyrepo/PayloadsAllTheThings"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Wiki of offensive security tricks and techniques from CTFs and real engagements: privesc, pivoting, AD, cloud and web exploitation.",
+   "id": "it_1795191432753073",
+   "name": "HackTricks",
+   "url": "https://github.com/HackTricks-wiki/hacktricks"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Security tester's companion: collection of usernames, passwords, URLs, fuzzing payloads and shells used during assessments.",
+   "id": "it_1795191432753074",
+   "name": "SecLists",
+   "url": "https://github.com/danielmiessler/SecLists"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Dictionary of attack patterns and primitives for black-box fault injection and resource discovery, with payloads and regexes.",
+   "id": "it_1795191432753075",
+   "name": "FuzzDB",
+   "url": "https://github.com/fuzzdb-project/fuzzdb"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Mandiant's customisable Windows-based offensive security VM distribution with preinstalled pentesting and red team tooling.",
+   "id": "it_1795191432753076",
+   "name": "Commando VM",
+   "url": "https://github.com/mandiant/Commando-VM"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Nmap Scripting Engine reference: built-in Lua scripts for service detection, vulnerability checks, brute forcing and discovery.",
+   "id": "it_1795191432753077",
+   "name": "Nmap NSE",
+   "url": "https://nmap.org/book/nse.html"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "High-performance DNS stub resolver for bulk lookups and subdomain enumeration, able to handle millions of queries per second.",
+   "id": "it_1795191432753078",
+   "name": "MassDNS",
+   "url": "https://github.com/blechschmidt/massdns"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "MassDNS wrapper in Go that enumerates valid subdomains by active bruteforce, with wildcard filtering and resolution.",
+   "id": "it_1795191432753079",
+   "name": "Shuffledns",
+   "url": "https://github.com/projectdiscovery/shuffledns"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast subdomain discovery tool for bug bounty and pentests that aggregates passive sources with minimal impact on the target.",
+   "id": "it_1795191432753080",
+   "name": "Subdominator",
+   "url": "https://github.com/RevoltSecurities/Subdominator"
   }
  ]
 }

@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 89**
+**Items in this section: 92**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (12)
 - [Remote Access](#remote-access) (12)
 - [Traffic & Firewall](#traffic--firewall) (56)
-- [Wi-Fi](#wi-fi) (8)
+- [Wi-Fi](#wi-fi) (11)
 - [Other](#other) (1)
 
 ## Hardware Monitoring
@@ -104,11 +104,14 @@
 
 ## Wi-Fi
 - [Aircrack-ng](https://www.aircrack-ng.org/) - Suite to assess Wi-Fi security: capture, inject, crack WEP/WPA keys; free, GPL; for authorized auditing only.
+- [Airgeddon](https://github.com/v1s1t0r1sh3r3/airgeddon) - Multi-use bash script for auditing wireless networks: handshake capture, evil twin, WPS attacks and PMKID, all from one menu.
 - [AtEar](https://github.com/NORMA-Inc/AtEar) - A Wi-Fi auditing framework: cracking wireless networks, vulnerability analysis and pentesting. JavaScript, tuned for wireless security.
+- [hcxtools](https://github.com/ZerBea/hcxtools) - Converts Wi-Fi capture files into hash files for Hashcat or John the Ripper, handling PMKID, handshakes and beacon data.
 - [Kismet](https://www.kismetwireless.net/) - Wireless detector, sniffer and IDS: Wi-Fi, Bluetooth, rtl_433, capture and channel hopping; free, GPL; for authorized auditing.
 - [MyPublicWiFi](https://mypublicwifi.com/publicwifi/en/index.html) - program for Windows that turns an ordinary computer into a Wi-Fi router (access point)
 - [OpenWrt](https://github.com/openwrt/openwrt) - Linux firmware for routers: replaces the stock firmware with a full Linux with packages, VPN, firewall and fine network tuning.
 - [Reaver](https://github.com/t6x/reaver-wps-fork-t6x) - WPS PIN brute-force tool for wireless audits (fork with pixie-dust); free, GPL; for authorized auditing only.
+- [Wifiphisher](https://github.com/wifiphisher/wifiphisher) - Rogue access point framework for Wi-Fi auditing: clones a target SSID and serves phishing pages that capture network credentials.
 - [WiFiSpace](https://wifispc.com/) - a map of Wi-Fi points with passwords around the world, added by users
 - [Wifite](https://github.com/derv82/wifite2) - Automates wireless auditing: attacks against WPS, WPA handshakes using aircrack/reaver tools; Python; free, GPL; for authorized auditing.
 ↑ [back to top](#)

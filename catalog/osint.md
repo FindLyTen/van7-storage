@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 120**
+**Items in this section: 121**
 
 ## Contents
 - [By Email](#by-email) (10)
@@ -13,7 +13,7 @@
 - [By Username](#by-username) (7)
 - [By Video](#by-video) (6)
 - [Collections](#collections) (8)
-- [Frameworks](#frameworks) (22)
+- [Frameworks](#frameworks) (23)
 - [GEOINT](#geoint) (7)
 - [Instagram](#instagram) (3)
 - [Leaks](#leaks) (10)
@@ -102,6 +102,7 @@
 - [OSINT Framework](https://osintframework.com/) - Interactive map of OSINT tools: pick a category such as email, phone or social media and follow links to the right resource.
 - [OSINT Stividor](https://github.com/okpulse/osint-stividor) - Autonomous OSINT system that builds a dossier from a chain of leads
 - [Osiris](https://github.com/simplifaisoul/osiris) - Open-source intelligence dashboard in the spirit of Palantir: real-time maps and feeds for global monitoring and investigations.
+- [Photon](https://github.com/s0md3v/Photon) - Very fast OSINT crawler that extracts URLs, emails, keys, PDFs, social accounts and endpoints from a target website.
 - [Seeker](https://github.com/thewhiteh4t/seeker) - Precise geolocation of a target via a specially generated link
 - [ShadowBroker](https://github.com/BigBodyCobain/Shadowbroker) - OSINT framework for full profiling of a person from open sources
 - [Spider Foot](https://github.com/smicallef/spiderfoot) - Automated OSINT platform: hundreds of modules gather threat intelligence and map your external attack surface.

@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,663 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,744 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2663-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2744-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -41,37 +41,37 @@ Raw URLs to fetch:
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 216 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 74 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 52 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
-| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 196 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
+| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 273 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 226 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 111 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 89 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
-| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 89 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
-| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 120 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
+| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 92 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
+| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 121 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 26 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Defense / Hacking](catalog/hack.md#defense) (114) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Developer Tools / Development](catalog/dev.md#developer-tools) (91) · [Trading / Business](catalog/biz.md#trading) (89) · [Cloud / Infrastructure](catalog/infra.md#cloud) (68) · [Editors / Development](catalog/dev.md#editors) (67) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Local Models / AI & Agents](catalog/ai.md#local-models) (58) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (57)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Defense / Hacking](catalog/hack.md#defense) (118) · [Pentest / Hacking](catalog/hack.md#pentest) (106) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Developer Tools / Development](catalog/dev.md#developer-tools) (91) · [Trading / Business](catalog/biz.md#trading) (89) · [Cloud / Infrastructure](catalog/infra.md#cloud) (68) · [Editors / Development](catalog/dev.md#editors) (67) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Local Models / AI & Agents](catalog/ai.md#local-models) (58)
 
 ## Recently added
 
-- [Kit](https://kit.com/) - Email marketing for creators, formerly ConvertKit: visual automations, landing pages, commerce and newsletter growth tools.
-- [HubSpot](https://www.hubspot.com/) - Customer platform combining CRM with marketing, sales and support hubs, automation and reporting in one suite with a free tier.
-- [Attio](https://attio.com/) - Data-driven CRM for revenue teams: build pipeline, enrich records automatically and run workflows around accounts and deals.
-- [Calendly](https://calendly.com/) - Scheduling automation: share a link instead of emailing back and forth, with routing, payments, reminders and calendar sync.
-- [Linear](https://linear.app/) - Issue tracker and product planning tool built for speed and keyboard-first workflows, with cycles, roadmaps and AI-assisted triage.
-- [Zotero](https://www.zotero.org/) - Free reference manager: collect, organise, cite and share research sources, with browser connectors and Word/LaTeX integration.
-- [Anki](https://apps.ankiweb.net/) - Spaced-repetition flashcard program that schedules reviews so you remember more with less study time; shared decks and sync.
-- [Readwise](https://readwise.io/) - Resurfaces your highlights and annotations from books, articles and podcasts, with daily review and export to your note tools.
-- [Proton](https://proton.me/) - Encrypted email, calendar, drive and VPN suite from Switzerland with end-to-end encryption and no ad tracking.
-- [Matrix](https://matrix.org/) - Open protocol for secure decentralised real-time communication: federated chat, bridges to other networks and self-hostable homeservers.
-- [Jellyfin](https://jellyfin.org/) - Volunteer-built free media server: stream your films, shows, music and photos to any device from your own hardware, no accounts or fees.
-- [Plex](https://www.plex.tv/) - Media server and streaming hub: organise your own library, stream to any device with transcoding, plus free ad-supported channels.
-- [Woodpecker](https://woodpecker-ci.org/) - Simple self-hosted CI/CD engine with pipelines defined in YAML, supporting GitHub, GitLab, Gitea and Forgejo without vendor lock-in.
-- [Codacy](https://www.codacy.com/) - Automated code review platform: static analysis, security checks, coverage and quality gates on every pull request.
-- [Locust](https://locust.io/) - Open-source load testing tool: define user behaviour in Python and swarm your system with millions of simulated users, with a web UI.
+- [Evilginx](https://github.com/kgretzky/evilginx2) - Man-in-the-middle phishing framework that proxies a real login page and captures credentials together with session cookies to bypass MFA.
+- [Modlishka](https://github.com/drk1wi/Modlishka) - Reverse proxy phishing tool that relays traffic to the genuine site and harvests credentials and tokens, including 2FA codes.
+- [Social-Engineer Toolkit](https://github.com/trustedsec/social-engineer-toolkit) - TrustedSec SET: menu-driven framework for phishing, credential harvesting, payload delivery and social engineering attacks.
+- [Cowrie](https://github.com/cowrie/cowrie) - Medium-interaction SSH and Telnet honeypot that logs brute-force attempts, commands and uploaded files from attackers.
+- [T-Pot](https://github.com/telekom-security/tpotce) - All-in-one multi honeypot platform that deploys many sensors with Docker, Elasticsearch, Kibana and live attack maps.
+- [CrackMapExec](https://github.com/byt3bl33d3r/CrackMapExec) - Swiss army knife for pentesting Windows networks: SMB, WinRM, LDAP and MSSQL spraying, command execution and credential dumping.
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - Large list of payloads and bypass techniques for web security, pentesting and CTFs, organised by vulnerability class.
+- [HackTricks](https://github.com/HackTricks-wiki/hacktricks) - Wiki of offensive security tricks and techniques from CTFs and real engagements: privesc, pivoting, AD, cloud and web exploitation.
+- [SecLists](https://github.com/danielmiessler/SecLists) - Security tester's companion: collection of usernames, passwords, URLs, fuzzing payloads and shells used during assessments.
+- [FuzzDB](https://github.com/fuzzdb-project/fuzzdb) - Dictionary of attack patterns and primitives for black-box fault injection and resource discovery, with payloads and regexes.
+- [Commando VM](https://github.com/mandiant/Commando-VM) - Mandiant's customisable Windows-based offensive security VM distribution with preinstalled pentesting and red team tooling.
+- [Nmap NSE](https://nmap.org/book/nse.html) - Nmap Scripting Engine reference: built-in Lua scripts for service detection, vulnerability checks, brute forcing and discovery.
+- [MassDNS](https://github.com/blechschmidt/massdns) - High-performance DNS stub resolver for bulk lookups and subdomain enumeration, able to handle millions of queries per second.
+- [Shuffledns](https://github.com/projectdiscovery/shuffledns) - MassDNS wrapper in Go that enumerates valid subdomains by active bruteforce, with wildcard filtering and resolution.
+- [Subdominator](https://github.com/RevoltSecurities/Subdominator) - Fast subdomain discovery tool for bug bounty and pentests that aggregates passive sources with minimal impact on the target.
 
 ## How to read an entry
 
