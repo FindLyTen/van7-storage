@@ -74,7 +74,7 @@
 - [Toptal](https://www.toptal.com) - Freelance talent marketplace; top freelancers and developers, web.
 - [treg Jobs API](https://treg.to/jobs-api) - Job data API for agents: search open roles across Greenhouse, Lever and Ashby boards, rank fit against a resume, find the hiring manager and check posted pay; pay per call plus open source.
 - [Upwork](https://www.upwork.com) - Freelance marketplace; clients and freelancers connect via web platform.
-- [We Work Remotely](https://weworkremotely.com) - Remote job board; remote role listings.
+- [We Work Remotely](https://weworkremotely.com) - Remote job board with hand-screened listings across programming, design, marketing, support and other remote categories.
 - [Workana](https://www.workana.com) - Latin American freelance marketplace; hourly and fixed-price projects.
 - [ZipRecruiter](https://www.ziprecruiter.com) - Job search marketplace; job postings distribution and applications.
 ↑ [back to top](#)
@@ -172,7 +172,7 @@
 ↑ [back to top](#)
 
 ## Real Estate
-- [AtHome Japan](https://www.athome.co.jp/) - Japan's largest real estate database
+- [AtHome Japan](https://www.athome.co.jp/) - Japanese real estate portal: rental and purchase listings, market prices and agency search across Japan.
 - [Cian](https://www.cian.ru) - Russian real estate listings; apartments for sale and rent, web.
 - [HousingAnywhere](https://housinganywhere.com) - Student and mid-term rental platform; housing listings, web.
 - [Idealista](https://www.idealista.com) - Real estate portal for Spain and Southern Europe; sales and rentals, web.
@@ -185,13 +185,13 @@
 ## Shops
 - [eBay](https://www.ebay.com) - eBay marketplace; auctions and fixed-price sales, web.
 - [Gumroad](https://gumroad.com) - Creator commerce platform; sell digital products and memberships.
-- [HStore](https://hstore.site/) - Store of digital goods and keys
+- [HStore](https://hstore.site/) - Marketplace for buying and selling social media accounts with listings, prices and seller reviews for major platforms.
 - [OpenCart](https://www.opencart.com) - Open-source shopping cart; online store solution, self-hosted.
 - [PrestaShop](https://www.prestashop.com) - E-commerce platform; online store, self-hosted.
 - [Shopify](https://www.shopify.com) - E-commerce platform; online store builder, web.
-- [Squarespace](https://www.squarespace.com) - Website builder; create websites, web.
-- [TaoBao](https://www.taobao.com/) - Giant Chinese marketplace
-- [Wix](https://www.wix.com) - Website builder for businesses; web.
+- [Squarespace](https://www.squarespace.com) - Website builder with designer templates, an AI site generator, ecommerce and blogging for portfolios and businesses.
+- [TaoBao](https://www.taobao.com/) - Chinese online marketplace with hundreds of millions of listings: clothing, electronics, home goods and digital top-ups.
+- [Wix](https://www.wix.com) - Website builder with hosting, domains, business tools and marketing built in, aimed at small businesses and creators.
 - [WooCommerce](https://woocommerce.com) - WordPress e-commerce plugin; online store, self-hosted.
 ↑ [back to top](#)
 
@@ -200,7 +200,7 @@
 - [Antler](https://www.antler.co/) - A global venture studio: assembles teams and builds startups from scratch
 - [AWS Activate](https://aws.amazon.com/startups/credits/) - AWS startup program offering credits, technical support, and partner resources for eligible startups.
 - [Crunchbase](https://crunchbase.com/) - private company data and funding insights; for investors and founders; free and paid; AI-powered predictions
-- [Joinef](https://www.joinef.com/) - European fund for early-stage founders
+- [Joinef](https://www.joinef.com/) - European talent investor that funds individuals before they have a company, then helps them find a co-founder and reach Silicon Valley.
 - [Microsoft for Startups](https://www.microsoft.com/en-us/startups) - Microsoft program for startups with Azure credits, AI tools, and go-to-market support.
 - [PitchBook](https://pitchbook.com) - Private market data; research and tools, web.
 - [Seed Camp](https://seedcamp.com/) - London early-stage investment fund for European startups
@@ -250,8 +250,8 @@
 - [Deepcharts](https://www.deepcharts.com/) - Orderflow trading software with institutional data, footprint charts and DOM trading tools
 - [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) - Database of 300k+ tickers/companies with metadata (sector, country, ETF) — the foundation for financial analysis in Python.
 - [Financial Modeling Prep](https://site.financialmodelingprep.com) - Financial data API covering statements, ratios, estimates and real-time quotes for public companies.
-- [Fincept Terminal](https://github.com/Fincept-Corporation/FinceptTerminal) - financial terminal
-- [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial large language models.
+- [Fincept Terminal](https://github.com/Fincept-Corporation/FinceptTerminal) - Open-source finance terminal: market analytics, investment research, economic data and portfolio tools in one desktop app.
+- [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial large language models and data pipelines for sentiment, forecasting and trading research on Hugging Face.
 - [Finnhub](https://finnhub.io) - Stock market API for real-time quotes, fundamentals, earnings, news and alternative data.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - Financial reinforcement learning library for trading decision-making.
 - [FINSABER](https://github.com/waylonli/FINSABER) - Research code and data for KDD 2026 paper on LLM-based financial investing strategies; Python.
@@ -265,7 +265,7 @@
 - [Jesse](https://github.com/jesse-ai/jesse) - Advanced crypto trading bot written in Python.
 - [Kalshi](https://kalshi.com/) - Regulated US prediction market exchange; trade event contracts on economic and world events; real money.
 - [Kraken API](https://docs.kraken.com/api/) - Official Kraken REST and WebSocket API docs for market data, trading and funding.
-- [Kronos](https://github.com/shiyu-coder/Kronos) - an AI for financial market analysis
+- [Kronos](https://github.com/shiyu-coder/Kronos) - Foundation model for financial market data: forecasts price series and volatility from candlestick history.
 - [Link CLI](https://github.com/stripe/link-cli) - Link CLI: lets agents request one-time or recurring payment credentials from a Link wallet without exposing card details; virtual cards, Stripe SPT; npm; MIT.
 - [LuxAlgo](https://www.luxalgo.com/) - Trading indicators and strategies for TradingView and other platforms; paid subscription, own broker required.
 - [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading) - Book code, 3rd edition: build, backtest and deploy ML trading strategies from data sourcing to live execution; 27 chapters, 9 case studies; Python, pandas, scikit-learn, PyTorch; MIT.
