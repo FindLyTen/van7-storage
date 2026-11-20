@@ -1,29 +1,29 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2579,
+ "items_total": 2633,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 762,
+   "count": 796,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 52
+     "count": 56
     },
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 167
+     "count": 173
     },
     {
      "id": "ai_image",
      "name": "AI Images",
-     "count": 29
+     "count": 34
     },
     {
      "id": "ai_search",
@@ -33,17 +33,17 @@
     {
      "id": "ai_security",
      "name": "AI Security",
-     "count": 18
+     "count": 19
     },
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 43
+     "count": 44
     },
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 150
+     "count": 151
     },
     {
      "id": "ai_avatar",
@@ -53,7 +53,7 @@
     {
      "id": "ai_cli",
      "name": "CLI Tools",
-     "count": 34
+     "count": 38
     },
     {
      "id": "ai_lists",
@@ -63,7 +63,7 @@
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 52
+     "count": 58
     },
     {
      "id": "ai_router",
@@ -78,7 +78,7 @@
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 22
+     "count": 28
     }
    ],
    "json": "catalog/ai.json",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 133,
+   "count": 139,
    "subsections": [
     {
      "id": "auto_acc",
@@ -99,7 +99,7 @@
     {
      "id": "auto_browser",
      "name": "Browser",
-     "count": 30
+     "count": 32
     },
     {
      "id": "auto_pc",
@@ -109,12 +109,12 @@
     {
      "id": "auto_parse",
      "name": "Scraping",
-     "count": 26
+     "count": 28
     },
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 53
+     "count": 55
     },
     {
      "id": "auto_home",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 207,
+   "count": 210,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,12 +293,12 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 83
+     "count": 85
     },
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 66
+     "count": 67
     },
     {
      "id": "dev_pkg",
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 194,
+   "count": 195,
    "subsections": [
     {
      "id": "hack_brute",
@@ -401,7 +401,7 @@
     {
      "id": "hack_def",
      "name": "Defense",
-     "count": 113
+     "count": 114
     },
     {
      "id": "hack_pentest",
@@ -427,17 +427,17 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 219,
+   "count": 226,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 63
+     "count": 68
     },
     {
      "id": "infra_db",
      "name": "Databases",
-     "count": 22
+     "count": 24
     },
     {
      "id": "infra_domain",
@@ -535,7 +535,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 83,
+   "count": 85,
    "subsections": [
     {
      "id": "media_comp",
@@ -550,7 +550,7 @@
     {
      "id": "media_ocr",
      "name": "OCR",
-     "count": 18
+     "count": 20
     },
     {
      "id": "media_down",
@@ -571,7 +571,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 88,
+   "count": 89,
    "subsections": [
     {
      "id": "net_hw",
@@ -581,7 +581,7 @@
     {
      "id": "net_remote",
      "name": "Remote Access",
-     "count": 11
+     "count": 12
     },
     {
      "id": "net_traffic",

@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 219**
+**Items in this section: 226**
 
 ## Contents
-- [Cloud](#cloud) (63)
-- [Databases](#databases) (22)
+- [Cloud](#cloud) (68)
+- [Databases](#databases) (24)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (26)
 - [Monitoring](#monitoring) (62)
@@ -34,7 +34,10 @@
 - [BunnyCDN](https://bunnycdn.com) - CDN content delivery network; pay-as-you-go, web.
 - [Clerk](https://clerk.com) - User authentication and user management platform.
 - [Cloudflare](https://www.cloudflare.com) - CDN, DDoS protection and developer platform; free and paid tiers, web.
+- [Cloudflare Durable Objects](https://developers.cloudflare.com/durable-objects/) - Stateful serverless primitives: single-instance coordination, storage and WebSockets for AI agents and real-time apps on the edge.
 - [CloudFlare ImgBed](https://github.com/MarSeventh/CloudFlare-ImgBed) - photo storage on Cloudflare
+- [Cloudflare KV](https://developers.cloudflare.com/kv/) - Global low-latency key-value store for Workers: read-heavy config and session data replicated across Cloudflare's edge network.
+- [Cloudflare Queues](https://developers.cloudflare.com/queues/) - Message queue with guaranteed delivery for Workers: decouple producers and consumers, batch messages and retry failures.
 - [Cloudflare R2](https://www.cloudflare.com/products/r2/) - S3-compatible object storage with no egress fees (egress = $0). Images, backups, static files — cheap and fast all over the world.
 - [Cloudflare Workers](https://www.cloudflare.com/products/workers/) - Serverless code on Cloudflare edge nodes worldwide: JS/TS/Python/WASM, no cold starts, KV/R2/D1 nearby. 100k requests/day free.
 - [CloudFront](https://aws.amazon.com/cloudfront/) - Amazon CDN: caching static files/video across 600+ points of presence, lambda@edge for logic at the edge. The basis of content delivery in AWS.
@@ -47,11 +50,13 @@
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
 - [DriveBase](https://github.com/drivebase/drivebase) - all my clouds managed in one place
 - [Fastly](https://www.fastly.com) - Edge cloud platform; content delivery and security, web.
+- [Flux](https://github.com/fluxcd/flux2) - GitOps continuous delivery for Kubernetes: reconciles cluster state from Git and OCI artifacts with automatic drift correction.
 - [Flux CD](https://fluxcd.io) - GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.
 - [GMI Cloud](https://gmicloud.ai) - AI cloud for GPU compute, inference and agents on NVIDIA infrastructure
 - [Google Cloud Free](https://cloud.google.com/free) - Google Cloud free trial and always-free tier with credits and limited usage of core products.
 - [Google Cloud SDK](https://cloud.google.com/sdk) - CLI tools and libraries for Google Cloud (gcloud, gsutil, bq); free tool, GCP usage costs apply.
 - [Google Compute Engine](https://cloud.google.com/products/compute) - Google Cloud virtual machines: per-second billing, preemptible instances at up to 90% discount, free egress tier of 200GB. A VPS in the Google cloud.
+- [Helm](https://github.com/helm/helm) - The Kubernetes package manager: package cluster resources as charts, template them per environment and manage releases and rollbacks.
 - [HF Jobs](https://huggingface.co/docs/huggingface_hub/guides/jobs) - Run scripts and batch jobs on Hugging Face infrastructure with managed GPUs: schedule training, evaluation or data jobs without own servers.
 - [IBM Cloud Free Tier](https://www.ibm.com/products/cloud/free) - IBM Cloud account tier with always-free products and a starting credit for paid services.
 - [Jenkins](https://www.jenkins.io/) - Self-hosted automation server: CI/CD pipelines with plugin ecosystem; free, MIT.
@@ -85,12 +90,14 @@
 - [Apache Iceberg](https://iceberg.apache.org) - Open table format for huge analytic datasets with schema evolution and time travel.
 - [Appwrite](https://github.com/appwrite/appwrite) - Open-source backend cloud for agents and developers: auth, databases, storage, functions, messaging, hosting, realtime, MCP server; Docker self-host; TypeScript; BSD-3-Clause.
 - [Backblaze B2](https://www.backblaze.com/cloud-storage) - S3-compatible object storage with a CDN and predictable pricing for backups and media.
+- [ClickHouse](https://clickhouse.com/) - Open columnar database for real-time analytics: very fast aggregation over billions of rows, used for logs, metrics and product telemetry.
 - [Cloudflare D1](https://developers.cloudflare.com/d1/) - Serverless SQLite database on Cloudflare's edge, readable from Workers.
 - [CockroachDB](https://www.cockroachlabs.com) - Distributed SQL database with PostgreSQL compatibility, serializable transactions and multi-region survival.
 - [Convex](https://www.convex.dev) - Backend platform with database, functions, and authentication.
 - [DynamoDB](https://aws.amazon.com/dynamodb/) - Amazon non-relational DB: key-value and document model, millisecond latency at any scale, serverless with autoscale, has a forever free tier (25GB).
 - [Firebase](https://firebase.google.com) - Google platform for building and running mobile and web applications.
 - [Firestore](https://cloud.google.com/firestore/pricing) - Google non-relational document DB: realtime updates on clients, offline mode, serverless. The Firebase stack for apps. Pricing with a free quota.
+- [LiteFS](https://github.com/superfly/litefs) - FUSE filesystem that replicates SQLite databases across a cluster of machines, giving read replicas and failover for SQLite apps.
 - [Meilisearch](https://www.meilisearch.com) - Open-source search engine with instant, typo-tolerant results, run as a single binary.
 - [Neo4j](https://neo4j.com) - Graph database with Cypher query language, vector indexes and graph analytics.
 - [Neon](https://neon.com/) - Serverless Postgres: git-like database branching (a copy of the database for each branch/preview), autoscale to zero, generous free tier. A foundation for modern SaaS.

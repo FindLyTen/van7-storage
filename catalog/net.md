@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 88**
+**Items in this section: 89**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (12)
-- [Remote Access](#remote-access) (11)
+- [Remote Access](#remote-access) (12)
 - [Traffic & Firewall](#traffic--firewall) (56)
 - [Wi-Fi](#wi-fi) (8)
 - [Other](#other) (1)
@@ -31,6 +31,7 @@
 ## Remote Access
 - [AnyDesk](https://anydesk.com) - Remote desktop software; cross-platform remote access, app.
 - [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) - Creates outbound-only tunnels that expose local services without opening ports.
+- [Cloudflared](https://github.com/cloudflare/cloudflared) - Cloudflare Tunnel client: expose local services without opening ports or a public IP, with Zero Trust access policies.
 - [KDE Connect](https://kdeconnect.kde.org/) - links a PC and a phone into one whole system
 - [LinuxPlay](https://github.com/Techlm77/LinuxPlay) - This is a remote access program: you connect from your Windows computer to a Linux one, with the screen, sound and mouse transmitted with minimal latency, as for network gaming.
 - [NetBird](https://github.com/netbirdio/netbird) - Identity-based Zero Trust networking over peer-to-peer WireGuard: connect people, machines and AI agents across any network; self-hostable, open source.

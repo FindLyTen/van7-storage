@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 207**
+**Items in this section: 210**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (83)
-- [Editors](#editors) (66)
+- [Developer Tools](#developer-tools) (85)
+- [Editors](#editors) (67)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
 - [Visualization](#visualization) (10)
@@ -124,12 +124,14 @@
 - [Streamlit](https://streamlit.io/) - Python framework for data and AI apps: turn scripts into shareable web apps in minutes, positioned as an agent-native app framework.
 - [Tailwind CSS](https://tailwindcss.com) - Utility-first CSS framework for rapid UI development.
 - [Testcontainers](https://testcontainers.com) - Library that spins up throwaway Docker containers for databases and services in tests.
+- [tiktoken](https://github.com/openai/tiktoken) - Fast BPE tokeniser used with OpenAI models: count tokens and split text accurately for context budgeting and cost estimation.
 - [Tokenizers](https://github.com/huggingface/tokenizers) - Fast state-of-the-art tokenizers for research and production: BPE, WordPiece and Unigram implementations in Rust with Python bindings.
 - [Turborepo](https://turborepo.dev) - High-performance build system for JavaScript monorepos with remote caching.
 - [TypeScript](https://www.typescriptlang.org) - Typed superset of JavaScript that compiles to plain JavaScript.
 - [Unleash](https://www.getunleash.io) - Feature flag service with an open-source core, gradual rollouts and A/B experimentation.
 - [uv](https://docs.astral.sh/uv/) - Rust-based Python package and project manager that replaces pip, venv and pip-tools.
 - [Vite](https://vite.dev) - Fast frontend build tool and development server.
+- [Wrangler](https://github.com/cloudflare/workers-sdk) - CLI for Cloudflare Workers: scaffold, run locally, test and deploy Workers, Pages and bindings from the terminal.
 ↑ [back to top](#)
 
 ## Editors
@@ -142,6 +144,7 @@
 - [Bitbucket](https://bitbucket.org/product/) - Atlassian Git hosting with Pipelines CI/CD and Jira integration; free tier for small teams plus paid plans.
 - [ClickUp](https://clickup.com/) - All-in-one productivity workspace: tasks, docs, goals, chat; free tier plus paid plans.
 - [CMake](https://cmake.org/) - Cross-platform build system generator for C/C++ projects (Makefiles, IDE projects); free, BSD.
+- [Continue](https://github.com/continuedev/continue) - Open-source coding agent for IDE and CLI: chat, autocomplete and agent mode with your own models, MCP support and custom rules.
 - [Cursor](https://cursor.com/) - AI-first code editor (VS Code fork): tab completions, agent mode, codebase chat; free tier plus paid plans.
 - [Cypress](https://www.cypress.io/) - JavaScript end-to-end testing framework running in the browser: time travel, screenshots; free tier plus paid.
 - [DataGrip](https://www.jetbrains.com/datagrip/) - JetBrains multi-engine database IDE (MySQL, Postgres, SQLite, MongoDB and more); paid with 30-day trial.

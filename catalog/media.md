@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 83**
+**Items in this section: 85**
 
 ## Contents
 - [Compression](#compression) (14)
 - [Images](#images) (12)
-- [OCR](#ocr) (18)
+- [OCR](#ocr) (20)
 - [Torrents & Downloads](#torrents--downloads) (10)
 - [Video Editing](#video-editing) (29)
 
@@ -60,8 +60,10 @@
 - [Make Look Scanned](https://makelookscanned.com/) - Browser tool to make PDFs "look scanned": rotation, paper tone, grain, scanner blur, edge shadow, grayscale. All local, no upload. Multi-page, outputs flattened image-based PDF.
 - [Marker](https://github.com/datalab-to/marker) - Convert PDF to markdown and JSON quickly with high accuracy: layout-aware parsing of text, tables, equations and images, OCR support; Python; Apache-2.0.
 - [MegaParse](https://github.com/The-Vibe-Company/megaparse) - File parser for LLM ingestion that converts PDFs, DOCX, and PPTX into structured text without losing content.
+- [MinerU](https://github.com/opendatalab/MinerU) - Transforms complex PDFs and Office documents into LLM-ready markdown or JSON, keeping formulas, tables and layout intact.
 - [olmOCR](https://github.com/allenai/olmocr) - PDF and image documents converted to clean Markdown with a 7B vision-language model: equations, tables, handwriting, reading order, header/footer cleanup; GPU needed; Python; Apache-2.0.
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - OCR toolkit and document AI engine: PDF and image pages to LLM-ready JSON/Markdown, PaddleOCR-VL 0.9B model, tables, formulas, layout models; pip install paddleocr; Python; Apache-2.0.
+- [Surya](https://github.com/datalab-to/surya) - OCR, layout analysis, reading order and table recognition in 90+ languages, runs locally on GPU or CPU with strong PDF handling.
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) - Open-source OCR engine with training tools and bindings for many languages.
 - [Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) - Baidu open vision-language OCR model for one-shot long-horizon parsing of long documents, images and PDFs, multilingual; weights on Hugging Face and GitHub; MIT.
 ↑ [back to top](#)

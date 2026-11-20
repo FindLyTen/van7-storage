@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 133**
+**Items in this section: 139**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
-- [Browser](#browser) (30)
+- [Browser](#browser) (32)
 - [PC Control](#pc-control) (9)
-- [Scraping](#scraping) (26)
-- [Self-hosted Tools](#self-hosted-tools) (53)
+- [Scraping](#scraping) (28)
+- [Self-hosted Tools](#self-hosted-tools) (55)
 - [Smart Home](#smart-home) (2)
 - [Other](#other) (7)
 
@@ -46,8 +46,10 @@
 - [Opera](https://www.opera.com/) - Chromium browser with built-in ad blocker, free VPN and messengers; free with paid features.
 - [PinchTab](https://github.com/pinchtab/pinchtab) - orchestrated browser action automation
 - [Polar](https://polarbrowser.com/) - AI browser for macOS and Windows where tasks like research, recruiting, sales, ops and running a business run automatically, including quick and hours-long scheduled workflows; commercial.
+- [Puppeteer](https://github.com/puppeteer/puppeteer) - JavaScript API to control Chrome and Firefox: automation, scraping, screenshots and PDF generation over the DevTools protocol.
 - [Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer) - Records your browser network traffic while you click a site, then AI writes ready-to-use client code for the hidden API.
 - [Selenium Chrome](https://hub.docker.com/r/selenium/standalone-chrome) - A ready standalone container: Chrome + Selenium Grid + VNC/noVNC. For autotests, scraping and browser automation.
+- [Stagehand](https://github.com/browserbase/stagehand) - SDK to extract data and interact with websites using natural language actions on top of Playwright, with caching and self-healing selectors.
 - [Stealth Browser MCP](https://github.com/vibheksoni/stealth-browser-mcp) - Open-source Python MCP for AI-driven Chrome/Edge (nodriver, CDP, FastMCP): 98 tools + 21-tool minimal. Passes Cloudflare challenges (varies). Python 3.10+. MIT.
 - [Steel Browser](https://github.com/steel-dev/steel-browser) - Headless browser with a built-in API for automation and agents
 - [Swell](https://github.com/ivantacca/swell) - Minimal Gecko browser with fully isolated spaces (own cookies, passwords, extensions per space) in one window; alpha, macOS/Linux; MPL-2.0.
@@ -77,6 +79,7 @@
 - [Bright Data](https://brightdata.com) - Web data platform: proxy networks, scraping APIs and structured datasets for public web data.
 - [Context (scraping API)](https://www.context.dev/) - Scraping API for agents: pages to clean markdown plus prebuilt parsers (Google Maps, app stores, Instagram, TikTok, G2, contacts); API key, zero data retention.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - web scraper/parser for AI agents
+- [Crawlee](https://github.com/apify/crawlee) - Web scraping and browser automation library for Node.js: queues, retries, proxy rotation and headless browser crawling at scale.
 - [Design Oracle](https://github.com/jomvick/design-oracle) - Screenshot a site, get design breakdown (colors, fonts, components) as ready-to-paste Tailwind config or React code.
 - [Diffbot](https://www.diffbot.com/) - Knowledge-graph and extraction API: turns web pages into structured article, product, person and company data at scale.
 - [Facebook Scraper](https://github.com/kevinzg/facebook-scraper) - Facebook scraper in Python: pages, posts, groups without the official API.
@@ -93,6 +96,7 @@
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - AI scraping: an LLM builds scraping pipelines from a prompt, supports many sources.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - Self-healing scraper: adapts to layout changes
 - [Scrapy](https://github.com/scrapy/scrapy) - A powerful Python framework for industrial-scale website scraping
+- [Trafilatura](https://github.com/adbar/trafilatura) - Python and CLI tool to gather text and metadata from the web: crawling, scraping, boilerplate removal and clean plain text extraction.
 - [TrendShift](https://trendshift.io/) - The site tracks trending repositories in real time
 - [Twikit](https://github.com/d60/twikit) - Twitter/X scraper in Python without the official API: tweets, profiles, search — via internal endpoints.
 - [Video Scraping APIs](https://github.com/cporter202/video-scraping-apis) - A set of APIs for video scraping: metadata, engagement stats and public data from YouTube, TikTok, Instagram and other platforms.
@@ -110,8 +114,10 @@
 - [Brightbean Studio](https://github.com/brightbeanxyz/brightbean-studio) - Open-source self-hostable social media management platform: schedule, publish, and manage content across platforms from one dashboard.
 - [Browsery Tools](https://github.com/aghyad97/browserytools) - Local useful tools for the browser
 - [Cal.com](https://cal.com/) - Open-source meeting scheduler: slot links, calendar integrations, self-host.
+- [CapRover](https://github.com/caprover/caprover) - Scalable PaaS on top of Docker and nginx: one-click apps, automatic HTTPS, clustering and a CLI, a Heroku-like server you own.
 - [Convert X](https://github.com/C4illin/ConvertX) - local cool converter for a thousand formats
 - [Directus](https://directus.com) - Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.
+- [Dokploy](https://github.com/dokploy/dokploy) - Self-hosted alternative to Vercel, Netlify and Heroku: deploy Docker apps and databases with Git integration, TLS and monitoring.
 - [Dovecot](https://www.dovecot.org/) - Open-source IMAP/POP3 mail server with high performance, full-text search, Sieve; free, MIT/LGPL mix.
 - [Ente](https://ente.com/) - End-to-end encrypted photo storage that is open source and self-hostable: cross-platform apps, 10GB free tier, no plaintext on the server.
 - [Exim](https://www.exim.org/) - Flexible message transfer agent with rich routing/rewrite configuration, Debian default MTA; free, GPL.
