@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 150**
+**Items in this section: 151**
 
 ## Contents
 - [By Email](#by-email) (11)
@@ -18,7 +18,7 @@
 - [Instagram](#instagram) (3)
 - [Leaks](#leaks) (11)
 - [Telegram](#telegram) (4)
-- [Website Analysis](#website-analysis) (37)
+- [Website Analysis](#website-analysis) (38)
 - [Other](#other) (5)
 
 ## By Email
@@ -177,6 +177,7 @@
 - [ICANN Lookup](https://lookup.icann.org/) - Official ICANN registration data lookup: WHOIS record, registrar and nameserver data for domains; free, no account.
 - [Metadata2Go](https://www.metadata2go.com/) - Online metadata extractor for photo, video, audio and documents: EXIF, IPTC and embedded fields via browser upload; free, no account.
 - [Mitaka](https://github.com/ninoseki/mitaka) - Browser extension for OSINT search that looks up IPs, domains, hashes and URLs across dozens of services at once.
+- [NordVPN Link Checker](https://nordvpn.com/link-checker) - Free tool that scans a URL or QR code for phishing, malware and scam indicators before you open it.
 - [Pulsedive](https://pulsedive.com) - Threat intelligence platform for looking up IPs, domains, URLs and hashes with risk scores and linked indicators.
 - [Recorded Future](https://www.recordedfuture.com) - Commercial threat intelligence platform correlating open, technical and dark web sources into real-time risk signals.
 - [Save Page WE](https://github.com/lrq3000/save-page-we-browser-extension) - Browser extension saving a full local copy of a web page with resources, scripts and links to one HTML file; Chrome/Firefox; maintained mirror, upstream last updated 2023.

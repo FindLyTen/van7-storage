@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 295**
+**Items in this section: 323**
 
 ## Contents
 - [CRM](#crm) (15)
-- [Crypto & Wallets](#crypto--wallets) (36)
+- [Crypto & Wallets](#crypto--wallets) (54)
 - [Jobs](#jobs) (19)
 - [Marketing & SEO](#marketing--seo) (67)
 - [Payments](#payments) (19)
@@ -16,7 +16,7 @@
 - [Shops](#shops) (10)
 - [Startup Funds](#startup-funds) (11)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (93)
+- [Trading](#trading) (103)
 - [Other](#other) (6)
 
 ## CRM
@@ -41,8 +41,16 @@
 - [1inch](https://1inch.com/) - DeFi swap aggregator that routes trades across 18+ chains to find the best rates, with wallet, limit orders and API access.
 - [AICoin](https://www.aicoin.com/) - Crypto market data and news platform: real-time prices, exchange feeds, multi-dimensional analytics and an investor community.
 - [Alchemy](https://www.alchemy.com) - Blockchain developer platform: RPC nodes, enhanced APIs, webhooks and smart contract tooling.
+- [AlphaSquared](https://alphasquared.io) - Risk metric that scores the crypto market cycle from capitulation to euphoria to help time buys and sells.
+- [Arkham](https://arkm.com) - On-chain intelligence platform that de-anonymises wallets with entity labels and tracks flows of funds, exchanges and whales.
+- [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
+- [Axiom](https://axiom.trade) - Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.
 - [Bisq](https://bisq.network/) - Decentralized bitcoin exchange: open-source desktop app to buy and sell BTC for fiat or altcoins peer-to-peer, no central server and no KYC.
+- [Blockscout](https://www.blockscout.com) - Open-source multichain block explorer: search transactions, addresses, tokens and verified contracts on many EVM chains.
+- [Checkonchain](https://www.checkonchain.com) - Bitcoin on-chain market analysis with free charts on realised cap, supply in profit and cycle metrics plus paid research.
+- [Coinank](https://coinank.com) - Crypto derivatives data: liquidation heatmaps, open interest, funding rates, long/short ratios and order flow across exchanges.
 - [CoinGecko](https://www.coingecko.com/) - Independent crypto data aggregator: prices, market caps, exchanges, derivatives and a free public API.
+- [Coinglass](https://www.coinglass.com) - Market data terminal for crypto and derivatives: liquidations, open interest, funding rates, ETF flows and exchange reserves.
 - [CoinMarketCap](https://coinmarketcap.com) - Crypto price tracker with market capitalisation rankings, historical charts, supply data and coin listings.
 - [CryptoQuant](https://cryptoquant.com/) - On-chain and exchange data platform: miner flows, exchange reserves, stablecoin and derivatives metrics for market analysis.
 - [DeBank](https://debank.com/) - Portfolio tracker for Ethereum and EVM chains: DeFi positions, token balances, transaction history and wallet comparisons.
@@ -60,20 +68,30 @@
 - [Jupiter](https://jup.ag/) - Solana's onchain finance hub: token swaps with best routing, perps, lending, DCA and limit orders in one interface with API.
 - [Kaiko](https://www.kaiko.com/) - Institutional crypto market data and indices: exchange liquidity, order book depth, trades and regulatory-grade reference rates.
 - [L2BEAT (ETHBEAT)](https://ethbeat.org/) - Tracks the Ethereum ecosystem in one view: Layer 2 rollups, bridges, privacy protocols, interoperability flows and risk summaries.
+- [Laevitas](https://www.laevitas.ch) - Crypto derivatives analytics: option flows, implied volatility surfaces, funding rates and basis across 15+ exchanges.
+- [Layer3](https://layer3.xyz) - On-chain explorer and quest platform that helps users discover dapps, complete tasks and track onchain activity across chains.
+- [Ledger](https://www.ledger.com) - Hardware wallets that keep crypto private keys offline, paired with the Ledger Live app for managing and staking assets.
 - [LunarCrush](https://lunarcrush.com/) - Social intelligence for crypto: ranks coins by mentions and sentiment, tracking influencer activity and community trends in real time.
+- [MarketCapOf](https://marketcapof.com) - Compares assets by market capitalisation and models what price a coin would reach at another asset's valuation.
 - [Messari](https://messari.io/) - Crypto research platform with project reports, AI news summaries, live prices, token unlock schedules and fundraising data.
 - [MetaSuites](https://www.metasuites.io) - Browser extension that adds on-chain intelligence to block explorers and X, showing wallet labels and fund flows.
 - [Monero](https://www.getmonero.org/) - Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.
 - [Nansen](https://nansen.ai/) - On-chain intelligence with 500M+ labelled wallets: tracks smart money flows, token analytics and portfolio activity with AI.
+- [Orion Terminal](https://screener.orionterminal.com) - Real-time perpetual futures screener for Binance and Hyperliquid with open interest, funding rates and price change filters.
 - [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
+- [Phantom](https://phantom.com) - Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
 - [Revoke.cash](https://revoke.cash) - Checks and revokes token approvals and permissions granted to DeFi contracts across many chains, protecting a wallet.
+- [RWA.xyz](https://app.rwa.xyz) - Analytics for tokenised real-world assets: tracked treasuries, private credit, funds and their on-chain supply and yields.
 - [Santiment](https://santiment.net/) - Crypto behavioural analytics: on-chain metrics, social data and market signals for data-driven research and trading decisions.
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connects AI agents to Solana protocols for swaps, transfers, token launches, NFTs and DeFi actions.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
 - [The Graph](https://thegraph.com) - Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.
 - [Token Terminal](https://tokenterminal.com/) - Standardised financial metrics for blockchains and dapps: fees, revenue, users and P/E ratios for fundamental crypto research.
+- [TokenSniffer](https://tokensniffer.com) - Token scanner that rates new contracts for scam risk, pointing out honeypots, high taxes, mint functions and locked liquidity.
 - [TradingView](https://www.tradingview.com/) - Charting platform for crypto, stocks and forex: advanced indicators, multi-asset layouts, screeners and a trader social network.
+- [Trezor](https://trezor.io) - Open-source hardware wallets for cold storage of Bitcoin and other coins, with the Trezor Suite desktop and web app.
+- [Velo Data](https://velo.xyz) - Derivatives and spot market data platform: open interest, funding, basis, liquidations and options analytics for crypto.
 ↑ [back to top](#)
 
 ## Jobs
@@ -244,6 +262,7 @@
 
 ## Trading
 - [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) - Agentic Commerce Protocol: OpenAI and Stripe open standard connecting buyers, AI agents and merchants for checkout, payment handlers and orders; spec, RFCs; Apache-2.0.
+- [Aggr.trade](https://aggr.trade) - Real-time aggregator of trades from dozens of crypto exchanges showing whether buyers or sellers dominate a market.
 - [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) - AI-powered hedge fund framework for trading decisions, educational purposes.
 - [AI Trader](https://github.com/HKUDS/AI-Trader) - Agent-native trading research platform from HKU: multiple LLM agents analyse markets and run fully automated strategies.
 - [Alpaca](https://alpaca.markets) - Developer-first brokerage API for stocks, options and crypto trading plus market data.
@@ -267,8 +286,11 @@
 - [Crypto Trading Desk](https://github.com/hugoguerrap/crypto-claude-desk) - Claude Code plugin: 7 crypto trading agents, 83 tools, 9 MCP servers, paper portfolio, monitoring and self-learning; markdown + MCP; MIT.
 - [Databento](https://databento.com/) - Market data platform with historical and real-time trading data; pay-per-use API, free tier available.
 - [Deepcharts](https://www.deepcharts.com/) - Orderflow trading software with institutional data, footprint charts and DOM trading tools
+- [Delta](https://delta.app) - Portfolio tracker for stocks, crypto, ETFs and commodities that consolidates holdings, performance and net worth in one app.
+- [Exocharts](https://exocharts.com) - Order flow charting platform for futures and crypto: footprint, cluster and volume profiles, liquidation levels and trade execution insights.
 - [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) - Database of 300k+ tickers/companies with metadata (sector, country, ETF) — the foundation for financial analysis in Python.
 - [Financial Modeling Prep](https://site.financialmodelingprep.com) - Financial data API covering statements, ratios, estimates and real-time quotes for public companies.
+- [FinancialJuice](https://www.financialjuice.com/home) - Live financial news squawk and headline feed for traders covering macro releases, central banks and market-moving events.
 - [Fincept Terminal](https://github.com/Fincept-Corporation/FinceptTerminal) - Open-source finance terminal: market analytics, investment research, economic data and portfolio tools in one desktop app.
 - [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) - Open-source financial large language models and data pipelines for sentiment, forecasting and trading research on Hugging Face.
 - [Finnhub](https://finnhub.io) - Stock market API for real-time quotes, fundamentals, earnings, news and alternative data.
@@ -289,6 +311,7 @@
 - [Link CLI](https://github.com/stripe/link-cli) - Link CLI: lets agents request one-time or recurring payment credentials from a Link wallet without exposing card details; virtual cards, Stripe SPT; npm; MIT.
 - [LuxAlgo](https://www.luxalgo.com/) - Trading indicators and strategies for TradingView and other platforms; paid subscription, own broker required.
 - [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading) - Book code, 3rd edition: build, backtest and deploy ML trading strategies from data sourcing to live execution; 27 chapters, 9 case studies; Python, pandas, scikit-learn, PyTorch; MIT.
+- [Market Monkey Terminal](https://mmt.gg) - Browser terminal with aggregated order flow, footprint charts, liquidation maps and community indicators across 20+ exchanges.
 - [Massive (ex-Polygon.io)](https://massive.com) - Stock, options and forex market data API with REST and WebSocket access, formerly Polygon.io.
 - [MaverickMCP](https://github.com/wshobson/maverick-mcp) - Local stock-market MCP server: Yahoo Finance data, technical analysis, screeners, portfolio tracking, watchlists and Python backtesting in a local database; MIT.
 - [Meta Ads MCP](https://mcp.facebook.com/ads) - Official Meta Ads MCP (open beta): Facebook+Instagram campaigns read+write, 29 tools + CLI; free beta, Meta Business OAuth; official Meta.
@@ -318,14 +341,19 @@
 - [QuickBooks Online MCP Server](https://github.com/intuit/quickbooks-online-mcp-server) - MCP server for QuickBooks Online: 145 tools, CRUD for 29 entity types, 11 financial reports, OAuth 2.0; local stdio server for MCP clients; TypeScript; Apache-2.0.
 - [Rithmic](https://www.rithmic.com/) - Trading infrastructure, market data and connectivity for futures and options
 - [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp) - MCP server for SEC EDGAR: company filings, financial statements and insider trading data with exact numeric precision; Docker, pip or uv; Python; AGPL-3.0.
+- [Seeking Alpha](https://seekingalpha.com) - Investing research platform with stock analysis, earnings call transcripts, dividend data and community author coverage.
 - [skfolio](https://skfolio.org/) - Python library for portfolio optimization, factor models, and risk management built on scikit-learn.
+- [Snowball Analytics](https://snowball-analytics.com) - Portfolio and dividend tracker for stocks, ETFs and crypto with performance analytics, projections and tax reports.
 - [StockSharp](https://github.com/StockSharp/StockSharp) - Open algorithmic trading platform in C#: exchange connectors, charts, strategies, robots.
 - [Stripe AI](https://github.com/stripe/ai) - Stripe SDK collection for AI products: ai-sdk and token-meter packages for billing LLM apps, hosted MCP at mcp.stripe.com, agent skills; npm, TypeScript; MIT.
+- [Tapesurf](https://tapesurf.com) - Order book and tape analysis tool that visualises resting liquidity, spoofing layers and executed volume per price level.
 - [TensorTrade](https://github.com/tensortrade-org/tensortrade) - Open-source framework for reinforcement-learning trading agents; Python, own exchange connection required.
 - [TradeStation](https://www.tradestation.com/) - Online brokerage platform for stocks, options, futures and crypto; own trading platform and data.
+- [Trading Different](https://tradingdifferent.com) - Liquidation heatmaps and derivatives analytics showing where leveraged traders are exposed and where stops may trigger.
 - [TradingAgents](https://github.com/TauricResearch/TradingAgents) - Multi-agent trading framework (Tauric Research): analyst/bull/bear/trader agents debate and make trade decisions.
 - [TradingView API](https://github.com/Mathieu2301/TradingView-API) - Unofficial TradingView API in Python: screeners, charts, technical analysis, market data.
 - [TradingView MCP](https://github.com/atilaahmettaner/tradingview-mcp) - MCP server for TradingView market data: quotes, technical indicators, screeners and backtesting for MCP clients across stocks, crypto, forex, futures; MIT.
+- [TRDR](https://trdr.io) - Trading terminal and framework for crypto: order book, charts, order flow widgets and risk management in one workspace.
 - [TrendSpider](https://trendspider.com/) - Charting and automated technical analysis platform: dynamic price levels, multi-timeframe scans, backtesting and trading bots.
 - [Twelve Data](https://twelvedata.com) - Market data API for stocks, ETFs, forex, crypto and technical indicators.
 - [UCP](https://github.com/Universal-Commerce-Protocol/ucp) - Universal Commerce Protocol: open spec for agentic commerce, product discovery, checkout sessions and orders between platforms, businesses and payment providers; Apache-2.0.
