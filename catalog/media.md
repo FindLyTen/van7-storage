@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 81**
+**Items in this section: 83**
 
 ## Contents
 - [Compression](#compression) (14)
 - [Images](#images) (12)
-- [OCR](#ocr) (16)
+- [OCR](#ocr) (18)
 - [Torrents & Downloads](#torrents--downloads) (10)
 - [Video Editing](#video-editing) (29)
 
@@ -46,7 +46,9 @@
 ↑ [back to top](#)
 
 ## OCR
+- [Amazon Textract](https://aws.amazon.com/textract/) - AWS OCR service that extracts text, forms and tables from scanned documents and PDFs, with queries and signature detection.
 - [AnyDoc](https://github.com/firecrawl/anydoc) - Open-source document parser from Firecrawl: PDF, DOCX, PPTX, images → markdown/structure via LLM. A replacement for proprietary parsers.
+- [Apache Tika](https://tika.apache.org/) - Content detection and extraction toolkit: pulls text and metadata out of 1000+ file formats such as PDF, Office, images and archives.
 - [DINOv2](https://github.com/facebookresearch/dinov2) - Meta's self-supervised vision backbone providing general-purpose image features for detection and segmentation.
 - [Docling](https://github.com/docling-project/docling) - Document parsing library: PDF, DOCX, PPTX, XLSX, HTML, EPUB and images to Markdown/JSON with layout, tables and formulas; Python, pip; MIT.
 - [ExifTool](https://exiftool.org/) - A legendary command-line utility for reading/writing/editing metadata (EXIF, IPTC, XMP) in photo, video and document files. A MUST-HAVE for photo OSINT.

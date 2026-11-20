@@ -1,24 +1,24 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2551,
+ "items_total": 2568,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 742,
+   "count": 755,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 46
+     "count": 52
     },
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 163
+     "count": 166
     },
     {
      "id": "ai_image",
@@ -33,7 +33,7 @@
     {
      "id": "ai_security",
      "name": "AI Security",
-     "count": 16
+     "count": 18
     },
     {
      "id": "ai_video",
@@ -43,7 +43,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 147
+     "count": 149
     },
     {
      "id": "ai_avatar",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 131,
+   "count": 133,
    "subsections": [
     {
      "id": "auto_acc",
@@ -109,7 +109,7 @@
     {
      "id": "auto_parse",
      "name": "Scraping",
-     "count": 24
+     "count": 26
     },
     {
      "id": "auto_selfhost",
@@ -535,7 +535,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 81,
+   "count": 83,
    "subsections": [
     {
      "id": "media_comp",
@@ -550,7 +550,7 @@
     {
      "id": "media_ocr",
      "name": "OCR",
-     "count": 16
+     "count": 18
     },
     {
      "id": "media_down",
