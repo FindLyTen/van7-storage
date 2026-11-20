@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 798**
+**Items in this section: 799**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
 - [AI Agents](#ai-agents) (173)
-- [AI Images](#ai-images) (34)
+- [AI Images](#ai-images) (35)
 - [AI Search](#ai-search) (22)
 - [AI Security](#ai-security) (19)
 - [AI Video](#ai-video) (44)
@@ -264,6 +264,7 @@
 - [Black Forest Labs](https://bfl.ai) - Developer platform and API for the FLUX image generation and editing models.
 - [CGDream](https://www.cgdream.ai/) - Image generator with 3D-to-image and consistent character workflow; free credits daily, upscaler and editing.
 - [ChatGPT Images](https://chatgpt.com/) - ChatGPT's built-in image generation: create and edit images prompts-side in the chat; free tier with daily limits.
+- [Civitai](https://civitai.com) - Community hub for Stable Diffusion, Flux and video models: browse checkpoints and LoRAs, read prompts and generate images in the browser.
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Modular node-graph GUI and backend for running diffusion models locally to generate images, video, 3D, and audio, with optimized local inference.
 - [DeepAI](https://deepai.org/) - DeepAI web tools: AI image generator, editor and APIs; free with account limits, pay-per-use API.
 - [Diffusers](https://github.com/huggingface/diffusers) - Hugging Face library for state-of-the-art diffusion models: image, video and audio generation in PyTorch with pipelines, schedulers and training tools for thousands of checkpoints; Apache-2.0.

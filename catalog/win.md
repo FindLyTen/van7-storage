@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md) ←
 
-**Items in this section: 26**
+**Items in this section: 37**
 
 ## Contents
 - [Activators](#activators) (2)
-- [Cleanup & Files](#cleanup--files) (11)
-- [Tuning](#tuning) (6)
+- [Cleanup & Files](#cleanup--files) (12)
+- [Tuning](#tuning) (16)
 - [Other](#other) (7)
 
 ## Activators
@@ -22,6 +22,7 @@
 - [Crystal Disk Info](https://crystalmark.info/en/software/crystaldiskinfo/) - HDD and SSD health monitor: reads SMART attributes, temperatures and hours of use, warning about failing drives.
 - [disktree](https://github.com/tobi/disktree) - Rust disk analyzer: nested treemap of home dir/whole disk by real usage. Keyboard/mouse nav, mark for removal, review before delete (trash default). Linux/macOS/Windows. MIT.
 - [Everything](https://www.voidtools.com/ru-ru/) - Instant file search for Windows: indexes NTFS filenames and folders so results appear as you type, with regular expressions and filters.
+- [FluentCleaner](https://github.com/builtbybel/FluentCleaner) - Transparent community-powered CCleaner alternative for Windows with a WinUI interface, junk cleanup, startup and app management.
 - [LibreOffice](https://www.libreoffice.org/) - Free office suite: Writer/Calc/Impress/Draw — a replacement for Word/Excel/PowerPoint, open formats.
 - [Localsend](https://localsend.org/ru) - Cross-platform app that sends files and text between nearby devices over local Wi-Fi without accounts or the internet.
 - [NanaZip](https://github.com/M2Team/Nanazip) - Modern archiver for Windows (successor to 7-Zip, lzma): app store, Win11 context menu, support for all formats.
@@ -32,9 +33,19 @@
 ↑ [back to top](#)
 
 ## Tuning
+- [4DDiG Data Recovery](https://4ddig.tenorshare.com) - Recovers deleted, formatted or lost files from Windows and macOS disks, USB drives, memory cards and SSDs with preview before restore.
+- [AppControl](https://www.appcontrol.com) - Windows system monitor that keeps long-term history of CPU, memory, disk, temperature and GPU load and controls what runs on the PC.
+- [AutoCopy](https://github.com/MartyFiles/AutoCopy) - Automatically copies any text you select to the clipboard, so Ctrl+C is never needed when collecting snippets and quotes.
+- [Google App](https://search.google/google-app/desktop) - Google's Windows desktop app: a keyboard shortcut opens AI Mode, Lens and screen sharing, and searches apps and files on your PC.
+- [NabyScape](https://github.com/BillyNabil/nabyscape) - Customisable desktop island for Windows with music controls, focus timer, live lyrics and a built-in AI companion.
 - [OO ShutUp10](https://www.oo-software.com/en/shutup10) - Windows antispy tool; disables telemetry and tracking, desktop.
 - [Remove Windows AI](https://github.com/zoicware/RemoveWindowsAI) - Script that removes built-in Windows AI features such as Copilot, Recall and AI actions through a simple menu.
+- [SoundLock](https://www.3appes.com/en/sound-lock) - Caps the maximum output volume per Windows playback device so loud scenes, ads and games cannot jump above the level you set.
+- [TaskSlinger](https://taskslinger.net) - Native task manager replacement written in C with a Direct3D interface, fast process lists, performance graphs and detailed per-process data.
+- [TMOG](https://tmog.org) - Cross-platform task manager for Windows, macOS and Linux that shows why a computer is slow: per-app CPU, memory, disk and network use.
+- [Traydio](https://github.com/TheJoeFin/Traydio) - Tiny internet radio player for Windows that lives entirely in the system tray, with station search and quick switching.
 - [Tron](https://github.com/bmrf/tron) - Automatic repair and cleanup of Windows: kills malware, cleans junk, debloats the system with one script.
+- [Wale](https://github.com/catright/Wale) - Windows audio loudness equalizer that evens out quiet dialogue and loud effects in films, games and streams in real time.
 - [Winaero](https://winaero.com) - Collection of Windows tweaking tools and registry tweaks with a UI for hidden system settings.
 - [Winhance](https://github.com/memstechtips/Winhance) - Windows optimisation app: debloat, tune services, privacy settings and customise the system with reversible presets.
 - [WinUtil](https://github.com/christitustech/winutil) - lets you customize Windows to your liking, remove unneeded features and enable the Windows features you need
