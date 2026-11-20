@@ -20549,6 +20549,454 @@
    "id": "it_1795191524139051",
    "name": "arpspoof",
    "url": "https://github.com/alandau/arpspoof"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Crypto price tracker with market capitalisation rankings, historical charts, supply data and coin listings.",
+   "id": "it_1795192154209000",
+   "name": "CoinMarketCap",
+   "url": "https://coinmarketcap.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Ethereum block explorer: search addresses, transactions, tokens and contracts, read and verify smart contract source.",
+   "id": "it_1795192154209001",
+   "name": "Etherscan",
+   "url": "https://etherscan.io"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Checks and revokes token approvals and permissions granted to DeFi contracts across many chains, protecting a wallet.",
+   "id": "it_1795192154209002",
+   "name": "Revoke.cash",
+   "url": "https://revoke.cash"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "DeFi analytics dashboard: TVL by protocol and chain, yields, stablecoins, fees and open API for all metrics.",
+   "id": "it_1795192154209003",
+   "name": "DeFiLlama",
+   "url": "https://defillama.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Real-time charts and liquidity data for tokens on decentralised exchanges across dozens of chains.",
+   "id": "it_1795192154209004",
+   "name": "DEX Screener",
+   "url": "https://dexscreener.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Independent crypto data aggregator: prices, market caps, exchanges, derivatives and a free public API.",
+   "id": "it_1795192154209005",
+   "name": "CoinGecko",
+   "url": "https://www.coingecko.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Browser extension that adds on-chain intelligence to block explorers and X, showing wallet labels and fund flows.",
+   "id": "it_1795192154209006",
+   "name": "MetaSuites",
+   "url": "https://www.metasuites.io"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Browser extension that deletes cookies and site data as soon as a tab closes, keeping sessions isolated for research.",
+   "id": "it_1795192154209007",
+   "name": "Cookie AutoDelete",
+   "url": "https://github.com/Cookie-AutoDelete/Cookie-AutoDelete"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Browser tool that captures visited pages, links them on a graph and enriches entities through APIs during an investigation.",
+   "id": "it_1795192154209008",
+   "name": "Vortimo OSINT",
+   "url": "https://www.vortimo.com"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Records the pages you visit, connects findings on a graph and enriches them with API lookups for OSINT work.",
+   "id": "it_1795192154209009",
+   "name": "Ubikron",
+   "url": "https://www.ubikron.com"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "Browser extension that extracts tables and lists from any page into a spreadsheet with one click, no code needed.",
+   "id": "it_1795192154209010",
+   "name": "Instant Data Scraper",
+   "url": "https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Extension and archive that opens the historical snapshot of any page, revealing deleted content and old versions.",
+   "id": "it_1795192154209011",
+   "name": "Wayback Machine",
+   "url": "https://web.archive.org"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Takes full-page screenshots and turns them into images or PDFs directly in the browser, with annotation and upload.",
+   "id": "it_1795192154209012",
+   "name": "Fireshot",
+   "url": "https://getfireshot.com"
+  },
+  {
+   "cat": "media_down",
+   "desc": "Browser extension that downloads video and audio from thousands of sites, with format conversion and batch capture.",
+   "id": "it_1795192154209013",
+   "name": "Video DownloadHelper",
+   "url": "https://downloadhelper.net"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Web capture extension for investigators that preserves pages with metadata and hashes for later evidence use.",
+   "id": "it_1795192154209014",
+   "name": "Forensic OSINT",
+   "url": "https://www.forensicosint.com"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Investigation tool that automatically captures and indexes every page you visit, keeping a defensible record of research.",
+   "id": "it_1795192154209015",
+   "name": "Hunchly",
+   "url": "https://hunch.ly"
+  },
+  {
+   "cat": "osint_photo",
+   "desc": "Detects AI-generated and deepfake images, video and audio with per-frame confidence scores and explanations.",
+   "id": "it_1795192154209016",
+   "name": "Hive AI Detector",
+   "url": "https://hivemoderation.com/ai-generated-content-detection"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Website change monitor that watches a page region and alerts by email, SMS, Slack or API when content differs.",
+   "id": "it_1795192154209017",
+   "name": "Visualping",
+   "url": "https://visualping.io"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Monitors webpages and web APIs for changes, sending alerts and diffs to email, push or Slack, with a recorder.",
+   "id": "it_1795192154209018",
+   "name": "Distill",
+   "url": "https://distill.io"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Browser extension that saves a complete faithful copy of a page, including images and styles, into a single HTML file.",
+   "id": "it_1795192154209019",
+   "name": "SingleFile",
+   "url": "https://github.com/gildas-lormeau/SingleFile"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Screenshot and screen recording extension for browsers: capture full pages, selected areas and video, then annotate.",
+   "id": "it_1795192154209020",
+   "name": "Nimbus Screenshot",
+   "url": "https://thefusebase.com/screenshot"
+  },
+  {
+   "cat": "media_img",
+   "desc": "Takes a screenshot of an entire scrolling webpage in one click and exports it as PNG, JPEG or PDF.",
+   "id": "it_1795192154209021",
+   "name": "GoFullPage",
+   "url": "https://gofullpage.com"
+  },
+  {
+   "cat": "osint_video",
+   "desc": "Takes timestamped screenshots and notes from YouTube videos, saving a searchable archive of key frames.",
+   "id": "it_1795192154209022",
+   "name": "Askify",
+   "url": "https://askify.video"
+  },
+  {
+   "cat": "osint_video",
+   "desc": "Verification toolkit for journalists: reverse image search, metadata, video analysis and social account checks in one panel.",
+   "id": "it_1795192154209023",
+   "name": "Fake News Debunker",
+   "url": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin"
+  },
+  {
+   "cat": "osint_video",
+   "desc": "Verification plugin that analyses images and videos for manipulation, extracts keyframes and runs reverse searches.",
+   "id": "it_1795192154209024",
+   "name": "InVID WeVerify",
+   "url": "https://weverify.eu/verification-plugin/"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Threat intelligence platform for looking up IPs, domains, URLs and hashes with risk scores and linked indicators.",
+   "id": "it_1795192154209025",
+   "name": "Pulsedive",
+   "url": "https://pulsedive.com"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Browser extension for OSINT search that looks up IPs, domains, hashes and URLs across dozens of services at once.",
+   "id": "it_1795192154209026",
+   "name": "Mitaka",
+   "url": "https://github.com/ninoseki/mitaka"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Commercial threat intelligence platform correlating open, technical and dark web sources into real-time risk signals.",
+   "id": "it_1795192154209027",
+   "name": "Recorded Future",
+   "url": "https://www.recordedfuture.com"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Extension that turns IPs, domains, hashes and CVEs on any page into links to threat intelligence sources.",
+   "id": "it_1795192154209028",
+   "name": "ThreatPinch Lookup",
+   "url": "https://github.com/cloudtracer/ThreatPinchLookup"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Vulnerability database search with exploits, CVEs and advisories, plus a browser extension for passive scanning.",
+   "id": "it_1795192154209029",
+   "name": "Vulners Scanner",
+   "url": "https://vulners.com"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "Opens, copies or bookmarks many links at once by drawing a box over them, with filtering by URL pattern.",
+   "id": "it_1795192154209030",
+   "name": "Linkclump",
+   "url": "https://github.com/benblack86/linkclump"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "AI browser extension that turns any webpage into a spreadsheet or structured data without writing selectors.",
+   "id": "it_1795192154209031",
+   "name": "Thunderbit",
+   "url": "https://thunderbit.com"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "Family of professional IDEs for Java, Python, Go, PHP, Ruby, C++ and .NET with deep code intelligence and refactoring.",
+   "id": "it_1795192154209032",
+   "name": "JetBrains IDEs",
+   "url": "https://www.jetbrains.com"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "Open-source IDE and platform for Java, C/C++ and web development with a large plugin ecosystem.",
+   "id": "it_1795192154209033",
+   "name": "Eclipse",
+   "url": "https://eclipseide.org"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "Microsoft's full-featured IDE for .NET, C++, desktop, web and game development with debuggers and profilers.",
+   "id": "it_1795192154209034",
+   "name": "Visual Studio",
+   "url": "https://visualstudio.microsoft.com"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Software supply chain security platform: scans container images and SBOMs for vulnerabilities and policy violations.",
+   "id": "it_1795192154209035",
+   "name": "Anchore",
+   "url": "https://anchore.com"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Open-source vulnerability scanner and manager with a huge feed of network tests, part of the Greenbone Community Edition.",
+   "id": "it_1795192154209036",
+   "name": "Greenbone GVM",
+   "url": "https://github.com/greenbone/openvas-scanner"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Open-source threat intelligence platform for sharing indicators, correlations and reports between organisations.",
+   "id": "it_1795192154209037",
+   "name": "MISP",
+   "url": "https://www.misp-project.org"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Linux malware detector that scans files with MD5, hex pattern, YARA and ClamAV engines and quarantines hits.",
+   "id": "it_1795192154209038",
+   "name": "LMD",
+   "url": "https://github.com/rfxn/linux-malware-detect"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Open-source security incident response platform for managing alerts, cases, observables and collaboration between analysts.",
+   "id": "it_1795192154209039",
+   "name": "TheHive",
+   "url": "https://strangebee.com/thehive/"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Disassembly framework that turns machine code into readable instructions for many architectures, used in RE tools.",
+   "id": "it_1795192154209040",
+   "name": "Capstone",
+   "url": "https://www.capstone-engine.org"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Lightweight CPU emulator framework for many architectures, used to run and analyse code without a real machine.",
+   "id": "it_1795192154209041",
+   "name": "Unicorn",
+   "url": "https://www.unicorn-engine.org"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Java and Android reverse engineering suite with decompilers, bytecode editor, debugger and malware analysis tools.",
+   "id": "it_1795192154209042",
+   "name": "Bytecode Viewer",
+   "url": "https://github.com/Konloch/bytecode-viewer"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Hex editor for large files and disks with a GUI, tagging, checksums and diff, useful for forensics and patching.",
+   "id": "it_1795192154209043",
+   "name": "wxHexEditor",
+   "url": "https://github.com/EUA/wxHexEditor"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Free Linux toolkit and virtual appliance preloaded with tools for analysing malicious documents, binaries and scripts.",
+   "id": "it_1795192154209044",
+   "name": "REMnux",
+   "url": "https://remnux.org"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Standalone Java decompiler GUI that reconstructs readable source from class and jar files.",
+   "id": "it_1795192154209045",
+   "name": "JD-GUI",
+   "url": "https://github.com/java-decompiler/jd-gui"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Python-scriptable reverse engineering sandbox built on QEMU for instrumenting and inspecting running virtual machines.",
+   "id": "it_1795192154209046",
+   "name": "PyREBox",
+   "url": "https://github.com/Cisco-Talos/pyrebox"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Pattern matching engine for identifying and classifying malware by writing rules over strings, bytes and conditions.",
+   "id": "it_1795192154209047",
+   "name": "YARA",
+   "url": "https://github.com/VirusTotal/yara"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Identifies file types, packers, compilers and protectors of executables on Windows, Linux and macOS with signatures.",
+   "id": "it_1795192154209048",
+   "name": "Detect It Easy",
+   "url": "https://github.com/horsicq/Detect-It-Easy"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Static analysis tool for Windows executables: imports, strings, resources, entropy and indicators of malicious behaviour.",
+   "id": "it_1795192154209049",
+   "name": "pestudio",
+   "url": "https://www.winitor.com"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Portable Executable reversing tool with a friendly GUI for inspecting headers, sections and imports of Windows binaries.",
+   "id": "it_1795192154209050",
+   "name": "PE-bear",
+   "url": "https://github.com/hasherezade/pe-bear"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Suite for editing PE files: inspect and modify headers, imports, resources and .NET metadata of Windows executables.",
+   "id": "it_1795192154209051",
+   "name": "CFF Explorer",
+   "url": "https://ntcore.com/explorer-suite"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Network forensic analysis tool that reconstructs emails, HTTP, VoIP and other protocols from captured pcap files.",
+   "id": "it_1795192154209052",
+   "name": "Xplico",
+   "url": "https://www.xplico.org"
+  },
+  {
+   "cat": "osint_phone",
+   "desc": "People search engine that links a name, phone, email or address to public records, profiles and contact details.",
+   "id": "it_1795192154209053",
+   "name": "Spokeo",
+   "url": "https://www.spokeo.com"
+  },
+  {
+   "cat": "osint_fw",
+   "desc": "Identity resolution service that turns fragmented data into profiles for fraud prevention and investigations.",
+   "id": "it_1795192154209054",
+   "name": "Pipl",
+   "url": "https://pipl.com"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Domain lookup service showing registration data, RDAP records, DNS, hosting and ownership history for any domain.",
+   "id": "it_1795192154209055",
+   "name": "WHOIS",
+   "url": "https://who.is"
+  },
+  {
+   "cat": "osint_geo",
+   "desc": "AI photo geolocation that estimates where an image was taken, used by investigators and analysts to place pictures.",
+   "id": "it_1795192154209056",
+   "name": "GeoSpy",
+   "url": "https://geospy.ai"
+  },
+  {
+   "cat": "osint_mail",
+   "desc": "Email and phone OSINT: reveals linked Google account data, reviews, calendars and breaches for an address.",
+   "id": "it_1795192154209057",
+   "name": "EPIEOS",
+   "url": "https://epieos.com/"
+  },
+  {
+   "cat": "osint_leak",
+   "desc": "Checks whether an email, username or phone appears in known data breaches and shows which leaked fields are exposed.",
+   "id": "it_1795192154209058",
+   "name": "BreachDirectory",
+   "url": "https://breachdirectory.org/"
+  },
+  {
+   "cat": "osint_phone",
+   "desc": "Free people search by name, phone, email or address, returning public records, addresses and related profiles.",
+   "id": "it_1795192154209059",
+   "name": "That's Them",
+   "url": "https://thatsthem.com/"
+  },
+  {
+   "cat": "osint_lists",
+   "desc": "Collection of OSINT lookup tools in one page: email, phone, username, domain and image queries.",
+   "id": "it_1795192154209060",
+   "name": "osint.rocks",
+   "url": "https://osint.rocks/"
+  },
+  {
+   "cat": "osint_nick",
+   "desc": "Searches a username across hundreds of social networks, forums and dating sites and shows where the account exists.",
+   "id": "it_1795192154209061",
+   "name": "UserSearch",
+   "url": "https://usersearch.org/"
+  },
+  {
+   "cat": "osint_phone",
+   "desc": "People search service with background reports, phone and address history and public record lookups.",
+   "id": "it_1795192154209062",
+   "name": "Intelius",
+   "url": "https://www.intelius.com/"
+  },
+  {
+   "cat": "osint_phone",
+   "desc": "Free US people search by name, phone or address with relatives, past addresses and public record links.",
+   "id": "it_1795192154209063",
+   "name": "TruePeopleSearch",
+   "url": "https://www.truepeoplesearch.com/"
   }
  ]
 }

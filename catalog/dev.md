@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 216**
+**Items in this section: 219**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
 - [Developer Tools](#developer-tools) (91)
-- [Editors](#editors) (67)
+- [Editors](#editors) (70)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
 - [Visualization](#visualization) (10)
@@ -157,6 +157,7 @@
 - [DBeaver](https://dbeaver.io/) - Universal GUI for databases: MySQL/Postgres/SQLite/Mongo and 80+ more sources, SQL editor, ER diagrams, export.
 - [Devin Desktop (ex Windsurf)](https://devin.ai/desktop) - AI code editor by Cognition (formerly Windsurf, ex Codeium; renamed June 2026): VS Code base, Devin Local agent, command center for local and cloud agents; free tier plus paid.
 - [DuckDB](https://duckdb.org) - In-process analytical SQL database for querying Parquet, CSV and JSON files without a server.
+- [Eclipse](https://eclipseide.org) - Open-source IDE and platform for Java, C/C++ and web development with a large plugin ecosystem.
 - [Eclipse IDE](https://www.eclipse.org/ide/) - Open-source Java and polyglot IDE platform with plugin ecosystem; free, Eclipse Foundation.
 - [Flutter](https://flutter.dev/) - Google UI framework for cross-platform apps (iOS/Android/web/desktop) with a single codebase in Dart, hot reload and a rich set of widgets.
 - [GDB](https://www.sourceware.org/gdb/) - GNU debugger for C/C++ and other languages: breakpoints, stepping, inspection; free, GPL.
@@ -172,6 +173,7 @@
 - [Helix](https://helix-editor.com) - Post-modern modal text editor for the terminal with multiple selections, built-in LSP and tree-sitter.
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) - JetBrains Java/Kotlin IDE with Maven/Gradle support, refactoring and debugger; free Community edition plus paid Ultimate.
 - [Jest](https://jestjs.io/) - JavaScript testing framework by Meta: unit tests, snapshots, mocking, coverage; free, MIT.
+- [JetBrains IDEs](https://www.jetbrains.com) - Family of professional IDEs for Java, Python, Go, PHP, Ruby, C++ and .NET with deep code intelligence and refactoring.
 - [Jira](https://www.atlassian.com/software/jira) - Atlassian issue and project tracking: boards, backlogs, workflows; free tier for small teams plus paid.
 - [JUnit](https://junit.org/junit5/) - Standard unit-testing framework for Java: assertions, parameterized tests, extensions; free, EPL.
 - [Jupyter](https://jupyter.org/) - Interactive computing: Jupyter notebooks, JupyterLab, kernels for 40+ languages; free, BSD.
@@ -205,6 +207,7 @@
 - [Thinkrail](https://github.com/JetBrains/thinkrail) - JetBrains lightweight IDE that customizes itself around how you work for vibe coding.
 - [Trello](https://trello.com/) - Visual kanban boards for task management with checklists and automation; free tier plus paid plans.
 - [Vim](https://www.vim.org/) - Modal terminal text editor, ubiquitous on servers; huge plugin ecosystem; free, charityware license.
+- [Visual Studio](https://visualstudio.microsoft.com) - Microsoft's full-featured IDE for .NET, C++, desktop, web and game development with debuggers and profilers.
 - [Visual Studio Code](https://code.visualstudio.com/) - Microsoft free source-code editor: IntelliSense, debugging, Git integration, extensions marketplace; Windows/macOS/Linux.
 - [Vitest](https://vitest.dev) - Vite-powered JavaScript test runner with Jest-compatible API, coverage and snapshots.
 - [Zed](https://zed.dev/) - High-performance collaborative code editor written in Rust: multiplayer editing, AI assistance, fast UI; free, GPL/MIT mix.

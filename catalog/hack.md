@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 318**
+**Items in this section: 335**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (120)
-- [Pentest](#pentest) (142)
+- [Defense](#defense) (124)
+- [Pentest](#pentest) (143)
 - [Phishing](#phishing) (10)
-- [Tools](#tools) (20)
+- [Tools](#tools) (32)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -37,6 +37,7 @@
 ## Defense
 - [1Password](https://1password.com) - Password and secrets manager for teams with CLI, SSH agent and developer integrations.
 - [AIDE](https://aide.github.io/) - Advanced Intrusion Detection Environment: file and directory integrity checker via db of hashes; free, GPL.
+- [Anchore](https://anchore.com) - Software supply chain security platform: scans container images and SBOMs for vulnerabilities and policy violations.
 - [Anchore Engine](https://github.com/anchore/anchore-engine) - Service scanning container images against vulnerability and policy checks; free, Apache-2.0; successor Anchore Enterprise.
 - [AppArmor](https://apparmor.net/) - Linux security module confining programs via profile paths and capabilities; free, GPL.
 - [AppSpider](https://www.rapid7.com/products/appspider/) - Rapid7 dynamic application security testing for web apps; paid commercial.
@@ -94,9 +95,11 @@
 - [kube-bench](https://github.com/aquasecurity/kube-bench) - Checks whether Kubernetes is deployed according to CIS benchmark best practices, with automated jobs and JSON reports.
 - [Landlock](https://landlock.io/) - Unprivileged sandboxing LSM: processes self-restrict filesystem and network access; in-kernel; free, GPL.
 - [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.
+- [LMD](https://github.com/rfxn/linux-malware-detect) - Linux malware detector that scans files with MD5, hex pattern, YARA and ClamAV engines and quarantines hits.
 - [logwatch](https://sourceforge.net/projects/logwatch/) - Perl log analyzer sending daily summaries of system logs by mail; free, GPL-like.
 - [Lynis](https://cisofy.com/lynis/) - Security auditing and hardening tool for UNIX-like systems: compliance checks, suggestions; free, GPL-3.0.
 - [MinerSearch](https://github.com/BlendLog/MinerSearch) - Windows utility that finds and kills silent crypto miners, checking running processes, scheduler tasks and known miner signatures.
+- [MISP](https://www.misp-project.org) - Open-source threat intelligence platform for sharing indicators, correlations and reports between organisations.
 - [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) - Web application firewall engine (v2 Apache, v3 lib) with SecRules; trustwave->OWASP; free, Apache-2.0.
 - [Nessus](https://www.tenable.com/products/nessus) - Tenable vulnerability scanner: 100k+ plugins, config audits; free Essentials for home, paid Pro.
 - [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) - Network forensic analysis tool parsing PCAP: files, credentials, sessions, OS fingerprint; free community plus paid pro.
@@ -144,6 +147,7 @@
 - [Teleport](https://goteleport.com/) - Access plane for infrastructure: SSH, Kubernetes, DB, web with SSO and session recording; free core plus paid.
 - [Tetragon](https://tetragon.io/) - eBPF security and observability runtime: real-time policy enforcement and process monitoring; CNCF; free, Apache-2.0.
 - [The Sleuth Kit](https://sleuthkit.org/) - Library and CLI tools to investigate disk images and file systems (NTFS, ext, FAT); free, IBM/IPL.
+- [TheHive](https://strangebee.com/thehive/) - Open-source security incident response platform for managing alerts, cases, observables and collaboration between analysts.
 - [Tripwire](https://github.com/Tripwire/tripwire-open-source) - Host-based integrity monitoring: baseline database and change reports for files; open-source edition; GPL.
 - [Trivy](https://trivy.dev/) - Aqua open-source scanner for vulnerabilities, misconfigurations, secrets and SBOM in containers and repos; free, Apache-2.0.
 - [Vector](https://vector.dev/) - High-performance observability data pipeline: collect, transform, route logs and metrics; free, MPL-2.0.
@@ -204,6 +208,7 @@
 - [Gobuster](https://github.com/OJ/gobuster) - Directory/file, DNS and vhost brute-forcer in Go for discovering hidden paths on web servers; free, Apache-2.0; for authorized testing.
 - [GodPotato](https://github.com/BeichenDream/GodPotato) - Local privilege escalation for Windows that abuses SeImpersonate to gain SYSTEM across many Windows versions.
 - [GraphRunner](https://github.com/dafthack/GraphRunner) - Post-exploitation toolset for interacting with the Microsoft Graph API during Azure and Microsoft 365 assessments.
+- [Greenbone GVM](https://github.com/greenbone/openvas-scanner) - Open-source vulnerability scanner and manager with a huge feed of network tests, part of the Greenbone Community Edition.
 - [GTFOBins](https://gtfobins.org) - Curated list of Unix binaries that can bypass local security restrictions, useful for escaping shells and escalating privileges.
 - [HackTricks](https://github.com/HackTricks-wiki/hacktricks) - Wiki of offensive security tricks and techniques from CTFs and real engagements: privesc, pivoting, AD, cloud and web exploitation.
 - [hakrawler](https://github.com/hakluke/hakrawler) - Simple, fast Go web crawler for quickly discovering endpoints, links, forms and JavaScript assets in a web application.
@@ -320,22 +325,34 @@
 - [Aperi'Solve](https://www.aperisolve.com/) - Free online steganography analyzer: layer and bit-plane extraction plus zsteg, steghide, binwalk, exiftool, foremost and outguess on PNG, JPG, GIF, BMP, TIFF, WebP.
 - [APK Reverse](https://github.com/newliver666/apk-reverse) - Tool for reverse engineering Android apps: APK unpacking, decompilation, code and resource analysis.
 - [Binwalk](https://github.com/refirmlabs/binwalk) - A firmware analysis tool: finds embedded file systems, signatures and images inside binaries. A classic of firmware reversing, now in Rust.
+- [Bytecode Viewer](https://github.com/Konloch/bytecode-viewer) - Java and Android reverse engineering suite with decompilers, bytecode editor, debugger and malware analysis tools.
+- [Capstone](https://www.capstone-engine.org) - Disassembly framework that turns machine code into readable instructions for many architectures, used in RE tools.
+- [CFF Explorer](https://ntcore.com/explorer-suite) - Suite for editing PE files: inspect and modify headers, imports, resources and .NET metadata of Windows executables.
 - [ConfuserEx](https://github.com/mkaring/ConfuserEx) - Open-source protector and obfuscator for .NET applications, used to test how well a tool resists reverse engineering.
 - [Cutter](https://github.com/rizinorg/cutter) - Free reverse engineering platform built on rizin with a Qt GUI, decompiler, debugger and graph view for binaries.
+- [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Identifies file types, packers, compilers and protectors of executables on Windows, Linux and macOS with signatures.
 - [dnSpy](https://github.com/dnSpy/dnSpy) - .NET debugger and assembly editor for decompiling, editing and debugging .NET binaries without source code.
 - [EMBA](https://github.com/e-m-b-a/emba) - Firmware security analyzer that unpacks images, detects binaries and checks for weak configurations and known vulnerabilities.
 - [F Society](https://github.com/Manisso/fsociety) - Penetration testing framework that bundles a large collection of offensive security scripts and tools behind one menu.
 - [Firmware Analysis Toolkit](https://github.com/attify/firmware-analysis-toolkit) - Firmware security research platform combining binary analysis, taint tracing and emulation for IoT and embedded devices.
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) - A legendary reverse engineering framework from the NSA: disassembler + decompiler, analysis of binaries of any architecture, scripts in Java/Python. A standard for RE and malware analysis. Current version 12.1.3.
+- [JD-GUI](https://github.com/java-decompiler/jd-gui) - Standalone Java decompiler GUI that reconstructs readable source from class and jar files.
 - [Kong RE](https://github.com/amruth-sn/kong) - “Agentic reverse engineer”: LLM orchestration of binary analysis via Ghidra — recovers names/types/structures in obfuscated binaries in minutes instead of days.
 - [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Interactive intercepting HTTPS proxy in Python: TLS cert spoofing, replay, scripting, mitmdump CLI and mitmweb UI, HAR export; TLS-capable debugging of HTTP traffic; MIT.
+- [PE-bear](https://github.com/hasherezade/pe-bear) - Portable Executable reversing tool with a friendly GUI for inspecting headers, sections and imports of Windows binaries.
+- [pestudio](https://www.winitor.com) - Static analysis tool for Windows executables: imports, strings, resources, entropy and indicators of malicious behaviour.
 - [pwndbg](https://github.com/pwndbg/pwndbg) - GDB and LLDB plugin for exploit development and reverse engineering with memory views, heap analysis and context displays.
 - [Pwntools](https://github.com/Gallopsled/pwntools) - CTF framework and exploit development library in Python: remote tubes, ELF and ROP helpers, shellcode assembly and GDB integration.
+- [PyREBox](https://github.com/Cisco-Talos/pyrebox) - Python-scriptable reverse engineering sandbox built on QEMU for instrumenting and inspecting running virtual machines.
 - [REA](https://github.com/morluto/rea) - AI agent for reverse engineering: connects to Hopper/Ghidra via MCP and analyzes apps without source code — native binaries, Electron, .NET, websites. Shows evidence and helps rebuild a feature for your own project.
+- [REMnux](https://remnux.org) - Free Linux toolkit and virtual appliance preloaded with tools for analysing malicious documents, binaries and scripts.
 - [Semgrep](https://semgrep.dev/) - Developer-friendly application security platform that scans source code for real security issues, with SAST, SCA and secrets detection rules.
 - [StegoForge](https://github.com/Nour833/StegoForge) - A steganography and digital forensics toolkit: hiding and extracting data in images, audio, video, documents and network packets + 11 engines for detecting hidden payloads.
+- [Unicorn](https://www.unicorn-engine.org) - Lightweight CPU emulator framework for many architectures, used to run and analyse code without a real machine.
 - [UPX](https://github.com/upx/upx) - Ultimate packer for executables: compresses Windows, Linux and macOS binaries, often used to shrink or obfuscate malware samples.
+- [wxHexEditor](https://github.com/EUA/wxHexEditor) - Hex editor for large files and disks with a GUI, tagging, checksums and diff, useful for forensics and patching.
 - [x64dbg MCP Server](https://github.com/duty1g/x64dbg-mcp-server) - Native MCP plugin for x64dbg: exposes debugger over HTTP; AI sets breakpoints, steps code, reads memory, dumps registers. Reversing/malware analysis with Claude.
+- [YARA](https://github.com/VirusTotal/yara) - Pattern matching engine for identifying and classifying malware by writing rules over strings, bytes and conditions.
 ↑ [back to top](#)
 
 ## Other

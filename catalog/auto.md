@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 145**
+**Items in this section: 148**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (32)
 - [PC Control](#pc-control) (9)
-- [Scraping](#scraping) (30)
+- [Scraping](#scraping) (33)
 - [Self-hosted Tools](#self-hosted-tools) (57)
 - [Smart Home](#smart-home) (3)
 - [Other](#other) (8)
@@ -86,7 +86,9 @@
 - [Firecrawl](https://www.firecrawl.dev/) - Web data API for AI agents: search, scrape, map, crawl, interact; Markdown, JSON, screenshots; Python/Node/CLI SDKs; hosted free tier; AGPL-3.0.
 - [Google Map Scraper](https://github.com/zohaibbashir/Google-Maps-Scrapper) - Scraping businesses, addresses and phone numbers from Google Maps
 - [Google News Scraper](https://github.com/oxylabs/google-news-scraper) - API that pulls recent Google News results for any query: headlines, sources, links and publication times in JSON.
+- [Instant Data Scraper](https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah) - Browser extension that extracts tables and lists from any page into a spreadsheet with one click, no code needed.
 - [katana](https://github.com/projectdiscovery/katana) - Next-generation crawling and spidering framework: standard and headless modes, JavaScript rendering, automatic form filling, scope control, ML page classification, JSON output; Go 1.26+; MIT.
+- [Linkclump](https://github.com/benblack86/linkclump) - Opens, copies or bookmarks many links at once by drawing a box over them, with filtering by URL pattern.
 - [Maxun](https://github.com/getmaxun/maxun) - Open-source no-code scraper: record actions in the browser → a robot that scrapes sites on a schedule, API access to the data, self-host.
 - [Mimic](https://github.com/littledivy/mimic) - Python tool captures app traffic (mitmproxy iOS, cURL/HAR web) to Claude generates Python API client with Session class reusing auth. Fails on cert pinning/DPoP. For own accounts. MIT.
 - [Obscura](https://github.com/h4ckf0r0day/obscura) - Stealth headless browser for AI agents and scraping: bypasses anti-bot protections and fingerprint checks while rendering pages.
@@ -97,6 +99,7 @@
 - [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - AI scraping: an LLM builds scraping pipelines from a prompt, supports many sources.
 - [Scrapling](https://github.com/D4Vinci/Scrapling) - Web scraping framework with self-healing selectors that adapt when a site layout changes, from a single request to a full crawl.
 - [Scrapy](https://github.com/scrapy/scrapy) - A powerful Python framework for industrial-scale website scraping
+- [Thunderbit](https://thunderbit.com) - AI browser extension that turns any webpage into a spreadsheet or structured data without writing selectors.
 - [Trafilatura](https://github.com/adbar/trafilatura) - Python and CLI tool to gather text and metadata from the web: crawling, scraping, boilerplate removal and clean plain text extraction.
 - [TrendShift](https://trendshift.io/) - Tracks trending GitHub repositories as they start rising, an alternative to GitHub Trending with earlier signals.
 - [Twikit](https://github.com/d60/twikit) - Twitter/X scraper in Python without the official API: tweets, profiles, search — via internal endpoints.
