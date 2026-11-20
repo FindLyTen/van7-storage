@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2860,
+ "items_total": 2872,
  "categories_total": 122,
  "sections": [
   {
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 279,
+   "count": 291,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,7 +140,7 @@
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 24
+     "count": 36
     },
     {
      "id": "biz_jobs",

@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,860 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,872 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2860-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2872-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -35,7 +35,7 @@ Raw URLs to fetch:
 |---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 798 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 148 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 279 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 291 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 82 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 219 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
@@ -57,21 +57,21 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [pestudio](https://www.winitor.com) - Static analysis tool for Windows executables: imports, strings, resources, entropy and indicators of malicious behaviour.
-- [PE-bear](https://github.com/hasherezade/pe-bear) - Portable Executable reversing tool with a friendly GUI for inspecting headers, sections and imports of Windows binaries.
-- [CFF Explorer](https://ntcore.com/explorer-suite) - Suite for editing PE files: inspect and modify headers, imports, resources and .NET metadata of Windows executables.
-- [Xplico](https://www.xplico.org) - Network forensic analysis tool that reconstructs emails, HTTP, VoIP and other protocols from captured pcap files.
-- [Spokeo](https://www.spokeo.com) - People search engine that links a name, phone, email or address to public records, profiles and contact details.
-- [Pipl](https://pipl.com) - Identity resolution service that turns fragmented data into profiles for fraud prevention and investigations.
-- [WHOIS](https://who.is) - Domain lookup service showing registration data, RDAP records, DNS, hosting and ownership history for any domain.
-- [GeoSpy](https://geospy.ai) - AI photo geolocation that estimates where an image was taken, used by investigators and analysts to place pictures.
-- [EPIEOS](https://epieos.com/) - Email and phone OSINT: reveals linked Google account data, reviews, calendars and breaches for an address.
-- [BreachDirectory](https://breachdirectory.org/) - Checks whether an email, username or phone appears in known data breaches and shows which leaked fields are exposed.
-- [That's Them](https://thatsthem.com/) - Free people search by name, phone, email or address, returning public records, addresses and related profiles.
-- [osint.rocks](https://osint.rocks/) - Collection of OSINT lookup tools in one page: email, phone, username, domain and image queries.
 - [UserSearch](https://usersearch.org/) - Searches a username across hundreds of social networks, forums and dating sites and shows where the account exists.
 - [Intelius](https://www.intelius.com/) - People search service with background reports, phone and address history and public record lookups.
 - [TruePeopleSearch](https://www.truepeoplesearch.com/) - Free US people search by name, phone or address with relatives, past addresses and public record links.
+- [TradingView](https://www.tradingview.com/) - Charting platform for crypto, stocks and forex: advanced indicators, multi-asset layouts, screeners and a trader social network.
+- [Glassnode](https://glassnode.com/) - Institutional on-chain analytics: exchange flows, holder cohorts, market indicators and research dashboards for digital assets.
+- [Token Terminal](https://tokenterminal.com/) - Standardised financial metrics for blockchains and dapps: fees, revenue, users and P/E ratios for fundamental crypto research.
+- [Messari](https://messari.io/) - Crypto research platform with project reports, AI news summaries, live prices, token unlock schedules and fundraising data.
+- [Nansen](https://nansen.ai/) - On-chain intelligence with 500M+ labelled wallets: tracks smart money flows, token analytics and portfolio activity with AI.
+- [DeBank](https://debank.com/) - Portfolio tracker for Ethereum and EVM chains: DeFi positions, token balances, transaction history and wallet comparisons.
+- [L2BEAT (ETHBEAT)](https://ethbeat.org/) - Tracks the Ethereum ecosystem in one view: Layer 2 rollups, bridges, privacy protocols, interoperability flows and risk summaries.
+- [Santiment](https://santiment.net/) - Crypto behavioural analytics: on-chain metrics, social data and market signals for data-driven research and trading decisions.
+- [LunarCrush](https://lunarcrush.com/) - Social intelligence for crypto: ranks coins by mentions and sentiment, tracking influencer activity and community trends in real time.
+- [Kaiko](https://www.kaiko.com/) - Institutional crypto market data and indices: exchange liquidity, order book depth, trades and regulatory-grade reference rates.
+- [CryptoQuant](https://cryptoquant.com/) - On-chain and exchange data platform: miner flows, exchange reserves, stablecoin and derivatives metrics for market analysis.
+- [AICoin](https://www.aicoin.com/) - Crypto market data and news platform: real-time prices, exchange feeds, multi-dimensional analytics and an investor community.
 
 ## How to read an entry
 

@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 279**
+**Items in this section: 291**
 
 ## Contents
 - [CRM](#crm) (15)
-- [Crypto & Wallets](#crypto--wallets) (24)
+- [Crypto & Wallets](#crypto--wallets) (36)
 - [Jobs](#jobs) (19)
 - [Marketing & SEO](#marketing--seo) (67)
 - [Payments](#payments) (19)
@@ -39,10 +39,13 @@
 
 ## Crypto & Wallets
 - [1inch](https://1inch.com/) - DeFi swap aggregator that routes trades across 18+ chains to find the best rates, with wallet, limit orders and API access.
+- [AICoin](https://www.aicoin.com/) - Crypto market data and news platform: real-time prices, exchange feeds, multi-dimensional analytics and an investor community.
 - [Alchemy](https://www.alchemy.com) - Blockchain developer platform: RPC nodes, enhanced APIs, webhooks and smart contract tooling.
 - [Bisq](https://bisq.network/) - Decentralized bitcoin exchange: open-source desktop app to buy and sell BTC for fiat or altcoins peer-to-peer, no central server and no KYC.
 - [CoinGecko](https://www.coingecko.com/) - Independent crypto data aggregator: prices, market caps, exchanges, derivatives and a free public API.
 - [CoinMarketCap](https://coinmarketcap.com) - Crypto price tracker with market capitalisation rankings, historical charts, supply data and coin listings.
+- [CryptoQuant](https://cryptoquant.com/) - On-chain and exchange data platform: miner flows, exchange reserves, stablecoin and derivatives metrics for market analysis.
+- [DeBank](https://debank.com/) - Portfolio tracker for Ethereum and EVM chains: DeFi positions, token balances, transaction history and wallet comparisons.
 - [DeFiLlama](https://defillama.com/) - DeFi analytics dashboard: TVL by protocol and chain, yields, stablecoins, fees and open API for all metrics.
 - [DEX Screener](https://dexscreener.com/) - Real-time charts and liquidity data for tokens on decentralised exchanges across dozens of chains.
 - [Dune](https://dune.com) - Onchain analytics platform with SQL queries, dashboards and an API over decoded blockchain data.
@@ -51,17 +54,26 @@
 - [Etherscan API](https://docs.etherscan.io) - Official Etherscan API for Ethereum accounts, transactions, logs, contracts and token data.
 - [Exodus](https://www.exodus.com/) - Self-custodial cryptocurrency wallet for sending, swapping and managing crypto assets
 - [Foundry](https://getfoundry.sh) - Rust toolkit for Ethereum development: compile, test, fuzz, debug and deploy with Forge and Anvil.
+- [Glassnode](https://glassnode.com/) - Institutional on-chain analytics: exchange flows, holder cohorts, market indicators and research dashboards for digital assets.
 - [Haveno](https://haveno.exchange/) - Decentralized peer-to-peer exchange built on Monero and Tor for private trading without KYC or a central operator.
 - [Infura](https://www.infura.io) - Hosted Ethereum and IPFS infrastructure: JSON-RPC endpoints, archive data and IPFS gateways.
 - [Jupiter](https://jup.ag/) - Solana's onchain finance hub: token swaps with best routing, perps, lending, DCA and limit orders in one interface with API.
+- [Kaiko](https://www.kaiko.com/) - Institutional crypto market data and indices: exchange liquidity, order book depth, trades and regulatory-grade reference rates.
+- [L2BEAT (ETHBEAT)](https://ethbeat.org/) - Tracks the Ethereum ecosystem in one view: Layer 2 rollups, bridges, privacy protocols, interoperability flows and risk summaries.
+- [LunarCrush](https://lunarcrush.com/) - Social intelligence for crypto: ranks coins by mentions and sentiment, tracking influencer activity and community trends in real time.
+- [Messari](https://messari.io/) - Crypto research platform with project reports, AI news summaries, live prices, token unlock schedules and fundraising data.
 - [MetaSuites](https://www.metasuites.io) - Browser extension that adds on-chain intelligence to block explorers and X, showing wallet labels and fund flows.
 - [Monero](https://www.getmonero.org/) - Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.
+- [Nansen](https://nansen.ai/) - On-chain intelligence with 500M+ labelled wallets: tracks smart money flows, token analytics and portfolio activity with AI.
 - [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
 - [Revoke.cash](https://revoke.cash) - Checks and revokes token approvals and permissions granted to DeFi contracts across many chains, protecting a wallet.
+- [Santiment](https://santiment.net/) - Crypto behavioural analytics: on-chain metrics, social data and market signals for data-driven research and trading decisions.
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connects AI agents to Solana protocols for swaps, transfers, token launches, NFTs and DeFi actions.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.
 - [The Graph](https://thegraph.com) - Indexing protocol and hosted service for querying blockchain data through GraphQL subgraphs.
+- [Token Terminal](https://tokenterminal.com/) - Standardised financial metrics for blockchains and dapps: fees, revenue, users and P/E ratios for fundamental crypto research.
+- [TradingView](https://www.tradingview.com/) - Charting platform for crypto, stocks and forex: advanced indicators, multi-asset layouts, screeners and a trader social network.
 ↑ [back to top](#)
 
 ## Jobs
