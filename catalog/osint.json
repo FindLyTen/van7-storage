@@ -68,6 +68,7 @@
 {"id":158,"name":"OSINT Framework","url":"https://osintframework.com/","desc":"Interactive map of OSINT tools: pick a category such as email, phone or social media and follow links to the right resource.","cat":"osint_fw"},
 {"id":114,"name":"OSINT Stividor","url":"https://github.com/okpulse/osint-stividor","desc":"Autonomous OSINT system that builds a dossier from a chain of leads","cat":"osint_fw"},
 {"id":156,"name":"Osiris","url":"https://github.com/simplifaisoul/osiris","desc":"Open-source intelligence dashboard in the spirit of Palantir: real-time maps and feeds for global monitoring and investigations.","cat":"osint_fw"},
+{"id":"it_1795191432753006","name":"Photon","url":"https://github.com/s0md3v/Photon","desc":"Very fast OSINT crawler that extracts URLs, emails, keys, PDFs, social accounts and endpoints from a target website.","cat":"osint_fw"},
 {"id":111,"name":"Seeker","url":"https://github.com/thewhiteh4t/seeker","desc":"Precise geolocation of a target via a specially generated link","cat":"osint_fw"},
 {"id":11,"name":"ShadowBroker","url":"https://github.com/BigBodyCobain/Shadowbroker","desc":"OSINT framework for full profiling of a person from open sources","cat":"osint_fw"},
 {"id":54,"name":"Spider Foot","url":"https://github.com/smicallef/spiderfoot","desc":"Automated OSINT platform: hundreds of modules gather threat intelligence and map your external attack surface.","cat":"osint_fw"},
