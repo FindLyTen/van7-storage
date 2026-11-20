@@ -21214,6 +21214,209 @@
    "id": "it_1795198427906003",
    "name": "Portfolio Visualizer",
    "url": "https://www.portfoliovisualizer.com/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Order flow charting platform for futures and crypto: footprint, cluster and volume profiles, liquidation levels and trade execution insights.",
+   "id": "it_1795203324246000",
+   "name": "Exocharts",
+   "url": "https://exocharts.com"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Browser terminal with aggregated order flow, footprint charts, liquidation maps and community indicators across 20+ exchanges.",
+   "id": "it_1795203324246001",
+   "name": "Market Monkey Terminal",
+   "url": "https://mmt.gg"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Trading terminal and framework for crypto: order book, charts, order flow widgets and risk management in one workspace.",
+   "id": "it_1795203324246002",
+   "name": "TRDR",
+   "url": "https://trdr.io"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Real-time aggregator of trades from dozens of crypto exchanges showing whether buyers or sellers dominate a market.",
+   "id": "it_1795203324246003",
+   "name": "Aggr.trade",
+   "url": "https://aggr.trade"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Order book and tape analysis tool that visualises resting liquidity, spoofing layers and executed volume per price level.",
+   "id": "it_1795203324246004",
+   "name": "Tapesurf",
+   "url": "https://tapesurf.com"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Liquidation heatmaps and derivatives analytics showing where leveraged traders are exposed and where stops may trigger.",
+   "id": "it_1795203324246005",
+   "name": "Trading Different",
+   "url": "https://tradingdifferent.com"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Live financial news squawk and headline feed for traders covering macro releases, central banks and market-moving events.",
+   "id": "it_1795203324246006",
+   "name": "FinancialJuice",
+   "url": "https://www.financialjuice.com/home"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Bitcoin on-chain market analysis with free charts on realised cap, supply in profit and cycle metrics plus paid research.",
+   "id": "it_1795203324246007",
+   "name": "Checkonchain",
+   "url": "https://www.checkonchain.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Risk metric that scores the crypto market cycle from capitulation to euphoria to help time buys and sells.",
+   "id": "it_1795203324246008",
+   "name": "AlphaSquared",
+   "url": "https://alphasquared.io"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Crypto derivatives data: liquidation heatmaps, open interest, funding rates, long/short ratios and order flow across exchanges.",
+   "id": "it_1795203324246009",
+   "name": "Coinank",
+   "url": "https://coinank.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Derivatives and spot market data platform: open interest, funding, basis, liquidations and options analytics for crypto.",
+   "id": "it_1795203324246010",
+   "name": "Velo Data",
+   "url": "https://velo.xyz"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Market data terminal for crypto and derivatives: liquidations, open interest, funding rates, ETF flows and exchange reserves.",
+   "id": "it_1795203324246011",
+   "name": "Coinglass",
+   "url": "https://www.coinglass.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Real-time perpetual futures screener for Binance and Hyperliquid with open interest, funding rates and price change filters.",
+   "id": "it_1795203324246012",
+   "name": "Orion Terminal",
+   "url": "https://screener.orionterminal.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Crypto derivatives analytics: option flows, implied volatility surfaces, funding rates and basis across 15+ exchanges.",
+   "id": "it_1795203324246013",
+   "name": "Laevitas",
+   "url": "https://www.laevitas.ch"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Analytics for tokenised real-world assets: tracked treasuries, private credit, funds and their on-chain supply and yields.",
+   "id": "it_1795203324246014",
+   "name": "RWA.xyz",
+   "url": "https://app.rwa.xyz"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "On-chain explorer and quest platform that helps users discover dapps, complete tasks and track onchain activity across chains.",
+   "id": "it_1795203324246015",
+   "name": "Layer3",
+   "url": "https://layer3.xyz"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Open-source multichain block explorer: search transactions, addresses, tokens and verified contracts on many EVM chains.",
+   "id": "it_1795203324246016",
+   "name": "Blockscout",
+   "url": "https://www.blockscout.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Token scanner that rates new contracts for scam risk, pointing out honeypots, high taxes, mint functions and locked liquidity.",
+   "id": "it_1795203324246017",
+   "name": "TokenSniffer",
+   "url": "https://tokensniffer.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "On-chain intelligence platform that de-anonymises wallets with entity labels and tracks flows of funds, exchanges and whales.",
+   "id": "it_1795203324246018",
+   "name": "Arkham",
+   "url": "https://arkm.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.",
+   "id": "it_1795203324246019",
+   "name": "Axiom",
+   "url": "https://axiom.trade"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Compares assets by market capitalisation and models what price a coin would reach at another asset's valuation.",
+   "id": "it_1795203324246020",
+   "name": "MarketCapOf",
+   "url": "https://marketcapof.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.",
+   "id": "it_1795203324246021",
+   "name": "Artemis Analytics",
+   "url": "https://www.artemis.xyz/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Portfolio and dividend tracker for stocks, ETFs and crypto with performance analytics, projections and tax reports.",
+   "id": "it_1795203324246022",
+   "name": "Snowball Analytics",
+   "url": "https://snowball-analytics.com"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Portfolio tracker for stocks, crypto, ETFs and commodities that consolidates holdings, performance and net worth in one app.",
+   "id": "it_1795203324246023",
+   "name": "Delta",
+   "url": "https://delta.app"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Investing research platform with stock analysis, earnings call transcripts, dividend data and community author coverage.",
+   "id": "it_1795203324246024",
+   "name": "Seeking Alpha",
+   "url": "https://seekingalpha.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.",
+   "id": "it_1795203324246025",
+   "name": "Phantom",
+   "url": "https://phantom.com"
+  },
+  {
+   "cat": "osint_web",
+   "desc": "Free tool that scans a URL or QR code for phishing, malware and scam indicators before you open it.",
+   "id": "it_1795203324246026",
+   "name": "NordVPN Link Checker",
+   "url": "https://nordvpn.com/link-checker"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Hardware wallets that keep crypto private keys offline, paired with the Ledger Live app for managing and staking assets.",
+   "id": "it_1795203324246027",
+   "name": "Ledger",
+   "url": "https://www.ledger.com"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Open-source hardware wallets for cold storage of Bitcoin and other coins, with the Trezor Suite desktop and web app.",
+   "id": "it_1795203324246028",
+   "name": "Trezor",
+   "url": "https://trezor.io"
   }
  ]
 }

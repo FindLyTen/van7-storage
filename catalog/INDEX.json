@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2891,
+ "items_total": 2920,
  "categories_total": 122,
  "sections": [
   {
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 295,
+   "count": 323,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,7 +140,7 @@
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 36
+     "count": 54
     },
     {
      "id": "biz_jobs",
@@ -180,7 +180,7 @@
     {
      "id": "biz_trade",
      "name": "Trading",
-     "count": 93
+     "count": 103
     }
    ],
    "json": "catalog/biz.json",
@@ -602,7 +602,7 @@
    "id": "osint",
    "name": "OSINT",
    "emoji": "🕵️",
-   "count": 150,
+   "count": 151,
    "subsections": [
     {
      "id": "osint_mail",
@@ -662,7 +662,7 @@
     {
      "id": "osint_web",
      "name": "Website Analysis",
-     "count": 37
+     "count": 38
     }
    ],
    "json": "catalog/osint.json",

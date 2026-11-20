@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,891 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,920 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2891-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2920-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -35,7 +35,7 @@ Raw URLs to fetch:
 |---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 799 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 148 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 295 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 323 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 82 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 219 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
@@ -47,31 +47,31 @@ Raw URLs to fetch:
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 96 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 99 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
-| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 150 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
+| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 151 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 37 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Trading / Business](catalog/biz.md#trading) (93) · [Developer Tools / Development](catalog/dev.md#developer-tools) (91) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (103) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Developer Tools / Development](catalog/dev.md#developer-tools) (91) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
 
 ## Recently added
 
-- [TMOG](https://tmog.org) - Cross-platform task manager for Windows, macOS and Linux that shows why a computer is slow: per-app CPU, memory, disk and network use.
-- [AppControl](https://www.appcontrol.com) - Windows system monitor that keeps long-term history of CPU, memory, disk, temperature and GPU load and controls what runs on the PC.
-- [TaskSlinger](https://taskslinger.net) - Native task manager replacement written in C with a Direct3D interface, fast process lists, performance graphs and detailed per-process data.
-- [NabyScape](https://github.com/BillyNabil/nabyscape) - Customisable desktop island for Windows with music controls, focus timer, live lyrics and a built-in AI companion.
-- [Filee](https://filee.sh) - Offline drag-and-drop file converter for Windows and Linux: images, PDF, Word, Excel, video, audio and e-books without uploading anything.
-- [OpenScreen](https://getopenscreen.com) - Screen recorder that turns plain recordings into polished demos with automatic zooms, styled backgrounds and an editable cursor.
-- [Traydio](https://github.com/TheJoeFin/Traydio) - Tiny internet radio player for Windows that lives entirely in the system tray, with station search and quick switching.
-- [AutoCopy](https://github.com/MartyFiles/AutoCopy) - Automatically copies any text you select to the clipboard, so Ctrl+C is never needed when collecting snippets and quotes.
-- [FFToolBox](https://github.com/MartyFiles/FFToolBox) - Graphical shell for FFmpeg that converts, compresses and cuts media files through presets instead of long command lines.
-- [Civitai](https://civitai.com) - Community hub for Stable Diffusion, Flux and video models: browse checkpoints and LoRAs, read prompts and generate images in the browser.
-- [4DDiG Data Recovery](https://4ddig.tenorshare.com) - Recovers deleted, formatted or lost files from Windows and macOS disks, USB drives, memory cards and SSDs with preview before restore.
-- [MetaTrader 5](https://www.metatrader5.com/en) - Free multi-asset trading terminal for forex and exchange markets with technical analysis, EAs and MQL5 algorithmic trading.
-- [TrendSpider](https://trendspider.com/) - Charting and automated technical analysis platform: dynamic price levels, multi-timeframe scans, backtesting and trading bots.
-- [Forex Tester](https://forextester.com/) - Market simulator that replays historical forex and stock data tick by tick so you can backtest manual strategies without risk.
-- [Portfolio Visualizer](https://www.portfoliovisualizer.com/) - Online portfolio analysis: backtesting, Monte Carlo simulation, tactical allocation, optimisation and factor regression for investors.
+- [RWA.xyz](https://app.rwa.xyz) - Analytics for tokenised real-world assets: tracked treasuries, private credit, funds and their on-chain supply and yields.
+- [Layer3](https://layer3.xyz) - On-chain explorer and quest platform that helps users discover dapps, complete tasks and track onchain activity across chains.
+- [Blockscout](https://www.blockscout.com) - Open-source multichain block explorer: search transactions, addresses, tokens and verified contracts on many EVM chains.
+- [TokenSniffer](https://tokensniffer.com) - Token scanner that rates new contracts for scam risk, pointing out honeypots, high taxes, mint functions and locked liquidity.
+- [Arkham](https://arkm.com) - On-chain intelligence platform that de-anonymises wallets with entity labels and tracks flows of funds, exchanges and whales.
+- [Axiom](https://axiom.trade) - Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.
+- [MarketCapOf](https://marketcapof.com) - Compares assets by market capitalisation and models what price a coin would reach at another asset's valuation.
+- [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
+- [Snowball Analytics](https://snowball-analytics.com) - Portfolio and dividend tracker for stocks, ETFs and crypto with performance analytics, projections and tax reports.
+- [Delta](https://delta.app) - Portfolio tracker for stocks, crypto, ETFs and commodities that consolidates holdings, performance and net worth in one app.
+- [Seeking Alpha](https://seekingalpha.com) - Investing research platform with stock analysis, earnings call transcripts, dividend data and community author coverage.
+- [Phantom](https://phantom.com) - Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.
+- [NordVPN Link Checker](https://nordvpn.com/link-checker) - Free tool that scans a URL or QR code for phishing, malware and scam indicators before you open it.
+- [Ledger](https://www.ledger.com) - Hardware wallets that keep crypto private keys offline, paired with the Ledger Live app for managing and staking assets.
+- [Trezor](https://trezor.io) - Open-source hardware wallets for cold storage of Bitcoin and other coins, with the Trezor Suite desktop and web app.
 
 ## How to read an entry
 
