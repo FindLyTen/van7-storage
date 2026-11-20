@@ -20997,6 +20997,90 @@
    "id": "it_1795192154209063",
    "name": "TruePeopleSearch",
    "url": "https://www.truepeoplesearch.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Charting platform for crypto, stocks and forex: advanced indicators, multi-asset layouts, screeners and a trader social network.",
+   "id": "it_1795193252789000",
+   "name": "TradingView",
+   "url": "https://www.tradingview.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Institutional on-chain analytics: exchange flows, holder cohorts, market indicators and research dashboards for digital assets.",
+   "id": "it_1795193252789001",
+   "name": "Glassnode",
+   "url": "https://glassnode.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Standardised financial metrics for blockchains and dapps: fees, revenue, users and P/E ratios for fundamental crypto research.",
+   "id": "it_1795193252789002",
+   "name": "Token Terminal",
+   "url": "https://tokenterminal.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Crypto research platform with project reports, AI news summaries, live prices, token unlock schedules and fundraising data.",
+   "id": "it_1795193252789003",
+   "name": "Messari",
+   "url": "https://messari.io/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "On-chain intelligence with 500M+ labelled wallets: tracks smart money flows, token analytics and portfolio activity with AI.",
+   "id": "it_1795193252789004",
+   "name": "Nansen",
+   "url": "https://nansen.ai/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Portfolio tracker for Ethereum and EVM chains: DeFi positions, token balances, transaction history and wallet comparisons.",
+   "id": "it_1795193252789005",
+   "name": "DeBank",
+   "url": "https://debank.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Tracks the Ethereum ecosystem in one view: Layer 2 rollups, bridges, privacy protocols, interoperability flows and risk summaries.",
+   "id": "it_1795193252789006",
+   "name": "L2BEAT (ETHBEAT)",
+   "url": "https://ethbeat.org/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Crypto behavioural analytics: on-chain metrics, social data and market signals for data-driven research and trading decisions.",
+   "id": "it_1795193252789007",
+   "name": "Santiment",
+   "url": "https://santiment.net/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Social intelligence for crypto: ranks coins by mentions and sentiment, tracking influencer activity and community trends in real time.",
+   "id": "it_1795193252789008",
+   "name": "LunarCrush",
+   "url": "https://lunarcrush.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Institutional crypto market data and indices: exchange liquidity, order book depth, trades and regulatory-grade reference rates.",
+   "id": "it_1795193252789009",
+   "name": "Kaiko",
+   "url": "https://www.kaiko.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "On-chain and exchange data platform: miner flows, exchange reserves, stablecoin and derivatives metrics for market analysis.",
+   "id": "it_1795193252789010",
+   "name": "CryptoQuant",
+   "url": "https://cryptoquant.com/"
+  },
+  {
+   "cat": "biz_crypto",
+   "desc": "Crypto market data and news platform: real-time prices, exchange feeds, multi-dimensional analytics and an investor community.",
+   "id": "it_1795193252789011",
+   "name": "AICoin",
+   "url": "https://www.aicoin.com/"
   }
  ]
 }
