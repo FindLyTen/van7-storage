@@ -19030,6 +19030,384 @@
    "id": "it_179518478028211",
    "name": "HF Jobs",
    "url": "https://huggingface.co/docs/huggingface_hub/guides/jobs"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Open-source AI engine to run LLMs, vision, voice and image models locally with an OpenAI-compatible API; no GPU required; Docker drop-in.",
+   "id": "it_17951855349841",
+   "name": "LocalAI",
+   "url": "https://github.com/mudler/LocalAI"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Open-source desktop alternative to ChatGPT that runs models 100% offline on your computer, with a local API server and model hub.",
+   "id": "it_17951855349842",
+   "name": "Jan",
+   "url": "https://github.com/janhq/jan"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Desktop app for local LLMs: text, vision and tool calling with OpenAI and Anthropic compatible APIs, plus a Gradio web interface.",
+   "id": "it_17951855349843",
+   "name": "Text Generation WebUI",
+   "url": "https://github.com/oobabooga/textgen"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Single-file GGUF inference app with a KoboldAI web UI: zero install, runs LLMs, image and speech models on CPU or GPU.",
+   "id": "it_17951855349844",
+   "name": "KoboldCpp",
+   "url": "https://github.com/LostRuins/koboldcpp"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Fast inference library for running LLMs locally on consumer GPUs using EXL2 quantisation, with very high throughput.",
+   "id": "it_17951855349845",
+   "name": "ExLlamaV2",
+   "url": "https://github.com/turboderp-org/exllamav2"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Open-source deep learning framework: tensors, autograd and GPU acceleration with a library ecosystem for training and deploying models.",
+   "id": "it_17951855349846",
+   "name": "PyTorch",
+   "url": "https://pytorch.org/"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Embedded retrieval library for multimodal AI: stores vectors, metadata and full text on disk with no server, fast search from Python and JS.",
+   "id": "it_17951855349847",
+   "name": "LanceDB",
+   "url": "https://github.com/lancedb/lancedb"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Vector search engine for ecommerce and multimodal retrieval: tensor search, hybrid ranking and embedding generation in one API.",
+   "id": "it_17951855349848",
+   "name": "Marqo",
+   "url": "https://github.com/marqo-ai/marqo"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Vector and full-text search built on object storage: fast and roughly 10x cheaper than in-memory vector databases, serverless scaling.",
+   "id": "it_17951855349849",
+   "name": "Turbopuffer",
+   "url": "https://turbopuffer.com/"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Serverless vector database on Cloudflare's global network: store embeddings and run similarity queries next to Workers and AI bindings.",
+   "id": "it_179518553498410",
+   "name": "Cloudflare Vectorize",
+   "url": "https://developers.cloudflare.com/vectorize/"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Educational lightweight framework for multi-agent orchestration: agents with instructions and tools handing off to each other; predecessor of the Agents SDK.",
+   "id": "it_179518553498411",
+   "name": "OpenAI Swarm",
+   "url": "https://github.com/openai/swarm"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "AI observability and eval platform: trace production agents, run experiments, compare prompts and models, and gate releases on quality scores.",
+   "id": "it_179518553498412",
+   "name": "Braintrust",
+   "url": "https://www.braintrust.dev/"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "EleutherAI framework for few-shot evaluation of language models with 60+ standard benchmarks and a unified API over any model backend.",
+   "id": "it_179518553498413",
+   "name": "lm-evaluation-harness",
+   "url": "https://github.com/EleutherAI/lm-evaluation-harness"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Framework for evaluating LLMs and LLM systems, plus an open-source registry of benchmarks and eval templates.",
+   "id": "it_179518553498414",
+   "name": "OpenAI Evals",
+   "url": "https://github.com/openai/evals"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Official SDK for building agents on Claude: tool use, subagents, permissions, hooks and context management in Python.",
+   "id": "it_179518553498415",
+   "name": "Claude Agent SDK",
+   "url": "https://github.com/anthropics/claude-agent-sdk-python"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Google's asynchronous coding agent: connects to a repository, works on tasks in the background and returns reviewable patches.",
+   "id": "it_179518553498416",
+   "name": "Jules",
+   "url": "https://jules.google/"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "Open-source coding agent for IDE and CLI: chat, autocomplete and agent mode with your own models, MCP support and custom rules.",
+   "id": "it_179518553498417",
+   "name": "Continue",
+   "url": "https://github.com/continuedev/continue"
+  },
+  {
+   "cat": "ai_cli",
+   "desc": "OpenAI's lightweight open-source coding agent for the terminal: reads the repo, edits files, runs commands and tests.",
+   "id": "it_179518553498418",
+   "name": "Codex CLI",
+   "url": "https://github.com/openai/codex"
+  },
+  {
+   "cat": "ai_cli",
+   "desc": "Open-source terminal agent from Google that brings Gemini into the shell with a large context window, MCP support and a free tier.",
+   "id": "it_179518553498419",
+   "name": "Gemini CLI",
+   "url": "https://github.com/google-gemini/gemini-cli"
+  },
+  {
+   "cat": "ai_cli",
+   "desc": "Open-source AI coding agent for the terminal optimised for Qwen models: repo-aware planning, edits and shell execution.",
+   "id": "it_179518553498420",
+   "name": "Qwen Code",
+   "url": "https://github.com/QwenLM/qwen-code"
+  },
+  {
+   "cat": "ai_cli",
+   "desc": "Terminal coding agent from Charm: a polished TUI, multi-model support, MCP servers and session management in a single Go binary.",
+   "id": "it_179518553498421",
+   "name": "Crush",
+   "url": "https://github.com/charmbracelet/crush"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "The classic browser UI for Stable Diffusion: txt2img, img2img, inpainting, upscaling and a large extension ecosystem.",
+   "id": "it_179518553498422",
+   "name": "Stable Diffusion WebUI",
+   "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Simplified Stable Diffusion interface that hides the settings: focus on the prompt and get high quality images with sensible defaults.",
+   "id": "it_179518553498423",
+   "name": "Fooocus",
+   "url": "https://github.com/lllyasviel/Fooocus"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Official inference repository for the FLUX.1 image models: text-to-image and editing weights with reference code for running them locally.",
+   "id": "it_179518553498424",
+   "name": "FLUX",
+   "url": "https://github.com/black-forest-labs/flux"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Plugin that brings AI image generation into Krita: inpaint and outpaint on the canvas, live painting and control layers.",
+   "id": "it_179518553498425",
+   "name": "Krita AI Diffusion",
+   "url": "https://github.com/Acly/krita-ai-diffusion"
+  },
+  {
+   "cat": "ai_image",
+   "desc": "Meta's promptable segmentation model: cut any object out of an image from a point, box or text prompt, with weights and inference code.",
+   "id": "it_179518553498426",
+   "name": "Segment Anything",
+   "url": "https://github.com/facebookresearch/segment-anything"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "AI video generation from Luma: turn text or images into short clips with camera motion, then iterate in the web app and API.",
+   "id": "it_179518553498427",
+   "name": "Luma Dream Machine",
+   "url": "https://lumalabs.ai/app"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "AI music generator: describe a song and get vocals plus instruments in seconds, with style control and commercial plans.",
+   "id": "it_179518553498428",
+   "name": "Suno",
+   "url": "https://suno.com/"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "AI music creation platform for full songs with vocals, extendable sections, remixing and stem downloads.",
+   "id": "it_179518553498429",
+   "name": "Udio",
+   "url": "https://www.udio.com/"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Text-prompted generative audio model: speech, music, sound effects and laughter with multilingual voices and speaker prompts.",
+   "id": "it_179518553498430",
+   "name": "Bark",
+   "url": "https://github.com/suno-ai/bark"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Open-source text-to-speech with flow matching: clone a voice from a few seconds of reference audio and synthesise fluent speech.",
+   "id": "it_179518553498431",
+   "name": "F5-TTS",
+   "url": "https://github.com/SWivid/F5-TTS"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Small open-weight TTS model with 82M parameters that runs fast on CPU and GPU while keeping natural sounding voices.",
+   "id": "it_179518553498432",
+   "name": "Kokoro TTS",
+   "url": "https://github.com/hexgrad/kokoro"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Voice conversion toolkit: train a voice model from under 10 minutes of audio and convert singing or speech while keeping the performance.",
+   "id": "it_179518553498433",
+   "name": "RVC",
+   "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "OCR, layout analysis, reading order and table recognition in 90+ languages, runs locally on GPU or CPU with strong PDF handling.",
+   "id": "it_179518553498434",
+   "name": "Surya",
+   "url": "https://github.com/datalab-to/surya"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Transforms complex PDFs and Office documents into LLM-ready markdown or JSON, keeping formulas, tables and layout intact.",
+   "id": "it_179518553498435",
+   "name": "MinerU",
+   "url": "https://github.com/opendatalab/MinerU"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "Python and CLI tool to gather text and metadata from the web: crawling, scraping, boilerplate removal and clean plain text extraction.",
+   "id": "it_179518553498436",
+   "name": "Trafilatura",
+   "url": "https://github.com/adbar/trafilatura"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "Web scraping and browser automation library for Node.js: queues, retries, proxy rotation and headless browser crawling at scale.",
+   "id": "it_179518553498437",
+   "name": "Crawlee",
+   "url": "https://github.com/apify/crawlee"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "SDK to extract data and interact with websites using natural language actions on top of Playwright, with caching and self-healing selectors.",
+   "id": "it_179518553498438",
+   "name": "Stagehand",
+   "url": "https://github.com/browserbase/stagehand"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "JavaScript API to control Chrome and Firefox: automation, scraping, screenshots and PDF generation over the DevTools protocol.",
+   "id": "it_179518553498439",
+   "name": "Puppeteer",
+   "url": "https://github.com/puppeteer/puppeteer"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "The Kubernetes package manager: package cluster resources as charts, template them per environment and manage releases and rollbacks.",
+   "id": "it_179518553498440",
+   "name": "Helm",
+   "url": "https://github.com/helm/helm"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "GitOps continuous delivery for Kubernetes: reconciles cluster state from Git and OCI artifacts with automatic drift correction.",
+   "id": "it_179518553498441",
+   "name": "Flux",
+   "url": "https://github.com/fluxcd/flux2"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "Global low-latency key-value store for Workers: read-heavy config and session data replicated across Cloudflare's edge network.",
+   "id": "it_179518553498442",
+   "name": "Cloudflare KV",
+   "url": "https://developers.cloudflare.com/kv/"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "Message queue with guaranteed delivery for Workers: decouple producers and consumers, batch messages and retry failures.",
+   "id": "it_179518553498443",
+   "name": "Cloudflare Queues",
+   "url": "https://developers.cloudflare.com/queues/"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "Stateful serverless primitives: single-instance coordination, storage and WebSockets for AI agents and real-time apps on the edge.",
+   "id": "it_179518553498444",
+   "name": "Cloudflare Durable Objects",
+   "url": "https://developers.cloudflare.com/durable-objects/"
+  },
+  {
+   "cat": "infra_db",
+   "desc": "Open columnar database for real-time analytics: very fast aggregation over billions of rows, used for logs, metrics and product telemetry.",
+   "id": "it_179518553498445",
+   "name": "ClickHouse",
+   "url": "https://clickhouse.com/"
+  },
+  {
+   "cat": "infra_db",
+   "desc": "FUSE filesystem that replicates SQLite databases across a cluster of machines, giving read replicas and failover for SQLite apps.",
+   "id": "it_179518553498446",
+   "name": "LiteFS",
+   "url": "https://github.com/superfly/litefs"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "Self-hosted alternative to Vercel, Netlify and Heroku: deploy Docker apps and databases with Git integration, TLS and monitoring.",
+   "id": "it_179518553498447",
+   "name": "Dokploy",
+   "url": "https://github.com/dokploy/dokploy"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "Scalable PaaS on top of Docker and nginx: one-click apps, automatic HTTPS, clustering and a CLI, a Heroku-like server you own.",
+   "id": "it_179518553498448",
+   "name": "CapRover",
+   "url": "https://github.com/caprover/caprover"
+  },
+  {
+   "cat": "net_remote",
+   "desc": "Cloudflare Tunnel client: expose local services without opening ports or a public IP, with Zero Trust access policies.",
+   "id": "it_179518553498449",
+   "name": "Cloudflared",
+   "url": "https://github.com/cloudflare/cloudflared"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "CLI for Cloudflare Workers: scaffold, run locally, test and deploy Workers, Pages and bindings from the terminal.",
+   "id": "it_179518553498450",
+   "name": "Wrangler",
+   "url": "https://github.com/cloudflare/workers-sdk"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Fast BPE tokeniser used with OpenAI models: count tokens and split text accurately for context budgeting and cost estimation.",
+   "id": "it_179518553498451",
+   "name": "tiktoken",
+   "url": "https://github.com/openai/tiktoken"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "CAPTCHA-free human verification widget: privacy-preserving bot checks that stay invisible to most visitors, with server-side validation.",
+   "id": "it_179518553498452",
+   "name": "Cloudflare Turnstile",
+   "url": "https://developers.cloudflare.com/turnstile/"
+  },
+  {
+   "cat": "ai_security",
+   "desc": "Meta's Llama Guard and PurpleLlama tools: input and output safeguarding models that classify prompts and responses as safe or unsafe.",
+   "id": "it_179518553498453",
+   "name": "Llama Guard",
+   "url": "https://github.com/meta-llama/PurpleLlama"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "Google's playground and API console for Gemini: prototype prompts, test multimodal inputs, tune models and export API keys.",
+   "id": "it_179518553498454",
+   "name": "Google AI Studio",
+   "url": "https://aistudio.google.com/"
   }
  ]
 }

@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 194**
+**Items in this section: 195**
 
 ## Contents
 - [Brute Force](#brute-force) (6)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (113)
+- [Defense](#defense) (114)
 - [Pentest](#pentest) (46)
 - [Phishing](#phishing) (4)
 - [Tools](#tools) (10)
@@ -52,6 +52,7 @@
 - [Clair](https://github.com/quay/clair) - Static analysis of container vulnerabilities against CVE databases; Quay project; free, Apache-2.0.
 - [ClamAV](https://www.clamav.net/) - Open-source antivirus engine for mail gateways and file scanning with signature database; free, GPL.
 - [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - AI-powered GitHub Action using Claude to analyze code changes for security vulnerabilities.
+- [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) - CAPTCHA-free human verification widget: privacy-preserving bot checks that stay invisible to most visitors, with server-side validation.
 - [CodeQL](https://codeql.github.com) - GitHub's semantic code analysis engine that finds security bugs with queryable databases.
 - [Coraza](https://www.coraza.io/) - Web application firewall written in Go, compatible with OWASP Coraza CoreRuleSet and Caddy; free, Apache-2.0.
 - [CrowdSec](https://www.crowdsec.net/) - Collaborative IPS: behavior detection with agent plus community blocklist; free plus paid tiers.

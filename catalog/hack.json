@@ -97,6 +97,7 @@
 {"id":"it_1793399413115077","name":"Clair","url":"https://github.com/quay/clair","desc":"Static analysis of container vulnerabilities against CVE databases; Quay project; free, Apache-2.0.","cat":"hack_def"},
 {"id":"it_1793399126323056","name":"ClamAV","url":"https://www.clamav.net/","desc":"Open-source antivirus engine for mail gateways and file scanning with signature database; free, GPL.","cat":"hack_def"},
 {"id":"it_1793401277210071","name":"Claude Code Security Review","url":"https://github.com/anthropics/claude-code-security-review","desc":"AI-powered GitHub Action using Claude to analyze code changes for security vulnerabilities.","cat":"hack_def"},
+{"id":"it_179518553498452","name":"Cloudflare Turnstile","url":"https://developers.cloudflare.com/turnstile/","desc":"CAPTCHA-free human verification widget: privacy-preserving bot checks that stay invisible to most visitors, with server-side validation.","cat":"hack_def"},
 {"id":"it_1794671930221496834","name":"CodeQL","url":"https://codeql.github.com","desc":"GitHub's semantic code analysis engine that finds security bugs with queryable databases.","cat":"hack_def"},
 {"id":"it_1793399413115075","name":"Coraza","url":"https://www.coraza.io/","desc":"Web application firewall written in Go, compatible with OWASP Coraza CoreRuleSet and Caddy; free, Apache-2.0.","cat":"hack_def"},
 {"id":"it_1793399413115020","name":"CrowdSec","url":"https://www.crowdsec.net/","desc":"Collaborative IPS: behavior detection with agent plus community blocklist; free plus paid tiers.","cat":"hack_def"},
