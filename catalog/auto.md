@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 131**
+**Items in this section: 133**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (30)
 - [PC Control](#pc-control) (9)
-- [Scraping](#scraping) (24)
+- [Scraping](#scraping) (26)
 - [Self-hosted Tools](#self-hosted-tools) (53)
 - [Smart Home](#smart-home) (2)
 - [Other](#other) (7)
@@ -72,11 +72,13 @@
 ## Scraping
 - [Apify](https://fluyeporlaweb.com/herramientas/apify/) - Web scraping and browser automation platform: Actors store, cloud runs, residential/datacenter proxies, API; free plan with $5 usage, paid from $19/month; hosted.
 - [Awesome Web Scraping](https://github.com/lorien/awesome-web-scraping) - A selection of tools, frameworks and articles about scraping
+- [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) - Classic Python library for parsing HTML and XML: navigates, searches and extracts data from markup, forgiving of broken pages.
 - [Botasaurus](https://github.com/omkarcloud/botasaurus) - Python wrapper for Selenium that slips past most bot detection: patches webdriver flag, randomizes fingerprints, stealth navigation and cookies, headless or headed; pip install; MIT.
 - [Bright Data](https://brightdata.com) - Web data platform: proxy networks, scraping APIs and structured datasets for public web data.
 - [Context (scraping API)](https://www.context.dev/) - Scraping API for agents: pages to clean markdown plus prebuilt parsers (Google Maps, app stores, Instagram, TikTok, G2, contacts); API key, zero data retention.
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - web scraper/parser for AI agents
 - [Design Oracle](https://github.com/jomvick/design-oracle) - Screenshot a site, get design breakdown (colors, fonts, components) as ready-to-paste Tailwind config or React code.
+- [Diffbot](https://www.diffbot.com/) - Knowledge-graph and extraction API: turns web pages into structured article, product, person and company data at scale.
 - [Facebook Scraper](https://github.com/kevinzg/facebook-scraper) - Facebook scraper in Python: pages, posts, groups without the official API.
 - [Firecrawl](https://www.firecrawl.dev/) - Web data API for AI agents: search, scrape, map, crawl, interact; Markdown, JSON, screenshots; Python/Node/CLI SDKs; hosted free tier; AGPL-3.0.
 - [Google Map Scraper](https://github.com/zohaibbashir/Google-Maps-Scrapper) - Scraping businesses, addresses and phone numbers from Google Maps

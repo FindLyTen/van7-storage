@@ -18834,6 +18834,125 @@
    "id": "it_179518274710720",
    "name": "Modern Web Guidance",
    "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Framework for building agentic systems: agents with memory, knowledge, tools and reasoning, plus a UI and API to run them in production; formerly Phidata.",
+   "id": "it_17951828149611",
+   "name": "Agno",
+   "url": "https://github.com/agno-agi/agno"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "AWS open-source SDK for model-driven agents in Python: minimal loop, tool calling, multi-agent patterns and observability hooks.",
+   "id": "it_17951828149612",
+   "name": "AWS Strands Agents",
+   "url": "https://github.com/strands-agents/sdk-python"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "Official Model Context Protocol SDK: build MCP servers and clients in Python with typed tools, resources and prompts; TypeScript versions available.",
+   "id": "it_17951828149613",
+   "name": "MCP SDK",
+   "url": "https://github.com/modelcontextprotocol/python-sdk"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "MCP server that lets an agent read channels, post messages and search Slack history through the Slack API.",
+   "id": "it_17951828149614",
+   "name": "Slack MCP Server",
+   "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack"
+  },
+  {
+   "cat": "ai_security",
+   "desc": "Microsoft toolkit for assessing and improving fairness in ML models: disparity metrics, mitigation algorithms and interactive fairness dashboards.",
+   "id": "it_17951828149615",
+   "name": "Fairlearn",
+   "url": "https://github.com/fairlearn/fairlearn"
+  },
+  {
+   "cat": "ai_security",
+   "desc": "AI governance platform: automated bias audits, risk assessments and compliance documentation for AI systems and EU AI Act readiness.",
+   "id": "it_17951828149616",
+   "name": "Holistic AI",
+   "url": "https://www.holisticai.com/"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Library to build and auto-optimize LLM applications: retriever, generator and agent components with training-style prompt optimization.",
+   "id": "it_17951828149617",
+   "name": "AdalFlow",
+   "url": "https://github.com/SylphAI-Inc/AdalFlow"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Highly scalable distributed vector search engine on Kubernetes: automatic indexing, multiple replicas and billion-scale approximate nearest neighbor search.",
+   "id": "it_17951828149618",
+   "name": "Vald",
+   "url": "https://github.com/vdaas/vald"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Search and AI platform that combines vector search, lexical search and ranking in one engine, with real-time updates at scale.",
+   "id": "it_17951828149619",
+   "name": "Vespa",
+   "url": "https://vespa.ai/"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Open embedding models and Atlas, a platform to explore, label and cluster large text and image datasets with embeddings.",
+   "id": "it_179518281496110",
+   "name": "Nomic",
+   "url": "https://www.nomic.ai/"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Library for efficient text classification and word embeddings from Meta: trains on huge corpora in minutes, supports 150+ languages.",
+   "id": "it_179518281496111",
+   "name": "fastText",
+   "url": "https://github.com/facebookresearch/fastText"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Industrial-strength NLP library for Python: fast tokenization, NER, POS tagging, dependency parsing and pipelines for 70+ languages.",
+   "id": "it_179518281496112",
+   "name": "spaCy",
+   "url": "https://spacy.io/"
+  },
+  {
+   "cat": "ai_memory",
+   "desc": "Open-source vector database and search engine for embeddings: simple API, disk-based indexes and support for large-scale semantic search.",
+   "id": "it_179518281496113",
+   "name": "Vector Flow",
+   "url": "https://github.com/currentslab/vectorflow"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "Classic Python library for parsing HTML and XML: navigates, searches and extracts data from markup, forgiving of broken pages.",
+   "id": "it_179518281496114",
+   "name": "BeautifulSoup",
+   "url": "https://www.crummy.com/software/BeautifulSoup/"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "Knowledge-graph and extraction API: turns web pages into structured article, product, person and company data at scale.",
+   "id": "it_179518281496115",
+   "name": "Diffbot",
+   "url": "https://www.diffbot.com/"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "AWS OCR service that extracts text, forms and tables from scanned documents and PDFs, with queries and signature detection.",
+   "id": "it_179518281496116",
+   "name": "Amazon Textract",
+   "url": "https://aws.amazon.com/textract/"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Content detection and extraction toolkit: pulls text and metadata out of 1000+ file formats such as PDF, Office, images and archives.",
+   "id": "it_179518281496117",
+   "name": "Apache Tika",
+   "url": "https://tika.apache.org/"
   }
  ]
 }

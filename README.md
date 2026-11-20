@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,551 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,568 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2551-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2568-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,8 +33,8 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 742 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 131 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 755 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 133 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 267 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 80 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
@@ -45,7 +45,7 @@ Raw URLs to fetch:
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 218 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 108 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
-| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 81 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
+| 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 83 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 88 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 120 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 26 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
@@ -53,25 +53,25 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (163) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (147) · [Defense / Hacking](catalog/hack.md#defense) (113) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Trading / Business](catalog/biz.md#trading) (89) · [Developer Tools / Development](catalog/dev.md#developer-tools) (80) · [Editors / Development](catalog/dev.md#editors) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (64) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Cloud / Infrastructure](catalog/infra.md#cloud) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (56) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (53)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (166) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (149) · [Defense / Hacking](catalog/hack.md#defense) (113) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Trading / Business](catalog/biz.md#trading) (89) · [Developer Tools / Development](catalog/dev.md#developer-tools) (80) · [Editors / Development](catalog/dev.md#editors) (66) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (64) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Cloud / Infrastructure](catalog/infra.md#cloud) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (56) · [Self-hosted Tools / Automation](catalog/auto.md#self-hosted-tools) (53)
 
 ## Recently added
 
-- [dYdX](https://www.dydx.xyz/) - Decentralized perpetuals trading platform: order books and perpetual futures on-chain with self-custody, pro trading tools and API.
-- [Jupiter](https://jup.ag/) - Solana's onchain finance hub: token swaps with best routing, perps, lending, DCA and limit orders in one interface with API.
-- [Haveno](https://haveno.exchange/) - Decentralized peer-to-peer exchange built on Monero and Tor for private trading without KYC or a central operator.
-- [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) - Chromium with Google integration removed: no background calls to Google services, hardened defaults, still a normal browser build for desktop.
-- [IronFox](https://github.com/ironfox-oss/IronFox) - Privacy-focused hardened Firefox fork for Android with telemetry stripped, built as a user-first browser; read-only mirror of the GitLab repo.
-- [Ente](https://ente.com/) - End-to-end encrypted photo storage that is open source and self-hostable: cross-platform apps, 10GB free tier, no plaintext on the server.
-- [Monero](https://www.getmonero.org/) - Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.
-- [Lokinet](https://lokinet.org/) - Onion router built on the LLARP protocol for anonymous internet access: routes traffic through a decentralized relay network instead of Tor.
-- [Yggdrasil Network](https://yggdrasil-network.github.io/) - End-to-end encrypted IPv6 overlay network: a decentralized mesh that connects devices and spans worlds without central coordination.
-- [Nym Mixnet](https://nym.com/mixnet) - Noise-generating mixnet that shields IP addresses and traffic patterns from network observers; can be integrated into any blockchain, wallet or app.
-- [Bisq](https://bisq.network/) - Decentralized bitcoin exchange: open-source desktop app to buy and sell BTC for fiat or altcoins peer-to-peer, no central server and no KYC.
-- [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
-- [Visualizing Git](https://github.com/git-school/visualizing-git) - Interactive visualizer that shows how common Git commands affect the commit graph, making branches, merges and rebase easier to understand.
-- [Oh My Git!](https://github.com/git-learning-game/oh-my-git) - Interactive Git learning game: play cards to run real Git commands and see the repository graph change, for beginners and teams.
-- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src) - Source of Google Chrome's guidance pack that keeps coding agents up to date with current web platform best practices and APIs.
+- [MCP SDK](https://github.com/modelcontextprotocol/python-sdk) - Official Model Context Protocol SDK: build MCP servers and clients in Python with typed tools, resources and prompts; TypeScript versions available.
+- [Slack MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) - MCP server that lets an agent read channels, post messages and search Slack history through the Slack API.
+- [Fairlearn](https://github.com/fairlearn/fairlearn) - Microsoft toolkit for assessing and improving fairness in ML models: disparity metrics, mitigation algorithms and interactive fairness dashboards.
+- [Holistic AI](https://www.holisticai.com/) - AI governance platform: automated bias audits, risk assessments and compliance documentation for AI systems and EU AI Act readiness.
+- [AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) - Library to build and auto-optimize LLM applications: retriever, generator and agent components with training-style prompt optimization.
+- [Vald](https://github.com/vdaas/vald) - Highly scalable distributed vector search engine on Kubernetes: automatic indexing, multiple replicas and billion-scale approximate nearest neighbor search.
+- [Vespa](https://vespa.ai/) - Search and AI platform that combines vector search, lexical search and ranking in one engine, with real-time updates at scale.
+- [Nomic](https://www.nomic.ai/) - Open embedding models and Atlas, a platform to explore, label and cluster large text and image datasets with embeddings.
+- [fastText](https://github.com/facebookresearch/fastText) - Library for efficient text classification and word embeddings from Meta: trains on huge corpora in minutes, supports 150+ languages.
+- [spaCy](https://spacy.io/) - Industrial-strength NLP library for Python: fast tokenization, NER, POS tagging, dependency parsing and pipelines for 70+ languages.
+- [Vector Flow](https://github.com/currentslab/vectorflow) - Open-source vector database and search engine for embeddings: simple API, disk-based indexes and support for large-scale semantic search.
+- [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) - Classic Python library for parsing HTML and XML: navigates, searches and extracts data from markup, forgiving of broken pages.
+- [Diffbot](https://www.diffbot.com/) - Knowledge-graph and extraction API: turns web pages into structured article, product, person and company data at scale.
+- [Amazon Textract](https://aws.amazon.com/textract/) - AWS OCR service that extracts text, forms and tables from scanned documents and PDFs, with queries and signature detection.
+- [Apache Tika](https://tika.apache.org/) - Content detection and extraction toolkit: pulls text and metadata out of 1000+ file formats such as PDF, Office, images and archives.
 
 ## How to read an entry
 
