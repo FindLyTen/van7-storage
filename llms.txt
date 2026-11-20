@@ -1,22 +1,22 @@
 # VAN7 Storage
 
-Public catalog of 2568 tools across 122 categories for AI agents and automation.
+Public catalog of 2579 tools across 122 categories for AI agents and automation.
 No login or API key required — fetch any file directly.
 
 ## Links
 - Catalog index: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/INDEX.json
 - Full catalog: https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 
-- AI & Agents (755 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
+- AI & Agents (762 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
 - Automation (133 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
 - Business (267 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
 - Communications (80 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json
 - Design (132 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json
-- Development (204 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
+- Development (207 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
 - Devices (73 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/devices.json
 - Games (52 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/games.json
 - Hacking (194 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json
-- Infrastructure (218 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/infra.json
+- Infrastructure (219 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/infra.json
 - Knowledge (108 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/edu.json
 - Life (35 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/life.json
 - Media (83 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/media.json

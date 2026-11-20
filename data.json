@@ -18953,6 +18953,83 @@
    "id": "it_179518281496117",
    "name": "Apache Tika",
    "url": "https://tika.apache.org/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Build and share machine learning apps in Python: turn a function into a web UI with inputs, outputs and sharing links; the standard for model demos.",
+   "id": "it_17951847802821",
+   "name": "Gradio",
+   "url": "https://github.com/gradio-app/gradio"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Parameter-efficient fine-tuning library: LoRA, QLoRA, adapters and prompt tuning that train large models on small GPUs while keeping quality.",
+   "id": "it_17951847802822",
+   "name": "PEFT",
+   "url": "https://github.com/huggingface/peft"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Launch, train and run PyTorch models on any device or distributed setup: mixed precision including fp8, FSDP and DeepSpeed with minimal code changes.",
+   "id": "it_17951847802823",
+   "name": "Accelerate",
+   "url": "https://github.com/huggingface/accelerate"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Library and hub of ready-to-use datasets for AI models, with fast memory-mapped loading, streaming and efficient data manipulation tools.",
+   "id": "it_17951847802824",
+   "name": "HF Datasets",
+   "url": "https://github.com/huggingface/datasets"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Fast state-of-the-art tokenizers for research and production: BPE, WordPiece and Unigram implementations in Rust with Python bindings.",
+   "id": "it_17951847802825",
+   "name": "Tokenizers",
+   "url": "https://github.com/huggingface/tokenizers"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "End-to-end learning for real-world robotics: datasets, pretrained policies, simulation environments and hardware integrations to make robot AI accessible.",
+   "id": "it_17951847802826",
+   "name": "LeRobot",
+   "url": "https://github.com/huggingface/lerobot"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Minimalist ML framework for Rust: run models like LLMs, Whisper and image pipelines natively with GPU support and no Python runtime.",
+   "id": "it_17951847802827",
+   "name": "Candle",
+   "url": "https://github.com/huggingface/candle"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "All-in-one toolkit for evaluating LLMs across multiple backends with reproducible benchmark suites and custom task definitions.",
+   "id": "it_17951847802828",
+   "name": "Lighteval",
+   "url": "https://github.com/huggingface/lighteval"
+  },
+  {
+   "cat": "ai_cli",
+   "desc": "Official CLI and Python client for the Hugging Face Hub: download and upload models and datasets, manage repos, spaces and cache from the terminal.",
+   "id": "it_17951847802829",
+   "name": "hf CLI",
+   "url": "https://github.com/huggingface/huggingface_hub"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "One API for inference across many providers on the Hugging Face Hub: route requests to the cheapest or fastest backend with a single token.",
+   "id": "it_179518478028210",
+   "name": "HF Inference Providers",
+   "url": "https://huggingface.co/docs/inference-providers"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "Run scripts and batch jobs on Hugging Face infrastructure with managed GPUs: schedule training, evaluation or data jobs without own servers.",
+   "id": "it_179518478028211",
+   "name": "HF Jobs",
+   "url": "https://huggingface.co/docs/huggingface_hub/guides/jobs"
   }
  ]
 }

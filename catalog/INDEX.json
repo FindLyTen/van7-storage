@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2568,
+ "items_total": 2579,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 755,
+   "count": 762,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 166
+     "count": 167
     },
     {
      "id": "ai_image",
@@ -43,7 +43,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 149
+     "count": 150
     },
     {
      "id": "ai_avatar",
@@ -53,7 +53,7 @@
     {
      "id": "ai_cli",
      "name": "CLI Tools",
-     "count": 33
+     "count": 34
     },
     {
      "id": "ai_lists",
@@ -63,7 +63,7 @@
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 48
+     "count": 52
     },
     {
      "id": "ai_router",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 204,
+   "count": 207,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,7 +293,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 80
+     "count": 83
     },
     {
      "id": "dev_edit",
@@ -427,12 +427,12 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 218,
+   "count": 219,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 62
+     "count": 63
     },
     {
      "id": "infra_db",

@@ -4,20 +4,20 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 755**
+**Items in this section: 762**
 
 ## Contents
 - [Agent Memory](#agent-memory) (52)
-- [AI Agents](#ai-agents) (166)
+- [AI Agents](#ai-agents) (167)
 - [AI Images](#ai-images) (29)
 - [AI Search](#ai-search) (22)
 - [AI Security](#ai-security) (18)
 - [AI Video](#ai-video) (43)
-- [API & MCP](#api--mcp) (149)
+- [API & MCP](#api--mcp) (150)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
-- [CLI Tools](#cli-tools) (33)
+- [CLI Tools](#cli-tools) (34)
 - [Collections](#collections) (39)
-- [Local Models](#local-models) (48)
+- [Local Models](#local-models) (52)
 - [Routers & Gateways](#routers--gateways) (24)
 - [Skills](#skills) (99)
 - [Voice & Transcription](#voice--transcription) (22)
@@ -161,6 +161,7 @@
 - [LangGraph](https://github.com/langchain-ai/langgraph) - LangChain low-level orchestration framework for building resilient stateful AI agents: graphs, checkpoints, human-in-the-loop, durable execution; Python and JavaScript; MIT.
 - [LangSmith](https://www.langchain.com/langsmith/observability) - LangChain's platform for tracing, evaluating, and monitoring LLM and agent applications.
 - [LangWatch](https://github.com/langwatch/langwatch) - AI production platform: trace, test, route and govern company LLM calls and coding agents (npx langwatch claude/codex); self-host on Node.js 24 or cloud; TypeScript; Apache-2.0 core + enterprise.
+- [Lighteval](https://github.com/huggingface/lighteval) - All-in-one toolkit for evaluating LLMs across multiple backends with reproducible benchmark suites and custom task definitions.
 - [Local Operator](https://github.com/damianvtran/local-operator) - Open-source AI agent hub for your own machine: build organizations of collaborating agents that message each other, run around the clock and share existing AI subscriptions; MIT.
 - [Looper](https://github.com/nexu-io/looper) - Autonomous AI dev team for GitHub and Forgejo repos: planner, reviewer, fixer and worker loops that plan, review, fix and ship pull requests.
 - [Lovable](https://lovable.dev/) - AI full-stack app builder: prompt to React web apps with GitHub sync and database; free tier plus paid plans.
@@ -428,6 +429,7 @@
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - Official Grafana MCP server: search dashboards, query Prometheus/Loki and read incidents from an agent.
 - [Grep by Vercel](https://mcp.grep.app) - Regex search across 1M+ public GitHub repos via MCP remote server: instant real-world code examples for any library or pattern; free, no key; Vercel-maintained.
 - [Headroom](https://github.com/chopratejas/headroom) - tool that "compresses" information before sending it to an AI model
+- [HF Inference Providers](https://huggingface.co/docs/inference-providers) - One API for inference across many providers on the Hugging Face Hub: route requests to the cheapest or fastest backend with a single token.
 - [Higgsfield API Platform](https://open.higgsfield.ai/explore) - Official Higgsfield developer platform: browse image and video models, view pricing, and create API keys for generation.
 - [Higgsfield MCP](https://higgsfield.ai/mcp) - Official Higgsfield MCP server for image and video generation from Claude, OpenClaw, and other MCP clients; no API key required.
 - [Honeycomb MCP](https://docs.honeycomb.io/integrations/mcp/concepts) - Official Honeycomb MCP server letting assistants query traces, SLOs and datasets in Honeycomb.
@@ -557,6 +559,7 @@
 - [free-pi](https://freepi.ai/) - Free AI coding agent CLI for the terminal: Pi harness, daily free allowance funded by terminal ads, several hosted models; npx free-pi-cli; TypeScript; MIT.
 - [gogcli](https://github.com/openclaw/gogcli) - Google Workspace in your terminal: manage Gmail, Drive, Calendar, Contacts and Sheets from the CLI, built for humans and AI agents; Go; MIT.
 - [herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) - Code-review pane for the herdr agent terminal: read the agent's diff next to the chat, comment on lines and send comments back to the agent; unified and split views; Rust; MIT.
+- [hf CLI](https://github.com/huggingface/huggingface_hub) - Official CLI and Python client for the Hugging Face Hub: download and upload models and datasets, manage repos, spaces and cache from the terminal.
 - [Himalaya](https://github.com/pimalaya/himalaya) - CLI to manage emails: read, write, send, search and organize mail over IMAP and SMTP, scriptable output for humans and agents; Rust; Apache-2.0.
 - [Medulla](https://github.com/tinyhumansai/medulla) - Terminal to run many coding agents at once - Claude Code, Codex, OpenCode, plain shells - each in a live rail, on your laptop or any SSH machine; prebuilt binaries + install script; Rust; GPL-3.0.
 - [MobileCode](https://github.com/hsandhu/mobilecode) - AI coding agent for mobile apps: opencode fork that detects iOS/Android/React Native/Expo projects, runs simulator/emulator preview streams in-app, agent-driven device_run builds; TypeScript; MIT.
@@ -615,10 +618,12 @@
 ↑ [back to top](#)
 
 ## Local Models
+- [Accelerate](https://github.com/huggingface/accelerate) - Launch, train and run PyTorch models on any device or distributed setup: mixed precision including fp8, FSDP and DeepSpeed with minimal code changes.
 - [AirLLM](https://github.com/0xSojalSec/airllm) - library that lets you run huge language models (even the 405-billion Llama 3.1) on weak graphics cards down to 8 GB of video memory, without loss of accuracy through quantization/distillation
 - [Amazon Nova](https://aws.amazon.com/nova/) - AWS family of foundation models and services for generative AI across text, image, and video.
 - [Bonsai 27B](https://huggingface.co/collections/prism-ml/bonsai-27b) - Bonsai 27B is a heavily compressed (down to 1-2 bit) language model with 27 billion parameters that can run locally, including right in the browser.
 - [Can I Run AI](https://www.canirun.ai/) - site that detects your computer's hardware and tells you which AI models you can run locally
+- [Candle](https://github.com/huggingface/candle) - Minimalist ML framework for Rust: run models like LLMs, Whisper and image pipelines natively with GPU support and no Python runtime.
 - [CC haha](https://github.com/NanmiCoder/cc-haha) - local AI with Claude's logic
 - [Claude](https://claude.ai/) - Anthropic's Claude assistant for chat, writing, coding, analysis, and agentic tasks, with free tier.
 - [Claude Opus 4.6 Qwen](https://huggingface.co/DavidAU/Qwen3.5-21B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking) - local Claude
@@ -636,6 +641,7 @@
 - [imajev-4b](https://huggingface.co/mohit67890/imajev-4b) - Small open model (4B, Apache-2.0) for business decisions from photos: checks photos against records, compares two photos, gives probabilities and an honest “don't know”. Local, MLX/PyTorch.
 - [Kimi K3](https://github.com/MoonshotAI/Kimi-K3) - New-generation open LLM from Moonshot
 - [Kimi K3 in C](https://github.com/FareedKhan-dev/kimi-k3-in-c) - Implementation of the Kimi K3 LLM in pure C: weight parser, inference, tokenizer — learn how LLMs work inside without frameworks.
+- [LeRobot](https://github.com/huggingface/lerobot) - End-to-end learning for real-world robotics: datasets, pretrained policies, simulation environments and hardware integrations to make robot AI accessible.
 - [Llama 4](https://dev.meta.ai/llama/models/llama-4) - Meta's official Llama 4 page: natively multimodal models for text and image understanding, with download and deployment links.
 - [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) - Unified tool to fine-tune and serve many open LLMs and VLMs from a web UI or CLI.
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) - C/C++ inference engine for GGUF models that runs LLMs locally on CPU, GPU and Apple silicon.
@@ -651,6 +657,7 @@
 - [Ollama](https://ollama.com/) - Model runner for local and cloud LLMs: 257 models (21 cloud) with tools, thinking, vision, embedding support; ollama pull and run, local REST API, one binary; Go; MIT.
 - [Open WebUI](https://openwebui.com) - Self-hosted web interface for local and remote LLMs with RAG, tools and multi-user support.
 - [OpenAI Models](https://developers.openai.com/api/docs/models) - Official catalog of OpenAI models with capabilities, context limits, pricing, and API usage guidance.
+- [PEFT](https://github.com/huggingface/peft) - Parameter-efficient fine-tuning library: LoRA, QLoRA, adapters and prompt tuning that train large models on small GPUs while keeping quality.
 - [Phi](https://azure.microsoft.com/en-us/products/phi/) - Microsoft's Phi family of small language models for efficient generative AI, available in Azure AI Foundry.
 - [Project Maya](https://github.com/mw00/project-maya) - Runs 321B GLM-5.3-Flash MoE locally on 1-2 NVIDIA GPUs (Linux); tiered expert caching across GPU/RAM/NVMe. OpenAI/Anthropic-compatible API server + browser dashboard. Needs ~32GB RAM, 100GB NVMe. MIT.
 - [Qwen](https://chat.qwen.ai/) - Chat with top Qwen models from Alibaba
