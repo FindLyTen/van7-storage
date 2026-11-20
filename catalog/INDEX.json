@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2796,
+ "items_total": 2860,
  "categories_total": 122,
  "sections": [
   {
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 145,
+   "count": 148,
    "subsections": [
     {
      "id": "auto_acc",
@@ -109,7 +109,7 @@
     {
      "id": "auto_parse",
      "name": "Scraping",
-     "count": 30
+     "count": 33
     },
     {
      "id": "auto_selfhost",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 272,
+   "count": 279,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,7 +140,7 @@
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 17
+     "count": 24
     },
     {
      "id": "biz_jobs",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 216,
+   "count": 219,
    "subsections": [
     {
      "id": "dev_api",
@@ -298,7 +298,7 @@
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 67
+     "count": 70
     },
     {
      "id": "dev_pkg",
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 318,
+   "count": 335,
    "subsections": [
     {
      "id": "hack_brute",
@@ -401,12 +401,12 @@
     {
      "id": "hack_def",
      "name": "Defense",
-     "count": 120
+     "count": 124
     },
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 142
+     "count": 143
     },
     {
      "id": "hack_phish",
@@ -416,7 +416,7 @@
     {
      "id": "hack_tools",
      "name": "Tools",
-     "count": 20
+     "count": 32
     }
    ],
    "json": "catalog/hack.json",
@@ -535,7 +535,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 89,
+   "count": 93,
    "subsections": [
     {
      "id": "media_comp",
@@ -545,7 +545,7 @@
     {
      "id": "media_img",
      "name": "Images",
-     "count": 14
+     "count": 17
     },
     {
      "id": "media_ocr",
@@ -555,7 +555,7 @@
     {
      "id": "media_down",
      "name": "Torrents & Downloads",
-     "count": 10
+     "count": 11
     },
     {
      "id": "media_video",
@@ -571,7 +571,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 98,
+   "count": 99,
    "subsections": [
     {
      "id": "net_hw",
@@ -586,7 +586,7 @@
     {
      "id": "net_traffic",
      "name": "Traffic & Firewall",
-     "count": 58
+     "count": 59
     },
     {
      "id": "net_wifi",
@@ -602,47 +602,47 @@
    "id": "osint",
    "name": "OSINT",
    "emoji": "🕵️",
-   "count": 121,
+   "count": 150,
    "subsections": [
     {
      "id": "osint_mail",
      "name": "By Email",
-     "count": 10
+     "count": 11
     },
     {
      "id": "osint_phone",
      "name": "By Phone Number",
-     "count": 5
+     "count": 9
     },
     {
      "id": "osint_photo",
      "name": "By Photo",
-     "count": 11
+     "count": 12
     },
     {
      "id": "osint_nick",
      "name": "By Username",
-     "count": 7
+     "count": 8
     },
     {
      "id": "osint_video",
      "name": "By Video",
-     "count": 6
+     "count": 9
     },
     {
      "id": "osint_lists",
      "name": "Collections",
-     "count": 8
+     "count": 9
     },
     {
      "id": "osint_fw",
      "name": "Frameworks",
-     "count": 23
+     "count": 24
     },
     {
      "id": "osint_geo",
      "name": "GEOINT",
-     "count": 7
+     "count": 8
     },
     {
      "id": "osint_ig",
@@ -652,7 +652,7 @@
     {
      "id": "osint_leak",
      "name": "Leaks",
-     "count": 10
+     "count": 11
     },
     {
      "id": "osint_tg",
@@ -662,7 +662,7 @@
     {
      "id": "osint_web",
      "name": "Website Analysis",
-     "count": 22
+     "count": 37
     }
    ],
    "json": "catalog/osint.json",

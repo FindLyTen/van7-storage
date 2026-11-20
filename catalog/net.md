@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 98**
+**Items in this section: 99**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (12)
 - [Remote Access](#remote-access) (12)
-- [Traffic & Firewall](#traffic--firewall) (58)
+- [Traffic & Firewall](#traffic--firewall) (59)
 - [Wi-Fi](#wi-fi) (15)
 - [Other](#other) (1)
 
@@ -101,6 +101,7 @@
 - [Windscribe](https://windscribe.com) - VPN and tracker blocker with a generous free tier and configurable privacy controls.
 - [WireGuard](https://www.wireguard.com/) - Modern fast VPN with small codebase and cryptokey routing; in-kernel since Linux 5.6; free, GPL/MIT mix.
 - [Wireshark](https://github.com/wireshark/wireshark) - Standard network traffic analyzer: deep dissection of hundreds of protocols, live capture, filters, follow stream. Detail view of any packet.
+- [Xplico](https://www.xplico.org) - Network forensic analysis tool that reconstructs emails, HTTP, VoIP and other protocols from captured pcap files.
 - [Yggdrasil Network](https://yggdrasil-network.github.io/) - End-to-end encrypted IPv6 overlay network: a decentralized mesh that connects devices and spans worlds without central coordination.
 ↑ [back to top](#)
 

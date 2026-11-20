@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 89**
+**Items in this section: 93**
 
 ## Contents
 - [Compression](#compression) (14)
-- [Images](#images) (14)
+- [Images](#images) (17)
 - [OCR](#ocr) (20)
-- [Torrents & Downloads](#torrents--downloads) (10)
+- [Torrents & Downloads](#torrents--downloads) (11)
 - [Video Editing](#video-editing) (31)
 
 ## Compression
@@ -33,8 +33,11 @@
 ## Images
 - [Devault ASCII](https://devault-ascii.pages.dev/ascii-generator/) - Browser ASCII art generator: converts images and videos into ASCII, braille, halftone dots, dither or brick mosaics; runs client-side, free account to export without watermark.
 - [Exif](https://github.com/AryanVBW/Exif) - Metadata extraction, editing and removal tool for images, video, audio and documents
+- [Fireshot](https://getfireshot.com) - Takes full-page screenshots and turns them into images or PDFs directly in the browser, with annotation and upload.
+- [GoFullPage](https://gofullpage.com) - Takes a screenshot of an entire scrolling webpage in one click and exports it as PNG, JPEG or PDF.
 - [ImageMagick](https://imagemagick.org/) - Open-source suite for creating, editing, converting and manipulating images in 200+ formats, usable from the command line and many languages.
 - [Krita](https://krita.org) - Open-source digital painting application for illustrators, with brush engines and 2D animation support.
+- [Nimbus Screenshot](https://thefusebase.com/screenshot) - Screenshot and screen recording extension for browsers: capture full pages, selected areas and video, then annotate.
 - [OpenCV](https://github.com/opencv/opencv) - Open-source computer vision and image processing library with C++ core, deep learning modules, and bindings.
 - [Openverse](https://openverse.org) - Search engine for openly licensed images and audio from many sources, with licence filters.
 - [Pexels](https://www.pexels.com) - Free stock photos and videos under a permissive licence, with search and collections.
@@ -78,6 +81,7 @@
 - [JDownloader](https://jdownloader.org) - Open-source download manager for file hosting sites that handles captchas, multiple parts and archives.
 - [ReClip](https://github.com/averygan/reclip) - Self-hosted video downloader with a clean web UI: yt-dlp under the hood → 1000+ sites, MP4/MP3, bulk download, quality selection. Flask, ~150 lines.
 - [torlink](https://github.com/baairon/torlink) - program for searching and downloading torrents right from the terminal (command line), with no setup at all.
+- [Video DownloadHelper](https://downloadhelper.net) - Browser extension that downloads video and audio from thousands of sites, with format conversion and batch capture.
 - [yoinks](https://github.com/pablostanley/yoinks) - Terminal TUI video downloader from Pablo Stanley: yt-dlp under the hood → 1800+ sites, resolution choice or MP3, no ads or popups. npm i -g yoinks.
 - [Youtube DL WPF](https://github.com/database64128/youtube-dl-wpf) - a desktop app for downloading video and audio from YouTube and thousands of other sites (a wrapper over yt-dlp)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - Command-line audio/video downloader; feature-rich, GitHub repo.

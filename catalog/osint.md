@@ -4,26 +4,27 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 121**
+**Items in this section: 150**
 
 ## Contents
-- [By Email](#by-email) (10)
-- [By Phone Number](#by-phone-number) (5)
-- [By Photo](#by-photo) (11)
-- [By Username](#by-username) (7)
-- [By Video](#by-video) (6)
-- [Collections](#collections) (8)
-- [Frameworks](#frameworks) (23)
-- [GEOINT](#geoint) (7)
+- [By Email](#by-email) (11)
+- [By Phone Number](#by-phone-number) (9)
+- [By Photo](#by-photo) (12)
+- [By Username](#by-username) (8)
+- [By Video](#by-video) (9)
+- [Collections](#collections) (9)
+- [Frameworks](#frameworks) (24)
+- [GEOINT](#geoint) (8)
 - [Instagram](#instagram) (3)
-- [Leaks](#leaks) (10)
+- [Leaks](#leaks) (11)
 - [Telegram](#telegram) (4)
-- [Website Analysis](#website-analysis) (22)
+- [Website Analysis](#website-analysis) (37)
 - [Other](#other) (5)
 
 ## By Email
 - [Email Hunter](https://github.com/tifo234123/email-hunter) - OSINT email reconnaissance: finds password leaks, social profiles, domains, GitHub; gives compromise risk assessment.
 - [EmailRep](https://emailrep.io/) - Email reputation scoring API: spam, breach and social/professional presence indicators per address; free queries, paid higher rates.
+- [EPIEOS](https://epieos.com/) - Email and phone OSINT: reveals linked Google account data, reviews, calendars and breaches for an address.
 - [holehe](https://github.com/megadose/holehe) - Checks which websites and services an email address is registered on, including sites with forgotten password flows.
 - [Holehe Online](https://holehe.org/) - Hosted version of the holehe email checker: verifies on which platforms an address is registered; free, no account.
 - [Hunter.io](https://hunter.io/) - Finds and verifies professional email addresses for a domain: domain search, patterns, verifier; free tier and API.
@@ -36,16 +37,21 @@
 
 ## By Phone Number
 - [GhostTrack](https://github.com/HunxByts/GhostTrack) - Phone-number OSINT tool that looks up carrier, region, timezone and public accounts linked to a number.
+- [Intelius](https://www.intelius.com/) - People search service with background reports, phone and address history and public record lookups.
 - [PhoneDox](https://github.com/Alcatraz2033/Phone-dox) - OSINT tool that collects public information about a phone number from open sources, including linked accounts and leaks.
 - [PhoneInfoga](https://github.com/sundowndev/phoneinfoga) - Open-source Go phone OSINT: country, carrier, line type; scanners query APIs, directories, search engines (VoIP, reputation, social). Web UI, REST API, Docker. GPL-3.0. Unmaintained; no tracking.
 - [PhoneNumber-OSINT](https://github.com/spider863644/PhoneNumber-OSINT) - An OSINT tool for gathering information by phone number: carrier, region, leaks and linked accounts.
 - [Search Phone](https://github.com/HackUnderway/SearchPhone) - A simple terminal script: you enter a phone number, and through a third-party service (RapidAPI) it returns all the available information about it (carrier, region, etc.).
+- [Spokeo](https://www.spokeo.com) - People search engine that links a name, phone, email or address to public records, profiles and contact details.
+- [That's Them](https://thatsthem.com/) - Free people search by name, phone, email or address, returning public records, addresses and related profiles.
+- [TruePeopleSearch](https://www.truepeoplesearch.com/) - Free US people search by name, phone or address with relatives, past addresses and public record links.
 ↑ [back to top](#)
 
 ## By Photo
 - [Baidu Graph](https://graph.baidu.com) - Baidu image search with reverse lookup by upload, useful for finding Chinese-language sources of an image.
 - [ExifData](https://exifdata.com) - Browser-based EXIF viewer and editor: inspect, change or strip photo metadata locally without uploading the file.
 - [FotoForensics](https://fotoforensics.com) - Image forensics tool: error level analysis and metadata checks to spot edited or manipulated photos.
+- [Hive AI Detector](https://hivemoderation.com/ai-generated-content-detection) - Detects AI-generated and deepfake images, video and audio with per-frame confidence scores and explanations.
 - [Lenso.ai](https://lenso.ai) - AI reverse image search that finds places, people, duplicates and related shots across the web.
 - [Netryx Astra V2](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool) - AI image geolocation tool matching photos against street-view panorama indexes to find GPS coordinates
 - [PimEyes](https://pimeyes.com/en) - Search for a person by photo across photos from the whole internet
@@ -63,12 +69,16 @@
 - [Social Analyzer](https://github.com/qeeqbox/social-analyzer) - Profiles a person across 1000+ social networks and websites by username, with an API, CLI and web app.
 - [Tookie OSINT](https://github.com/Alfredredbird/tookie-osint) - you enter a username (nickname), and the tool checks a bunch of sites and finds all accounts with that name, an analog of the well-known Sherlock.
 - [Userrecon](https://github.com/wishihab/userrecon) - a simple script that checks the same nickname on 75+ sites at once; the repository is now abandoned (archived, no longer updated).
+- [UserSearch](https://usersearch.org/) - Searches a username across hundreds of social networks, forums and dating sites and shows where the account exists.
 - [WhatsMyName](https://whatsmyname.app/) - Username lookup across 700+ websites powered by the open WhatsMyName dataset, web UI of the community project; free, no account.
 ↑ [back to top](#)
 
 ## By Video
+- [Askify](https://askify.video) - Takes timestamped screenshots and notes from YouTube videos, saving a searchable archive of key frames.
 - [Bing Visual Search](https://www.bing.com/images/searchbyimage) - Bing's visual search: upload or point at an image to find similar pictures, products and sources.
+- [Fake News Debunker](https://www.invid-project.eu/tools-and-services/invid-verification-plugin) - Verification toolkit for journalists: reverse image search, metadata, video analysis and social account checks in one panel.
 - [Filmot](https://filmot.com) - Searches YouTube subtitles so you can find videos by the exact words spoken in them.
+- [InVID WeVerify](https://weverify.eu/verification-plugin/) - Verification plugin that analyses images and videos for manipulation, extracts keyframes and runs reverse searches.
 - [Reality Defender](https://realitydefender.ai) - Deepfake and AI-generated media detection; enterprise platform.
 - [trace My Clip](https://www.tracemyclip.com/#) - Reverse video search: upload or link a clip, trace its origin, detect deepfakes and get forensic evidence.
 - [Trace.moe](https://trace.moe) - Finds the exact anime, episode and timestamp from a screenshot using visual frame matching.
@@ -83,6 +93,7 @@
 - [OSINT Catalog](https://osint-catalog.org/) - Large catalog of OSINT tools with filters by category, type and access: search by people, dorks, ports, bots. Has a graph and legal reference.
 - [OSINT Observer](https://osint.juanmathewsrebellosantos.com/) - Large directory and interactive map of OSINT tools by category, with links, descriptions and search.
 - [OSINT Stuff Tool Collection](https://github.com/cipher387/osint_stuff_tool_collection) - Cipher387's collection of several hundred online OSINT tools with a searchable categorized database (username, email, GEOINT and more); GPL-3.0; active.
+- [osint.rocks](https://osint.rocks/) - Collection of OSINT lookup tools in one page: email, phone, username, domain and image queries.
 - [The OSINT Rack](https://osintrack.com/) - Curated directory of 500+ OSINT tools with categories (breach data, scraping, crypto, dark web) and filters; successor of closed osint.rocks; free.
 ↑ [back to top](#)
 
@@ -103,6 +114,7 @@
 - [OSINT Stividor](https://github.com/okpulse/osint-stividor) - Autonomous OSINT system that builds a dossier from a chain of leads
 - [Osiris](https://github.com/simplifaisoul/osiris) - Open-source intelligence dashboard in the spirit of Palantir: real-time maps and feeds for global monitoring and investigations.
 - [Photon](https://github.com/s0md3v/Photon) - Very fast OSINT crawler that extracts URLs, emails, keys, PDFs, social accounts and endpoints from a target website.
+- [Pipl](https://pipl.com) - Identity resolution service that turns fragmented data into profiles for fraud prevention and investigations.
 - [Seeker](https://github.com/thewhiteh4t/seeker) - Precise geolocation of a target via a specially generated link
 - [ShadowBroker](https://github.com/BigBodyCobain/Shadowbroker) - OSINT framework for full profiling of a person from open sources
 - [Spider Foot](https://github.com/smicallef/spiderfoot) - Automated OSINT platform: hundreds of modules gather threat intelligence and map your external attack surface.
@@ -115,6 +127,7 @@
 ## GEOINT
 - [Creepy](https://github.com/ilektrojohn/creepy) - Geolocation OSINT tool that aggregates location data from social networks and photo metadata to map a person.
 - [GeoIntel](https://github.com/atiilla/GeoIntel) - Photo geolocation via Gemini: you throw in a shot — the AI determines the place it was taken with coordinates and a confidence level. CLI + web front end.
+- [GeoSpy](https://geospy.ai) - AI photo geolocation that estimates where an image was taken, used by investigators and analysts to place pictures.
 - [geowifi](https://github.com/GONZOsint/geowifi) - OSINT tool that finds the physical location of a wifi router by its MAC address (BSSID) or network name (SSID), querying several public geolocation databases at once
 - [Raven (GeoSpy)](https://www.404media.co/ai-company-lets-cops-pinpoint-specific-houses-based-on-a-single-interior-photo/) - 404 Media (2026-10-12) on Graylark's Raven: AI identifies home from photo via Zillow/Airbnb data, now interior analysis. LAPD/Miami-Dade Sheriff reportedly bought access. Paywalled.
 - [Sentinel Axonia](https://sentinel.axonia.us/) - Live 3D globe of open-source geopolitical intelligence: conflict zones, military aviation, naval traffic and social signals.
@@ -130,6 +143,7 @@
 
 ## Leaks
 - [Aleph](https://aleph.occrp.org) - OCCRP investigative data platform; public records and documents search, web.
+- [BreachDirectory](https://breachdirectory.org/) - Checks whether an email, username or phone appears in known data breaches and shows which leaked fields are exposed.
 - [DeHashed](https://dehashed.com/) - Search engine over huge collections of leaks: email, nickname, phone, IP — shows what has been exposed in leaked databases.
 - [GitGraber](https://github.com/hisxo/gitgraber) - Real-time GitHub monitoring for leaks: credit cards, tokens, API keys — catches secrets in the live data stream.
 - [HaveIBeenPwned](https://haveibeenpwned.com/) - Data breach search service: check whether an email or domain appears in known leaks and subscribe to future notifications.
@@ -153,22 +167,37 @@
 - [BuiltWith](https://builtwith.com/) - Identifies web technologies of a website: CMS, hosting, CDN, analytics, frameworks; free lookups, paid account and API.
 - [Censys](https://search.censys.io/) - Search engine for internet hosts and certificates: deep scanning, API, attack surface analysis.
 - [Company Researcher](https://github.com/exa-labs/company-researcher) - Company research tool: takes a company URL and returns website, LinkedIn, funding, news and competitor data via Exa search API; Next.js/TypeScript; MIT.
+- [Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete) - Browser extension that deletes cookies and site data as soon as a tab closes, keeping sessions isolated for research.
+- [Distill](https://distill.io) - Monitors webpages and web APIs for changes, sending alerts and diffs to email, push or Slack, with a recorder.
 - [DNSDumpster](https://dnsdumpster.com/) - Free passive recon tool from HackerTarget that maps a domain's internet-visible hosts through its DNS records, showing the attack surface for pentesters, bug bounty hunters and defenders. Membership and API available.
 - [FOCA](https://github.com/ElevenPaths/FOCA) - Windows tool to extract metadata and hidden info from public documents (PDF/Office); C#, GitHub; last updated Dec 2022.
 - [FOFA](https://en.fofa.info/) - Cyberspace search engine (the Chinese Shodan): searches for devices, services and DBs across the whole internet by fingerprints.
+- [Forensic OSINT](https://www.forensicosint.com) - Web capture extension for investigators that preserves pages with metadata and hashes for later evidence use.
+- [Hunchly](https://hunch.ly) - Investigation tool that automatically captures and indexes every page you visit, keeping a defensible record of research.
 - [ICANN Lookup](https://lookup.icann.org/) - Official ICANN registration data lookup: WHOIS record, registrar and nameserver data for domains; free, no account.
 - [Metadata2Go](https://www.metadata2go.com/) - Online metadata extractor for photo, video, audio and documents: EXIF, IPTC and embedded fields via browser upload; free, no account.
+- [Mitaka](https://github.com/ninoseki/mitaka) - Browser extension for OSINT search that looks up IPs, domains, hashes and URLs across dozens of services at once.
+- [Pulsedive](https://pulsedive.com) - Threat intelligence platform for looking up IPs, domains, URLs and hashes with risk scores and linked indicators.
+- [Recorded Future](https://www.recordedfuture.com) - Commercial threat intelligence platform correlating open, technical and dark web sources into real-time risk signals.
 - [Save Page WE](https://github.com/lrq3000/save-page-we-browser-extension) - Browser extension saving a full local copy of a web page with resources, scripts and links to one HTML file; Chrome/Firefox; maintained mirror, upstream last updated 2023.
 - [ScamSearch](https://scamsearch.io/) - Global scammer database: search by profile picture, email, username, phone or crypto address; report and lookup; free with premium reports.
 - [SecurityTrails](https://www.securitytrails.com/) - Domain and DNS intelligence: current and historical WHOIS, DNS records, subdomains and host search; free tier and API.
 - [Shodan](https://www.shodan.io/) - Search engine for internet-connected devices: cameras, servers, DBs, IoT — with filters by country/port/banner.
+- [SingleFile](https://github.com/gildas-lormeau/SingleFile) - Browser extension that saves a complete faithful copy of a page, including images and styles, into a single HTML file.
 - [Social Searcher](https://www.social-searcher.com/) - Instant social media search engine: posts, mentions and users by keyword across major networks; free searches, paid dashboard and API.
 - [Sputnik](https://github.com/mitchmoser/sputnik) - Open-source OSINT browser extension: searches associated social accounts, domains, emails and on-site data from the browser menu; free.
+- [ThreatPinch Lookup](https://github.com/cloudtracer/ThreatPinchLookup) - Extension that turns IPs, domains, hashes and CVEs on any page into links to threat intelligence sources.
+- [Ubikron](https://www.ubikron.com) - Records the pages you visit, connects findings on a graph and enriches them with API lookups for OSINT work.
 - [urlscan.io](https://urlscan.io) - Website scanner that records how a URL behaves, its requests, domains and reputation for phishing analysis.
 - [ViewDNS](https://viewdns.info/) - DNS toolbox: reverse IP and reverse WHOIS, DNS history, record lookups, trace and port tools on one site; free web UI with API.
 - [VirusTotal](https://www.virustotal.com) - Analyses files and URLs with dozens of antivirus engines and sandboxes, showing detections and behaviour.
+- [Visualping](https://visualping.io) - Website change monitor that watches a page region and alerts by email, SMS, Slack or API when content differs.
+- [Vortimo OSINT](https://www.vortimo.com) - Browser tool that captures visited pages, links them on a graph and enriches entities through APIs during an investigation.
+- [Vulners Scanner](https://vulners.com) - Vulnerability database search with exploits, CVEs and advisories, plus a browser extension for passive scanning.
+- [Wayback Machine](https://web.archive.org) - Extension and archive that opens the historical snapshot of any page, revealing deleted content and old versions.
 - [Web Archives](https://github.com/dessant/web-archives) - Browser extension (Chrome/Edge/Firefox/Safari) that finds archived and cached versions of the current page across 20+ archive services; free.
 - [Web Check](https://github.com/lissy93/web-check) - Full website analysis in one click: technologies, risks, infrastructure
+- [WHOIS](https://who.is) - Domain lookup service showing registration data, RDAP records, DNS, hosting and ownership history for any domain.
 - [Whoxy](https://www.whoxy.com/) - WHOIS service: domain, historical and reverse WHOIS with cheap API and free web lookups.
 - [ZoomEye](https://www.zoomeye.org/) - Shodan-like search engine for internet-facing hosts, services and devices by IP, port and fingerprint; free with account, paid API.
 ↑ [back to top](#)
