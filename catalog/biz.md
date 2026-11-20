@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 260**
+**Items in this section: 267**
 
 ## Contents
 - [CRM](#crm) (13)
-- [Crypto & Wallets](#crypto--wallets) (10)
+- [Crypto & Wallets](#crypto--wallets) (17)
 - [Jobs](#jobs) (19)
 - [Marketing & SEO](#marketing--seo) (64)
 - [Payments](#payments) (19)
@@ -36,12 +36,19 @@
 ↑ [back to top](#)
 
 ## Crypto & Wallets
+- [1inch](https://1inch.com/) - DeFi swap aggregator that routes trades across 18+ chains to find the best rates, with wallet, limit orders and API access.
 - [Alchemy](https://www.alchemy.com) - Blockchain developer platform: RPC nodes, enhanced APIs, webhooks and smart contract tooling.
+- [Bisq](https://bisq.network/) - Decentralized bitcoin exchange: open-source desktop app to buy and sell BTC for fiat or altcoins peer-to-peer, no central server and no KYC.
 - [Dune](https://dune.com) - Onchain analytics platform with SQL queries, dashboards and an API over decoded blockchain data.
+- [dYdX](https://www.dydx.xyz/) - Decentralized perpetuals trading platform: order books and perpetual futures on-chain with self-custody, pro trading tools and API.
 - [Etherscan API](https://docs.etherscan.io) - Official Etherscan API for Ethereum accounts, transactions, logs, contracts and token data.
 - [Exodus](https://www.exodus.com/) - Self-custodial cryptocurrency wallet for sending, swapping and managing crypto assets
 - [Foundry](https://getfoundry.sh) - Rust toolkit for Ethereum development: compile, test, fuzz, debug and deploy with Forge and Anvil.
+- [Haveno](https://haveno.exchange/) - Decentralized peer-to-peer exchange built on Monero and Tor for private trading without KYC or a central operator.
 - [Infura](https://www.infura.io) - Hosted Ethereum and IPFS infrastructure: JSON-RPC endpoints, archive data and IPFS gateways.
+- [Jupiter](https://jup.ag/) - Solana's onchain finance hub: token swaps with best routing, perps, lending, DCA and limit orders in one interface with API.
+- [Monero](https://www.getmonero.org/) - Private untraceable cryptocurrency: ring signatures, stealth addresses and confidential amounts make payments and balances unlinkable by default.
+- [PancakeSwap](https://pancake.xyz/) - All-in-one multichain DEX: swap, earn yield, provide liquidity and trade perps across several chains from one interface.
 - [QuickNode](https://www.quicknode.com) - Blockchain infrastructure with multi-chain RPC endpoints, streams and marketplace add-ons.
 - [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) - Connect AI agents to Solana protocols, runs locally.
 - [Tenderly](https://docs.tenderly.co) - Ethereum developer platform for simulation, debugging, gas profiling and transaction monitoring.

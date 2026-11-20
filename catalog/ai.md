@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 741**
+**Items in this section: 742**
 
 ## Contents
 - [Agent Memory](#agent-memory) (46)
@@ -19,7 +19,7 @@
 - [Collections](#collections) (39)
 - [Local Models](#local-models) (48)
 - [Routers & Gateways](#routers--gateways) (24)
-- [Skills](#skills) (98)
+- [Skills](#skills) (99)
 - [Voice & Transcription](#voice--transcription) (22)
 - [Other](#other) (1)
 
@@ -734,6 +734,7 @@
 - [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) - Claude Code and Codex skills for LinkedIn: write posts, comments and replies, audit drafts and plan content; every draft awaits approval before publishing.
 - [Mantis](https://github.com/google/mantis) - Google ADK toolkit for AI agents to find, reproduce and patch vulnerabilities: threat modelling, review, patching, reporting, GitHub Action, knowledge base; Python skills; Apache-2.0.
 - [Membrane Dev](https://github.com/membranedev/application-skills) - Application skills for coding agents from Membrane
+- [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src) - Source of Google Chrome's guidance pack that keeps coding agents up to date with current web platform best practices and APIs.
 - [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) - Principles-first motion design skill for agents: timing, easing, choreography, emotion mapped to code across CSS, Framer Motion, GSAP, Lottie, Spring; install with npx skills add; MIT.
 - [Motion Graphics Skill Pack](https://github.com/charlie947/motion-graphics-skills) - 15 skills that make launch-grade motion graphics every frame as code with Claude Code or Codex: trailers, titles, loops, product films; MIT.
 - [Motion Skills](https://github.com/iart-ai/motion-skills) - Open-source suite of 55 motion-graphics skills in 18 packs (kinetic type, data charts, explainers, TikTok, 3D/WebGL, lower thirds); deliver-and-verify loops; MIT.

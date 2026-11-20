@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 203**
+**Items in this section: 204**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (79)
+- [Developer Tools](#developer-tools) (80)
 - [Editors](#editors) (66)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
@@ -114,6 +114,7 @@
 - [Renovate](https://docs.renovatebot.com) - Automated dependency update bot that opens pull requests across many package managers.
 - [Repomix](https://github.com/yamadashy/repomix) - Packs an entire repository into a single AI-friendly file for feeding codebases to LLMs and AI tools.
 - [Ruff](https://docs.astral.sh/ruff/) - Python linter and formatter written in Rust, with autofix and a large rule set.
+- [rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite an app in Rust one piece at a time, checking each step against the original's recorded behavior; works for CLIs, HTTP servers and libraries in TS, Python, C, Go.
 - [Sauce Labs](https://saucelabs.com) - Cloud platform for cross-browser and mobile app testing with CI integrations.
 - [shadcn/ui](https://ui.shadcn.com) - Reusable React components built with Tailwind CSS.
 - [Sourcegraph](https://sourcegraph.com) - Code search and navigation across repositories, with an API for agents and editors.

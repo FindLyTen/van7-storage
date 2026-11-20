@@ -169,6 +169,7 @@
 {"id":"it_1794671930221496758","name":"Renovate","url":"https://docs.renovatebot.com","desc":"Automated dependency update bot that opens pull requests across many package managers.","cat":"dev_tools"},
 {"id":"it_1793401277210049","name":"Repomix","url":"https://github.com/yamadashy/repomix","desc":"Packs an entire repository into a single AI-friendly file for feeding codebases to LLMs and AI tools.","cat":"dev_tools"},
 {"id":"it_1794671930221496759","name":"Ruff","url":"https://docs.astral.sh/ruff/","desc":"Python linter and formatter written in Rust, with autofix and a large rule set.","cat":"dev_tools"},
+{"id":"it_17951827471072","name":"rust-anything","url":"https://github.com/erkamyaman/rust-anything","desc":"Rewrite an app in Rust one piece at a time, checking each step against the original's recorded behavior; works for CLIs, HTTP servers and libraries in TS, Python, C, Go.","cat":"dev_tools"},
 {"id":"it_1794671930221496760","name":"Sauce Labs","url":"https://saucelabs.com","desc":"Cloud platform for cross-browser and mobile app testing with CI integrations.","cat":"dev_tools"},
 {"id":"it_1793732750646892506","name":"shadcn/ui","url":"https://ui.shadcn.com","desc":"Reusable React components built with Tailwind CSS.","cat":"dev_tools"},
 {"id":"it_1794671930221496761","name":"Sourcegraph","url":"https://sourcegraph.com","desc":"Code search and navigation across repositories, with an API for agents and editors.","cat":"dev_tools"},

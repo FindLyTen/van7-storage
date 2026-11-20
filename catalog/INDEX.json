@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2531,
+ "items_total": 2551,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 741,
+   "count": 742,
    "subsections": [
     {
      "id": "ai_memory",
@@ -73,7 +73,7 @@
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 98
+     "count": 99
     },
     {
      "id": "ai_voice",
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 128,
+   "count": 131,
    "subsections": [
     {
      "id": "auto_acc",
@@ -99,7 +99,7 @@
     {
      "id": "auto_browser",
      "name": "Browser",
-     "count": 28
+     "count": 30
     },
     {
      "id": "auto_pc",
@@ -114,7 +114,7 @@
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 52
+     "count": 53
     },
     {
      "id": "auto_home",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 260,
+   "count": 267,
    "subsections": [
     {
      "id": "biz_crm",
@@ -140,7 +140,7 @@
     {
      "id": "biz_crypto",
      "name": "Crypto & Wallets",
-     "count": 10
+     "count": 17
     },
     {
      "id": "biz_jobs",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 203,
+   "count": 204,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,7 +293,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 79
+     "count": 80
     },
     {
      "id": "dev_edit",
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 193,
+   "count": 194,
    "subsections": [
     {
      "id": "hack_brute",
@@ -416,7 +416,7 @@
     {
      "id": "hack_tools",
      "name": "Tools",
-     "count": 9
+     "count": 10
     }
    ],
    "json": "catalog/hack.json",
@@ -468,7 +468,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 106,
+   "count": 108,
    "subsections": [
     {
      "id": "edu_lists",
@@ -478,7 +478,7 @@
     {
      "id": "edu_courses",
      "name": "Courses",
-     "count": 38
+     "count": 40
     },
     {
      "id": "edu_arch",
@@ -571,7 +571,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 83,
+   "count": 88,
    "subsections": [
     {
      "id": "net_hw",
@@ -581,12 +581,12 @@
     {
      "id": "net_remote",
      "name": "Remote Access",
-     "count": 10
+     "count": 11
     },
     {
      "id": "net_traffic",
      "name": "Traffic & Firewall",
-     "count": 52
+     "count": 56
     },
     {
      "id": "net_wifi",
