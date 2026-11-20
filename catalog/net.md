@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 92**
+**Items in this section: 98**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (12)
 - [Remote Access](#remote-access) (12)
-- [Traffic & Firewall](#traffic--firewall) (56)
-- [Wi-Fi](#wi-fi) (11)
+- [Traffic & Firewall](#traffic--firewall) (58)
+- [Wi-Fi](#wi-fi) (15)
 - [Other](#other) (1)
 
 ## Hardware Monitoring
@@ -48,10 +48,12 @@
 - [AdBlock](https://getadblock.com/) - Popular browser extension blocking ads, pop-ups and YouTube ads; free, accepts donations.
 - [AdBlocker Ultimate](https://adblockultimate.net/) - Browser extension and desktop apps blocking all ads, trackers, malware domains, no acceptable-ads whitelist; free, open-source core.
 - [AdGuard](https://adguard.com/) - Cross-platform ad blocking: Windows/Mac apps, Android, browser extensions, DNS filtering; free core with paid tiers.
+- [arpspoof](https://github.com/alandau/arpspoof) - Simple ARP spoofer for Windows that redirects traffic through the attacker machine for local network interception.
 - [Brim](https://www.brimdata.io/) - Desktop network analysis app: query PCAP and Zeek logs with Zed language (ZNG); free, BSD-3.
 - [Cloudflare Diagnostics](https://try.cloudflare.com/) - Online network diagnostics from Cloudflare: traceroute by AS, DNS resolution, port checks, WARP status — in the browser with no installation.
 - [DNS Server](https://github.com/TechnitiumSoftware/DnsServer) - Self-hosted DNS server with ad blocking, encrypted DNS protocols, per-client rules and detailed query logging.
 - [DPI Checkers](https://github.com/hyperion-cs/dpi-checkers) - Test suite that checks whether your internet provider blocks websites, throttles traffic or inspects connections, with per-country results.
+- [Ettercap](https://github.com/Ettercap/ettercap) - Classic man-in-the-middle suite for switched LANs: ARP poisoning, packet sniffing, filtering and protocol dissection.
 - [ExpressVPN](https://www.expressvpn.com) - VPN service focused on speed and streaming with servers in more than 100 countries.
 - [firewalld](https://firewalld.org/) - Linux firewall daemon with zones and D-Bus API, frontend for nftables; default in Fedora/RHEL; free, GPL.
 - [Ghostery](https://www.ghostery.com/) - Privacy extension and browser: blocks trackers and ads, shows tracker profiles per site; free with paid tiers.
@@ -106,10 +108,14 @@
 - [Aircrack-ng](https://www.aircrack-ng.org/) - Suite to assess Wi-Fi security: capture, inject, crack WEP/WPA keys; free, GPL; for authorized auditing only.
 - [Airgeddon](https://github.com/v1s1t0r1sh3r3/airgeddon) - Multi-use bash script for auditing wireless networks: handshake capture, evil twin, WPS attacks and PMKID, all from one menu.
 - [AtEar](https://github.com/NORMA-Inc/AtEar) - A Wi-Fi auditing framework: cracking wireless networks, vulnerability analysis and pentesting. JavaScript, tuned for wireless security.
+- [bettercap-wifi](https://github.com/bettercap/caplets) - Official Bettercap caplets and proxy modules that script Wi-Fi, BLE and HTTP attacks from the interactive console.
+- [EAPHammer](https://github.com/s0lst1c3/eaphammer) - Targeted evil twin attacks against WPA2-Enterprise networks, including hostile portal pivots and certificate capture.
+- [hcxdumptool](https://github.com/ZerBea/hcxdumptool) - Captures packets from WLAN devices including PMKID and handshakes, writing pcapng files for hash extraction.
 - [hcxtools](https://github.com/ZerBea/hcxtools) - Converts Wi-Fi capture files into hash files for Hashcat or John the Ripper, handling PMKID, handshakes and beacon data.
 - [Kismet](https://www.kismetwireless.net/) - Wireless detector, sniffer and IDS: Wi-Fi, Bluetooth, rtl_433, capture and channel hopping; free, GPL; for authorized auditing.
 - [MyPublicWiFi](https://mypublicwifi.com/publicwifi/en/index.html) - program for Windows that turns an ordinary computer into a Wi-Fi router (access point)
 - [OpenWrt](https://github.com/openwrt/openwrt) - Linux firmware for routers: replaces the stock firmware with a full Linux with packages, VPN, firewall and fine network tuning.
+- [Pixiewps](https://github.com/wiire-a/pixiewps) - Offline Wi-Fi Protected Setup brute-force utility that recovers WPS PINs from captured M1-M7 exchange messages.
 - [Reaver](https://github.com/t6x/reaver-wps-fork-t6x) - WPS PIN brute-force tool for wireless audits (fork with pixie-dust); free, GPL; for authorized auditing only.
 - [Wifiphisher](https://github.com/wifiphisher/wifiphisher) - Rogue access point framework for Wi-Fi auditing: clones a target SSID and serves phishing pages that capture network credentials.
 - [WiFiSpace](https://wifispc.com/) - a map of Wi-Fi points with passwords around the world, added by users

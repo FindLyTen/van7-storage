@@ -20185,6 +20185,370 @@
    "id": "it_1795191432753080",
    "name": "Subdominator",
    "url": "https://github.com/RevoltSecurities/Subdominator"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Finds domains and subdomains related to a target domain using several passive sources, with a simple CLI for recon pipelines.",
+   "id": "it_1795191524139000",
+   "name": "Assetfinder",
+   "url": "https://github.com/tomnomnom/assetfinder"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast cross-platform subdomain enumerator that also takes screenshots, checks HTTP status and ports, and imports results from other tools.",
+   "id": "it_1795191524139001",
+   "name": "Findomain",
+   "url": "https://github.com/Findomain/Findomain"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "DNS name permutation tool that generates likely subdomain candidates from a list, widening the scope for brute-force discovery.",
+   "id": "it_1795191524139002",
+   "name": "dnsgen",
+   "url": "https://github.com/AlephNullSK/dnsgen"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast subdomain wordlist generator using a DSL of patterns, producing targeted permutations from known hostnames.",
+   "id": "it_1795191524139003",
+   "name": "alterx",
+   "url": "https://github.com/projectdiscovery/alterx"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast configurable TLS grabber for collecting certificate data, SANs and TLS versions from hosts during reconnaissance.",
+   "id": "it_1795191524139004",
+   "name": "tlsx",
+   "url": "https://github.com/projectdiscovery/tlsx"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Detects whether an IP or domain sits behind a CDN or WAF and identifies the technology, so scans target real origin hosts.",
+   "id": "it_1795191524139005",
+   "name": "cdncheck",
+   "url": "https://github.com/projectdiscovery/cdncheck"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Finds endpoints and their parameters inside JavaScript files, revealing hidden API routes of a web application.",
+   "id": "it_1795191524139006",
+   "name": "LinkFinder",
+   "url": "https://github.com/GerbenJavado/LinkFinder"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Scans JavaScript files for sensitive data such as API keys, access tokens and JWTs left in frontend code.",
+   "id": "it_1795191524139007",
+   "name": "SecretFinder",
+   "url": "https://github.com/m4ll0k/SecretFinder"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "CORS misconfiguration scanner that tests endpoints for permissive Access-Control policies and reports exploitable setups.",
+   "id": "it_1795191524139008",
+   "name": "Corsy",
+   "url": "https://github.com/s0md3v/Corsy"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Fast Go scanner for CRLF injection vulnerabilities, testing URL parameters and headers for response splitting.",
+   "id": "it_1795191524139009",
+   "name": "CRLFuzz",
+   "url": "https://github.com/dwisiswant0/crlfuzz"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Cross-platform tool that automates detection and exploitation of SQL injection flaws, an alternative to sqlmap.",
+   "id": "it_1795191524139010",
+   "name": "Ghauri",
+   "url": "https://github.com/r0oth3x49/ghauri"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Exploitation framework for embedded devices and routers, with modules for known CVEs, credential checks and payloads.",
+   "id": "it_1795191524139011",
+   "name": "RouterSploit",
+   "url": "https://github.com/threat9/routersploit"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Gathers information about an Active Directory environment and produces a detailed Excel or HTML report of its structure.",
+   "id": "it_1795191524139012",
+   "name": "ADRecon",
+   "url": "https://github.com/sense-of-security/ADRecon"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Pentester tool that crawls file shares looking for credentials, keys and sensitive files using configurable rules.",
+   "id": "it_1795191524139013",
+   "name": "Snaffler",
+   "url": "https://github.com/SnaffCon/Snaffler"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "C# host survey tool that runs safety checks on a Windows machine: users, AV, patches, shares, autoruns and browser data.",
+   "id": "it_1795191524139014",
+   "name": "Seatbelt",
+   "url": "https://github.com/GhostPack/Seatbelt"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "C# port of Mimikatz DPAPI features that decrypts Windows credential blobs, master keys, Chrome secrets and vaults.",
+   "id": "it_1795191524139015",
+   "name": "SharpDPAPI",
+   "url": "https://github.com/GhostPack/SharpDPAPI"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Universal local privilege escalation for Windows domains without LDAP signing, relaying Kerberos to create a machine account.",
+   "id": "it_1795191524139016",
+   "name": "KrbRelayUp",
+   "url": "https://github.com/Dec0ne/KrbRelayUp"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Exploits CVE-2021-42278 and CVE-2021-42287 to impersonate a domain admin from a standard domain user account.",
+   "id": "it_1795191524139017",
+   "name": "noPac",
+   "url": "https://github.com/Ridter/noPac"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Generates many types of files that force Windows to leak NTLMv2 hashes when opened or previewed, for relay and cracking.",
+   "id": "it_1795191524139018",
+   "name": "ntlm_theft",
+   "url": "https://github.com/Greenwolf/ntlm_theft"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Abuses impersonation privileges through the printer bug to escalate from service accounts to SYSTEM on Windows.",
+   "id": "it_1795191524139019",
+   "name": "PrintSpoofer",
+   "url": "https://github.com/itm4n/PrintSpoofer"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Local privilege escalation for Windows that abuses SeImpersonate to gain SYSTEM across many Windows versions.",
+   "id": "it_1795191524139020",
+   "name": "GodPotato",
+   "url": "https://github.com/BeichenDream/GodPotato"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Collection of UAC bypass techniques for Windows, with dozens of methods keyed by build number for testing defences.",
+   "id": "it_1795191524139021",
+   "name": "UACME",
+   "url": "https://github.com/hfiref0x/UACME"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "PowerShell obfuscator that rewrites scripts with many layers of encoding, token manipulation and launchers.",
+   "id": "it_1795191524139022",
+   "name": "Invoke-Obfuscation",
+   "url": "https://github.com/danielbohannon/Invoke-Obfuscation"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Generates position-independent shellcode that loads .NET assemblies, PE files and scripts in memory on Windows.",
+   "id": "it_1795191524139023",
+   "name": "Donut",
+   "url": "https://github.com/TheWover/donut"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": ".NET, PE and raw shellcode packer and loader written in Nim, used to test endpoint detection and evasion.",
+   "id": "it_1795191524139024",
+   "name": "Nimcrypt2",
+   "url": "https://github.com/icyguider/Nimcrypt2"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "High-level C2 framework that manages multiple reverse TCP and HoaxShell sessions and shares them across team members.",
+   "id": "it_1795191524139025",
+   "name": "Villain",
+   "url": "https://github.com/t3l3machus/Villain"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Windows reverse shell payload generator and handler that abuses HTTP(S) to keep a beacon-like connection without a C2.",
+   "id": "it_1795191524139026",
+   "name": "Hoaxshell",
+   "url": "https://github.com/t3l3machus/hoaxshell"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Cross-platform post-exploitation C2 server and agent in Go that tunnels command output over HTTP/2 and HTTP/3.",
+   "id": "it_1795191524139027",
+   "name": "Merlin",
+   "url": "https://github.com/Ne0nd0g/merlin"
+  },
+  {
+   "cat": "net_wifi",
+   "desc": "Targeted evil twin attacks against WPA2-Enterprise networks, including hostile portal pivots and certificate capture.",
+   "id": "it_1795191524139028",
+   "name": "EAPHammer",
+   "url": "https://github.com/s0lst1c3/eaphammer"
+  },
+  {
+   "cat": "net_wifi",
+   "desc": "Offline Wi-Fi Protected Setup brute-force utility that recovers WPS PINs from captured M1-M7 exchange messages.",
+   "id": "it_1795191524139029",
+   "name": "Pixiewps",
+   "url": "https://github.com/wiire-a/pixiewps"
+  },
+  {
+   "cat": "net_wifi",
+   "desc": "Captures packets from WLAN devices including PMKID and handshakes, writing pcapng files for hash extraction.",
+   "id": "it_1795191524139030",
+   "name": "hcxdumptool",
+   "url": "https://github.com/ZerBea/hcxdumptool"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Classic man-in-the-middle suite for switched LANs: ARP poisoning, packet sniffing, filtering and protocol dissection.",
+   "id": "it_1795191524139031",
+   "name": "Ettercap",
+   "url": "https://github.com/Ettercap/ettercap"
+  },
+  {
+   "cat": "net_wifi",
+   "desc": "Official Bettercap caplets and proxy modules that script Wi-Fi, BLE and HTTP attacks from the interactive console.",
+   "id": "it_1795191524139032",
+   "name": "bettercap-wifi",
+   "url": "https://github.com/bettercap/caplets"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Script that checks Docker daemon and container configuration against dozens of CIS security best practices.",
+   "id": "it_1795191524139033",
+   "name": "docker-bench-security",
+   "url": "https://github.com/docker/docker-bench-security"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Kubernetes penetration testing tool that runs inside a pod and attempts to escalate to cluster admin or node access.",
+   "id": "it_1795191524139034",
+   "name": "Peirates",
+   "url": "https://github.com/inguardians/peirates"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Automates situational awareness in cloud penetration tests, mapping accessible AWS, Azure and GCP resources and permissions.",
+   "id": "it_1795191524139035",
+   "name": "cloudfox",
+   "url": "https://github.com/BishopFox/cloudfox"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Brute-forces the permissions attached to a set of AWS credentials so you know what an account can actually do.",
+   "id": "it_1795191524139036",
+   "name": "enumerate-iam",
+   "url": "https://github.com/andresriancho/enumerate-iam"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Cloud security posture management scanner with hundreds of plugins detecting risky configuration in AWS, Azure, GCP and more.",
+   "id": "it_1795191524139037",
+   "name": "CloudSploit",
+   "url": "https://github.com/aquasecurity/cloudsploit"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Collection of PowerShell scripts for assessing Microsoft Azure security, including enumeration and credential extraction.",
+   "id": "it_1795191524139038",
+   "name": "MicroBurst",
+   "url": "https://github.com/NetSPI/MicroBurst"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Framework of Azure AD and Entra tools for offensive and defensive security: token handling, enumeration and roadrecon.",
+   "id": "it_1795191524139039",
+   "name": "ROADtools",
+   "url": "https://github.com/dirkjanm/ROADtools"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "PowerShell module for administering and attacking Azure AD and Office 365, including token manipulation and recon.",
+   "id": "it_1795191524139040",
+   "name": "AADInternals",
+   "url": "https://github.com/Gerenios/AADInternals"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Post-exploitation toolset for interacting with the Microsoft Graph API during Azure and Microsoft 365 assessments.",
+   "id": "it_1795191524139041",
+   "name": "GraphRunner",
+   "url": "https://github.com/dafthack/GraphRunner"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Azure JWT token manipulation toolset for refreshing, swapping and abusing tokens across Microsoft services.",
+   "id": "it_1795191524139042",
+   "name": "TokenTactics",
+   "url": "https://github.com/rvrsh3ll/TokenTactics"
+  },
+  {
+   "cat": "devices_android",
+   "desc": "Converts Android .dex files to Java .class files and back so APKs can be inspected in a Java decompiler.",
+   "id": "it_1795191524139043",
+   "name": "dex2jar",
+   "url": "https://github.com/pxb1988/dex2jar"
+  },
+  {
+   "cat": "hack_phish",
+   "desc": "Phishing campaign toolkit for authorised penetration tests: templates, landing pages, mail delivery and reporting.",
+   "id": "it_1795191524139044",
+   "name": "King-Phisher",
+   "url": "https://github.com/CrimsonForge-io/king-phisher"
+  },
+  {
+   "cat": "hack_phish",
+   "desc": "Flask-based phishing framework that clones login pages and captures credentials plus second-factor codes and cookies.",
+   "id": "it_1795191524139045",
+   "name": "CredSniper",
+   "url": "https://github.com/ustayready/CredSniper"
+  },
+  {
+   "cat": "hack_phish",
+   "desc": "Combines evilginx3 and gophish to run phishing campaigns that capture credentials and session tokens, bypassing MFA.",
+   "id": "it_1795191524139046",
+   "name": "EvilGoPhish",
+   "url": "https://github.com/fin3ss3g0d/evilgophish"
+  },
+  {
+   "cat": "hack_brute",
+   "desc": "Identifies the type of a hash from its format and length, listing likely algorithms and matching Hashcat modes.",
+   "id": "it_1795191524139047",
+   "name": "hashID",
+   "url": "https://github.com/psypanda/hashID"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Firmware security research platform combining binary analysis, taint tracing and emulation for IoT and embedded devices.",
+   "id": "it_1795191524139048",
+   "name": "Firmware Analysis Toolkit",
+   "url": "https://github.com/attify/firmware-analysis-toolkit"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Firmware security analyzer that unpacks images, detects binaries and checks for weak configurations and known vulnerabilities.",
+   "id": "it_1795191524139049",
+   "name": "EMBA",
+   "url": "https://github.com/e-m-b-a/emba"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Open-source protector and obfuscator for .NET applications, used to test how well a tool resists reverse engineering.",
+   "id": "it_1795191524139050",
+   "name": "ConfuserEx",
+   "url": "https://github.com/mkaring/ConfuserEx"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Simple ARP spoofer for Windows that redirects traffic through the attacker machine for local network interception.",
+   "id": "it_1795191524139051",
+   "name": "arpspoof",
+   "url": "https://github.com/alandau/arpspoof"
   }
  ]
 }

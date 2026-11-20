@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2744,
+ "items_total": 2796,
  "categories_total": 122,
  "sections": [
   {
@@ -324,12 +324,12 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 74,
+   "count": 75,
    "subsections": [
     {
      "id": "devices_android",
      "name": "Android",
-     "count": 47
+     "count": 48
     },
     {
      "id": "devices_emu",
@@ -386,12 +386,12 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 273,
+   "count": 318,
    "subsections": [
     {
      "id": "hack_brute",
      "name": "Brute Force",
-     "count": 10
+     "count": 11
     },
     {
      "id": "hack_ddos",
@@ -401,22 +401,22 @@
     {
      "id": "hack_def",
      "name": "Defense",
-     "count": 118
+     "count": 120
     },
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 106
+     "count": 142
     },
     {
      "id": "hack_phish",
      "name": "Phishing",
-     "count": 7
+     "count": 10
     },
     {
      "id": "hack_tools",
      "name": "Tools",
-     "count": 17
+     "count": 20
     }
    ],
    "json": "catalog/hack.json",
@@ -571,7 +571,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 92,
+   "count": 98,
    "subsections": [
     {
      "id": "net_hw",
@@ -586,12 +586,12 @@
     {
      "id": "net_traffic",
      "name": "Traffic & Firewall",
-     "count": 56
+     "count": 58
     },
     {
      "id": "net_wifi",
      "name": "Wi-Fi",
-     "count": 11
+     "count": 15
     }
    ],
    "json": "catalog/net.json",

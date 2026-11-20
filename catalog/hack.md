@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 273**
+**Items in this section: 318**
 
 ## Contents
-- [Brute Force](#brute-force) (10)
+- [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (118)
-- [Pentest](#pentest) (106)
-- [Phishing](#phishing) (7)
-- [Tools](#tools) (17)
+- [Defense](#defense) (120)
+- [Pentest](#pentest) (142)
+- [Phishing](#phishing) (10)
+- [Tools](#tools) (20)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -20,6 +20,7 @@
 - [Crunch](https://github.com/crunchsec/crunch) - Wordlist generator that produces password candidates from a character set, fixed patterns and length ranges, with on-the-fly output.
 - [CUPP](https://github.com/Mebus/cupp) - Common User Passwords Profiler that builds targeted password lists interactively from personal details about the victim.
 - [Hashcat](https://hashcat.net/hashcat/) - Advanced password recovery tool with GPU acceleration and hundreds of hash modes, the industry standard for cracking.
+- [hashID](https://github.com/psypanda/hashID) - Identifies the type of a hash from its format and length, listing likely algorithms and matching Hashcat modes.
 - [Hydra (THC)](https://github.com/vanhauser-thc/thc-hydra) - Network login brute-forcer over protocols: SSH, FTP, HTTP forms, RDP, SMB, MySQL and dozens of others. Parallel, fast, a pentest standard.
 - [John the Ripper](https://www.openwall.com/john/) - Classic hash brute-forcer: hundreds of Unix/Windows/DB/archive formats, wordlist/rules/GPU modes. Jumbo build.
 - [Kerbrute](https://github.com/ropnop/kerbrute) - Performs Kerberos pre-auth bruteforcing to enumerate valid Active Directory accounts and spray passwords without lockouts.
@@ -57,6 +58,7 @@
 - [ClamAV](https://www.clamav.net/) - Open-source antivirus engine for mail gateways and file scanning with signature database; free, GPL.
 - [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) - AI-powered GitHub Action using Claude to analyze code changes for security vulnerabilities.
 - [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) - CAPTCHA-free human verification widget: privacy-preserving bot checks that stay invisible to most visitors, with server-side validation.
+- [CloudSploit](https://github.com/aquasecurity/cloudsploit) - Cloud security posture management scanner with hundreds of plugins detecting risky configuration in AWS, Azure, GCP and more.
 - [CodeQL](https://codeql.github.com) - GitHub's semantic code analysis engine that finds security bugs with queryable databases.
 - [Coraza](https://www.coraza.io/) - Web application firewall written in Go, compatible with OWASP Coraza CoreRuleSet and Caddy; free, Apache-2.0.
 - [Cowrie](https://github.com/cowrie/cowrie) - Medium-interaction SSH and Telnet honeypot that logs brute-force attempts, commands and uploaded files from attackers.
@@ -66,6 +68,7 @@
 - [DenyHosts](https://denyhosts.sourceforge.net/) - Python tool blocking SSH brute-force IPs via /etc/hosts.deny from log parsing; free, GPL.
 - [DFTimewolf](https://github.com/log2timeline/dftimewolf) - Google framework to coordinate multi-host forensic workflows: collect, process and export evidence with Timesketch; free, Apache-2.0.
 - [dm-crypt](https://gitlab.com/cryptsetup/cryptsetup/) - Linux kernel device-mapper crypto target: transparent block or disk encryption via LUKS/cryptsetup; free, GPL.
+- [docker-bench-security](https://github.com/docker/docker-bench-security) - Script that checks Docker daemon and container configuration against dozens of CIS security best practices.
 - [Dockle](https://github.com/goodwithtech/dockle) - Container image linter: Dockerfile best practices, credentials, CIS benchmarks; free, MIT.
 - [eCryptfs](https://launchpad.net/ecryptfs) - POSIX-compliant stacked cryptographic filesystem for Linux, used for encrypted home dirs; free, GPL.
 - [EncFS](https://vgough.github.io/encfs/) - Encrypted virtual filesystem in userspace (FUSE) storing files encrypted individually; free, GPL.
@@ -155,50 +158,71 @@
 ↑ [back to top](#)
 
 ## Pentest
+- [AADInternals](https://github.com/Gerenios/AADInternals) - PowerShell module for administering and attacking Azure AD and Office 365, including token manipulation and recon.
+- [ADRecon](https://github.com/sense-of-security/ADRecon) - Gathers information about an Active Directory environment and produces a detailed Excel or HTML report of its structure.
 - [AIMap](https://github.com/BishopFox/aimap) - Bishop Fox platform for discovering and security testing exposed AI agent infrastructure such as MCP servers and Ollama instances
+- [alterx](https://github.com/projectdiscovery/alterx) - Fast subdomain wordlist generator using a DSL of patterns, producing targeted permutations from known hostnames.
 - [Amass (OWASP)](https://github.com/owasp-amass/amass) - Powerful reconnaissance of domains and subdomains: passive sources, DNS brute force, scraping, building a map of external infrastructure.
 - [Arjun](https://github.com/s0md3v/Arjun) - HTTP parameter discovery suite that finds hidden GET and POST parameters of a web application by fuzzing responses.
 - [ARTEX](https://github.com/BaaRai/ARTEX) - AI autonomous penetration testing system: multi-agent framework for authorized security testing, asset discovery and vulnerability management; AGPL-3.0.
+- [Assetfinder](https://github.com/tomnomnom/assetfinder) - Finds domains and subdomains related to a target domain using several passive sources, with a simple CLI for recon pipelines.
 - [BeEF](https://github.com/beefproject/beef) - Browser Exploitation Framework: hooks browsers and uses them as beachheads to run modules and map client-side attack surface.
 - [Bettercap](https://www.bettercap.org/) - Swiss-army network attacks and monitoring framework: MITM, spoofing, WiFi/Bluetooth recon, HTTP proxy; for authorized testing; free, GPL.
 - [BloodHound](https://github.com/specterops/bloodhound) - Graph analysis of an Active Directory domain: collects relationships between users/groups/hosts and finds hidden escalation paths to domain admin. SpecterOps.
 - [Burp Suite (PortSwigger)](https://portswigger.net/burp) - Official Burp Suite (PortSwigger): standard web app security toolkit. Free Community for manual testing, Pro with Scanner for pentesters, DAST for automated CI scanning.
 - [Burp Suite Professional](https://github.com/xiv3r/Burpsuite-Professional) - The main proxy for web pentesting: intercepting and replaying requests, vulnerability scanner, Intruder fuzzer, extensions via the BApp Store.
+- [cdncheck](https://github.com/projectdiscovery/cdncheck) - Detects whether an IP or domain sits behind a CDN or WAF and identifies the technology, so scans target real origin hosts.
 - [Certipy](https://github.com/ly4k/Certipy) - Enumerates and abuses Active Directory Certificate Services: finds vulnerable templates and escalates through certificate requests.
 - [Chisel](https://github.com/jpillora/chisel) - Fast TCP and UDP tunnel over HTTP with a client and server pair, used for pivoting into segmented networks through proxies.
 - [CloudEnum](https://github.com/initstring/cloud_enum) - Multi-cloud OSINT tool that enumerates public resources, buckets and storage in AWS, Azure and Google Cloud by company keyword.
+- [cloudfox](https://github.com/BishopFox/cloudfox) - Automates situational awareness in cloud penetration tests, mapping accessible AWS, Azure and GCP resources and permissions.
 - [CMSeeK](https://github.com/Tuhinshubhra/CMSeeK) - CMS detection and exploitation suite that fingerprints WordPress, Joomla, Drupal and 180+ other engines, with version lookups.
 - [Cobalt Strike](https://www.cobaltstrike.com/) - Fortra adversary simulation and red-team platform: beacons, post-exploitation, reporting; paid, licensed to vetted orgs.
 - [Commando VM](https://github.com/mandiant/Commando-VM) - Mandiant's customisable Windows-based offensive security VM distribution with preinstalled pentesting and red team tooling.
 - [Commix](https://github.com/commixproject/commix) - Automated all-in-one OS command injection exploitation tool that detects, verifies and exploits injection flaws in requests.
 - [Core Impact](https://www.coresecurity.com/products/core-impact) - Commercial penetration testing platform by HelpSystems/Core Security: automated and guided tests; paid, vendor pricing.
+- [Corsy](https://github.com/s0md3v/Corsy) - CORS misconfiguration scanner that tests endpoints for permissive Access-Control policies and reports exploitable setups.
 - [CrackMapExec](https://github.com/byt3bl33d3r/CrackMapExec) - Swiss army knife for pentesting Windows networks: SMB, WinRM, LDAP and MSSQL spraying, command execution and credential dumping.
+- [CRLFuzz](https://github.com/dwisiswant0/crlfuzz) - Fast Go scanner for CRLF injection vulnerabilities, testing URL parameters and headers for response splitting.
 - [CyLab Academy (picoCTF)](https://cylabacademy.org/) - Carnegie Mellon CyLab cybersecurity academy; free capture-the-flag and training content (picoCTF moved here).
 - [dalfox](https://github.com/hahwul/dalfox) - Open-source XSS scanner and utility built for automation: parameter analysis, DOM-based detection and verification of findings.
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) - autonomous AI agent for professional red team that goes through the full attack chain on its own
 - [Deep Eye](https://github.com/zakirkun/deep-eye) - An AI-based pentest orchestrator: runs 10+ providers (OpenAI, Claude, Grok, Ollama...) to generate payloads, scans 45+ vulnerability types and produces professional reports with compliance mapping.
 - [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that brute-forces directories, files and extensions on web servers, with wordlists, recursion and reports.
+- [dnsgen](https://github.com/AlephNullSK/dnsgen) - DNS name permutation tool that generates likely subdomain candidates from a list, widening the scope for brute-force discovery.
 - [dnstwist MCP](https://github.com/elceef/dnstwist) - Typosquat detection, domain permutation checking: free, no key; community.
 - [dnsx](https://github.com/projectdiscovery/dnsx) - Multi-purpose DNS toolkit in Go: run bulk queries through user-supplied resolvers to enumerate records, subdomains and takeovers.
+- [Donut](https://github.com/TheWover/donut) - Generates position-independent shellcode that loads .NET assemblies, PE files and scripts in memory on Windows.
+- [enumerate-iam](https://github.com/andresriancho/enumerate-iam) - Brute-forces the permissions attached to a set of AWS credentials so you know what an account can actually do.
 - [Exploit-DB](https://www.exploit-db.com/) - Offensive Security archive of public exploits and shellcode with search and CVE links; free, for authorized testing reference.
 - [feroxbuster](https://github.com/epi052/feroxbuster) - Fast recursive content discovery tool in Rust that brute-forces directories and files, with filtering and automatic recursion.
 - [ffuf](https://github.com/ffuf/ffuf) - Fast web fuzzer in Go: brute-forcing directories/files/parameters, vhost fuzzing, recursion, filters by size/code/time. Based on gobuster, but more powerful.
+- [Findomain](https://github.com/Findomain/Findomain) - Fast cross-platform subdomain enumerator that also takes screenshots, checks HTTP status and ports, and imports results from other tools.
 - [FuzzDB](https://github.com/fuzzdb-project/fuzzdb) - Dictionary of attack patterns and primitives for black-box fault injection and resource discovery, with payloads and regexes.
 - [gau](https://github.com/lc/gau) - Fetches known URLs for a domain from AlienVault OTX, the Wayback Machine and Common Crawl to widen the testing surface.
+- [Ghauri](https://github.com/r0oth3x49/ghauri) - Cross-platform tool that automates detection and exploitation of SQL injection flaws, an alternative to sqlmap.
 - [Gobuster](https://github.com/OJ/gobuster) - Directory/file, DNS and vhost brute-forcer in Go for discovering hidden paths on web servers; free, Apache-2.0; for authorized testing.
+- [GodPotato](https://github.com/BeichenDream/GodPotato) - Local privilege escalation for Windows that abuses SeImpersonate to gain SYSTEM across many Windows versions.
+- [GraphRunner](https://github.com/dafthack/GraphRunner) - Post-exploitation toolset for interacting with the Microsoft Graph API during Azure and Microsoft 365 assessments.
 - [GTFOBins](https://gtfobins.org) - Curated list of Unix binaries that can bypass local security restrictions, useful for escaping shells and escalating privileges.
 - [HackTricks](https://github.com/HackTricks-wiki/hacktricks) - Wiki of offensive security tricks and techniques from CTFs and real engagements: privesc, pivoting, AD, cloud and web exploitation.
 - [hakrawler](https://github.com/hakluke/hakrawler) - Simple, fast Go web crawler for quickly discovering endpoints, links, forms and JavaScript assets in a web application.
 - [Havoc](https://github.com/HavocFramework/Havoc) - Modern post-exploitation C2 framework with a Qt team server, Demon agent, sleep obfuscation and in-memory .NET execution.
 - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) - MCP server letting AI agents operate 150+ cybersecurity tools for authorized pentesting (recon, scanning, exploitation tooling); MIT; 13k stars.
+- [Hoaxshell](https://github.com/t3l3machus/hoaxshell) - Windows reverse shell payload generator and handler that abuses HTTP(S) to keep a beacon-like connection without a C2.
 - [Impacket](https://github.com/fortra/impacket) - Python classes for working with network protocols: SMB, MSRPC, Kerberos and LDAP attack tooling widely used in Active Directory security testing.
+- [Invoke-Obfuscation](https://github.com/danielbohannon/Invoke-Obfuscation) - PowerShell obfuscator that rewrites scripts with many layers of encoding, token manipulation and launchers.
 - [Kali Linux](https://www.kali.org/) - Advanced penetration testing Linux distribution: hundreds of preinstalled security tools, official docs, ARM and WSL builds, maintained by Offensive Security.
+- [KrbRelayUp](https://github.com/Dec0ne/KrbRelayUp) - Universal local privilege escalation for Windows domains without LDAP signing, relaying Kerberos to create a machine account.
 - [kube-hunter](https://github.com/aquasecurity/kube-hunter) - Hunts for security weaknesses in Kubernetes clusters, probing the API server, kubelet, etcd and exposed dashboards.
 - [Ligolo-ng](https://github.com/nicocha30/ligolo-ng) - Tunnelling and pivoting tool that uses a TUN interface and an agent, giving simple routing into internal networks without proxychains.
+- [LinkFinder](https://github.com/GerbenJavado/LinkFinder) - Finds endpoints and their parameters inside JavaScript files, revealing hidden API routes of a web application.
 - [LOLBAS](https://lolbas-project.github.io) - Catalogue of Windows binaries, scripts and libraries that can be abused for execution, download and bypass of security controls.
 - [Masscan](https://github.com/robertdavidgraham/masscan) - The fastest port scanner on the planet: the whole internet in 6 minutes, millions of packets/sec. To find open ports — only this. Account for the limitations of SYN scanning.
 - [MassDNS](https://github.com/blechschmidt/massdns) - High-performance DNS stub resolver for bulk lookups and subdomain enumeration, able to handle millions of queries per second.
+- [Merlin](https://github.com/Ne0nd0g/merlin) - Cross-platform post-exploitation C2 server and agent in Go that tunnels command output over HTTP/2 and HTTP/3.
 - [Metasploit](https://www.metasploit.com/) - The main exploit framework: thousands of exploits and payloads, post-exploitation, meterpreter, automatic exploitation of vulnerabilities.
+- [MicroBurst](https://github.com/NetSPI/MicroBurst) - Collection of PowerShell scripts for assessing Microsoft Azure security, including enumeration and credential extraction.
 - [Mimikatz](https://github.com/gentilkiwi/mimikatz) - Extracts plaintext passwords, hashes, PINs and Kerberos tickets from Windows memory and performs pass-the-hash and golden ticket attacks.
 - [mitm6](https://github.com/dirkjanm/mitm6) - Exploits default IPv6 behaviour on Windows networks by running a rogue DHCPv6 and DNS server to relay credentials via WPAD.
 - [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) - All-in-one mobile app security framework: static and dynamic analysis of Android, iOS and Windows apps, with API scanning and reports.
@@ -206,9 +230,12 @@
 - [Naabu](https://github.com/projectdiscovery/naabu) - Fast Go port scanner focused on reliability and simplicity, built to chain with other ProjectDiscovery recon tools for host discovery.
 - [NetExec](https://github.com/Pennyw0rth/NetExec) - A fork of CrackMapExec — a Swiss army knife for networks: credential checks on SMB/WinRM/LDAP/SSH/MSSQL, login dumping, password spraying. Alive and developing.
 - [Nikto](https://github.com/sullo/nikto) - Classic web server scanner: outdated software, dangerous files, injections, misconfigurations. A quick first pass over a site.
+- [Nimcrypt2](https://github.com/icyguider/Nimcrypt2) - .NET, PE and raw shellcode packer and loader written in Nim, used to test endpoint detection and evasion.
 - [Nmap](https://nmap.org/) - Network discovery and port scanning tool with NSE scripts, for authorized testing and inventory; free, GPL.
 - [Nmap NSE](https://nmap.org/book/nse.html) - Nmap Scripting Engine reference: built-in Lua scripts for service detection, vulnerability checks, brute forcing and discovery.
+- [noPac](https://github.com/Ridter/noPac) - Exploits CVE-2021-42278 and CVE-2021-42287 to impersonate a domain admin from a standard domain user account.
 - [NoSQLMap](https://github.com/codingo/NoSQLMap) - Automated NoSQL database enumeration and injection exploitation tool for MongoDB and other NoSQL backends.
+- [ntlm_theft](https://github.com/Greenwolf/ntlm_theft) - Generates many types of files that force Windows to leak NTLMv2 hashes when opened or previewed, for relay and cracking.
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based vulnerability scanner from ProjectDiscovery: thousands of ready-made templates (CVE, panels, exposure) + your own in YAML. Fast, accurate, CLI.
 - [Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates) - Community-curated library of YAML templates for the Nuclei engine, covering CVEs, misconfigurations, panels and default credentials.
 - [Objection](https://github.com/sensepost/objection) - Runtime mobile exploration toolkit powered by Frida: bypass SSL pinning, dump storage and inspect app internals on a device.
@@ -219,22 +246,29 @@
 - [Parrot OS](https://www.parrotsec.org/) - Security-focused Debian-based Linux distribution for pentesting, digital forensics and development, with a lightweight desktop and a large tool collection.
 - [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - Large list of payloads and bypass techniques for web security, pentesting and CTFs, organised by vulnerability class.
 - [PEASS-ng](https://github.com/peass-ng/PEASS-ng) - Privilege escalation awesome scripts suite: LinPEAS and WinPEAS enumerate a host for paths to local admin or SYSTEM.
+- [Peirates](https://github.com/inguardians/peirates) - Kubernetes penetration testing tool that runs inside a pod and attempts to escalate to cluster admin or node access.
 - [Pentagi](https://github.com/vxcontrol/pentagi) - Autonomous AI agent system for complex penetration testing tasks; multi-agent pentest workflows; self-hosted via Docker; Go/React; pentagi.com; MIT.
 - [Pentest Agent](https://github.com/0xSojalSec/PentestAgent) - AI pentest assistant: plain-language task ("check this server") triggers Nmap, Metasploit, SQLMap etc., outputs report.
 - [PentestCode](https://github.com/s0ld13rr/pentestcode) - Autonomous pentest agent in the terminal: multi-agent attack chain with nmap, SMB/LDAP enumeration, AS-REP roast, spraying, post-exploit, engagement state, 20+ LLM providers; fork of OpenCode; MIT.
 - [PingCastle](https://github.com/netwrix/pingcastle) - Active Directory security assessment tool that scores risk, maps trusts and privilege paths and reports quick hardening wins.
 - [PowerView](https://github.com/PowerShellMafia/PowerSploit) - PowerSploit post-exploitation framework with PowerShell recon, privilege escalation and persistence modules for Windows and AD.
+- [PrintSpoofer](https://github.com/itm4n/PrintSpoofer) - Abuses impersonation privileges through the printer bug to escalate from service accounts to SYSTEM on Windows.
 - [pwn.college](https://pwn.college/) - a platform for learning pentesting and binary exploitation from ASU: theory + hands-on labs
 - [Recon-ng](https://github.com/lanmaster53/recon-ng) - Web reconnaissance framework with Metasploit-style modules: hosts, contacts, creds from public sources; Python; free, GPL; for authorized testing.
 - [reKover](https://github.com/BruteLogic/reKover) - Bash URL mapper for recon: robots/sitemap parsing, weighted brute force, JS-aware crawl, Wayback CDX probes; JSON output; needs parallel+curl; MIT.
 - [Responder](https://github.com/lgandx/Responder) - LLMNR, NBT-NS and mDNS poisoner with rogue HTTP, SMB, MSSQL, FTP and LDAP servers that captures NTLMv1/v2 hashes on a LAN.
+- [ROADtools](https://github.com/dirkjanm/ROADtools) - Framework of Azure AD and Entra tools for offensive and defensive security: token handling, enumeration and roadrecon.
+- [RouterSploit](https://github.com/threat9/routersploit) - Exploitation framework for embedded devices and routers, with modules for known CVEs, credential checks and payloads.
 - [Rubeus](https://github.com/GhostPack/Rubeus) - C# toolkit for raw Kerberos interaction on Windows: kerberoasting, AS-REP roasting, ticket requests, renewal and delegation abuse.
 - [RustScan](https://github.com/bee-san/RustScan) - Modern port scanner in Rust that finds all open ports in seconds and pipes results straight into Nmap for service detection.
 - [S3Scanner](https://github.com/sa7mon/S3Scanner) - Scans for misconfigured and publicly writable S3 buckets across S3-compatible APIs, reporting permissions per bucket.
 - [ScopeWeaver](https://github.com/cskwork/scopeweaver) - LLM multi-agent autonomous pentest (ARTEX): planner/worker agents over shared graphs, traffic proxy, tool-approval gate. Go+Next.js+PostgreSQL, needs LLM key. AGPL-3.0; personal study only.
 - [ScoutSuite](https://github.com/nccgroup/ScoutSuite) - Multi-cloud security auditing tool that collects configuration from AWS, Azure, GCP and Kubernetes and reports risky settings.
+- [Seatbelt](https://github.com/GhostPack/Seatbelt) - C# host survey tool that runs safety checks on a Windows machine: users, AV, patches, shares, autoruns and browser data.
 - [SecLists](https://github.com/danielmiessler/SecLists) - Security tester's companion: collection of usernames, passwords, URLs, fuzzing payloads and shells used during assessments.
+- [SecretFinder](https://github.com/m4ll0k/SecretFinder) - Scans JavaScript files for sensitive data such as API keys, access tokens and JWTs left in frontend code.
 - [Shannon](https://github.com/KeygraphHQ/shannon) - Autonomous AI pentester for authorized web/API testing: reads your source code, maps attack paths and runs POC exploits to prove findings; CLI agent; AGPL-3.0.
+- [SharpDPAPI](https://github.com/GhostPack/SharpDPAPI) - C# port of Mimikatz DPAPI features that decrypts Windows credential blobs, master keys, Chrome secrets and vaults.
 - [SharpHound](https://github.com/SpecterOps/SharpHound) - C# data collector for BloodHound that maps Active Directory users, groups, sessions and ACL paths for attack path analysis.
 - [Shellter](https://www.shellterproject.com/homepage) - Dynamic shellcode injection tool that backdoors legitimate Windows executables, mostly used to test AV detection.
 - [Shodan CLI](https://github.com/achillean/shodan-python) - Official Python library and command-line client for the Shodan API: search hosts, banners, exploits and network alerts.
@@ -242,15 +276,20 @@
 - [Shuffledns](https://github.com/projectdiscovery/shuffledns) - MassDNS wrapper in Go that enumerates valid subdomains by active bruteforce, with wildcard filtering and resolution.
 - [Skipfish](https://github.com/spinkham/skipfish) - Web application security scanner from Google's lcamtuf: crawls a site and reports injection, XSS and other vulnerabilities.
 - [Sliver](https://github.com/BishopFox/sliver) - Adversary emulation framework with implant generation, mTLS and WireGuard C2 channels, multiplayer server and BOF support.
+- [Snaffler](https://github.com/SnaffCon/Snaffler) - Pentester tool that crawls file shares looking for credentials, keys and sensitive files using configurable rules.
 - [sqlmap](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection combine: detects the DB type, dumps tables, reads files, gets a shell. The standard in web pentesting.
 - [SSRFmap](https://github.com/swisskyrepo/SSRFmap) - Automatic SSRF fuzzer and exploitation tool with modules for port scanning, cloud metadata access and internal service abuse.
 - [Strix](https://github.com/usestrix/strix) - autonomous AI agents for pentesting: they run code themselves, look for vulnerabilities (SQLi, XSS, SSRF, IDOR, etc.) and prove them with a real working exploit, not just a warning
 - [Subdominator](https://github.com/RevoltSecurities/Subdominator) - Fast subdomain discovery tool for bug bounty and pentests that aggregates passive sources with minimal impact on the target.
 - [Subjack](https://github.com/haccer/subjack) - Subdomain takeover checker in Go that flags dangling DNS records pointing to unclaimed cloud and SaaS services.
 - [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) - An autonomous red-team platform from plinius: a multi-agent meta-harness for offensive security; agents plan and carry out attacks on their own.
+- [tlsx](https://github.com/projectdiscovery/tlsx) - Fast configurable TLS grabber for collecting certificate data, SANs and TLS versions from hosts during reconnaissance.
+- [TokenTactics](https://github.com/rvrsh3ll/TokenTactics) - Azure JWT token manipulation toolset for refreshing, swapping and abusing tokens across Microsoft services.
 - [TryHackMe](https://tryhackme.com/) - Online cybersecurity training platform with guided labs, rooms and walkthroughs; free and paid tiers.
+- [UACME](https://github.com/hfiref0x/UACME) - Collection of UAC bypass techniques for Windows, with dozens of methods keyed by build number for testing defences.
 - [USBKill](https://usbkill.com/) - USB hardware stress test and kill switch device for penetration testing
 - [Veil](https://github.com/Veil-Framework/Veil) - Framework that generates payloads and shellcode designed to bypass antivirus, with multiple backdoors and injection methods.
+- [Villain](https://github.com/t3l3machus/Villain) - High-level C2 framework that manages multiple reverse TCP and HoaxShell sessions and shares them across team members.
 - [VirusTotal MCP](https://github.com/w0h1v/mcp-virustotal) - URL/hash/domain maliciousness scans via VirusTotal API: freemium with rate-limited free tier; community.
 - [Vulnerator AI](https://github.com/irraz/vulnerator-ai) - Autonomous agent for authorized penetration testing: OODA-loop reasoning, Kali and Playwright browser tools over MCP, ATT&CK-style orientation; MIT.
 - [Wapiti](https://github.com/wapiti-scanner/wapiti) - Web vulnerability scanner in Python that audits deployed web apps for injections, XSS, file disclosure and misconfigurations.
@@ -265,9 +304,12 @@
 
 ## Phishing
 - [CamFish](https://github.com/firidon/CamFish) - Phishing page that captures webcam snapshots from a visitor who opens a link, used to demonstrate camera privacy risks.
+- [CredSniper](https://github.com/ustayready/CredSniper) - Flask-based phishing framework that clones login pages and captures credentials plus second-factor codes and cookies.
 - [DockDroid](https://github.com/sickcodes/dock-droid) - Runs Android inside Docker with QEMU and X11 forwarding: an isolated, reproducible sandbox for mobile testing and CI.
 - [Evilginx](https://github.com/kgretzky/evilginx2) - Man-in-the-middle phishing framework that proxies a real login page and captures credentials together with session cookies to bypass MFA.
+- [EvilGoPhish](https://github.com/fin3ss3g0d/evilgophish) - Combines evilginx3 and gophish to run phishing campaigns that capture credentials and session tokens, bypassing MFA.
 - [GoPhish](https://getgophish.com/) - Open-source phishing simulation framework: campaigns, landing pages, tracking; for authorized security awareness testing only; free, MIT.
+- [King-Phisher](https://github.com/CrimsonForge-io/king-phisher) - Phishing campaign toolkit for authorised penetration tests: templates, landing pages, mail delivery and reporting.
 - [Modlishka](https://github.com/drk1wi/Modlishka) - Reverse proxy phishing tool that relays traffic to the genuine site and harvests credentials and tokens, including 2FA codes.
 - [Social-Engineer Toolkit](https://github.com/trustedsec/social-engineer-toolkit) - TrustedSec SET: menu-driven framework for phishing, credential harvesting, payload delivery and social engineering attacks.
 - [ZPhisher](https://github.com/htr-tech/zphisher) - A set of phishing pages of popular services for testing on people
@@ -278,9 +320,12 @@
 - [Aperi'Solve](https://www.aperisolve.com/) - Free online steganography analyzer: layer and bit-plane extraction plus zsteg, steghide, binwalk, exiftool, foremost and outguess on PNG, JPG, GIF, BMP, TIFF, WebP.
 - [APK Reverse](https://github.com/newliver666/apk-reverse) - Tool for reverse engineering Android apps: APK unpacking, decompilation, code and resource analysis.
 - [Binwalk](https://github.com/refirmlabs/binwalk) - A firmware analysis tool: finds embedded file systems, signatures and images inside binaries. A classic of firmware reversing, now in Rust.
+- [ConfuserEx](https://github.com/mkaring/ConfuserEx) - Open-source protector and obfuscator for .NET applications, used to test how well a tool resists reverse engineering.
 - [Cutter](https://github.com/rizinorg/cutter) - Free reverse engineering platform built on rizin with a Qt GUI, decompiler, debugger and graph view for binaries.
 - [dnSpy](https://github.com/dnSpy/dnSpy) - .NET debugger and assembly editor for decompiling, editing and debugging .NET binaries without source code.
+- [EMBA](https://github.com/e-m-b-a/emba) - Firmware security analyzer that unpacks images, detects binaries and checks for weak configurations and known vulnerabilities.
 - [F Society](https://github.com/Manisso/fsociety) - Penetration testing framework that bundles a large collection of offensive security scripts and tools behind one menu.
+- [Firmware Analysis Toolkit](https://github.com/attify/firmware-analysis-toolkit) - Firmware security research platform combining binary analysis, taint tracing and emulation for IoT and embedded devices.
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) - A legendary reverse engineering framework from the NSA: disassembler + decompiler, analysis of binaries of any architecture, scripts in Java/Python. A standard for RE and malware analysis. Current version 12.1.3.
 - [Kong RE](https://github.com/amruth-sn/kong) - “Agentic reverse engineer”: LLM orchestration of binary analysis via Ghidra — recovers names/types/structures in obfuscated binaries in minutes instead of days.
 - [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Interactive intercepting HTTPS proxy in Python: TLS cert spoofing, replay, scripting, mitmdump CLI and mitmweb UI, HAR export; TLS-capable debugging of HTTP traffic; MIT.

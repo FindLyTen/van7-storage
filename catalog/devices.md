@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 74**
+**Items in this section: 75**
 
 ## Contents
-- [Android](#android) (47)
+- [Android](#android) (48)
 - [Emulators](#emulators) (12)
 - [Operating Systems](#operating-systems) (8)
 - [Virtual Machines](#virtual-machines) (7)
@@ -20,6 +20,7 @@
 - [AntennaPod](https://f-droid.org/packages/de.danoeh.antennapod/) - Open-source podcast player: subscribe, download, variable speed, sync via gpodder; Android, GPL-3.0.
 - [AnySoftKeyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - Open-source keyboard with layouts for many languages, themes and extension packs; Android, GPL-3.0; on F-Droid.
 - [Cromite](https://github.com/uazo/cromite) - Chromium fork with built-in adblock and privacy patches, successor of Bromite (unmaintained since 2024); Android/Windows/Linux; GPL-3.0.
+- [dex2jar](https://github.com/pxb1988/dex2jar) - Converts Android .dex files to Java .class files and back so APKs can be inspected in a Java decompiler.
 - [DroidDeck](https://github.com/Droid-Deck/DroidDeck) - SteamOS-style Android: Steam Big Picture with Windows games via ARM64 Proton/DXVK, plus GOG/Epic/Amazon. Android 9+, Adreno 730+ GPU. GPL-3.0, not Valve-affiliated.
 - [DuckDuckGo for Android](https://duckduckgo.com/android) - Privacy browser and search app: tracker blocking, app tracking protection; free.
 - [F-Droid](https://f-droid.org/en/) - Free and open-source Android app store with reproducible builds, no tracking and no account required.
