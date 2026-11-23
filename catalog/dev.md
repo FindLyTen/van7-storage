@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 219**
+**Items in this section: 220**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
@@ -13,7 +13,7 @@
 - [Editors](#editors) (70)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
-- [Visualization](#visualization) (10)
+- [Visualization](#visualization) (11)
 - [Other](#other) (10)
 
 ## API Catalogs
@@ -242,6 +242,7 @@
 - [NetViz (CSU)](https://github.com/csu/netviz) - Tool for visualising real-time network and graph data as interactive diagrams for monitoring and analysis.
 - [NetViz (ShadowArcanist)](https://github.com/ShadowArcanist/netviz) - Browser app for drawing network architectures as diagrams: nodes, links and labels exported for docs and reviews.
 - [sanity](https://github.com/milanofthe/sanity) - Visual repo monitor: files as zoomable canvas panels, live green/red change highlights. Replays git history commit-by-commit, exports MP4. Shows what coding agent is touching.
+- [Star History](https://www.star-history.com/) - Compares GitHub star growth of repositories over time with shareable charts, side-by-side comparisons and embeddable images.
 - [ToolJet](https://github.com/tooljet/tooljet) - Open-source low-code for internal tools: drag-and-drop UI on top of DBs/APIs, 50+ integrations, JS extensions. Can be self-hosted.
 - [TradingView Lightweight Charts](https://www.tradingview.com/lightweight-charts/) - Open-source library for fast financial charts in the browser with a small footprint.
 ↑ [back to top](#)

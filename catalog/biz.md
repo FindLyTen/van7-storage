@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 323**
+**Items in this section: 324**
 
 ## Contents
-- [CRM](#crm) (15)
+- [CRM](#crm) (16)
 - [Crypto & Wallets](#crypto--wallets) (54)
 - [Jobs](#jobs) (19)
 - [Marketing & SEO](#marketing--seo) (67)
@@ -34,6 +34,7 @@
 - [Odoo](https://www.odoo.com) - Open-source ERP suite with CRM, sales, accounting, inventory and an XML-RPC/JSON-RPC API.
 - [Plane](https://plane.so) - Open-source project and issue tracker with cycles, modules and a self-hosted option.
 - [Salesforce Developer Edition](https://developer.salesforce.com/signup) - Free Salesforce developer environment for building and testing CRM apps with sample data and APIs.
+- [SignuDoc](https://github.com/NYLLON-SOFTWARE/signudoc) - Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.
 - [Twenty](https://twenty.com/) - Open-source CRM for modern teams with a customizable data model, layouts, automations, permissions, workflow engine and AI chat assistant, extendable with code. Self-hostable or hosted.
 ↑ [back to top](#)
 

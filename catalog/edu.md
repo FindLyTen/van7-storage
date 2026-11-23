@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 111**
+**Items in this section: 112**
 
 ## Contents
 - [Collections](#collections) (10)
-- [Courses](#courses) (40)
+- [Courses](#courses) (41)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
 - [Libraries](#libraries) (12)
@@ -31,6 +31,7 @@
 ## Courses
 - [30 Days of Python](https://github.com/asabeneh/30-days-of-python) - Step-by-step open Python course in 30 days: from installation to web, data science and automation. Over 40k stars on GitHub.
 - [Agents From Scratch](https://github.com/langchain-ai/agents-from-scratch) - LangChain course that builds an email assistant agent from scratch: tool calling, human-in-the-loop interrupts, memory and LangGraph deployment; free materials; MIT.
+- [Anthropic Academy](https://anthropic.skilljar.com/) - Anthropic's free official courses on Claude: prompt engineering, API and tool use, agents, MCP and building with the Claude Developer Platform.
 - [Art for Introverts](https://new.artforintrovert.ru/) - Cozy online courses and lectures on philosophy, art, psychology and history with a game-like app format.
 - [Arzamas](https://arzamas.academy/) - Humanities education project with courses, podcasts and articles on literature, history, art and culture.
 - [Awesome Certificates](https://github.com/PanXProject/awesome-certificates) - Curated list of 20,000+ hours of free courses with certificates across IT, computer science, design and business; organized by platform and searchable.

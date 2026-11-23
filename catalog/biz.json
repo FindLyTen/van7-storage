@@ -324,6 +324,7 @@
 {"id":"it_1794671930221496684","name":"Odoo","url":"https://www.odoo.com","desc":"Open-source ERP suite with CRM, sales, accounting, inventory and an XML-RPC/JSON-RPC API.","cat":"biz_crm"},
 {"id":"it_1794671930221496685","name":"Plane","url":"https://plane.so","desc":"Open-source project and issue tracker with cycles, modules and a self-hosted option.","cat":"biz_crm"},
 {"id":"it_1793733331825079834","name":"Salesforce Developer Edition","url":"https://developer.salesforce.com/signup","desc":"Free Salesforce developer environment for building and testing CRM apps with sample data and APIs.","cat":"biz_crm"},
+{"id":"it_1795473679536000","name":"SignuDoc","url":"https://github.com/NYLLON-SOFTWARE/signudoc","desc":"Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.","cat":"biz_crm"},
 {"id":"it_1791895568050","name":"Twenty","url":"https://twenty.com/","desc":"Open-source CRM for modern teams with a customizable data model, layouts, automations, permissions, workflow engine and AI chat assistant, extendable with code. Self-hostable or hosted.","cat":"biz_crm"}
 ]
 }
