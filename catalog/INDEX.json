@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2920,
+ "items_total": 2923,
  "categories_total": 122,
  "sections": [
   {
@@ -130,12 +130,12 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 323,
+   "count": 324,
    "subsections": [
     {
      "id": "biz_crm",
      "name": "CRM",
-     "count": 15
+     "count": 16
     },
     {
      "id": "biz_crypto",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 219,
+   "count": 220,
    "subsections": [
     {
      "id": "dev_api",
@@ -313,7 +313,7 @@
     {
      "id": "dev_viz",
      "name": "Visualization",
-     "count": 10
+     "count": 11
     }
    ],
    "json": "catalog/dev.json",
@@ -468,7 +468,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 111,
+   "count": 112,
    "subsections": [
     {
      "id": "edu_lists",
@@ -478,7 +478,7 @@
     {
      "id": "edu_courses",
      "name": "Courses",
-     "count": 40
+     "count": 41
     },
     {
      "id": "edu_arch",

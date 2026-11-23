@@ -1,6 +1,6 @@
 # VAN7 Storage
 
-Public catalog of 2920 tools across 122 categories for AI agents and automation.
+Public catalog of 2923 tools across 122 categories for AI agents and automation.
 No login or API key required — fetch any file directly.
 
 ## Links
@@ -9,19 +9,19 @@ No login or API key required — fetch any file directly.
 
 - AI & Agents (799 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json
 - Automation (148 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json
-- Business (323 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
+- Business (324 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json
 - Communications (82 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json
 - Design (132 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json
-- Development (219 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
+- Development (220 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json
 - Devices (75 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/devices.json
 - Games (52 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/games.json
 - Hacking (335 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json
 - Infrastructure (226 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/infra.json
-- Knowledge (111 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/edu.json
+- Knowledge (112 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/edu.json
 - Life (35 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/life.json
 - Media (96 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/media.json
 - Networks & Hardware (99 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/net.json
 - OSINT (151 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/osint.json
 - Windows (37 items): https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/win.json
 
-Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-20.
+Each section JSON contains `{id, name, desc, url, cat}` entries. Use `INDEX.json` to discover sections, then fetch individual section files. Last updated: 2026-11-23.

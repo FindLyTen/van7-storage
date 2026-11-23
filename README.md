@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,920 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,923 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2920-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2923-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -35,15 +35,15 @@ Raw URLs to fetch:
 |---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 799 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 148 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 323 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 324 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 82 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 219 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 220 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 75 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 52 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 335 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 226 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
-| 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 111 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
+| 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 112 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 96 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 99 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
@@ -57,9 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [RWA.xyz](https://app.rwa.xyz) - Analytics for tokenised real-world assets: tracked treasuries, private credit, funds and their on-chain supply and yields.
-- [Layer3](https://layer3.xyz) - On-chain explorer and quest platform that helps users discover dapps, complete tasks and track onchain activity across chains.
-- [Blockscout](https://www.blockscout.com) - Open-source multichain block explorer: search transactions, addresses, tokens and verified contracts on many EVM chains.
 - [TokenSniffer](https://tokensniffer.com) - Token scanner that rates new contracts for scam risk, pointing out honeypots, high taxes, mint functions and locked liquidity.
 - [Arkham](https://arkm.com) - On-chain intelligence platform that de-anonymises wallets with entity labels and tracks flows of funds, exchanges and whales.
 - [Axiom](https://axiom.trade) - Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.
@@ -72,6 +69,9 @@ Raw URLs to fetch:
 - [NordVPN Link Checker](https://nordvpn.com/link-checker) - Free tool that scans a URL or QR code for phishing, malware and scam indicators before you open it.
 - [Ledger](https://www.ledger.com) - Hardware wallets that keep crypto private keys offline, paired with the Ledger Live app for managing and staking assets.
 - [Trezor](https://trezor.io) - Open-source hardware wallets for cold storage of Bitcoin and other coins, with the Trezor Suite desktop and web app.
+- [SignuDoc](https://github.com/NYLLON-SOFTWARE/signudoc) - Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.
+- [Anthropic Academy](https://anthropic.skilljar.com/) - Anthropic's free official courses on Claude: prompt engineering, API and tool use, agents, MCP and building with the Claude Developer Platform.
+- [Star History](https://www.star-history.com/) - Compares GitHub star growth of repositories over time with shareable charts, side-by-side comparisons and embeddable images.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-11-20
+Last updated: 2026-11-23

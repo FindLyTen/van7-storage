@@ -21417,6 +21417,27 @@
    "id": "it_1795203324246028",
    "name": "Trezor",
    "url": "https://trezor.io"
+  },
+  {
+   "cat": "biz_crm",
+   "desc": "Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.",
+   "id": "it_1795473679536000",
+   "name": "SignuDoc",
+   "url": "https://github.com/NYLLON-SOFTWARE/signudoc"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Anthropic's free official courses on Claude: prompt engineering, API and tool use, agents, MCP and building with the Claude Developer Platform.",
+   "id": "it_1795473679536001",
+   "name": "Anthropic Academy",
+   "url": "https://anthropic.skilljar.com/"
+  },
+  {
+   "cat": "dev_viz",
+   "desc": "Compares GitHub star growth of repositories over time with shareable charts, side-by-side comparisons and embeddable images.",
+   "id": "it_1795473679536002",
+   "name": "Star History",
+   "url": "https://www.star-history.com/"
   }
  ]
 }
