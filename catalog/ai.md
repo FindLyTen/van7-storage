@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 799**
+**Items in this section: 800**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
@@ -12,7 +12,7 @@
 - [AI Images](#ai-images) (35)
 - [AI Search](#ai-search) (22)
 - [AI Security](#ai-security) (19)
-- [AI Video](#ai-video) (44)
+- [AI Video](#ai-video) (45)
 - [API & MCP](#api--mcp) (153)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (38)
@@ -359,6 +359,7 @@
 - [Diffusion Studio](https://diffusion.studio/) - AI video editor for coding agents: every edit written to real codebase agents read/render, manual multitrack timeline, effects, 4K export. Browser/desktop/terminal; editor open source.
 - [Find Moments](https://wayin.ai/tools/find-moments/) - AI finds specific moments in videos from YouTube, TikTok, Vimeo or uploads; returns exact timestamp in seconds.
 - [FireRed OpenStoryline](https://github.com/FireRedTeam/FireRed-OpenStoryline) - An AI video editing agent: you edit video through natural language, the LLM plans the edits and orchestrates tools. Reusable Style Skills for consistent storytelling.
+- [FreeVideo](https://github.com/FlashML-org/FreeVideo) - Runs MiniMax H3 video generation locally on consumer GPUs from 8 GB of VRAM, as a ComfyUI plugin with hardware-adaptive kernels and one-click launchers.
 - [Google AI Videos](https://docs.google.com/videos/) - Overview of Google's AI video generation products, including Veo models and where to access them.
 - [gtrk CLI](https://github.com/Gitruck/cli) - Agent video-creation CLI: turn raw footage into edit-ready projects from Codex/Claude Code/Cursor - oralcut, transcripts, narration, render/export; npx @gitruck/cli, Node >=20.6, FFmpeg; MIT.
 - [Hailuo AI](https://hailuoai.video/) - AI video generator from MiniMax: create short videos and images from text prompts or photos with camera control.

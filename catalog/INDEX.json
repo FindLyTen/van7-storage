@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2923,
+ "items_total": 2925,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 799,
+   "count": 800,
    "subsections": [
     {
      "id": "ai_memory",
@@ -38,7 +38,7 @@
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 44
+     "count": 45
     },
     {
      "id": "ai_api",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 220,
+   "count": 221,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,7 +293,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 91
+     "count": 92
     },
     {
      "id": "dev_edit",
