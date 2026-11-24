@@ -21438,6 +21438,20 @@
    "id": "it_1795473679536002",
    "name": "Star History",
    "url": "https://www.star-history.com/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Profiles a Python, Node, Ruby or Go app, has your coding agent port only the hot functions to Rust, verifies the port on recorded calls, then swaps it in reversibly.",
+   "id": "it_1795551937483000",
+   "name": "fast-anything",
+   "url": "https://github.com/EL4CTEO/fast-anything"
+  },
+  {
+   "cat": "ai_video",
+   "desc": "Runs MiniMax H3 video generation locally on consumer GPUs from 8 GB of VRAM, as a ComfyUI plugin with hardware-adaptive kernels and one-click launchers.",
+   "id": "it_1795551937483001",
+   "name": "FreeVideo",
+   "url": "https://github.com/FlashML-org/FreeVideo"
   }
  ]
 }

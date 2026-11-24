@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 220**
+**Items in this section: 221**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (91)
+- [Developer Tools](#developer-tools) (92)
 - [Editors](#editors) (70)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
@@ -74,6 +74,7 @@
 - [dsh-go-usage](https://github.com/shsr07/dsh-go-usage) - dsh-go-usage: DeepSeek Harness web plugin showing OpenCode GO subscription usage (rolling, weekly, monthly) as a corner widget. MIT.
 - [E2B](https://e2b.dev/) - Isolated cloud machines for AI agents to run code, browse, and use tools.
 - [ESLint](https://eslint.org) - Pluggable linter for JavaScript and TypeScript with configurable rules and autofix.
+- [fast-anything](https://github.com/EL4CTEO/fast-anything) - Profiles a Python, Node, Ruby or Go app, has your coding agent port only the hot functions to Rust, verifies the port on recorded calls, then swaps it in reversibly.
 - [Firecracker](https://firecracker-microvm.github.io/) - Open-source microVM virtualization (KVM) for secure, fast serverless workloads; underlies AWS Lambda microVMs. Apache 2.0.
 - [Forgejo](https://forgejo.org) - Lightweight self-hosted Git forge with issues, pull requests, packages, actions and easy upgrades.
 - [free-for-dev](https://github.com/ripienaar/free-for-dev) - Large list of SaaS, PaaS and IaaS offerings with free tiers, organised for developers and DevOps engineers.

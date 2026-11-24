@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,923 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,925 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2923-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2925-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,12 +33,12 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 799 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 800 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 148 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 324 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 82 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 220 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 221 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 75 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 52 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 335 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
@@ -53,12 +53,10 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (103) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Developer Tools / Development](catalog/dev.md#developer-tools) (91) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (103) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Developer Tools / Development](catalog/dev.md#developer-tools) (92) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
 
 ## Recently added
 
-- [TokenSniffer](https://tokensniffer.com) - Token scanner that rates new contracts for scam risk, pointing out honeypots, high taxes, mint functions and locked liquidity.
-- [Arkham](https://arkm.com) - On-chain intelligence platform that de-anonymises wallets with entity labels and tracks flows of funds, exchanges and whales.
 - [Axiom](https://axiom.trade) - Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.
 - [MarketCapOf](https://marketcapof.com) - Compares assets by market capitalisation and models what price a coin would reach at another asset's valuation.
 - [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
@@ -72,6 +70,8 @@ Raw URLs to fetch:
 - [SignuDoc](https://github.com/NYLLON-SOFTWARE/signudoc) - Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.
 - [Anthropic Academy](https://anthropic.skilljar.com/) - Anthropic's free official courses on Claude: prompt engineering, API and tool use, agents, MCP and building with the Claude Developer Platform.
 - [Star History](https://www.star-history.com/) - Compares GitHub star growth of repositories over time with shareable charts, side-by-side comparisons and embeddable images.
+- [fast-anything](https://github.com/EL4CTEO/fast-anything) - Profiles a Python, Node, Ruby or Go app, has your coding agent port only the hot functions to Rust, verifies the port on recorded calls, then swaps it in reversibly.
+- [FreeVideo](https://github.com/FlashML-org/FreeVideo) - Runs MiniMax H3 video generation locally on consumer GPUs from 8 GB of VRAM, as a ComfyUI plugin with hardware-adaptive kernels and one-click launchers.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-11-23
+Last updated: 2026-11-24
