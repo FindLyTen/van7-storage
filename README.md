@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,925 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,926 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2925-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2926-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -34,7 +34,7 @@ Raw URLs to fetch:
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 800 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 148 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 149 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 324 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 82 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
@@ -57,7 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [Axiom](https://axiom.trade) - Solana trading terminal with fast execution, wallet and social tracking, new token feeds and on-chain analytics.
 - [MarketCapOf](https://marketcapof.com) - Compares assets by market capitalisation and models what price a coin would reach at another asset's valuation.
 - [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
 - [Snowball Analytics](https://snowball-analytics.com) - Portfolio and dividend tracker for stocks, ETFs and crypto with performance analytics, projections and tax reports.
@@ -72,6 +71,7 @@ Raw URLs to fetch:
 - [Star History](https://www.star-history.com/) - Compares GitHub star growth of repositories over time with shareable charts, side-by-side comparisons and embeddable images.
 - [fast-anything](https://github.com/EL4CTEO/fast-anything) - Profiles a Python, Node, Ruby or Go app, has your coding agent port only the hot functions to Rust, verifies the port on recorded calls, then swaps it in reversibly.
 - [FreeVideo](https://github.com/FlashML-org/FreeVideo) - Runs MiniMax H3 video generation locally on consumer GPUs from 8 GB of VRAM, as a ComfyUI plugin with hardware-adaptive kernels and one-click launchers.
+- [Detect Expert](https://github.com/vektort13/Detect.Expert) - Chrome and Firefox extension that shows which browser checks a site runs and controls 158 APIs, Canvas, WebGL and WebGPU fingerprints, proxies and cookies; MIT, local-first.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-11-24
+Last updated: 2026-11-25

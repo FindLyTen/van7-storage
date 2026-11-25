@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2925,
+ "items_total": 2926,
  "categories_total": 122,
  "sections": [
   {
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 148,
+   "count": 149,
    "subsections": [
     {
      "id": "auto_acc",
@@ -99,7 +99,7 @@
     {
      "id": "auto_browser",
      "name": "Browser",
-     "count": 32
+     "count": 33
     },
     {
      "id": "auto_pc",
