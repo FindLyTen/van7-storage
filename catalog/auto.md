@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 148**
+**Items in this section: 149**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
-- [Browser](#browser) (32)
+- [Browser](#browser) (33)
 - [PC Control](#pc-control) (9)
 - [Scraping](#scraping) (33)
 - [Self-hosted Tools](#self-hosted-tools) (57)
@@ -36,6 +36,7 @@
 - [BrowserWing](https://github.com/browserwing/browserwing) - browser automation platform built for AI agents. You record your actions in the browser (clicks, text input, navigation), and it turns them into ready-made commands that the agent can call directly
 - [CloackBrowser](https://github.com/CloakHQ/CloakBrowser) - Anti-detect browser with isolated profiles for multi-accounting
 - [Clon1X](https://clon1x.com/) - Clone-phishing platform: build and monitor cloned login pages to test protections, real-time credential capture with notifications and tracking; SaaS; proprietary.
+- [Detect Expert](https://github.com/vektort13/Detect.Expert) - Chrome and Firefox extension that shows which browser checks a site runs and controls 158 APIs, Canvas, WebGL and WebGPU fingerprints, proxies and cookies; MIT, local-first.
 - [EGO Lite](https://github.com/citrolabs/ego-lite) - Desktop browser for AI agents: web automation runs with your logged-in browser state shared with the agent; Mac/Windows app; MIT; 20k+ stars.
 - [Epic Privacy Browser](https://www.epicbrowser.com/) - Privacy-focused Chromium build: always-on private proxy option, no browsing history, tracker fingerprinting protection; free.
 - [Figranium](https://github.com/figranium/figranium) - A visual builder of browser automations: you assemble a workflow from blocks and then trigger it via API. Playwright under the hood, no code.

@@ -21452,6 +21452,13 @@
    "id": "it_1795551937483001",
    "name": "FreeVideo",
    "url": "https://github.com/FlashML-org/FreeVideo"
+  },
+  {
+   "cat": "auto_browser",
+   "desc": "Chrome and Firefox extension that shows which browser checks a site runs and controls 158 APIs, Canvas, WebGL and WebGPU fingerprints, proxies and cookies; MIT, local-first.",
+   "id": "it_1795640379851000",
+   "name": "Detect Expert",
+   "url": "https://github.com/vektort13/Detect.Expert"
   }
  ]
 }
