@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 151**
+**Items in this section: 157**
 
 ## Contents
 - [By Email](#by-email) (11)
@@ -12,9 +12,9 @@
 - [By Photo](#by-photo) (12)
 - [By Username](#by-username) (8)
 - [By Video](#by-video) (9)
-- [Collections](#collections) (9)
+- [Collections](#collections) (14)
 - [Frameworks](#frameworks) (24)
-- [GEOINT](#geoint) (8)
+- [GEOINT](#geoint) (9)
 - [Instagram](#instagram) (3)
 - [Leaks](#leaks) (11)
 - [Telegram](#telegram) (4)
@@ -88,13 +88,18 @@
 ## Collections
 - [Awesome OSINT](https://github.com/jivoi/awesome-osint) - Curated mega-list of OSINT tools and services organised by category, the standard starting point for open-source intelligence work.
 - [Awesome OSINT Arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) - This is a big list of 1100+ tools for OSINT (open-source intelligence)
+- [Awesome OSINT Repos](https://github.com/osintshifu/awesome-osint-repos) - Continuously updated catalogue of open-source OSINT repos, skills, plugins and MCP servers, with update dates and niche analysis projects.
+- [Bellingcat Online Investigation Toolkit](https://bellingcat.gitbook.io/toolkit) - Bellingcat's toolkit for online investigations: maps and satellite imagery, image and video verification, geolocation and social media research tools.
+- [Cyber Detective OSINT Map](https://cybdetective.com/osintmap/) - Country-by-country map of OSINT sources: local company registries, cadastres, court records and other official databases for each jurisdiction.
 - [Cyber Sources](https://github.com/bst04/cybersources) - Curated list of cybersecurity tools and learning resources grouped by offence, defence, forensics and research.
 - [Dorks Collections List](https://github.com/cipher387/Dorks-collections-list) - Curated search dorks by platform/topic (Google, Shodan, Censys, GitHub, admin panels, SQLi, cloud, logs, CMS, bug bounty, LinkedIn X-ray) plus dork files for AWS, Azure, CCTV. No license.
 - [OSINT Catalog](https://osint-catalog.org/) - Large catalog of OSINT tools with filters by category, type and access: search by people, dorks, ports, bots. Has a graph and legal reference.
 - [OSINT Observer](https://osint.juanmathewsrebellosantos.com/) - Large directory and interactive map of OSINT tools by category, with links, descriptions and search.
 - [OSINT Stuff Tool Collection](https://github.com/cipher387/osint_stuff_tool_collection) - Cipher387's collection of several hundred online OSINT tools with a searchable categorized database (username, email, GEOINT and more); GPL-3.0; active.
+- [OSINT Tools Library](https://tools.osintnewsletter.com/) - Library of OSINT tool cards from the OSINT Newsletter, with usage examples and access notes for each service and a link straight to the tool.
 - [osint.rocks](https://osint.rocks/) - Collection of OSINT lookup tools in one page: email, phone, username, domain and image queries.
 - [The OSINT Rack](https://osintrack.com/) - Curated directory of 500+ OSINT tools with categories (breach data, scraping, crypto, dark web) and filters; successor of closed osint.rocks; free.
+- [The Ultimate OSINT Collection](https://start.me/p/DPYPMz/the-ultimate-osint-collection) - Hatless1der's start.me page: OSINT tools, training, blogs and podcasts for investigators, grouped into one browsable bookmark collection.
 ↑ [back to top](#)
 
 ## Frameworks
@@ -129,6 +134,7 @@
 - [GeoIntel](https://github.com/atiilla/GeoIntel) - Photo geolocation via Gemini: you throw in a shot — the AI determines the place it was taken with coordinates and a confidence level. CLI + web front end.
 - [GeoSpy](https://geospy.ai) - AI photo geolocation that estimates where an image was taken, used by investigators and analysts to place pictures.
 - [geowifi](https://github.com/GONZOsint/geowifi) - OSINT tool that finds the physical location of a wifi router by its MAC address (BSSID) or network name (SSID), querying several public geolocation databases at once
+- [Knowmad OSINT Toolkit](https://knowmad-osint.com/toolkit/) - Toolkit for placing photos and videos: pulling frames, checking sun position and shadows, and narrowing down where a picture was taken.
 - [Raven (GeoSpy)](https://www.404media.co/ai-company-lets-cops-pinpoint-specific-houses-based-on-a-single-interior-photo/) - 404 Media (2026-10-12) on Graylark's Raven: AI identifies home from photo via Zillow/Airbnb data, now interior analysis. LAPD/Miami-Dade Sheriff reportedly bought access. Paywalled.
 - [Sentinel Axonia](https://sentinel.axonia.us/) - Live 3D globe of open-source geopolitical intelligence: conflict zones, military aviation, naval traffic and social signals.
 - [WiGLE](https://wigle.net/) - Global Wi-Fi network database with GPS coordinates, searchable by BSSID/SSID; maps, export and API; free with account.
