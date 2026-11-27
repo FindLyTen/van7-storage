@@ -21459,6 +21459,48 @@
    "id": "it_1795640379851000",
    "name": "Detect Expert",
    "url": "https://github.com/vektort13/Detect.Expert"
+  },
+  {
+   "cat": "osint_lists",
+   "desc": "Library of OSINT tool cards from the OSINT Newsletter, with usage examples and access notes for each service and a link straight to the tool.",
+   "id": "it_1795768929163000",
+   "name": "OSINT Tools Library",
+   "url": "https://tools.osintnewsletter.com/"
+  },
+  {
+   "cat": "osint_lists",
+   "desc": "Bellingcat's toolkit for online investigations: maps and satellite imagery, image and video verification, geolocation and social media research tools.",
+   "id": "it_1795768929163001",
+   "name": "Bellingcat Online Investigation Toolkit",
+   "url": "https://bellingcat.gitbook.io/toolkit"
+  },
+  {
+   "cat": "osint_geo",
+   "desc": "Toolkit for placing photos and videos: pulling frames, checking sun position and shadows, and narrowing down where a picture was taken.",
+   "id": "it_1795768929163002",
+   "name": "Knowmad OSINT Toolkit",
+   "url": "https://knowmad-osint.com/toolkit/"
+  },
+  {
+   "cat": "osint_lists",
+   "desc": "Country-by-country map of OSINT sources: local company registries, cadastres, court records and other official databases for each jurisdiction.",
+   "id": "it_1795768929163003",
+   "name": "Cyber Detective OSINT Map",
+   "url": "https://cybdetective.com/osintmap/"
+  },
+  {
+   "cat": "osint_lists",
+   "desc": "Continuously updated catalogue of open-source OSINT repos, skills, plugins and MCP servers, with update dates and niche analysis projects.",
+   "id": "it_1795768929163004",
+   "name": "Awesome OSINT Repos",
+   "url": "https://github.com/osintshifu/awesome-osint-repos"
+  },
+  {
+   "cat": "osint_lists",
+   "desc": "Hatless1der's start.me page: OSINT tools, training, blogs and podcasts for investigators, grouped into one browsable bookmark collection.",
+   "id": "it_1795768929163005",
+   "name": "The Ultimate OSINT Collection",
+   "url": "https://start.me/p/DPYPMz/the-ultimate-osint-collection"
   }
  ]
 }

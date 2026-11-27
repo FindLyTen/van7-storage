@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,926 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,932 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2926-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2932-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -47,7 +47,7 @@ Raw URLs to fetch:
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 96 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 99 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
-| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 151 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
+| 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 157 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 37 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
@@ -57,12 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [MarketCapOf](https://marketcapof.com) - Compares assets by market capitalisation and models what price a coin would reach at another asset's valuation.
-- [Artemis Analytics](https://www.artemis.xyz/) - Crypto fundamentals data platform: on-chain activity, fees, revenue and usage metrics for chains, apps and stablecoins.
-- [Snowball Analytics](https://snowball-analytics.com) - Portfolio and dividend tracker for stocks, ETFs and crypto with performance analytics, projections and tax reports.
-- [Delta](https://delta.app) - Portfolio tracker for stocks, crypto, ETFs and commodities that consolidates holdings, performance and net worth in one app.
-- [Seeking Alpha](https://seekingalpha.com) - Investing research platform with stock analysis, earnings call transcripts, dividend data and community author coverage.
-- [Phantom](https://phantom.com) - Self-custodial multichain wallet for Solana, Ethereum and Bitcoin with swaps, staking and NFT support in browser and mobile.
 - [NordVPN Link Checker](https://nordvpn.com/link-checker) - Free tool that scans a URL or QR code for phishing, malware and scam indicators before you open it.
 - [Ledger](https://www.ledger.com) - Hardware wallets that keep crypto private keys offline, paired with the Ledger Live app for managing and staking assets.
 - [Trezor](https://trezor.io) - Open-source hardware wallets for cold storage of Bitcoin and other coins, with the Trezor Suite desktop and web app.
@@ -72,6 +66,12 @@ Raw URLs to fetch:
 - [fast-anything](https://github.com/EL4CTEO/fast-anything) - Profiles a Python, Node, Ruby or Go app, has your coding agent port only the hot functions to Rust, verifies the port on recorded calls, then swaps it in reversibly.
 - [FreeVideo](https://github.com/FlashML-org/FreeVideo) - Runs MiniMax H3 video generation locally on consumer GPUs from 8 GB of VRAM, as a ComfyUI plugin with hardware-adaptive kernels and one-click launchers.
 - [Detect Expert](https://github.com/vektort13/Detect.Expert) - Chrome and Firefox extension that shows which browser checks a site runs and controls 158 APIs, Canvas, WebGL and WebGPU fingerprints, proxies and cookies; MIT, local-first.
+- [OSINT Tools Library](https://tools.osintnewsletter.com/) - Library of OSINT tool cards from the OSINT Newsletter, with usage examples and access notes for each service and a link straight to the tool.
+- [Bellingcat Online Investigation Toolkit](https://bellingcat.gitbook.io/toolkit) - Bellingcat's toolkit for online investigations: maps and satellite imagery, image and video verification, geolocation and social media research tools.
+- [Knowmad OSINT Toolkit](https://knowmad-osint.com/toolkit/) - Toolkit for placing photos and videos: pulling frames, checking sun position and shadows, and narrowing down where a picture was taken.
+- [Cyber Detective OSINT Map](https://cybdetective.com/osintmap/) - Country-by-country map of OSINT sources: local company registries, cadastres, court records and other official databases for each jurisdiction.
+- [Awesome OSINT Repos](https://github.com/osintshifu/awesome-osint-repos) - Continuously updated catalogue of open-source OSINT repos, skills, plugins and MCP servers, with update dates and niche analysis projects.
+- [The Ultimate OSINT Collection](https://start.me/p/DPYPMz/the-ultimate-osint-collection) - Hatless1der's start.me page: OSINT tools, training, blogs and podcasts for investigators, grouped into one browsable bookmark collection.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-11-25
+Last updated: 2026-11-27

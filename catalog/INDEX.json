@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2926,
+ "items_total": 2932,
  "categories_total": 122,
  "sections": [
   {
@@ -602,7 +602,7 @@
    "id": "osint",
    "name": "OSINT",
    "emoji": "🕵️",
-   "count": 151,
+   "count": 157,
    "subsections": [
     {
      "id": "osint_mail",
@@ -632,7 +632,7 @@
     {
      "id": "osint_lists",
      "name": "Collections",
-     "count": 9
+     "count": 14
     },
     {
      "id": "osint_fw",
@@ -642,7 +642,7 @@
     {
      "id": "osint_geo",
      "name": "GEOINT",
-     "count": 8
+     "count": 9
     },
     {
      "id": "osint_ig",
