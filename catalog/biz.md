@@ -4,19 +4,19 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 324**
+**Items in this section: 326**
 
 ## Contents
 - [CRM](#crm) (16)
 - [Crypto & Wallets](#crypto--wallets) (54)
 - [Jobs](#jobs) (19)
 - [Marketing & SEO](#marketing--seo) (67)
-- [Payments](#payments) (19)
+- [Payments](#payments) (20)
 - [Real Estate](#real-estate) (8)
 - [Shops](#shops) (10)
 - [Startup Funds](#startup-funds) (11)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (103)
+- [Trading](#trading) (104)
 - [Other](#other) (6)
 
 ## CRM
@@ -190,6 +190,7 @@
 ## Payments
 - [Adyen](https://www.adyen.com) - Enterprise payment platform: online and in-person payments, risk checks and unified reporting APIs.
 - [Chargebee](https://www.chargebee.com) - Subscription billing and revenue management platform with a REST API for plans, invoices and payments.
+- [CryptoTerminal POS](https://github.com/samotari/crypto-terminal) - Open-source point-of-sale terminal that lets merchants accept in-person cryptocurrency payments, self-hosted and AGPL licensed.
 - [Flexprice](https://flexprice.io/) - Open-source billing infrastructure for AI/SaaS: usage-based, credits, real-time entitlements, invoices. Stripe integrations, on-prem.
 - [Flutterwave](https://flutterwave.com) - African payments platform with APIs for collections, payouts, cards and mobile money.
 - [GoCardless](https://gocardless.com) - Bank payment platform for direct debit and open banking collection with a REST API.
@@ -284,6 +285,7 @@
 - [Coinbase AgentKit](https://github.com/coinbase/agentkit) - Coinbase toolkit giving AI agents a crypto wallet: onchain actions and stablecoin payments, framework-agnostic Python and Node.js SDKs; Apache-2.0.
 - [CoinGecko API](https://www.coingecko.com/en/api) - Crypto market data API: prices, market caps, volumes, exchanges and historical series.
 - [CoinGecko MCP](https://github.com/coingecko/coingecko-typescript/tree/main/packages/mcp-server) - Official CoinGecko MCP: crypto prices, markets, history, NFT, DEX data (76+ tools); free keyless endpoint + free Demo key 10k calls/mo; very active.
+- [Crypto Terminal](https://terminalcripto.com/en/) - Crypto technical-analysis terminal: 18 modules, algorithmic confluences and live data for Bitcoin and altcoins, with web and mobile apps.
 - [Crypto Trading Desk](https://github.com/hugoguerrap/crypto-claude-desk) - Claude Code plugin: 7 crypto trading agents, 83 tools, 9 MCP servers, paper portfolio, monitoring and self-learning; markdown + MCP; MIT.
 - [Databento](https://databento.com/) - Market data platform with historical and real-time trading data; pay-per-use API, free tier available.
 - [Deepcharts](https://www.deepcharts.com/) - Orderflow trading software with institutional data, footprint charts and DOM trading tools

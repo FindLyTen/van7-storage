@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) ← | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 96**
+**Items in this section: 98**
 
 ## Contents
 - [Compression](#compression) (16)
 - [Images](#images) (17)
-- [OCR](#ocr) (20)
+- [OCR](#ocr) (21)
 - [Torrents & Downloads](#torrents--downloads) (11)
-- [Video Editing](#video-editing) (32)
+- [Video Editing](#video-editing) (33)
 
 ## Compression
 - [7-Zip](https://www.7-zip.org) - Free open-source file archiver for Windows with high compression ratios and support for many formats.
@@ -62,6 +62,7 @@
 - [ExtractThinker](https://github.com/enoch3712/ExtractThinker) - Document intelligence library for LLMs: structured extraction from PDFs and scans using Pydantic models and multiple LLM backends.
 - [Florence-2](https://huggingface.co/microsoft/Florence-2-large) - Microsoft vision-language model for captioning, detection, OCR and region grounding.
 - [Google LENS](https://lens.google/) - visual search tool: point your phone camera (or upload a photo) at anything
+- [gyotaku](https://github.com/xevrion/gyotaku) - Offline Linux app that indexes every screenshot with PaddleOCR and SQLite, so any old screenshot can be found by the text inside it.
 - [LiteParse](https://github.com/run-llama/liteparse) - Fast lightweight PDF parser: spatial text with bounding boxes via PDFium, pluggable OCR (bundled Tesseract or HTTP OCR servers), local run; pip install liteparse; Rust core; Apache-2.0.
 - [LlamaParse](https://www.llamaindex.ai/llamaparse) - LlamaIndex's AI document parser for complex PDFs, tables, charts, and handwriting into structured data.
 - [Make Look Scanned](https://makelookscanned.com/) - Browser tool to make PDFs "look scanned": rotation, paper tone, grain, scanner blur, edge shadow, grayscale. All local, no upload. Multi-page, outputs flattened image-based PDF.
@@ -94,6 +95,7 @@
 - [BlitzRecorder](https://blitzrecorder.com/) - Open-source Mac app to record screen and face, cut pauses, and export in 4K for YouTube or Shorts.
 - [BridgeClip](https://github.com/bridge-mind/bridgeclip) - Open-source desktop app that turns long videos into captioned short clips using your own AI key
 - [Clipchamp](https://app.clipchamp.com/) - Free video editor and video maker from Microsoft with a web app: edit video, audio and images from scratch or start from templates.
+- [Concat](https://github.com/jub0t/Concat) - Free open-source cross-platform video editor and CapCut alternative: cut, arrange and export clips on macOS, Windows and Linux without a subscription.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - Professional video editing, color grading, VFX and audio post-production suite with a free edition.
 - [Demucs](https://github.com/facebookresearch/demucs) - Music source separation from Meta: splits a track into vocals, drums, bass and other stems using hybrid spectrogram and waveform models.
 - [Descript](https://descript.com/) - AI video and podcast editor: edit audio and video by editing the transcript, with studio sound, filler removal and captions.

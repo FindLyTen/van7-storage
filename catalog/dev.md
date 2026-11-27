@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 221**
+**Items in this section: 222**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
 - [Data Recovery](#data-recovery) (16)
-- [Developer Tools](#developer-tools) (92)
+- [Developer Tools](#developer-tools) (93)
 - [Editors](#editors) (70)
 - [Package Managers](#package-managers) (9)
 - [Terminals](#terminals) (5)
@@ -95,6 +95,7 @@
 - [Jam Dev Utilities](https://jam.dev/utilities) - Free ad-free developer utilities for format and conversion tasks such as JSON, JWT, Base64, and CSS.
 - [jq](https://jqlang.org/) - Lightweight command line JSON processor for slicing, filtering and mapping JSON data
 - [k9s](https://k9scli.io) - Terminal UI to browse and manage Kubernetes clusters, pods, logs and events.
+- [kiri](https://github.com/libracoder/kiri) - Lightweight Rust replacement for Docker Desktop that runs Docker images with the docker CLI, Compose and buildx, plus a free Ngrok alternative.
 - [LazyGit](https://github.com/jesseduffield/lazygit) - Terminal UI for git commands: stage, commit, branch, rebase and resolve conflicts without typing commands.
 - [Lens](https://lenshq.io) - Kubernetes IDE for managing clusters, workloads and logs, now with AI agent controls.
 - [Linear](https://linear.app/) - Issue tracker and product planning tool built for speed and keyboard-first workflows, with cycles, roadmaps and AI-assisted triage.

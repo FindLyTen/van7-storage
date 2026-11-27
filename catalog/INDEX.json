@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2932,
+ "items_total": 2941,
  "categories_total": 122,
  "sections": [
   {
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 324,
+   "count": 326,
    "subsections": [
     {
      "id": "biz_crm",
@@ -155,7 +155,7 @@
     {
      "id": "biz_pay",
      "name": "Payments",
-     "count": 19
+     "count": 20
     },
     {
      "id": "biz_realty",
@@ -180,7 +180,7 @@
     {
      "id": "biz_trade",
      "name": "Trading",
-     "count": 103
+     "count": 104
     }
    ],
    "json": "catalog/biz.json",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 221,
+   "count": 222,
    "subsections": [
     {
      "id": "dev_api",
@@ -293,7 +293,7 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 92
+     "count": 93
     },
     {
      "id": "dev_edit",
@@ -427,12 +427,12 @@
    "id": "infra",
    "name": "Infrastructure",
    "emoji": "🖥️",
-   "count": 226,
+   "count": 227,
    "subsections": [
     {
      "id": "infra_cloud",
      "name": "Cloud",
-     "count": 68
+     "count": 69
     },
     {
      "id": "infra_db",
@@ -468,7 +468,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 112,
+   "count": 113,
    "subsections": [
     {
      "id": "edu_lists",
@@ -493,7 +493,7 @@
     {
      "id": "edu_lib",
      "name": "Libraries",
-     "count": 12
+     "count": 13
     },
     {
      "id": "edu_res",
@@ -535,7 +535,7 @@
    "id": "media",
    "name": "Media",
    "emoji": "🎬",
-   "count": 96,
+   "count": 98,
    "subsections": [
     {
      "id": "media_comp",
@@ -550,7 +550,7 @@
     {
      "id": "media_ocr",
      "name": "OCR",
-     "count": 20
+     "count": 21
     },
     {
      "id": "media_down",
@@ -560,7 +560,7 @@
     {
      "id": "media_video",
      "name": "Video Editing",
-     "count": 32
+     "count": 33
     }
    ],
    "json": "catalog/media.json",
@@ -673,7 +673,7 @@
    "id": "win",
    "name": "Windows",
    "emoji": "🪟",
-   "count": 37,
+   "count": 39,
    "subsections": [
     {
      "id": "win_act",

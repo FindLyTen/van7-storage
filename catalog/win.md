@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md) ←
 
-**Items in this section: 37**
+**Items in this section: 39**
 
 ## Contents
 - [Activators](#activators) (2)
 - [Cleanup & Files](#cleanup--files) (12)
 - [Tuning](#tuning) (16)
-- [Other](#other) (7)
+- [Other](#other) (9)
 
 ## Activators
 - [KMS Auto ++](https://kmsauto.org/) - Portable KMS activation tool for Windows and Office editions, with a simple interface and no installation required.
@@ -53,10 +53,12 @@
 
 ## Other
 - [Balena Etcher](https://etcher.balena.io) - Cross-platform tool that flashes OS images to SD cards and USB drives with verification.
+- [MiTeC TAPI Monitor](https://www.mitec.cz/tapimon.html) - Free Windows utility that lists TAPI lines, phones and telephony service providers in real time and traces TAPI messages and active call states.
 - [Ninite](https://ninite.com/) - Software installer site: pick apps, one Ninite per-app installer updates them without toolbars and bloatware; free tier and Pro for business management; proprietary web service.
 - [PortableApps](https://portableapps.com) - Portable Windows apps store; software for USB and cloud drives.
 - [Rufus](https://rufus.ie) - Small Windows utility that writes ISO images to USB drives to create bootable installers.
 - [Ventoy](https://www.ventoy.net) - Creates a bootable USB that boots ISO files directly, so you can keep many images on one stick.
 - [Windows Media Creation Tool](https://www.microsoft.com/en-us/software-download/windows11) - Windows 11 installation media creator; download from Microsoft.
 - [Windows Sandbox](https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-sandbox/windows-sandbox-overview) - Disposable isolated desktop built into Windows for safely running untrusted applications.
+- [xtelsio CTI Client](https://www.xtelsio.com/en/) - Windows CTI client whose built-in TAPI monitor logs every telephony event and action, handy for checking driver and line behaviour.
 ↑ [back to top](#)
