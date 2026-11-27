@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 800**
+**Items in this section: 803**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
@@ -19,7 +19,7 @@
 - [Collections](#collections) (39)
 - [Local Models](#local-models) (58)
 - [Routers & Gateways](#routers--gateways) (24)
-- [Skills](#skills) (99)
+- [Skills](#skills) (102)
 - [Voice & Transcription](#voice--transcription) (28)
 - [Other](#other) (1)
 
@@ -754,6 +754,8 @@
 - [Claude Code Video Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit) - Skills + MCP toolkit for programmatic video in Claude Code: Remotion, Manim, Playwright screen recording, YouTube clipping/subtitles, FFmpeg post-processing; license not stated.
 - [Claude Design Skillstack](https://github.com/freshtechbro/claudedesignskills) - Design agency marketplace for Claude Code: 27 plugins / 22 skills covering Three.js, GSAP, React Three Fiber, Framer Motion, Babylon, A-Frame, Rive and integration patterns; /plugin install; MIT.
 - [Claude Obsidian](https://github.com/AgriciDaniel/claude-obsidian) - AI second brain for Obsidian as 15 skills + 3 agents for Claude Code, Codex, OpenCode and others: sources become a linked Markdown knowledge graph; MIT.
+- [Claude Plugins](https://claude.ai/plugins) - Anthropic's plugin directory for Claude: connectors to Google Workspace, Microsoft 365, Figma, Notion, Slack, Supabase and Shopify, plus installable skills.
+- [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) - Anthropic-managed directory of high-quality Claude Code plugins: installable skills such as frontend-design, browsable by category and maintained by Anthropic.
 - [Claude Remotion Skill](https://github.com/haidrrrry/claude-remotion-skill) - Claude agent skill for Remotion motion graphics: springs, staggered choreography, color grade, grain, synced captions, sound design; enforced render-inspect-fix loop; MIT.
 - [claude-motion](https://github.com/whaleyxbt/claude-motion) - Motion design toolkit for coding agents: taste rules, mandatory render-and-inspect loop, sound engine, and web-sim-to-60fps-video rendering; Claude Code/Cursor skills with AGENTS.md fallback; MIT.
 - [Claudex Loop](https://github.com/chaseai-yt/claudex-loop) - Claude Code and Codex skills for plan hardening: reconnaissance, adversarial review, build and independent inspection before code is written.
@@ -761,6 +763,7 @@
 - [Cloudflare Security Audit Skill](https://github.com/cloudflare/security-audit-skill) - Claude Code skill from Cloudflare: security audit of web projects via GraphQL/Security Graph.
 - [Corey Haines Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and AI agents: CRO, copywriting, SEO, analytics and growth engineering, packaged as reusable Agent Skills.
 - [Cronanalytics](https://github.com/8bit64k/cronalytics) - plugin for Hermes Agent (a framework for autonomous agents) that calculates how much your cron jobs cost: tokens, money, success/failure of runs, for each job
+- [Deft (UI skills)](https://usedeft.dev/) - UI skills directory for coding agents: browse agent skills by topic, framework and author, covering motion, typography, accessibility, 3D and interface craft.
 - [Diagram Design](https://github.com/cathrynlavery/diagram-design) - 38 editorial diagram types for Claude Code, Codex and Pi: self-contained HTML+SVG, no shadows and no "Mermaid junk heap". Beautiful diagrams from code.
 - [Drex Agent Skills](https://github.com/nace-ai/drex-agent-skills) - Claude Code/OpenCode skills that teach agents to make yes/no, choice and score decisions with calibrated probabilities via Drex; local scan or hosted API.
 - [dsh-data-quality](https://github.com/PerryLink/dsh-data-quality) - DeepSeek Harness plugin for deterministic data profiling, cleaning and verification of datasets used by dsh agents; npm dsh-data-quality; TypeScript; Apache-2.0.

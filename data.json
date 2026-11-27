@@ -21564,6 +21564,27 @@
    "id": "it_1795770916735008",
    "name": "xtelsio CTI Client",
    "url": "https://www.xtelsio.com/en/"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "UI skills directory for coding agents: browse agent skills by topic, framework and author, covering motion, typography, accessibility, 3D and interface craft.",
+   "id": "it_1795814968453000",
+   "name": "Deft (UI skills)",
+   "url": "https://usedeft.dev/"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Anthropic's plugin directory for Claude: connectors to Google Workspace, Microsoft 365, Figma, Notion, Slack, Supabase and Shopify, plus installable skills.",
+   "id": "it_1795814968453001",
+   "name": "Claude Plugins",
+   "url": "https://claude.ai/plugins"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Anthropic-managed directory of high-quality Claude Code plugins: installable skills such as frontend-design, browsable by category and maintained by Anthropic.",
+   "id": "it_1795814968453002",
+   "name": "Claude Plugins Official",
+   "url": "https://github.com/anthropics/claude-plugins-official"
   }
  ]
 }
