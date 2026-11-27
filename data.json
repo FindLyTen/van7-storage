@@ -21501,6 +21501,69 @@
    "id": "it_1795768929163005",
    "name": "The Ultimate OSINT Collection",
    "url": "https://start.me/p/DPYPMz/the-ultimate-osint-collection"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Free open-source survival library that works offline on Mac, Windows and Linux: how-to videos, maps and a local AI assistant for rebuilding the basics.",
+   "id": "it_1795770916735000",
+   "name": "Lastbook",
+   "url": "https://lastbook.org/"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Crypto technical-analysis terminal: 18 modules, algorithmic confluences and live data for Bitcoin and altcoins, with web and mobile apps.",
+   "id": "it_1795770916735001",
+   "name": "Crypto Terminal",
+   "url": "https://terminalcripto.com/en/"
+  },
+  {
+   "cat": "biz_pay",
+   "desc": "Open-source point-of-sale terminal that lets merchants accept in-person cryptocurrency payments, self-hosted and AGPL licensed.",
+   "id": "it_1795770916735002",
+   "name": "CryptoTerminal POS",
+   "url": "https://github.com/samotari/crypto-terminal"
+  },
+  {
+   "cat": "media_ocr",
+   "desc": "Offline Linux app that indexes every screenshot with PaddleOCR and SQLite, so any old screenshot can be found by the text inside it.",
+   "id": "it_1795770916735003",
+   "name": "gyotaku",
+   "url": "https://github.com/xevrion/gyotaku"
+  },
+  {
+   "cat": "infra_cloud",
+   "desc": "Turns a private Telegram channel into a personal cloud drive on Android, Windows, Linux and macOS, with auto backup, E2E encryption and a file manager.",
+   "id": "it_1795770916735004",
+   "name": "TeleDrive",
+   "url": "https://github.com/Mahmud0808/TeleDrive"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Lightweight Rust replacement for Docker Desktop that runs Docker images with the docker CLI, Compose and buildx, plus a free Ngrok alternative.",
+   "id": "it_1795770916735005",
+   "name": "kiri",
+   "url": "https://github.com/libracoder/kiri"
+  },
+  {
+   "cat": "media_video",
+   "desc": "Free open-source cross-platform video editor and CapCut alternative: cut, arrange and export clips on macOS, Windows and Linux without a subscription.",
+   "id": "it_1795770916735006",
+   "name": "Concat",
+   "url": "https://github.com/jub0t/Concat"
+  },
+  {
+   "cat": "win",
+   "desc": "Free Windows utility that lists TAPI lines, phones and telephony service providers in real time and traces TAPI messages and active call states.",
+   "id": "it_1795770916735007",
+   "name": "MiTeC TAPI Monitor",
+   "url": "https://www.mitec.cz/tapimon.html"
+  },
+  {
+   "cat": "win",
+   "desc": "Windows CTI client whose built-in TAPI monitor logs every telephony event and action, handy for checking driver and line behaviour.",
+   "id": "it_1795770916735008",
+   "name": "xtelsio CTI Client",
+   "url": "https://www.xtelsio.com/en/"
   }
  ]
 }

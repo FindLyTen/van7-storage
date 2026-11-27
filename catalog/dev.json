@@ -155,6 +155,7 @@
 {"id":"it_1793733331825079786","name":"Jam Dev Utilities","url":"https://jam.dev/utilities","desc":"Free ad-free developer utilities for format and conversion tasks such as JSON, JWT, Base64, and CSS.","cat":"dev_tools"},
 {"id":"it_1793401277210043","name":"jq","url":"https://jqlang.org/","desc":"Lightweight command line JSON processor for slicing, filtering and mapping JSON data","cat":"dev_tools"},
 {"id":"it_1794671930221496766","name":"k9s","url":"https://k9scli.io","desc":"Terminal UI to browse and manage Kubernetes clusters, pods, logs and events.","cat":"dev_tools"},
+{"id":"it_1795770916735005","name":"kiri","url":"https://github.com/libracoder/kiri","desc":"Lightweight Rust replacement for Docker Desktop that runs Docker images with the docker CLI, Compose and buildx, plus a free Ngrok alternative.","cat":"dev_tools"},
 {"id":"it_1794698839498295392","name":"LazyGit","url":"https://github.com/jesseduffield/lazygit","desc":"Terminal UI for git commands: stage, commit, branch, rebase and resolve conflicts without typing commands.","cat":"dev_tools"},
 {"id":"it_1794671930221496749","name":"Lens","url":"https://lenshq.io","desc":"Kubernetes IDE for managing clusters, workloads and logs, now with AI agent controls.","cat":"dev_tools"},
 {"id":"it_17951857560409","name":"Linear","url":"https://linear.app/","desc":"Issue tracker and product planning tool built for speed and keyboard-first workflows, with cycles, roadmaps and AI-assisted triage.","cat":"dev_tools"},

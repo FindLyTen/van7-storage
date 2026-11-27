@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 112**
+**Items in this section: 113**
 
 ## Contents
 - [Collections](#collections) (10)
 - [Courses](#courses) (41)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (15)
-- [Libraries](#libraries) (12)
+- [Libraries](#libraries) (13)
 - [Research](#research) (27)
 - [Other](#other) (1)
 
@@ -103,6 +103,7 @@
 - [Anki](https://apps.ankiweb.net/) - Spaced-repetition flashcard program that schedules reviews so you remember more with less study time; shared decks and sync.
 - [Booklist](https://basecase.vc/booklist) - more than 11 thousand books that are most often recommended around the world
 - [Gutenberg](https://gutenberg.org) - Project Gutenberg: over 70,000 free ebooks in many languages, including Russian classics, in plain text and EPUB.
+- [Lastbook](https://lastbook.org/) - Free open-source survival library that works offline on Mac, Windows and Linux: how-to videos, maps and a local AI assistant for rebuilding the basics.
 - [LibGen](https://libgen.is) - Shadow library with millions of books, comics and scientific articles available for direct download in several formats.
 - [Logseq](https://logseq.com/) - Local knowledge base with an outliner structure and backlinks (an analog of Roam/later Obsidian). Markdown files, graphs, daily notes, plugins.
 - [Open Library](https://openlibrary.org) - Internet Archive project to catalogue every book, with borrowing and an open API.

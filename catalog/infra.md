@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) ← | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 226**
+**Items in this section: 227**
 
 ## Contents
-- [Cloud](#cloud) (68)
+- [Cloud](#cloud) (69)
 - [Databases](#databases) (24)
 - [Domains](#domains) (13)
 - [Hosting](#hosting) (26)
@@ -79,6 +79,7 @@
 - [Ray](https://github.com/ray-project/ray) - Distributed AI compute engine: core distributed runtime plus libraries for training, serving, tuning and RL workloads, scales Python from laptop to cluster; Apache-2.0.
 - [Redpanda](https://www.redpanda.com) - Kafka-compatible streaming platform in C++ with no JVM or ZooKeeper dependency.
 - [SAP BTP Trial](https://www.sap.com/products/technology-platform/trial.html) - Free trial of SAP Business Technology Platform for building and testing enterprise applications and integrations.
+- [TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turns a private Telegram channel into a personal cloud drive on Android, Windows, Linux and macOS, with auto backup, E2E encryption and a file manager.
 - [Temporal](https://temporal.io) - Durable execution platform for long-running workflows with retries, timers and state.
 - [TeraBox](https://www.terabox.com/russian) - Cloud storage with a free 1TB tier: upload, back up and share large files from phone or desktop, plus online file transfer.
 - [Terraform](https://developer.hashicorp.com/terraform) - HashiCorp infrastructure-as-code: declarative resources for clouds and services; free core, paid cloud.

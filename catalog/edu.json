@@ -33,6 +33,7 @@
 {"id":"it_179518575604011","name":"Anki","url":"https://apps.ankiweb.net/","desc":"Spaced-repetition flashcard program that schedules reviews so you remember more with less study time; shared decks and sync.","cat":"edu_lib"},
 {"id":312,"name":"Booklist","url":"https://basecase.vc/booklist","desc":"more than 11 thousand books that are most often recommended around the world","cat":"edu_lib"},
 {"id":127,"name":"Gutenberg","url":"https://gutenberg.org","desc":"Project Gutenberg: over 70,000 free ebooks in many languages, including Russian classics, in plain text and EPUB.","cat":"edu_lib"},
+{"id":"it_1795770916735000","name":"Lastbook","url":"https://lastbook.org/","desc":"Free open-source survival library that works offline on Mac, Windows and Linux: how-to videos, maps and a local AI assistant for rebuilding the basics.","cat":"edu_lib"},
 {"id":130,"name":"LibGen","url":"https://libgen.is","desc":"Shadow library with millions of books, comics and scientific articles available for direct download in several formats.","cat":"edu_lib"},
 {"id":"it_1790793363850","name":"Logseq","url":"https://logseq.com/","desc":"Local knowledge base with an outliner structure and backlinks (an analog of Roam/later Obsidian). Markdown files, graphs, daily notes, plugins.","cat":"edu_lib"},
 {"id":"it_1794671930221496872","name":"Open Library","url":"https://openlibrary.org","desc":"Internet Archive project to catalogue every book, with borrowing and an open API.","cat":"edu_lib"},
