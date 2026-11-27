@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,941 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,944 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2941-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2944-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,7 +33,7 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 800 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 803 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 149 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 326 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 82 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
@@ -53,13 +53,10 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (99) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (102) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
 
 ## Recently added
 
-- [OSINT Tools Library](https://tools.osintnewsletter.com/) - Library of OSINT tool cards from the OSINT Newsletter, with usage examples and access notes for each service and a link straight to the tool.
-- [Bellingcat Online Investigation Toolkit](https://bellingcat.gitbook.io/toolkit) - Bellingcat's toolkit for online investigations: maps and satellite imagery, image and video verification, geolocation and social media research tools.
-- [Knowmad OSINT Toolkit](https://knowmad-osint.com/toolkit/) - Toolkit for placing photos and videos: pulling frames, checking sun position and shadows, and narrowing down where a picture was taken.
 - [Cyber Detective OSINT Map](https://cybdetective.com/osintmap/) - Country-by-country map of OSINT sources: local company registries, cadastres, court records and other official databases for each jurisdiction.
 - [Awesome OSINT Repos](https://github.com/osintshifu/awesome-osint-repos) - Continuously updated catalogue of open-source OSINT repos, skills, plugins and MCP servers, with update dates and niche analysis projects.
 - [The Ultimate OSINT Collection](https://start.me/p/DPYPMz/the-ultimate-osint-collection) - Hatless1der's start.me page: OSINT tools, training, blogs and podcasts for investigators, grouped into one browsable bookmark collection.
@@ -72,6 +69,9 @@ Raw URLs to fetch:
 - [Concat](https://github.com/jub0t/Concat) - Free open-source cross-platform video editor and CapCut alternative: cut, arrange and export clips on macOS, Windows and Linux without a subscription.
 - [MiTeC TAPI Monitor](https://www.mitec.cz/tapimon.html) - Free Windows utility that lists TAPI lines, phones and telephony service providers in real time and traces TAPI messages and active call states.
 - [xtelsio CTI Client](https://www.xtelsio.com/en/) - Windows CTI client whose built-in TAPI monitor logs every telephony event and action, handy for checking driver and line behaviour.
+- [Deft (UI skills)](https://usedeft.dev/) - UI skills directory for coding agents: browse agent skills by topic, framework and author, covering motion, typography, accessibility, 3D and interface craft.
+- [Claude Plugins](https://claude.ai/plugins) - Anthropic's plugin directory for Claude: connectors to Google Workspace, Microsoft 365, Figma, Notion, Slack, Supabase and Shopify, plus installable skills.
+- [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) - Anthropic-managed directory of high-quality Claude Code plugins: installable skills such as frontend-design, browsable by category and maintained by Anthropic.
 
 ## How to read an entry
 
