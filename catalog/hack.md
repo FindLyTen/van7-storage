@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 336**
+**Items in this section: 337**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
 - [Defense](#defense) (124)
-- [Pentest](#pentest) (144)
+- [Pentest](#pentest) (145)
 - [Phishing](#phishing) (10)
 - [Tools](#tools) (32)
 - [Other](#other) (13)
@@ -297,6 +297,7 @@
 - [Veil](https://github.com/Veil-Framework/Veil) - Framework that generates payloads and shellcode designed to bypass antivirus, with multiple backdoors and injection methods.
 - [Villain](https://github.com/t3l3machus/Villain) - High-level C2 framework that manages multiple reverse TCP and HoaxShell sessions and shares them across team members.
 - [VirusTotal MCP](https://github.com/w0h1v/mcp-virustotal) - URL/hash/domain maliciousness scans via VirusTotal API: freemium with rate-limited free tier; community.
+- [VulnDog](https://github.com/Keutonim/VulnDog) - Local proxy companion for active vulnerability hunting: scores the requests you send at bug bounty or pentest targets against 456k CVE, CWE and exploit records.
 - [Vulnerator AI](https://github.com/irraz/vulnerator-ai) - Autonomous agent for authorized penetration testing: OODA-loop reasoning, Kali and Playwright browser tools over MCP, ATT&CK-style orientation; MIT.
 - [Wapiti](https://github.com/wapiti-scanner/wapiti) - Web vulnerability scanner in Python that audits deployed web apps for injections, XSS, file disclosure and misconfigurations.
 - [WFuzz](https://github.com/xmendez/wfuzz) - Web application fuzzer for brute-forcing paths, parameters, headers and authentication, replacing payload markers in requests.
