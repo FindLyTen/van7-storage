@@ -91,7 +91,7 @@
 {"id":452,"name":"Kitbitz","url":"https://kitbitz.art/","desc":"A library of 2000+ free hand-drawn illustrations for websites and presentations.","cat":"design_icons"},
 {"id":"it_1794698839498295437","name":"Lucide","url":"https://lucide.dev","desc":"Consistent open-source icon set with 1600+ clean SVG icons, available for React, Vue, Svelte and as web fonts.","cat":"design_icons"},
 {"id":"it_1790793363857","name":"Moving Icons","url":"https://www.movingicons.dev/","desc":"Library of animated icons: 1400+ icons with Lottie/SVG/RIV animations, search by style, drag into Figma.","cat":"design_icons"},
-{"id":526,"name":"Rune Icons","url":"https://github.com/Nexvyn/runeicons","desc":"900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.","cat":"design_icons"},
+{"id":526,"name":"Rune Icons","url":"https://github.com/Runeicons/runeicons","desc":"900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.","cat":"design_icons"},
 {"id":149,"name":"Tabler Icons","url":"https://tabler.io/icons","desc":"Free open-source SVG icon set with 6500+ icons: adjustable size, colour and stroke, packaged for React, Vue, Figma and more.","cat":"design_icons"},
 {"id":"it_1794698831724161729","name":"1001Fonts","url":"https://www.1001fonts.com","desc":"Free font download site with a curated library collected since 2001 and licence filters.","cat":"design_fonts"},
 {"id":"it_1794698831724161723","name":"Adobe Fonts","url":"https://fonts.adobe.com","desc":"Font subscription included with Creative Cloud: thousands of families licensed for web and desktop use.","cat":"design_fonts"},

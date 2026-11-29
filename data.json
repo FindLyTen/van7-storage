@@ -4581,7 +4581,7 @@
    "desc": "900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.",
    "id": 526,
    "name": "Rune Icons",
-   "url": "https://github.com/Nexvyn/runeicons"
+   "url": "https://github.com/Runeicons/runeicons"
   },
   {
    "cat": "auto_selfhost",
@@ -21585,6 +21585,20 @@
    "id": "it_1795814968453002",
    "name": "Claude Plugins Official",
    "url": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Autonomous AI agent for penetration testing, red teaming and vulnerability research that runs from a terminal TUI or Telegram and executes commands on the host.",
+   "id": "it_1795938653235000",
+   "name": "Kestrel",
+   "url": "https://github.com/sepiol026-wq/Kestrel"
+  },
+  {
+   "cat": "win",
+   "desc": "Rust tool for Windows and Linux that flashes ISO and disk images to USB drives, reads each write back to verify it, and backs up disks into compressed checksummed archives.",
+   "id": "it_1795938653235001",
+   "name": "SafeUSB",
+   "url": "https://github.com/bloforge/safeusb"
   }
  ]
 }

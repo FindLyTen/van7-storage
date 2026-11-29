@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,944 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,946 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2944-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2946-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -41,24 +41,22 @@ Raw URLs to fetch:
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 222 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 75 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 52 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
-| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 335 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
+| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 336 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 227 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 113 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 98 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 99 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 157 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
-| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 39 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
+| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 40 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (143) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (102) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (144) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (102) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
 
 ## Recently added
 
-- [Cyber Detective OSINT Map](https://cybdetective.com/osintmap/) - Country-by-country map of OSINT sources: local company registries, cadastres, court records and other official databases for each jurisdiction.
-- [Awesome OSINT Repos](https://github.com/osintshifu/awesome-osint-repos) - Continuously updated catalogue of open-source OSINT repos, skills, plugins and MCP servers, with update dates and niche analysis projects.
 - [The Ultimate OSINT Collection](https://start.me/p/DPYPMz/the-ultimate-osint-collection) - Hatless1der's start.me page: OSINT tools, training, blogs and podcasts for investigators, grouped into one browsable bookmark collection.
 - [Lastbook](https://lastbook.org/) - Free open-source survival library that works offline on Mac, Windows and Linux: how-to videos, maps and a local AI assistant for rebuilding the basics.
 - [Crypto Terminal](https://terminalcripto.com/en/) - Crypto technical-analysis terminal: 18 modules, algorithmic confluences and live data for Bitcoin and altcoins, with web and mobile apps.
@@ -72,6 +70,8 @@ Raw URLs to fetch:
 - [Deft (UI skills)](https://usedeft.dev/) - UI skills directory for coding agents: browse agent skills by topic, framework and author, covering motion, typography, accessibility, 3D and interface craft.
 - [Claude Plugins](https://claude.ai/plugins) - Anthropic's plugin directory for Claude: connectors to Google Workspace, Microsoft 365, Figma, Notion, Slack, Supabase and Shopify, plus installable skills.
 - [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) - Anthropic-managed directory of high-quality Claude Code plugins: installable skills such as frontend-design, browsable by category and maintained by Anthropic.
+- [Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for penetration testing, red teaming and vulnerability research that runs from a terminal TUI or Telegram and executes commands on the host.
+- [SafeUSB](https://github.com/bloforge/safeusb) - Rust tool for Windows and Linux that flashes ISO and disk images to USB drives, reads each write back to verify it, and backs up disks into compressed checksummed archives.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-11-27
+Last updated: 2026-11-29

@@ -79,7 +79,7 @@
 - [Kitbitz](https://kitbitz.art/) - A library of 2000+ free hand-drawn illustrations for websites and presentations.
 - [Lucide](https://lucide.dev) - Consistent open-source icon set with 1600+ clean SVG icons, available for React, Vue, Svelte and as web fonts.
 - [Moving Icons](https://www.movingicons.dev/) - Library of animated icons: 1400+ icons with Lottie/SVG/RIV animations, search by style, drag into Figma.
-- [Rune Icons](https://github.com/Nexvyn/runeicons) - 900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.
+- [Rune Icons](https://github.com/Runeicons/runeicons) - 900+ icons in five styles (outline, duotone, fill, pixelated, glass), free, copied as SVG/JSX, with a browser path editor.
 - [Tabler Icons](https://tabler.io/icons) - Free open-source SVG icon set with 6500+ icons: adjustable size, colour and stroke, packaged for React, Vue, Figma and more.
 ↑ [back to top](#)
 

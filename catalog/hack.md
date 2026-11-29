@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 335**
+**Items in this section: 336**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
 - [Defense](#defense) (124)
-- [Pentest](#pentest) (143)
+- [Pentest](#pentest) (144)
 - [Phishing](#phishing) (10)
 - [Tools](#tools) (32)
 - [Other](#other) (13)
@@ -218,6 +218,7 @@
 - [Impacket](https://github.com/fortra/impacket) - Python classes for working with network protocols: SMB, MSRPC, Kerberos and LDAP attack tooling widely used in Active Directory security testing.
 - [Invoke-Obfuscation](https://github.com/danielbohannon/Invoke-Obfuscation) - PowerShell obfuscator that rewrites scripts with many layers of encoding, token manipulation and launchers.
 - [Kali Linux](https://www.kali.org/) - Advanced penetration testing Linux distribution: hundreds of preinstalled security tools, official docs, ARM and WSL builds, maintained by Offensive Security.
+- [Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for penetration testing, red teaming and vulnerability research that runs from a terminal TUI or Telegram and executes commands on the host.
 - [KrbRelayUp](https://github.com/Dec0ne/KrbRelayUp) - Universal local privilege escalation for Windows domains without LDAP signing, relaying Kerberos to create a machine account.
 - [kube-hunter](https://github.com/aquasecurity/kube-hunter) - Hunts for security weaknesses in Kubernetes clusters, probing the API server, kubelet, etcd and exposed dashboards.
 - [Ligolo-ng](https://github.com/nicocha30/ligolo-ng) - Tunnelling and pivoting tool that uses a TUN interface and an agent, giving simple routing into internal networks without proxychains.
