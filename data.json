@@ -21599,6 +21599,13 @@
    "id": "it_1795938653235001",
    "name": "SafeUSB",
    "url": "https://github.com/bloforge/safeusb"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Local proxy companion for active vulnerability hunting: scores the requests you send at bug bounty or pentest targets against 456k CVE, CWE and exploit records.",
+   "id": "it_1795941628573000",
+   "name": "VulnDog",
+   "url": "https://github.com/Keutonim/VulnDog"
   }
  ]
 }

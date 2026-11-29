@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,946 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,947 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2946-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2947-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -41,7 +41,7 @@ Raw URLs to fetch:
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 222 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 75 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 52 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
-| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 336 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
+| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 337 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 227 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 113 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
@@ -53,11 +53,10 @@ Raw URLs to fetch:
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (144) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (102) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (145) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (102) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (59)
 
 ## Recently added
 
-- [The Ultimate OSINT Collection](https://start.me/p/DPYPMz/the-ultimate-osint-collection) - Hatless1der's start.me page: OSINT tools, training, blogs and podcasts for investigators, grouped into one browsable bookmark collection.
 - [Lastbook](https://lastbook.org/) - Free open-source survival library that works offline on Mac, Windows and Linux: how-to videos, maps and a local AI assistant for rebuilding the basics.
 - [Crypto Terminal](https://terminalcripto.com/en/) - Crypto technical-analysis terminal: 18 modules, algorithmic confluences and live data for Bitcoin and altcoins, with web and mobile apps.
 - [CryptoTerminal POS](https://github.com/samotari/crypto-terminal) - Open-source point-of-sale terminal that lets merchants accept in-person cryptocurrency payments, self-hosted and AGPL licensed.
@@ -72,6 +71,7 @@ Raw URLs to fetch:
 - [Claude Plugins Official](https://github.com/anthropics/claude-plugins-official) - Anthropic-managed directory of high-quality Claude Code plugins: installable skills such as frontend-design, browsable by category and maintained by Anthropic.
 - [Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for penetration testing, red teaming and vulnerability research that runs from a terminal TUI or Telegram and executes commands on the host.
 - [SafeUSB](https://github.com/bloforge/safeusb) - Rust tool for Windows and Linux that flashes ISO and disk images to USB drives, reads each write back to verify it, and backs up disks into compressed checksummed archives.
+- [VulnDog](https://github.com/Keutonim/VulnDog) - Local proxy companion for active vulnerability hunting: scores the requests you send at bug bounty or pentest targets against 456k CVE, CWE and exploit records.
 
 ## How to read an entry
 

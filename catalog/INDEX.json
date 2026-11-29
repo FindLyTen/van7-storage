@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2946,
+ "items_total": 2947,
  "categories_total": 122,
  "sections": [
   {
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 336,
+   "count": 337,
    "subsections": [
     {
      "id": "hack_brute",
@@ -406,7 +406,7 @@
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 144
+     "count": 145
     },
     {
      "id": "hack_phish",
