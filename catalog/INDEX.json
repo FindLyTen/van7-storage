@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2944,
+ "items_total": 2946,
  "categories_total": 122,
  "sections": [
   {
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 335,
+   "count": 336,
    "subsections": [
     {
      "id": "hack_brute",
@@ -406,7 +406,7 @@
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 143
+     "count": 144
     },
     {
      "id": "hack_phish",
@@ -673,7 +673,7 @@
    "id": "win",
    "name": "Windows",
    "emoji": "🪟",
-   "count": 39,
+   "count": 40,
    "subsections": [
     {
      "id": "win_act",
