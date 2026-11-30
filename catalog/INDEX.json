@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2947,
+ "items_total": 2948,
  "categories_total": 122,
  "sections": [
   {
@@ -673,7 +673,7 @@
    "id": "win",
    "name": "Windows",
    "emoji": "🪟",
-   "count": 40,
+   "count": 41,
    "subsections": [
     {
      "id": "win_act",

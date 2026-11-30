@@ -21606,6 +21606,13 @@
    "id": "it_1795941628573000",
    "name": "VulnDog",
    "url": "https://github.com/Keutonim/VulnDog"
+  },
+  {
+   "cat": "win",
+   "desc": "Open-source Windows 10/11 desktop organizer with WinUI 3 widgets: real-folder file panels, clipboard history, todos, notes, global search and weather.",
+   "id": "it_1796029360860000",
+   "name": "DeskBox",
+   "url": "https://github.com/Tianyu199509/DeskBox/releases/latest"
   }
  ]
 }

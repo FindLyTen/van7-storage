@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,947 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,948 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2947-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2948-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -48,7 +48,7 @@ Raw URLs to fetch:
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 98 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 99 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 157 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
-| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 40 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
+| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 41 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories
@@ -57,7 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [Lastbook](https://lastbook.org/) - Free open-source survival library that works offline on Mac, Windows and Linux: how-to videos, maps and a local AI assistant for rebuilding the basics.
 - [Crypto Terminal](https://terminalcripto.com/en/) - Crypto technical-analysis terminal: 18 modules, algorithmic confluences and live data for Bitcoin and altcoins, with web and mobile apps.
 - [CryptoTerminal POS](https://github.com/samotari/crypto-terminal) - Open-source point-of-sale terminal that lets merchants accept in-person cryptocurrency payments, self-hosted and AGPL licensed.
 - [gyotaku](https://github.com/xevrion/gyotaku) - Offline Linux app that indexes every screenshot with PaddleOCR and SQLite, so any old screenshot can be found by the text inside it.
@@ -72,6 +71,7 @@ Raw URLs to fetch:
 - [Kestrel](https://github.com/sepiol026-wq/Kestrel) - Autonomous AI agent for penetration testing, red teaming and vulnerability research that runs from a terminal TUI or Telegram and executes commands on the host.
 - [SafeUSB](https://github.com/bloforge/safeusb) - Rust tool for Windows and Linux that flashes ISO and disk images to USB drives, reads each write back to verify it, and backs up disks into compressed checksummed archives.
 - [VulnDog](https://github.com/Keutonim/VulnDog) - Local proxy companion for active vulnerability hunting: scores the requests you send at bug bounty or pentest targets against 456k CVE, CWE and exploit records.
+- [DeskBox](https://github.com/Tianyu199509/DeskBox/releases/latest) - Open-source Windows 10/11 desktop organizer with WinUI 3 widgets: real-folder file panels, clipboard history, todos, notes, global search and weather.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-11-29
+Last updated: 2026-11-30
