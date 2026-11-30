@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md) ←
 
-**Items in this section: 40**
+**Items in this section: 41**
 
 ## Contents
 - [Activators](#activators) (2)
 - [Cleanup & Files](#cleanup--files) (12)
 - [Tuning](#tuning) (16)
-- [Other](#other) (10)
+- [Other](#other) (11)
 
 ## Activators
 - [KMS Auto ++](https://kmsauto.org/) - Portable KMS activation tool for Windows and Office editions, with a simple interface and no installation required.
@@ -53,6 +53,7 @@
 
 ## Other
 - [Balena Etcher](https://etcher.balena.io) - Cross-platform tool that flashes OS images to SD cards and USB drives with verification.
+- [DeskBox](https://github.com/Tianyu199509/DeskBox/releases/latest) - Open-source Windows 10/11 desktop organizer with WinUI 3 widgets: real-folder file panels, clipboard history, todos, notes, global search and weather.
 - [MiTeC TAPI Monitor](https://www.mitec.cz/tapimon.html) - Free Windows utility that lists TAPI lines, phones and telephony service providers in real time and traces TAPI messages and active call states.
 - [Ninite](https://ninite.com/) - Software installer site: pick apps, one Ninite per-app installer updates them without toolbars and bloatware; free tier and Pro for business management; proprietary web service.
 - [PortableApps](https://portableapps.com) - Portable Windows apps store; software for USB and cloud drives.
