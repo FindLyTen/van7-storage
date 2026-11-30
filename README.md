@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,948 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,949 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2948-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2949-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -39,7 +39,7 @@ Raw URLs to fetch:
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 82 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 222 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
-| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 75 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
+| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 76 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 52 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 337 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 227 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
@@ -57,7 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [Crypto Terminal](https://terminalcripto.com/en/) - Crypto technical-analysis terminal: 18 modules, algorithmic confluences and live data for Bitcoin and altcoins, with web and mobile apps.
 - [CryptoTerminal POS](https://github.com/samotari/crypto-terminal) - Open-source point-of-sale terminal that lets merchants accept in-person cryptocurrency payments, self-hosted and AGPL licensed.
 - [gyotaku](https://github.com/xevrion/gyotaku) - Offline Linux app that indexes every screenshot with PaddleOCR and SQLite, so any old screenshot can be found by the text inside it.
 - [TeleDrive](https://github.com/Mahmud0808/TeleDrive) - Turns a private Telegram channel into a personal cloud drive on Android, Windows, Linux and macOS, with auto backup, E2E encryption and a file manager.
@@ -72,6 +71,7 @@ Raw URLs to fetch:
 - [SafeUSB](https://github.com/bloforge/safeusb) - Rust tool for Windows and Linux that flashes ISO and disk images to USB drives, reads each write back to verify it, and backs up disks into compressed checksummed archives.
 - [VulnDog](https://github.com/Keutonim/VulnDog) - Local proxy companion for active vulnerability hunting: scores the requests you send at bug bounty or pentest targets against 456k CVE, CWE and exploit records.
 - [DeskBox](https://github.com/Tianyu199509/DeskBox/releases/latest) - Open-source Windows 10/11 desktop organizer with WinUI 3 widgets: real-folder file panels, clipboard history, todos, notes, global search and weather.
+- [Whonix](https://www.whonix.org/) - Privacy-focused hardened Linux distribution that routes all traffic through Tor inside a VM, keeping browser and apps isolated from your real IP and identity.
 
 ## How to read an entry
 

@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 75**
+**Items in this section: 76**
 
 ## Contents
 - [Android](#android) (48)
 - [Emulators](#emulators) (12)
-- [Operating Systems](#operating-systems) (8)
+- [Operating Systems](#operating-systems) (9)
 - [Virtual Machines](#virtual-machines) (7)
 
 ## Android
@@ -87,6 +87,7 @@
 - [Qubes OS](https://www.qubes-os.org) - Security-oriented desktop OS that isolates workloads in separate virtual machines.
 - [Tails](https://tails.net) - Amnesic live Linux system that routes traffic through Tor and leaves no trace on disk.
 - [Ubuntu](https://ubuntu.com) - Linux operating system for desktop, server, cloud and IoT from Canonical, with long-term support releases.
+- [Whonix](https://www.whonix.org/) - Privacy-focused hardened Linux distribution that routes all traffic through Tor inside a VM, keeping browser and apps isolated from your real IP and identity.
 ↑ [back to top](#)
 
 ## Virtual Machines
