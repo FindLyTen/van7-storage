@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2948,
+ "items_total": 2949,
  "categories_total": 122,
  "sections": [
   {
@@ -324,7 +324,7 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 75,
+   "count": 76,
    "subsections": [
     {
      "id": "devices_android",
@@ -339,7 +339,7 @@
     {
      "id": "devices_os",
      "name": "Operating Systems",
-     "count": 8
+     "count": 9
     },
     {
      "id": "devices_vm",

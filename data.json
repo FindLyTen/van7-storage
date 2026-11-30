@@ -21613,6 +21613,13 @@
    "id": "it_1796029360860000",
    "name": "DeskBox",
    "url": "https://github.com/Tianyu199509/DeskBox/releases/latest"
+  },
+  {
+   "cat": "devices_os",
+   "desc": "Privacy-focused hardened Linux distribution that routes all traffic through Tor inside a VM, keeping browser and apps isolated from your real IP and identity.",
+   "id": "it_1796046701490000",
+   "name": "Whonix",
+   "url": "https://www.whonix.org/"
   }
  ]
 }
