@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 76**
+**Items in this section: 78**
 
 ## Contents
 - [Android](#android) (48)
 - [Emulators](#emulators) (12)
-- [Operating Systems](#operating-systems) (9)
+- [Operating Systems](#operating-systems) (11)
 - [Virtual Machines](#virtual-machines) (7)
 
 ## Android
@@ -82,6 +82,8 @@
 - [Arch Linux](https://archlinux.org) - Rolling-release Linux distribution for experienced users with minimal base and full control over the system.
 - [Debian](https://www.debian.org) - Universal free operating system built by volunteers, stable and available for many architectures.
 - [Fedora](https://fedoraproject.org) - Community Linux distribution sponsored by Red Hat, shipping recent open-source technology first.
+- [Gentoo](https://www.gentoo.org/) - Source-based Linux distribution where every package is compiled locally with your own USE flags, giving fine control over what ends up in the system.
+- [Kodachi](https://kodachi.cloud/) - Privacy Linux distribution booting from USB: Tor and VPN routing plus preinstalled anonymity and forensics tools, leaving no traces on the host disk.
 - [Lineage OS](https://lineageos.org/) - Lightweight open-source Android distribution without Google services, extending device support with regular updates.
 - [Lingmo OS](https://lingmo.org/) - Lightweight Linux distribution with an elegant macOS-like desktop, aiming to be fast and simple for everyday use.
 - [Qubes OS](https://www.qubes-os.org) - Security-oriented desktop OS that isolates workloads in separate virtual machines.

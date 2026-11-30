@@ -21620,6 +21620,153 @@
    "id": "it_1796046701490000",
    "name": "Whonix",
    "url": "https://www.whonix.org/"
+  },
+  {
+   "cat": "devices_os",
+   "desc": "Privacy Linux distribution booting from USB: Tor and VPN routing plus preinstalled anonymity and forensics tools, leaving no traces on the host disk.",
+   "id": "it_1796047844276000",
+   "name": "Kodachi",
+   "url": "https://kodachi.cloud/"
+  },
+  {
+   "cat": "devices_os",
+   "desc": "Source-based Linux distribution where every package is compiled locally with your own USE flags, giving fine control over what ends up in the system.",
+   "id": "it_1796047844276001",
+   "name": "Gentoo",
+   "url": "https://www.gentoo.org/"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Obfuscated Tor transport that makes bridge traffic look like random noise, so censors cannot fingerprint it; the Go implementation behind most Tor bridges.",
+   "id": "it_1796047844276002",
+   "name": "obfs4",
+   "url": "https://gitlab.com/yawning/obfs4"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Tor pluggable transport that relays traffic through volunteer WebRTC peers, letting people behind censorship reach the Tor network from a browser.",
+   "id": "it_1796047844276003",
+   "name": "Snowflake",
+   "url": "https://snowflake.torproject.org/"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Peer-to-peer platform for apps no company controls: data is encrypted and stored across the network, so anything published stays reachable without a central server.",
+   "id": "it_1796047844276004",
+   "name": "Freenet",
+   "url": "https://freenet.org/"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "GNU utility that shows and changes the MAC address of Linux network interfaces, with options for a random vendor prefix or restoring the original hardware address.",
+   "id": "it_1796047844276005",
+   "name": "macchanger",
+   "url": "https://github.com/alobbs/macchanger"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Windows utility that circumvents deep packet inspection by fragmenting or tampering with the first packets, restoring access to sites blocked by DPI filtering.",
+   "id": "it_1796047844276006",
+   "name": "GoodbyeDPI",
+   "url": "https://github.com/ValdikSS/GoodbyeDPI"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "DPI bypass toolkit that desynchronises the TCP handshake so filters cannot match the hostname; works on Windows, Linux and OpenWrt routers with per-site strategies.",
+   "id": "it_1796047844276007",
+   "name": "Zapret",
+   "url": "https://github.com/bol-van/zapret"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "The classic TCP/IP swiss army knife: read and write raw TCP and UDP connections from the shell for port probing, file transfer, backdoors or simple chat.",
+   "id": "it_1796047844276008",
+   "name": "Netcat",
+   "url": "https://nc110.sourceforge.net/"
+  },
+  {
+   "cat": "net_traffic",
+   "desc": "Browser extension that switches proxy settings per URL pattern or rule, routing selected traffic through Burp, Tor or a SOCKS proxy with one click.",
+   "id": "it_1796047844276009",
+   "name": "FoxyProxy",
+   "url": "https://getfoxyproxy.org/"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "Free edition of the IDA disassembler: static analysis and decompilation of binaries for x86, ARM and other architectures, for learning reverse engineering.",
+   "id": "it_1796047844276010",
+   "name": "IDA Free",
+   "url": "https://hex-rays.com/ida-free"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "LLVM coverage-guided fuzzing library: link it into a C or C++ target and it mutates inputs in-process to maximise coverage and surface crashes fast.",
+   "id": "it_1796047844276011",
+   "name": "libFuzzer",
+   "url": "https://llvm.org/docs/LibFuzzer.html"
+  },
+  {
+   "cat": "chat_msg",
+   "desc": "Open messaging standard behind Jabber: federated chats, presence and group chat, with extensions for OMEMO encryption, file transfer and voice calls.",
+   "id": "it_1796047844276012",
+   "name": "XMPP",
+   "url": "https://xmpp.org/"
+  },
+  {
+   "cat": "chat_msg",
+   "desc": "Private messenger with no phone number and no metadata: messages are routed through an onion network and stored on decentralised nodes, not a central server.",
+   "id": "it_1796047844276013",
+   "name": "Session",
+   "url": "https://getsession.org/"
+  },
+  {
+   "cat": "chat_msg",
+   "desc": "Peer-to-peer messenger that syncs directly over Tor, Wi-Fi or Bluetooth, so chats keep working when the internet is down and no server holds your data.",
+   "id": "it_1796047844276014",
+   "name": "Briar",
+   "url": "https://briarproject.org/"
+  },
+  {
+   "cat": "chat_clients",
+   "desc": "Free XMPP desktop client with OMEMO end-to-end encryption, group chats, file transfer, plugins and a built-in key management UI for multiple accounts.",
+   "id": "it_1796047844276015",
+   "name": "Gajim",
+   "url": "https://gajim.org/"
+  },
+  {
+   "cat": "chat_clients",
+   "desc": "Console-based XMPP client for the terminal with OMEMO encryption, vim-like key bindings and plugins in C and Python, built for people who live in tmux.",
+   "id": "it_1796047844276016",
+   "name": "Profanity",
+   "url": "https://profanity-im.github.io/"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "Lightweight XMPP server written in Lua: a single config file, runs on a tiny VPS and supports OMEMO, multi-user chat, HTTP upload and external components.",
+   "id": "it_1796047844276017",
+   "name": "Prosody",
+   "url": "https://prosody.im/"
+  },
+  {
+   "cat": "auto_selfhost",
+   "desc": "Erlang-based XMPP server used by WhatsApp early on: clustering, MQTT and SIP support, a web admin panel and a long record in production deployments.",
+   "id": "it_1796047844276018",
+   "name": "ejabberd",
+   "url": "https://www.ejabberd.im/"
+  },
+  {
+   "cat": "games_mods",
+   "desc": "Open-source memory scanner and debugger for Windows: find and edit values in running games, with Lua scripting, speedhack and pointer scanning tools.",
+   "id": "it_1796047844276019",
+   "name": "Cheat Engine",
+   "url": "https://www.cheatengine.org/"
+  },
+  {
+   "cat": "games_mods",
+   "desc": "Windows game memory editor that scans for values like money or health and changes them on the fly, saving and reloading cheat tables per game or emulator.",
+   "id": "it_1796047844276020",
+   "name": "ArtMoney",
+   "url": "https://www.artmoney.ru/"
   }
  ]
 }

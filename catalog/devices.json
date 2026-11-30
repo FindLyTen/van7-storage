@@ -12,6 +12,8 @@
 {"id":"it_1794698839498295363","name":"Arch Linux","url":"https://archlinux.org","desc":"Rolling-release Linux distribution for experienced users with minimal base and full control over the system.","cat":"devices_os"},
 {"id":"it_1794698839498295362","name":"Debian","url":"https://www.debian.org","desc":"Universal free operating system built by volunteers, stable and available for many architectures.","cat":"devices_os"},
 {"id":"it_1794698839498295364","name":"Fedora","url":"https://fedoraproject.org","desc":"Community Linux distribution sponsored by Red Hat, shipping recent open-source technology first.","cat":"devices_os"},
+{"id":"it_1796047844276001","name":"Gentoo","url":"https://www.gentoo.org/","desc":"Source-based Linux distribution where every package is compiled locally with your own USE flags, giving fine control over what ends up in the system.","cat":"devices_os"},
+{"id":"it_1796047844276000","name":"Kodachi","url":"https://kodachi.cloud/","desc":"Privacy Linux distribution booting from USB: Tor and VPN routing plus preinstalled anonymity and forensics tools, leaving no traces on the host disk.","cat":"devices_os"},
 {"id":160,"name":"Lineage OS","url":"https://lineageos.org/","desc":"Lightweight open-source Android distribution without Google services, extending device support with regular updates.","cat":"devices_os"},
 {"id":162,"name":"Lingmo OS","url":"https://lingmo.org/","desc":"Lightweight Linux distribution with an elegant macOS-like desktop, aiming to be fast and simple for everyday use.","cat":"devices_os"},
 {"id":"it_1794671930221496854","name":"Qubes OS","url":"https://www.qubes-os.org","desc":"Security-oriented desktop OS that isolates workloads in separate virtual machines.","cat":"devices_os"},

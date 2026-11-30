@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) ← | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 82**
+**Items in this section: 87**
 
 ## Contents
 - [Bots & API](#bots--api) (11)
-- [Clients](#clients) (24)
+- [Clients](#clients) (26)
 - [Mailing](#mailing) (10)
-- [Messengers](#messengers) (10)
+- [Messengers](#messengers) (13)
 - [Temporary Email](#temporary-email) (12)
 - [Virtual Numbers](#virtual-numbers) (14)
 - [Other](#other) (1)
@@ -33,6 +33,7 @@
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) - AI productivity studio desktop app: smart chat, autonomous agents, 300+ assistants, unified access to frontier LLM providers; AGPL-3.0.
 - [Codync](https://github.com/leepokai/Codync) - Open-source Grok Bot alternative: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ coding agents as bots on your own computer from phone, desktop or terminal; Rust, free.
 - [Discord](https://discord.com) - Voice, video and text chat platform for communities, gaming groups and developer teams.
+- [Gajim](https://gajim.org/) - Free XMPP desktop client with OMEMO end-to-end encryption, group chats, file transfer, plugins and a built-in key management UI for multiple accounts.
 - [GigaMail](https://github.com/adecubed/gigamail) - MCP email server for AI agents: multi-account Microsoft Graph + IMAP, calendar, local search index, sender memory, permission model, data masking; local data, stdio only; Python; AGPL-3.0.
 - [Google Chat](https://www.google.com/chat) - Team messaging in Google Workspace with spaces, threads, bots and Meet integration.
 - [Google Meet](https://meet.google.com) - Google's video conferencing service included with Workspace accounts, with recording and live captions.
@@ -43,6 +44,7 @@
 - [Legcord](https://github.com/legcord/legcord) - Lightweight custom Discord client with plugins, themes and privacy options as an alternative to the official app.
 - [Mailflare for macOS](https://github.com/hieunc229/mailflare-macos) - Fast native macOS mail app for self-hosted Mailflare servers plus Gmail, Outlook, iCloud, Yahoo and more: offline, rich text, AI writer, templates, unsubscribe; Swift; AGPL-3.0.
 - [Microsoft Teams](https://teams.microsoft.com) - Team collaboration hub with chat, meetings, channels and Office integration inside Microsoft 365.
+- [Profanity](https://profanity-im.github.io/) - Console-based XMPP client for the terminal with OMEMO encryption, vim-like key bindings and plugins in C and Python, built for people who live in tmux.
 - [SimpleX](https://simplex.chat) - Private messenger without any user IDs: connect by invitation link, with end-to-end encryption and no metadata.
 - [Skype](https://www.skype.com) - Video and voice calling service now delivered through Microsoft Teams for personal and business calls.
 - [Slack](https://slack.com) - Team chat and productivity platform; workspace messaging, app.
@@ -72,13 +74,16 @@
 ## Messengers
 - [Beeper](https://www.beeper.com) - Universal chat app that unifies WhatsApp, Telegram, Signal, Slack and others in one inbox.
 - [BitChat](https://bitchat.free/) - Offline mesh messenger that works over Bluetooth between nearby devices with no internet, accounts or phone numbers.
+- [Briar](https://briarproject.org/) - Peer-to-peer messenger that syncs directly over Tor, Wi-Fi or Bluetooth, so chats keep working when the internet is down and no server holds your data.
 - [Element](https://element.io) - Matrix client and collaboration suite for encrypted messaging, calls and rooms.
 - [Matrix](https://matrix.org/) - Open protocol for secure decentralised real-time communication: federated chat, bridges to other networks and self-hostable homeservers.
 - [Mattermost](https://mattermost.com/) - Open-source messenger for teams: a Slack alternative, channels, CI/CD integrations, self-host.
 - [MTProxyMax](https://github.com/SamNet-dev/MTProxyMax) - Script manages Telegram MTProto proxies (telemt Rust in Docker): menu, CLI, admin bot, per-user secrets with IP/quota/expiry, traffic stats, FakeTLS, chaining, bandwidth shaping, backups. Bash 4.2+, root. MIT.
 - [Rocket.Chat](https://rocket.chat) - Open-source team messaging platform with channels, video calls, bots and a REST API.
+- [Session](https://getsession.org/) - Private messenger with no phone number and no metadata: messages are routed through an onion network and stored on decentralised nodes, not a central server.
 - [Signal](https://signal.org) - End-to-end encrypted messenger and calling app with open-source clients and desktop linking.
 - [TG WebSocket Proxy](https://github.com/Flowseal/tg-ws-proxy) - WebSocket proxy for Telegram MTProto: bypassing blocks via ws endpoints, works with tdesktop (Flowseal).
+- [XMPP](https://xmpp.org/) - Open messaging standard behind Jabber: federated chats, presence and group chat, with extensions for OMEMO encryption, file transfer and voice calls.
 - [Zulip](https://zulip.com) - Open-source team chat with threaded conversations, self-hosting and a full API.
 ↑ [back to top](#)
 

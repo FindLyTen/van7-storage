@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 337**
+**Items in this section: 339**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
@@ -12,7 +12,7 @@
 - [Defense](#defense) (124)
 - [Pentest](#pentest) (145)
 - [Phishing](#phishing) (10)
-- [Tools](#tools) (32)
+- [Tools](#tools) (34)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -338,8 +338,10 @@
 - [F Society](https://github.com/Manisso/fsociety) - Penetration testing framework that bundles a large collection of offensive security scripts and tools behind one menu.
 - [Firmware Analysis Toolkit](https://github.com/attify/firmware-analysis-toolkit) - Firmware security research platform combining binary analysis, taint tracing and emulation for IoT and embedded devices.
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) - A legendary reverse engineering framework from the NSA: disassembler + decompiler, analysis of binaries of any architecture, scripts in Java/Python. A standard for RE and malware analysis. Current version 12.1.3.
+- [IDA Free](https://hex-rays.com/ida-free) - Free edition of the IDA disassembler: static analysis and decompilation of binaries for x86, ARM and other architectures, for learning reverse engineering.
 - [JD-GUI](https://github.com/java-decompiler/jd-gui) - Standalone Java decompiler GUI that reconstructs readable source from class and jar files.
 - [Kong RE](https://github.com/amruth-sn/kong) - “Agentic reverse engineer”: LLM orchestration of binary analysis via Ghidra — recovers names/types/structures in obfuscated binaries in minutes instead of days.
+- [libFuzzer](https://llvm.org/docs/LibFuzzer.html) - LLVM coverage-guided fuzzing library: link it into a C or C++ target and it mutates inputs in-process to maximise coverage and surface crashes fast.
 - [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Interactive intercepting HTTPS proxy in Python: TLS cert spoofing, replay, scripting, mitmdump CLI and mitmweb UI, HAR export; TLS-capable debugging of HTTP traffic; MIT.
 - [PE-bear](https://github.com/hasherezade/pe-bear) - Portable Executable reversing tool with a friendly GUI for inspecting headers, sections and imports of Windows binaries.
 - [pestudio](https://www.winitor.com) - Static analysis tool for Windows executables: imports, strings, resources, entropy and indicators of malicious behaviour.

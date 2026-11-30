@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2949,
+ "items_total": 2970,
  "categories_total": 122,
  "sections": [
   {
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 149,
+   "count": 151,
    "subsections": [
     {
      "id": "auto_acc",
@@ -114,7 +114,7 @@
     {
      "id": "auto_selfhost",
      "name": "Self-hosted Tools",
-     "count": 57
+     "count": 59
     },
     {
      "id": "auto_home",
@@ -191,7 +191,7 @@
    "id": "chat",
    "name": "Communications",
    "emoji": "💬",
-   "count": 82,
+   "count": 87,
    "subsections": [
     {
      "id": "chat_bots",
@@ -201,7 +201,7 @@
     {
      "id": "chat_clients",
      "name": "Clients",
-     "count": 24
+     "count": 26
     },
     {
      "id": "chat_send",
@@ -211,7 +211,7 @@
     {
      "id": "chat_msg",
      "name": "Messengers",
-     "count": 10
+     "count": 13
     },
     {
      "id": "chat_mail",
@@ -324,7 +324,7 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 76,
+   "count": 78,
    "subsections": [
     {
      "id": "devices_android",
@@ -339,7 +339,7 @@
     {
      "id": "devices_os",
      "name": "Operating Systems",
-     "count": 9
+     "count": 11
     },
     {
      "id": "devices_vm",
@@ -355,7 +355,7 @@
    "id": "games",
    "name": "Games",
    "emoji": "🎮",
-   "count": 52,
+   "count": 54,
    "subsections": [
     {
      "id": "games_claim",
@@ -370,7 +370,7 @@
     {
      "id": "games_mods",
      "name": "Mods",
-     "count": 12
+     "count": 14
     },
     {
      "id": "games_srv",
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 337,
+   "count": 339,
    "subsections": [
     {
      "id": "hack_brute",
@@ -416,7 +416,7 @@
     {
      "id": "hack_tools",
      "name": "Tools",
-     "count": 32
+     "count": 34
     }
    ],
    "json": "catalog/hack.json",
@@ -571,7 +571,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 99,
+   "count": 107,
    "subsections": [
     {
      "id": "net_hw",
@@ -586,7 +586,7 @@
     {
      "id": "net_traffic",
      "name": "Traffic & Firewall",
-     "count": 59
+     "count": 67
     },
     {
      "id": "net_wifi",

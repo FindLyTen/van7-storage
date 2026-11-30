@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 99**
+**Items in this section: 107**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (12)
 - [Remote Access](#remote-access) (12)
-- [Traffic & Firewall](#traffic--firewall) (59)
+- [Traffic & Firewall](#traffic--firewall) (67)
 - [Wi-Fi](#wi-fi) (15)
 - [Other](#other) (1)
 
@@ -56,8 +56,11 @@
 - [Ettercap](https://github.com/Ettercap/ettercap) - Classic man-in-the-middle suite for switched LANs: ARP poisoning, packet sniffing, filtering and protocol dissection.
 - [ExpressVPN](https://www.expressvpn.com) - VPN service focused on speed and streaming with servers in more than 100 countries.
 - [firewalld](https://firewalld.org/) - Linux firewall daemon with zones and D-Bus API, frontend for nftables; default in Fedora/RHEL; free, GPL.
+- [FoxyProxy](https://getfoxyproxy.org/) - Browser extension that switches proxy settings per URL pattern or rule, routing selected traffic through Burp, Tor or a SOCKS proxy with one click.
+- [Freenet](https://freenet.org/) - Peer-to-peer platform for apps no company controls: data is encrypted and stored across the network, so anything published stays reachable without a central server.
 - [Ghostery](https://www.ghostery.com/) - Privacy extension and browser: blocks trackers and ads, shows tracker profiles per site; free with paid tiers.
 - [Glasswire](https://www.glasswire.com/) - Personal firewall and network monitor for Windows: see which apps talk to the internet, block hosts and review traffic history.
+- [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) - Windows utility that circumvents deep packet inspection by fragmenting or tampering with the first packets, restoring access to sites blocked by DPI filtering.
 - [Gufw](https://gufw.org/) - Graphical firewall UI for ufw on Ubuntu/desktop Linux; free, GPL.
 - [hBlock](https://github.com/hectorm/hblock) - Configurable script that builds a hosts file from blocklists for ad/tracking domains; free, MIT.
 - [I2P](https://i2p.net/en/) - Decentralized anonymous network layer encrypting traffic through volunteer operated nodes
@@ -65,7 +68,9 @@
 - [Libreswan](https://libreswan.org/) - IPsec implementation for Linux, fork of Openswan/FreeS/WAN, IKEv2; free, GPL.
 - [Lockdown Privacy](https://lockdownprivacy.com/) - Firewall and VPN app blocking trackers network-wide on iOS/macOS/Android; free with premium tiers.
 - [Lokinet](https://lokinet.org/) - Onion router built on the LLARP protocol for anonymous internet access: routes traffic through a decentralized relay network instead of Tor.
+- [macchanger](https://github.com/alobbs/macchanger) - GNU utility that shows and changes the MAC address of Linux network interfaces, with options for a random vendor prefix or restoring the original hardware address.
 - [MyIP](https://github.com/jason5ng32/myip) - everything about your IP in one window: address, geo, DNS, WebRTC leaks, speed and access to services
+- [Netcat](https://nc110.sourceforge.net/) - The classic TCP/IP swiss army knife: read and write raw TCP and UDP connections from the shell for port probing, file transfer, backdoors or simple chat.
 - [netsniff-ng](https://github.com/netsniff-ng/netsniff-ng) - High-speed packet crafting and analyzer toolkit for Linux (zero-copy); free, GPL.
 - [netwatch](https://github.com/matthart1983/netwatch) - Network diagnostics in the terminal: inspect traffic, connections and network behaviour live; built with Rust.
 - [NextDNS](https://nextdns.io) - Cloud DNS resolver with ad and tracker blocking, parental controls and query logs.
@@ -73,6 +78,7 @@
 - [ngrep](https://github.com/jpr5/ngrep) - grep for network traffic: regex matching against pcap interfaces and files; free, free license.
 - [NoScript](https://noscript.net/) - Firefox/Chromium extension allowing active content only on trusted sites: XSS and clickjacking protection; free, GPL.
 - [Nym Mixnet](https://nym.com/mixnet) - Noise-generating mixnet that shields IP addresses and traffic patterns from network observers; can be integrated into any blockchain, wallet or app.
+- [obfs4](https://gitlab.com/yawning/obfs4) - Obfuscated Tor transport that makes bridge traffic look like random noise, so censors cannot fingerprint it; the Go implementation behind most Tor bridges.
 - [OpenSnitch](https://github.com/evilsocket/opensnitch) - Interactive application firewall for Linux (eBPF): per-connection allow/deny prompts; GPL-3.0.
 - [OpenVPN](https://openvpn.net/) - Mature TLS VPN client/server; Access Server paid, Community Edition free; core OSS under GPL.
 - [oproxy](https://github.com/sauravrao637/oproxy) - local proxy tool for developers: it intercepts HTTP/HTTPS/SOCKS5 traffic, shows requests and responses, and lets you replace or edit them (mocks, delays, redirects)
@@ -86,6 +92,7 @@
 - [Shadowsocks for Windows](https://github.com/shadowsocks/shadowsocks-windows) - Classic SOCKS5 proxy client for bypassing blocks: encrypted traffic, server configs, QR import. Open-source C#.
 - [Simple Wall](https://github.com/henrypp/simplewall) - Front end for Windows Filtering Platform: block outgoing connections per application and rule out unwanted network activity.
 - [Sniffnet](https://github.com/GyulyVGC/sniffnet) - Cross-platform app that monitors your network traffic in real time: per-connection throughput, hosts and geolocation.
+- [Snowflake](https://snowflake.torproject.org/) - Tor pluggable transport that relays traffic through volunteer WebRTC peers, letting people behind censorship reach the Tor network from a browser.
 - [SoftEther VPN](https://www.softether.org/) - Multi-protocol VPN server: SSL-VPN, L2TP, OpenVPN clones; university project; free, Apache-2.0.
 - [SpoofDPI](https://github.com/xvzc/spoofdpi) - A simple and fast anti-censorship tool in Go: bypasses providers' DPI (deep packet inspection) with a single binary.
 - [Squid](https://www.squid-cache.org/) - Caching and forwarding HTTP proxy with ACLs, SSL bump, ICAP; free, GPL.
@@ -103,6 +110,7 @@
 - [Wireshark](https://github.com/wireshark/wireshark) - Standard network traffic analyzer: deep dissection of hundreds of protocols, live capture, filters, follow stream. Detail view of any packet.
 - [Xplico](https://www.xplico.org) - Network forensic analysis tool that reconstructs emails, HTTP, VoIP and other protocols from captured pcap files.
 - [Yggdrasil Network](https://yggdrasil-network.github.io/) - End-to-end encrypted IPv6 overlay network: a decentralized mesh that connects devices and spans worlds without central coordination.
+- [Zapret](https://github.com/bol-van/zapret) - DPI bypass toolkit that desynchronises the TCP handshake so filters cannot match the hostname; works on Windows, Linux and OpenWrt routers with per-site strategies.
 ↑ [back to top](#)
 
 ## Wi-Fi
