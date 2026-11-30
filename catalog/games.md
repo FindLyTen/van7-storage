@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) ← | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 52**
+**Items in this section: 54**
 
 ## Contents
 - [Claimers](#claimers) (13)
 - [Libraries](#libraries) (8)
-- [Mods](#mods) (12)
+- [Mods](#mods) (14)
 - [Servers](#servers) (12)
 - [Other](#other) (7)
 
@@ -41,6 +41,8 @@
 ↑ [back to top](#)
 
 ## Mods
+- [ArtMoney](https://www.artmoney.ru/) - Windows game memory editor that scans for values like money or health and changes them on the fly, saving and reloading cheat tables per game or emulator.
+- [Cheat Engine](https://www.cheatengine.org/) - Open-source memory scanner and debugger for Windows: find and edit values in running games, with Lua scripting, speedhack and pointer scanning tools.
 - [Cisco's Fantasy Medieval RPG](https://www.curseforge.com/minecraft/modpacks/ciscos-adventure-rpg-ultimate) - Minecraft modpack set in a medieval fantasy world with RPG progression, quests and custom mobs.
 - [CurseForge](https://www.curseforge.com) - Mod platform for Minecraft, Skyrim, Sims and other games: browse, install and update mods and modpacks.
 - [GTA SA High Traffic Mode](https://www.gta-modding.com/area/file-1004-high-traffic-mod.html) - Mod for GTA San Andreas that increases traffic density for a more realistic and busy city.

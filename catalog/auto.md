@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 149**
+**Items in this section: 151**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (33)
 - [PC Control](#pc-control) (9)
 - [Scraping](#scraping) (33)
-- [Self-hosted Tools](#self-hosted-tools) (57)
+- [Self-hosted Tools](#self-hosted-tools) (59)
 - [Smart Home](#smart-home) (3)
 - [Other](#other) (8)
 
@@ -125,6 +125,7 @@
 - [Directus](https://directus.com) - Open-source headless CMS and data platform that puts REST and GraphQL APIs over any SQL database.
 - [Dokploy](https://github.com/dokploy/dokploy) - Self-hosted alternative to Vercel, Netlify and Heroku: deploy Docker apps and databases with Git integration, TLS and monitoring.
 - [Dovecot](https://www.dovecot.org/) - Open-source IMAP/POP3 mail server with high performance, full-text search, Sieve; free, MIT/LGPL mix.
+- [ejabberd](https://www.ejabberd.im/) - Erlang-based XMPP server used by WhatsApp early on: clustering, MQTT and SIP support, a web admin panel and a long record in production deployments.
 - [Ente](https://ente.com/) - End-to-end encrypted photo storage that is open source and self-hostable: cross-platform apps, 10GB free tier, no plaintext on the server.
 - [Exim](https://www.exim.org/) - Flexible message transfer agent with rich routing/rewrite configuration, Debian default MTA; free, GPL.
 - [FreshRSS](https://freshrss.org/index.html) - Self-hosted RSS and Atom feed aggregator: lightweight, fast, with API, mobile clients and multi-user support.
@@ -158,6 +159,7 @@
 - [PocketBase](https://pocketbase.io) - Single-binary open-source backend: SQLite database, auth, file storage, realtime API and admin UI.
 - [Poste.io](https://poste.io/) - Complete mail server in a single Docker container: web administration, webmail, antivirus, antispam; free tier plus paid.
 - [Postfix](https://www.postfix.org/) - Standard open-source SMTP mail transfer agent: routing, aliases, policy filters; free, IBM Public License.
+- [Prosody](https://prosody.im/) - Lightweight XMPP server written in Lua: a single config file, runs on a tiny VPS and supports OMEMO, multi-user chat, HTTP upload and external components.
 - [Retool](https://retool.com) - Low-code builder for internal tools that connects to databases and APIs with a drag-and-drop UI.
 - [SearXNG](https://github.com/searxng/searxng) - Tracking-free metasearch engine: aggregates search engines, self-host, API for automation.
 - [Simple NixOS Mailserver](https://gitlab.com/simple-nixos-mailserver/nixos-mailserver) - Declarative full-featured mail server module for NixOS (Rspamd, DKIM, sieve); free, MIT.
