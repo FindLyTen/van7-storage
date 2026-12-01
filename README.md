@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,970 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,972 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2970-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2972-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -37,8 +37,8 @@ Raw URLs to fetch:
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 151 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 326 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 87 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 132 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 222 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 133 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 223 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 78 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 54 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 339 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
@@ -57,8 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI) - Windows utility that circumvents deep packet inspection by fragmenting or tampering with the first packets, restoring access to sites blocked by DPI filtering.
-- [Zapret](https://github.com/bol-van/zapret) - DPI bypass toolkit that desynchronises the TCP handshake so filters cannot match the hostname; works on Windows, Linux and OpenWrt routers with per-site strategies.
 - [Netcat](https://nc110.sourceforge.net/) - The classic TCP/IP swiss army knife: read and write raw TCP and UDP connections from the shell for port probing, file transfer, backdoors or simple chat.
 - [FoxyProxy](https://getfoxyproxy.org/) - Browser extension that switches proxy settings per URL pattern or rule, routing selected traffic through Burp, Tor or a SOCKS proxy with one click.
 - [IDA Free](https://hex-rays.com/ida-free) - Free edition of the IDA disassembler: static analysis and decompilation of binaries for x86, ARM and other architectures, for learning reverse engineering.
@@ -72,6 +70,8 @@ Raw URLs to fetch:
 - [ejabberd](https://www.ejabberd.im/) - Erlang-based XMPP server used by WhatsApp early on: clustering, MQTT and SIP support, a web admin panel and a long record in production deployments.
 - [Cheat Engine](https://www.cheatengine.org/) - Open-source memory scanner and debugger for Windows: find and edit values in running games, with Lua scripting, speedhack and pointer scanning tools.
 - [ArtMoney](https://www.artmoney.ru/) - Windows game memory editor that scans for values like money or health and changes them on the fly, saving and reloading cheat tables per game or emulator.
+- [Strata](https://github.com/redstone-md/Strata) - Read-only disk forensics for old drives: maps live, deleted and orphaned files, partitions, browser and registry traces, and hunts Bitcoin keys or seeds with on-chain checks.
+- [Hunyuan 3D](https://3d.hunyuan.tencent.com/) - Tencent Hunyuan 3D creation engine: text-to-3D, image-to-3D, sketch-to-3D, animated and textured models generated in the browser from the Hunyuan 3D models.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-11-30
+Last updated: 2026-12-01

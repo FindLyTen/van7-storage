@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) ← | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 222**
+**Items in this section: 223**
 
 ## Contents
 - [API Catalogs](#api-catalogs) (8)
-- [Data Recovery](#data-recovery) (16)
+- [Data Recovery](#data-recovery) (17)
 - [Developer Tools](#developer-tools) (93)
 - [Editors](#editors) (70)
 - [Package Managers](#package-managers) (9)
@@ -40,6 +40,7 @@
 - [Kopia](https://kopia.io) - Fast open-source backup tool for Windows, macOS and Linux with encryption, snapshots and many cloud destinations.
 - [Rclone](https://rclone.org) - Command-line tool that syncs and mounts files across 70+ cloud storage providers with encryption and checksums.
 - [Restic](https://restic.net) - Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.
+- [Strata](https://github.com/redstone-md/Strata) - Read-only disk forensics for old drives: maps live, deleted and orphaned files, partitions, browser and registry traces, and hunts Bitcoin keys or seeds with on-chain checks.
 - [Timeshift](https://github.com/teejee2008/timeshift) - Linux system restore utility that takes rsync or BTRFS snapshots and rolls the system back after a bad update.
 - [UrBackup](https://www.urbackup.org) - Client/server network backup for Windows and Linux; open source.
 - [Velero](https://velero.io) - Backup and restore tool for Kubernetes clusters: snapshot persistent volumes and migrate resources between clusters.

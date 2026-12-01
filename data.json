@@ -21767,6 +21767,20 @@
    "id": "it_1796047844276020",
    "name": "ArtMoney",
    "url": "https://www.artmoney.ru/"
+  },
+  {
+   "cat": "dev_backup",
+   "desc": "Read-only disk forensics for old drives: maps live, deleted and orphaned files, partitions, browser and registry traces, and hunts Bitcoin keys or seeds with on-chain checks.",
+   "id": "it_1796154178106000",
+   "name": "Strata",
+   "url": "https://github.com/redstone-md/Strata"
+  },
+  {
+   "cat": "design_3d",
+   "desc": "Tencent Hunyuan 3D creation engine: text-to-3D, image-to-3D, sketch-to-3D, animated and textured models generated in the browser from the Hunyuan 3D models.",
+   "id": "it_1796154178106001",
+   "name": "Hunyuan 3D",
+   "url": "https://3d.hunyuan.tencent.com/"
   }
  ]
 }
