@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2970,
+ "items_total": 2972,
  "categories_total": 122,
  "sections": [
   {
@@ -232,12 +232,12 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 132,
+   "count": 133,
    "subsections": [
     {
      "id": "design_3d",
      "name": "3D",
-     "count": 10
+     "count": 11
     },
     {
      "id": "design_anim",
@@ -278,7 +278,7 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 222,
+   "count": 223,
    "subsections": [
     {
      "id": "dev_api",
@@ -288,7 +288,7 @@
     {
      "id": "dev_backup",
      "name": "Data Recovery",
-     "count": 16
+     "count": 17
     },
     {
      "id": "dev_tools",

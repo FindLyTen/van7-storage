@@ -212,6 +212,7 @@
 {"id":"it_1794698831724161735","name":"Kopia","url":"https://kopia.io","desc":"Fast open-source backup tool for Windows, macOS and Linux with encryption, snapshots and many cloud destinations.","cat":"dev_backup"},
 {"id":"it_1794698831724161739","name":"Rclone","url":"https://rclone.org","desc":"Command-line tool that syncs and mounts files across 70+ cloud storage providers with encryption and checksums.","cat":"dev_backup"},
 {"id":"it_1794671930221496882","name":"Restic","url":"https://restic.net","desc":"Fast, secure backup program with encrypted, deduplicated snapshots to local disks and cloud storage.","cat":"dev_backup"},
+{"id":"it_1796154178106000","name":"Strata","url":"https://github.com/redstone-md/Strata","desc":"Read-only disk forensics for old drives: maps live, deleted and orphaned files, partitions, browser and registry traces, and hunts Bitcoin keys or seeds with on-chain checks.","cat":"dev_backup"},
 {"id":"it_1794698831724161737","name":"Timeshift","url":"https://github.com/teejee2008/timeshift","desc":"Linux system restore utility that takes rsync or BTRFS snapshots and rolls the system back after a bad update.","cat":"dev_backup"},
 {"id":"it_1794698839498295402","name":"UrBackup","url":"https://www.urbackup.org","desc":"Client/server network backup for Windows and Linux; open source.","cat":"dev_backup"},
 {"id":"it_1794698831724161738","name":"Velero","url":"https://velero.io","desc":"Backup and restore tool for Kubernetes clusters: snapshot persistent volumes and migrate resources between clusters.","cat":"dev_backup"},

@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 132**
+**Items in this section: 133**
 
 ## Contents
-- [3D](#3d) (10)
+- [3D](#3d) (11)
 - [Animations](#animations) (16)
 - [Fonts](#fonts) (15)
 - [Icons](#icons) (14)
@@ -21,6 +21,7 @@
 - [Blender](https://www.blender.org) - Open-source 3D creation suite for modeling, animation, rendering, VFX and video editing.
 - [Dioramas](https://github.com/blendi-remade/dioramas) - Free open-source framework for cinematic interactive 3D websites: the 3D scene is the page, AI-generated hero assets (image-to-3D), real lighting, choreographed camera; 20 example sites; JavaScript.
 - [FreeCAD](https://www.freecad.org) - Open-source parametric 3D CAD modeler for mechanical design and engineering.
+- [Hunyuan 3D](https://3d.hunyuan.tencent.com/) - Tencent Hunyuan 3D creation engine: text-to-3D, image-to-3D, sketch-to-3D, animated and textured models generated in the browser from the Hunyuan 3D models.
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Community MCP plugin to control Blender 3D with any LLM: modeling, materials, assets, AI model generation. Not affiliated with Blender Foundation.
 - [Pacdora](https://www.pacdora.com/) - Library of packaging mockups and dielines: design 3D boxes, bottles and pouches and export realistic product renders.
 - [Sand3D](https://sandflow.ai/sand3d/) - 3D library of 100K open-source objects written as code (Sand3D); dataset on Hugging Face, GitHub library, meshes for Blender, three.js and glTF.
