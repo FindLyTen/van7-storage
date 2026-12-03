@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,972 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,975 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2972-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2975-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -34,8 +34,8 @@ Raw URLs to fetch:
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
 | 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 803 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
-| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 151 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 326 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 152 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 327 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 87 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 133 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 223 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
@@ -46,20 +46,17 @@ Raw URLs to fetch:
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 113 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 98 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
-| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 107 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
+| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 108 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 157 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 41 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (145) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (102) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (67) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (67) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (173) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (153) · [Pentest / Hacking](catalog/hack.md#pentest) (145) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (102) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (68) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62)
 
 ## Recently added
 
-- [Netcat](https://nc110.sourceforge.net/) - The classic TCP/IP swiss army knife: read and write raw TCP and UDP connections from the shell for port probing, file transfer, backdoors or simple chat.
-- [FoxyProxy](https://getfoxyproxy.org/) - Browser extension that switches proxy settings per URL pattern or rule, routing selected traffic through Burp, Tor or a SOCKS proxy with one click.
-- [IDA Free](https://hex-rays.com/ida-free) - Free edition of the IDA disassembler: static analysis and decompilation of binaries for x86, ARM and other architectures, for learning reverse engineering.
 - [libFuzzer](https://llvm.org/docs/LibFuzzer.html) - LLVM coverage-guided fuzzing library: link it into a C or C++ target and it mutates inputs in-process to maximise coverage and surface crashes fast.
 - [XMPP](https://xmpp.org/) - Open messaging standard behind Jabber: federated chats, presence and group chat, with extensions for OMEMO encryption, file transfer and voice calls.
 - [Session](https://getsession.org/) - Private messenger with no phone number and no metadata: messages are routed through an onion network and stored on decentralised nodes, not a central server.
@@ -72,6 +69,9 @@ Raw URLs to fetch:
 - [ArtMoney](https://www.artmoney.ru/) - Windows game memory editor that scans for values like money or health and changes them on the fly, saving and reloading cheat tables per game or emulator.
 - [Strata](https://github.com/redstone-md/Strata) - Read-only disk forensics for old drives: maps live, deleted and orphaned files, partitions, browser and registry traces, and hunts Bitcoin keys or seeds with on-chain checks.
 - [Hunyuan 3D](https://3d.hunyuan.tencent.com/) - Tencent Hunyuan 3D creation engine: text-to-3D, image-to-3D, sketch-to-3D, animated and textured models generated in the browser from the Hunyuan 3D models.
+- [BunDeck](https://github.com/mikelgmh/BunDeck) - Free local-first Stream Deck alternative for Windows, macOS and Linux: a button grid on the desktop or in the browser that fires macros, scripts, OBS and Home Assistant actions.
+- [Alexandria Growth Teardown](https://alexandria.firecrawl.dev/go/growth-teardown) - Firecrawl Alexandria teardown that reverse-engineers how a company grew: the traffic, search, ads and funding moves behind each jump, readable inside ChatGPT or Claude.
+- [Maltrail](https://github.com/stamparm/maltrail) - Malicious traffic detection: a Rust libpcap sensor matches domains, URLs, IP pairs and User-Agents against 1.5M+ trails, logging hits through a Python reporting server.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-12-01
+Last updated: 2026-12-03

@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2972,
+ "items_total": 2975,
  "categories_total": 122,
  "sections": [
   {
@@ -89,7 +89,7 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 151,
+   "count": 152,
    "subsections": [
     {
      "id": "auto_acc",
@@ -104,7 +104,7 @@
     {
      "id": "auto_pc",
      "name": "PC Control",
-     "count": 9
+     "count": 10
     },
     {
      "id": "auto_parse",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 326,
+   "count": 327,
    "subsections": [
     {
      "id": "biz_crm",
@@ -150,7 +150,7 @@
     {
      "id": "biz_mkt",
      "name": "Marketing & SEO",
-     "count": 67
+     "count": 68
     },
     {
      "id": "biz_pay",
@@ -571,7 +571,7 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 107,
+   "count": 108,
    "subsections": [
     {
      "id": "net_hw",
@@ -586,7 +586,7 @@
     {
      "id": "net_traffic",
      "name": "Traffic & Firewall",
-     "count": 67
+     "count": 68
     },
     {
      "id": "net_wifi",

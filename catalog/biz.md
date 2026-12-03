@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 326**
+**Items in this section: 327**
 
 ## Contents
 - [CRM](#crm) (16)
 - [Crypto & Wallets](#crypto--wallets) (54)
 - [Jobs](#jobs) (19)
-- [Marketing & SEO](#marketing--seo) (67)
+- [Marketing & SEO](#marketing--seo) (68)
 - [Payments](#payments) (20)
 - [Real Estate](#real-estate) (8)
 - [Shops](#shops) (10)
@@ -121,6 +121,7 @@
 - [Ahrefs](https://ahrefs.com/) - SEO platform on own web index: Site/Keywords Explorer, Rank Tracker, Site Audit, Content Explorer, Brand Radar for AI-chatbot visibility. Free tools + AI Visibility Checker; core paid.
 - [AI Copywriter](https://github.com/mikiarlo3/ai-copywriter) - An AI copywriter that uses real copywriting techniques and marketing knowledge rather than just generating text; it writes in a lively human tone.
 - [AI Lead Generation Agent](https://github.com/GURPREETKAURJETHRA/AI-Lead-Generation-Agent) - AI lead generation agent: finding potential customers, enrichment, nurturing — sales automation.
+- [Alexandria Growth Teardown](https://alexandria.firecrawl.dev/go/growth-teardown) - Firecrawl Alexandria teardown that reverse-engineers how a company grew: the traffic, search, ads and funding moves behind each jump, readable inside ChatGPT or Claude.
 - [AnswerThePublic](https://answerthepublic.com/en) - Keyword/content ideas (NP Digital): enter topic/URL to questions/phrases people search on Google/YouTube/Amazon/ChatGPT. Trend monitoring, AI dashboard; free start, paid for more.
 - [Aura++](https://auraplusplus.com/) - one-click product launch platform; get featured, badges, backlinks; for makers; free and paid; launch blog post
 - [Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation) - Collection of lead generation tools and strategies: scrapers, email search, data enrichment.

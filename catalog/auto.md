@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 151**
+**Items in this section: 152**
 
 ## Contents
 - [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (33)
-- [PC Control](#pc-control) (9)
+- [PC Control](#pc-control) (10)
 - [Scraping](#scraping) (33)
 - [Self-hosted Tools](#self-hosted-tools) (59)
 - [Smart Home](#smart-home) (3)
@@ -61,6 +61,7 @@
 ↑ [back to top](#)
 
 ## PC Control
+- [BunDeck](https://github.com/mikelgmh/BunDeck) - Free local-first Stream Deck alternative for Windows, macOS and Linux: a button grid on the desktop or in the browser that fires macros, scripts, OBS and Home Assistant actions.
 - [ClickClickClick](https://github.com/instavm/clickclickclick) - Autonomous control of Android and a computer through any LLM (local or cloud): the agent clicks, types and works with the UI by itself.
 - [Listary](https://www.listary.com) - Windows file search and app launcher that finds files and folders instantly from any window.
 - [Muxin](https://github.com/LumaryLabsLLC/muxin) - Hub for all your machines: agent sessions, live desktops, file/clipboard sync, GitHub, self-hosted runners, health; MCP server for agents; GPUI app; Apache-2.0.
