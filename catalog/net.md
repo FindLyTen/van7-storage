@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 107**
+**Items in this section: 108**
 
 ## Contents
 - [Hardware Monitoring](#hardware-monitoring) (12)
 - [Remote Access](#remote-access) (12)
-- [Traffic & Firewall](#traffic--firewall) (67)
+- [Traffic & Firewall](#traffic--firewall) (68)
 - [Wi-Fi](#wi-fi) (15)
 - [Other](#other) (1)
 
@@ -69,6 +69,7 @@
 - [Lockdown Privacy](https://lockdownprivacy.com/) - Firewall and VPN app blocking trackers network-wide on iOS/macOS/Android; free with premium tiers.
 - [Lokinet](https://lokinet.org/) - Onion router built on the LLARP protocol for anonymous internet access: routes traffic through a decentralized relay network instead of Tor.
 - [macchanger](https://github.com/alobbs/macchanger) - GNU utility that shows and changes the MAC address of Linux network interfaces, with options for a random vendor prefix or restoring the original hardware address.
+- [Maltrail](https://github.com/stamparm/maltrail) - Malicious traffic detection: a Rust libpcap sensor matches domains, URLs, IP pairs and User-Agents against 1.5M+ trails, logging hits through a Python reporting server.
 - [MyIP](https://github.com/jason5ng32/myip) - everything about your IP in one window: address, geo, DNS, WebRTC leaks, speed and access to services
 - [Netcat](https://nc110.sourceforge.net/) - The classic TCP/IP swiss army knife: read and write raw TCP and UDP connections from the shell for port probing, file transfer, backdoors or simple chat.
 - [netsniff-ng](https://github.com/netsniff-ng/netsniff-ng) - High-speed packet crafting and analyzer toolkit for Linux (zero-copy); free, GPL.
