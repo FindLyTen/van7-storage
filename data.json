@@ -21802,6 +21802,13 @@
    "id": "it_1796313125461002",
    "name": "Maltrail",
    "url": "https://github.com/stamparm/maltrail"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Native macOS SwiftUI app for managing AI coding-agent skills: browse skills.sh and ClawHub, import from GitHub, symlink into 15 agents and edit SKILL.md with live preview.",
+   "id": "it_1796321851424000",
+   "name": "SkillDeck",
+   "url": "https://github.com/crossoverJie/SkillDeck"
   }
  ]
 }
