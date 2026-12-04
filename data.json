@@ -21809,6 +21809,13 @@
    "id": "it_1796321851424000",
    "name": "SkillDeck",
    "url": "https://github.com/crossoverJie/SkillDeck"
+  },
+  {
+   "cat": "design_3d",
+   "desc": "Pure-Rust headless 3D modeling engine built for AI agents: declarative Forma-Pipe language, manifold CSG booleans, CLI, WASM and MCP server, exporting GLB, STL, STEP and 3MF.",
+   "id": "it_1796390122391000",
+   "name": "Forma",
+   "url": "https://github.com/wrong-nebula/forma"
   }
  ]
 }
