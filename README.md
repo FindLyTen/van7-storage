@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,976 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,977 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2976-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2977-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -37,7 +37,7 @@ Raw URLs to fetch:
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 152 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 327 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 87 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 133 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 134 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 223 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
 | 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 78 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 54 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
@@ -57,7 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [XMPP](https://xmpp.org/) - Open messaging standard behind Jabber: federated chats, presence and group chat, with extensions for OMEMO encryption, file transfer and voice calls.
 - [Session](https://getsession.org/) - Private messenger with no phone number and no metadata: messages are routed through an onion network and stored on decentralised nodes, not a central server.
 - [Briar](https://briarproject.org/) - Peer-to-peer messenger that syncs directly over Tor, Wi-Fi or Bluetooth, so chats keep working when the internet is down and no server holds your data.
 - [Gajim](https://gajim.org/) - Free XMPP desktop client with OMEMO end-to-end encryption, group chats, file transfer, plugins and a built-in key management UI for multiple accounts.
@@ -72,6 +71,7 @@ Raw URLs to fetch:
 - [Alexandria Growth Teardown](https://alexandria.firecrawl.dev/go/growth-teardown) - Firecrawl Alexandria teardown that reverse-engineers how a company grew: the traffic, search, ads and funding moves behind each jump, readable inside ChatGPT or Claude.
 - [Maltrail](https://github.com/stamparm/maltrail) - Malicious traffic detection: a Rust libpcap sensor matches domains, URLs, IP pairs and User-Agents against 1.5M+ trails, logging hits through a Python reporting server.
 - [SkillDeck](https://github.com/crossoverJie/SkillDeck) - Native macOS SwiftUI app for managing AI coding-agent skills: browse skills.sh and ClawHub, import from GitHub, symlink into 15 agents and edit SKILL.md with live preview.
+- [Forma](https://github.com/wrong-nebula/forma) - Pure-Rust headless 3D modeling engine built for AI agents: declarative Forma-Pipe language, manifold CSG booleans, CLI, WASM and MCP server, exporting GLB, STL, STEP and 3MF.
 
 ## How to read an entry
 
@@ -99,4 +99,4 @@ Each item in `data.json` has exactly these fields:
 https://raw.githubusercontent.com/FindLyTen/van7_storage/main/data.json
 ```
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
