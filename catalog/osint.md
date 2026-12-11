@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) ← | [🪟 Windows](win.md)
 
-**Items in this section: 157**
+**Items in this section: 158**
 
 ## Contents
 - [By Email](#by-email) (11)
 - [By Phone Number](#by-phone-number) (9)
 - [By Photo](#by-photo) (12)
-- [By Username](#by-username) (8)
+- [By Username](#by-username) (9)
 - [By Video](#by-video) (9)
 - [Collections](#collections) (14)
 - [Frameworks](#frameworks) (24)
@@ -63,6 +63,7 @@
 ↑ [back to top](#)
 
 ## By Username
+- [Aliens Eye](https://github.com/arxhr007/Aliens_eye) - AI-powered OSINT engine that maps an identity across 7700+ social networks and sites, with CLI, Termux support and an MCP server for agent workflows.
 - [Maigret](https://github.com/soxoj/maigret) - Powerful OSINT by nickname: checks an account on 3000+ sites and pulls extra info from the profiles found. From the Sherlock maintainer.
 - [Namechk](https://namechk.com/) - Checks a username across hundreds of social networks and domain TLDs for availability and existing profiles; free web tool.
 - [Sherlock](https://github.com/sherlock-project/sherlock) - Hunts social media accounts by username across hundreds of networks and prints every profile it finds for that handle.

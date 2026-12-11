@@ -109,6 +109,7 @@
 {"id":266,"name":"OpenHardwareMonitor","url":"https://github.com/HardwareMonitor/OpenHardwareMonitor","desc":"free open-source program for Windows. Shows the temperature of the processor, graphics card, hard drives, fan speeds and voltages in real time","cat":"net_hw"},
 {"id":310,"name":"SigDigger","url":"https://github.com/BatchDrake/SigDigger","desc":"digital analyzer with a graphical interface, designed for analyzing and decoding unknown radio signals","cat":"net_hw"},
 {"id":268,"name":"System Informer","url":"https://github.com/winsiderss/systeminformer","desc":"powerful task manager for Windows. Shows processes, network connections, CPU/memory load in much more detail than the standard task manager. Useful for finding suspicious processes","cat":"net_hw"},
-{"id":"it_1793399532693019","name":"Ubertooth","url":"https://greatscottgadgets.com/ubertoothone/","desc":"Open-source 2.4 GHz Bluetooth/ISM development platform for experimentation and sniffing; Great Scott Gadgets; hardware purchase.","cat":"net_hw"}
+{"id":"it_1793399532693019","name":"Ubertooth","url":"https://greatscottgadgets.com/ubertoothone/","desc":"Open-source 2.4 GHz Bluetooth/ISM development platform for experimentation and sniffing; Great Scott Gadgets; hardware purchase.","cat":"net_hw"},
+{"id":"it_1797004455577007","name":"WattSeal","url":"https://github.com/Daminoup88/WattSeal","desc":"Real-time PC power monitor showing watts per app and per component, with electricity cost and carbon footprint tracking on Windows, Linux and macOS.","cat":"net_hw"}
 ]
 }

@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2977,
+ "items_total": 2993,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 804,
+   "count": 811,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 173
+     "count": 175
     },
     {
      "id": "ai_image",
@@ -43,7 +43,7 @@
     {
      "id": "ai_api",
      "name": "API & MCP",
-     "count": 153
+     "count": 154
     },
     {
      "id": "ai_avatar",
@@ -58,12 +58,12 @@
     {
      "id": "ai_lists",
      "name": "Collections",
-     "count": 39
+     "count": 41
     },
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 58
+     "count": 59
     },
     {
      "id": "ai_router",
@@ -78,7 +78,7 @@
     {
      "id": "ai_voice",
      "name": "Voice & Transcription",
-     "count": 28
+     "count": 29
     }
    ],
    "json": "catalog/ai.json",
@@ -89,12 +89,12 @@
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 152,
+   "count": 154,
    "subsections": [
     {
      "id": "auto_acc",
      "name": "Accounts & Mail",
-     "count": 6
+     "count": 7
     },
     {
      "id": "auto_browser",
@@ -109,7 +109,7 @@
     {
      "id": "auto_parse",
      "name": "Scraping",
-     "count": 33
+     "count": 34
     },
     {
      "id": "auto_selfhost",
@@ -324,12 +324,12 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 78,
+   "count": 79,
    "subsections": [
     {
      "id": "devices_android",
      "name": "Android",
-     "count": 48
+     "count": 49
     },
     {
      "id": "devices_emu",
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 339,
+   "count": 340,
    "subsections": [
     {
      "id": "hack_brute",
@@ -406,7 +406,7 @@
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 145
+     "count": 146
     },
     {
      "id": "hack_phish",
@@ -468,7 +468,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 113,
+   "count": 116,
    "subsections": [
     {
      "id": "edu_lists",
@@ -488,7 +488,7 @@
     {
      "id": "edu_int",
      "name": "Interviews",
-     "count": 15
+     "count": 16
     },
     {
      "id": "edu_lib",
@@ -498,7 +498,7 @@
     {
      "id": "edu_res",
      "name": "Research",
-     "count": 27
+     "count": 29
     }
    ],
    "json": "catalog/edu.json",
@@ -571,12 +571,12 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 108,
+   "count": 109,
    "subsections": [
     {
      "id": "net_hw",
      "name": "Hardware Monitoring",
-     "count": 12
+     "count": 13
     },
     {
      "id": "net_remote",
@@ -602,7 +602,7 @@
    "id": "osint",
    "name": "OSINT",
    "emoji": "🕵️",
-   "count": 157,
+   "count": 158,
    "subsections": [
     {
      "id": "osint_mail",
@@ -622,7 +622,7 @@
     {
      "id": "osint_nick",
      "name": "By Username",
-     "count": 8
+     "count": 9
     },
     {
      "id": "osint_video",

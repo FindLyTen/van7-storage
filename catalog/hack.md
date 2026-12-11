@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 339**
+**Items in this section: 340**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
 - [Defense](#defense) (124)
-- [Pentest](#pentest) (145)
+- [Pentest](#pentest) (146)
 - [Phishing](#phishing) (10)
 - [Tools](#tools) (34)
 - [Other](#other) (13)
@@ -165,6 +165,7 @@
 - [AADInternals](https://github.com/Gerenios/AADInternals) - PowerShell module for administering and attacking Azure AD and Office 365, including token manipulation and recon.
 - [ADRecon](https://github.com/sense-of-security/ADRecon) - Gathers information about an Active Directory environment and produces a detailed Excel or HTML report of its structure.
 - [AIMap](https://github.com/BishopFox/aimap) - Bishop Fox platform for discovering and security testing exposed AI agent infrastructure such as MCP servers and Ollama instances
+- [AIRecon](https://github.com/pikpikcu/airecon) - Autonomous security agent pairing a local Ollama model with a Kali Linux Docker sandbox and a Textual TUI to automate pentesting and bug bounty reconnaissance offline.
 - [alterx](https://github.com/projectdiscovery/alterx) - Fast subdomain wordlist generator using a DSL of patterns, producing targeted permutations from known hostnames.
 - [Amass (OWASP)](https://github.com/owasp-amass/amass) - Powerful reconnaissance of domains and subdomains: passive sources, DNS brute force, scraping, building a map of external infrastructure.
 - [Arjun](https://github.com/s0md3v/Arjun) - HTTP parameter discovery suite that finds hidden GET and POST parameters of a web application by fuzzing responses.

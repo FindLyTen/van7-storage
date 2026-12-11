@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 108**
+**Items in this section: 109**
 
 ## Contents
-- [Hardware Monitoring](#hardware-monitoring) (12)
+- [Hardware Monitoring](#hardware-monitoring) (13)
 - [Remote Access](#remote-access) (12)
 - [Traffic & Firewall](#traffic--firewall) (68)
 - [Wi-Fi](#wi-fi) (15)
@@ -26,6 +26,7 @@
 - [SigDigger](https://github.com/BatchDrake/SigDigger) - digital analyzer with a graphical interface, designed for analyzing and decoding unknown radio signals
 - [System Informer](https://github.com/winsiderss/systeminformer) - powerful task manager for Windows. Shows processes, network connections, CPU/memory load in much more detail than the standard task manager. Useful for finding suspicious processes
 - [Ubertooth](https://greatscottgadgets.com/ubertoothone/) - Open-source 2.4 GHz Bluetooth/ISM development platform for experimentation and sniffing; Great Scott Gadgets; hardware purchase.
+- [WattSeal](https://github.com/Daminoup88/WattSeal) - Real-time PC power monitor showing watts per app and per component, with electricity cost and carbon footprint tracking on Windows, Linux and macOS.
 ↑ [back to top](#)
 
 ## Remote Access

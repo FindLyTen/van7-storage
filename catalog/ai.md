@@ -4,23 +4,23 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 804**
+**Items in this section: 811**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
-- [AI Agents](#ai-agents) (173)
+- [AI Agents](#ai-agents) (175)
 - [AI Images](#ai-images) (35)
 - [AI Search](#ai-search) (22)
 - [AI Security](#ai-security) (19)
 - [AI Video](#ai-video) (45)
-- [API & MCP](#api--mcp) (153)
+- [API & MCP](#api--mcp) (154)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (38)
-- [Collections](#collections) (39)
-- [Local Models](#local-models) (58)
+- [Collections](#collections) (41)
+- [Local Models](#local-models) (59)
 - [Routers & Gateways](#routers--gateways) (24)
 - [Skills](#skills) (103)
-- [Voice & Transcription](#voice--transcription) (28)
+- [Voice & Transcription](#voice--transcription) (29)
 - [Other](#other) (1)
 
 ## Agent Memory
@@ -120,6 +120,7 @@
 - [Cloudflare Agents](https://github.com/cloudflare/agents) - Cloudflare SDK for building and deploying AI agents on Workers: agent classes with state, scheduling, human-in-the-loop, MCP client and server support; MIT.
 - [Codegraff](https://github.com/justrach/codegraff) - A fast agentic coding harness in Zig: multi-provider, MCP, workflows and a DGM evolution loop. TS/Python SDK, a single dependency-free binary.
 - [Codegraph](https://github.com/colbymchenry/codegraph) - Builds a "map" of the codebase (a knowledge graph) so that AI agents (Claude Code, Cursor, Codex) instantly understand the project structure without re-traversing the files.
+- [Collaborator](https://github.com/collabs-inc/collab-public) - Place to create with coding agents: a shared workspace for Claude Code, Codex CLI and terminal agents where people and multiple agents work in the same project together.
 - [Comet](https://www.comet.com) - AI developer platform for experiment tracking, model evaluation and LLM observability.
 - [Corami](https://github.com/tapeo/corami) - Always-on Linux server that runs your coding agent (OpenCode, Claude Code, Codex) while every computer keeps a two-way synced copy of the code; close the lid, agent keeps working; HTTPS previews.
 - [CowAgent](https://github.com/zhayujie/CowAgent) - Open-source personal AI assistant and agent harness: plans tasks, runs tools and skills, self-evolves with memory and knowledge; multi-agent, multi-model, multi-channel; MIT.
@@ -144,6 +145,7 @@
 - [flow](https://github.com/Facets-cloud/flow) - Local CLI that turns isolated Claude Code or Codex sessions into a continuous working relationship: named work, session briefs, dated notes and a mailbox; SQLite and markdown in ~/.flow.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Low-code visual builder for AI agents and chatflows: drag-and-drop LLM chains, tools, RAG and API endpoints; npm or Docker; Apache-2.0; repo archived.
 - [Free DeepSeek API](https://github.com/ForgetMeAI/FreeDeepseekAPI) - Free DeepSeek API workaround: mimics browser login to DeepSeek site, exposes chat as API key for use in tools like Claude Code.
+- [FreeHand](https://github.com/microsoft/FreeHand) - Minimal agent harness from Microsoft that gives the model one bash tool, a short prompt and self-managed context, with a meter for context, cost and time.
 - [gnhf](https://github.com/kunchenguid/gnhf) - orchestrator that runs a coding agent (Claude Code, Codex, etc.) in an endless loop of "small step → commit → next step" while you sleep
 - [Google AX](https://github.com/google/ax) - Google framework for AI-oriented CLI tools: property tests, LLM evaluation, fast iteration on CLI agents.
 - [Goose](https://goose-docs.ai/) - Open-source extensible AI agent by Block for code, research, and automation.
@@ -476,6 +478,7 @@
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Open-source MCP server from Google that connects AI agents to databases with managed connection pooling and auth.
 - [mcp-go](https://github.com/mark3labs/mcp-go) - Go SDK implementing MCP: servers and clients with tools, resources and prompts over stdio and SSE/streamable-HTTP transports; go get github.com/mark3labs/mcp-go; MIT.
 - [mcp-use](https://github.com/mcp-use/mcp-use) - TypeScript framework to build, test and ship MCP servers, ChatGPT plugins and Claude connectors: native MCP Apps, built-in Inspector, agent support; npm i mcp-use; MIT.
+- [mcpfs](https://github.com/openai/mcpfs) - OpenAI developer demo that exposes MCP servers as a read-only filesystem via FUSE or virtio-fs, so resources open in normal Unix tools and each tool runs as a shell command.
 - [MCPHub](https://github.com/samanhappy/mcphub) - Self-hosted MCP gateway and control plane: connect local/remote MCP servers once, stable endpoints, auth with scoped credentials and per-user visibility, logs and health monitoring; TypeScript; Apache-2.0.
 - [Memory MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Official reference MCP server for simple knowledge graph memory: alternative to agentmemory; free, no key; maintained by MCP team.
 - [Meta MCP](https://developers.facebook.com/documentation/mcp) - Meta official MCP servers for Facebook, Instagram, WhatsApp, and Meta Ads.
@@ -614,6 +617,7 @@
 - [Awesome Claude Connectors](https://github.com/rdmgator12/awesome-claude-connectors) - Community directory of 841 MCP integrations from Anthropic's Claude Connectors catalog, in 30 categories with a description and use case for each. Refreshed weekly, CC0-1.0, not affiliated with Anthropic.
 - [Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's curated list of prompts, custom instructions and chat modes for GitHub Copilot.
 - [Awesome Free LLM APIs](https://github.com/mnfst/awesome-free-llm-apis) - List of permanently free LLM APIs with keys, model limits and notes on what each provider allows.
+- [Awesome Free Models](https://github.com/12britz/awesome-free-models) - Curated list of free AI models, APIs and tools you can use without paying, kept as a single browsable reference of no-cost options for builders.
 - [Awesome generative AI](https://github.com/steven2358/awesome-generative-ai) - big curated list (a so-called "awesome list", a common format on GitHub) of links to everything related to generative AI: models, tools, articles, frameworks, startups
 - [Awesome Local LLM](https://github.com/rafska/Awesome-local-LLM) - A selection of everything about local LLMs: models, tools, guides
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Curated list: Model Context Protocol servers (file access, databases, API integrations), MCP clients, tutorials and frameworks; the reference MCP directory; MIT.
@@ -623,6 +627,7 @@
 - [Bytewax Awesome Public Real-Time Datasets](https://github.com/bytewax/awesome-public-real-time-datasets) - Curated list of public real-time data streams for streaming/data engineering; GitHub awesome list.
 - [Claude Code Templates](https://www.aitmpl.com/) - Open-source catalog and CLI of ready-made Claude Code agents, slash commands, skills, hooks, settings, and MCP integrations.
 - [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Collection: Anthropic cookbook of copyable code recipes and guides for building with the Claude API; Python; MIT.
+- [Claude Explore](https://claude.ai/explore) - Gallery of what people build with Claude: browse artifacts, try them in the browser and clone them as a starting point for your own project.
 - [Claude Quickstarts](https://github.com/anthropics/claude-quickstarts) - Anthropic's collection of Claude API starter projects: customer support agent, financial data analyst, computer use and browser use demos; official sample agents; MIT.
 - [Figma MCP Catalog](https://www.figma.com/mcp-catalog/) - Figma MCP catalog: MCP server that adds Figma context (design files, components, variables) to agentic coding tools.
 - [FindOpenSource.dev](https://findopensource.dev/) - Web directory: curated open-source projects ranked by real signals, not only stars; categories, trending, alternatives, updated daily from GitHub; 500+ projects tracked; free site.
@@ -647,6 +652,7 @@
 - [Accelerate](https://github.com/huggingface/accelerate) - Launch, train and run PyTorch models on any device or distributed setup: mixed precision including fp8, FSDP and DeepSpeed with minimal code changes.
 - [AirLLM](https://github.com/0xSojalSec/airllm) - library that lets you run huge language models (even the 405-billion Llama 3.1) on weak graphics cards down to 8 GB of video memory, without loss of accuracy through quantization/distillation
 - [Amazon Nova](https://aws.amazon.com/nova/) - AWS family of foundation models and services for generative AI across text, image, and video.
+- [Argus (LLM cluster)](https://github.com/slopmaster1884/Project-argus) - Runs large LLMs on weak hardware by splitting model layers across GPU, CPU and old Android phones over USB or Wi-Fi, no root, fully offline with an OpenAI-compatible API.
 - [Bonsai 27B](https://huggingface.co/collections/prism-ml/bonsai-27b) - Bonsai 27B is a heavily compressed (down to 1-2 bit) language model with 27 billion parameters that can run locally, including right in the browser.
 - [Can I Run AI](https://www.canirun.ai/) - site that detects your computer's hardware and tells you which AI models you can run locally
 - [Candle](https://github.com/huggingface/candle) - Minimalist ML framework for Rust: run models like LLMs, Whisper and image pipelines natively with GPU support and no Python runtime.
@@ -855,6 +861,7 @@
 - [Gemini TTS (AI Studio)](https://aistudio.google.com/generate-speech?model=gemini-3.8-flash-tts) - Speech generation with Gemini 3.8 Flash TTS in AI Studio: multi-voice narration, style control via prompt.
 - [Handy](https://github.com/cjpais/Handy) - Offline speech-to-text desktop app: hotkey dictation into any text field with local Whisper models, recording history, custom vocabularies, cross-platform; Tauri; MIT.
 - [Kokoro TTS](https://github.com/hexgrad/kokoro) - Small open-weight TTS model with 82M parameters that runs fast on CPU and GPU while keeping natural sounding voices.
+- [MimVox](https://github.com/tarpetos/mimvox) - Clones your voice locally and reads any text in 60+ languages, or dubs videos into another language in your own voice, with Whisper and TTS running offline on your computer.
 - [Qwen Live Translate](https://omni.qwen.ai/live-translate) - Online real-time translation of calls/speech from Qwen (omni.qwen.ai) — live transcription and translation of a conversation.
 - [Real Time Voice Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) - Clones a voice from about five seconds of audio and generates arbitrary speech in real time with speaker embeddings.
 - [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - Voice conversion toolkit: train a voice model from under 10 minutes of audio and convert singing or speech while keeping the performance.
