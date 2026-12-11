@@ -4,13 +4,13 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 152**
+**Items in this section: 154**
 
 ## Contents
-- [Accounts & Mail](#accounts--mail) (6)
+- [Accounts & Mail](#accounts--mail) (7)
 - [Browser](#browser) (33)
 - [PC Control](#pc-control) (10)
-- [Scraping](#scraping) (33)
+- [Scraping](#scraping) (34)
 - [Self-hosted Tools](#self-hosted-tools) (59)
 - [Smart Home](#smart-home) (3)
 - [Other](#other) (8)
@@ -22,6 +22,7 @@
 - [HStora](https://hstora.com/) - Digital-goods marketplace: social media accounts, software keys, gift cards, subscriptions and AI accounts from verified sellers with secure checkout and buyer protection.
 - [Proton Mail](https://proton.me/mail) - Encrypted email service by Proton: end-to-end encryption on web/iOS/Android, paid plans add custom domains and storage.
 - [SimpleLogin](https://simplelogin.io/) - Email alias service by Proton: random aliases forwarding to your inbox with blocking rules; open source, free plan, paid unlimited.
+- [Synca](https://github.com/bryanrafaelbueno/Synca) - Sync client that keeps local folders mirrored to Google Drive automatically on Linux and Windows, built in Go with a Tauri desktop app and a small footprint.
 ↑ [back to top](#)
 
 ## Browser
@@ -86,6 +87,7 @@
 - [Diffbot](https://www.diffbot.com/) - Knowledge-graph and extraction API: turns web pages into structured article, product, person and company data at scale.
 - [Facebook Scraper](https://github.com/kevinzg/facebook-scraper) - Facebook scraper in Python: pages, posts, groups without the official API.
 - [Firecrawl](https://www.firecrawl.dev/) - Web data API for AI agents: search, scrape, map, crawl, interact; Markdown, JSON, screenshots; Python/Node/CLI SDKs; hosted free tier; AGPL-3.0.
+- [Firecrawl Local](https://github.com/firecrawl/firecrawl#firecrawl-local) - Single-binary Firecrawl on your own machine: clean Markdown, an MCP server for your agent and the Firecrawl API on localhost, with no cloud account needed.
 - [Google Map Scraper](https://github.com/zohaibbashir/Google-Maps-Scrapper) - Scraping businesses, addresses and phone numbers from Google Maps
 - [Google News Scraper](https://github.com/oxylabs/google-news-scraper) - API that pulls recent Google News results for any query: headlines, sources, links and publication times in JSON.
 - [Instant Data Scraper](https://chromewebstore.google.com/detail/instant-data-scraper/ofaokhiedipichpaobibbnahnkdoiiah) - Browser extension that extracts tables and lists from any page into a spreadsheet with one click, no code needed.

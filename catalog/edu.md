@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 113**
+**Items in this section: 116**
 
 ## Contents
 - [Collections](#collections) (10)
 - [Courses](#courses) (41)
 - [Data Archives](#data-archives) (6)
-- [Interviews](#interviews) (15)
+- [Interviews](#interviews) (16)
 - [Libraries](#libraries) (13)
-- [Research](#research) (27)
+- [Research](#research) (29)
 - [Other](#other) (1)
 
 ## Collections
@@ -97,6 +97,7 @@
 - [Sobes Tech](https://sobes.tech/) - AI assistant for technical interviews and live coding: suggests answers in real time inside Zoom, Google Meet and code editors.
 - [Talkaside](https://app.talkaside.workers.dev/) - Paid Windows 10/11 app: live call translation + answer hints (interview, language practice, general modes). Bring own speech/AI providers; no bot joins. 5-day demo per computer.
 - [Team Blind](https://www.teamblind.com/) - An anonymous community of IT people: salaries, interviews, interview experience, company culture, layoff chats.
+- [Tech OA Questions](https://github.com/kevin-2023-code/Tech-OA-Questions) - Synced table of online assessment questions by company for 2026 and 2027 hiring, each tagged with format, difficulty, level, role and last-reported month.
 ↑ [back to top](#)
 
 ## Libraries
@@ -117,6 +118,7 @@
 
 ## Research
 - [arXiv](https://arxiv.org) - Open preprint server for physics, mathematics, computer science and related fields.
+- [ClawFeed](https://github.com/kevinho/clawfeed) - AI-powered news digest that turns Twitter and RSS feeds into structured summaries shown in a web dashboard, so you can skim the day without opening a dozen tabs.
 - [CliffsNotes](https://www.cliffsnotes.com) - Study guides and book summaries written by teachers for exam preparation and revision.
 - [Consensus](https://consensus.app/) - AI academic search engine for finding and analyzing peer reviewed scientific papers
 - [Crossref](https://www.crossref.org) - Open scholarly infrastructure providing DOIs and metadata for research publications.
@@ -125,6 +127,7 @@
 - [DevDocs](https://devdocs.io/) - Fast searchable interface combining API documentation for many languages and frameworks in one place; free, MIT.
 - [Elicit](https://elicit.org) - AI research assistant that finds relevant papers, extracts findings into tables and helps synthesise evidence for reviews.
 - [Horizon](https://github.com/Thysrael/Horizon) - Python news radar: HN, RSS, Reddit, Telegram, X, GitHub, OpenBB to dedupes, LLM scores/filters, daily EN/CN briefings (Pages, email, Slack/Discord/Feishu, MCP). OpenAI/Gemini/DeepSeek/Ollama. uv+Docker. MIT.
+- [Literati](https://literati.ai/) - Free IDE for writing papers in LaTeX: live compilation as you type, MCP for agents, searchable citations with real BibTeX and real-time collaboration.
 - [Matplotlib](https://matplotlib.org/) - Classic Python library for 2D plots and visualization: full control over rendering, the basis of seaborn and others.
 - [MDN Web Docs](https://developer.mozilla.org/) - Mozilla reference for web standards: HTML, CSS, JavaScript, HTTP with browser compat tables; free.
 - [NumPy](https://numpy.org/) - The core of scientific Python: fast N-dimensional arrays, linear algebra, vectorized computation — the foundation of pandas/sklearn/PyTorch.

@@ -21816,6 +21816,118 @@
    "id": "it_1796390122391000",
    "name": "Forma",
    "url": "https://github.com/wrong-nebula/forma"
+  },
+  {
+   "cat": "edu_res",
+   "desc": "Free IDE for writing papers in LaTeX: live compilation as you type, MCP for agents, searchable citations with real BibTeX and real-time collaboration.",
+   "id": "it_1797004455577000",
+   "name": "Literati",
+   "url": "https://literati.ai/"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Runs large LLMs on weak hardware by splitting model layers across GPU, CPU and old Android phones over USB or Wi-Fi, no root, fully offline with an OpenAI-compatible API.",
+   "id": "it_1797004455577001",
+   "name": "Argus (LLM cluster)",
+   "url": "https://github.com/slopmaster1884/Project-argus"
+  },
+  {
+   "cat": "osint_nick",
+   "desc": "AI-powered OSINT engine that maps an identity across 7700+ social networks and sites, with CLI, Termux support and an MCP server for agent workflows.",
+   "id": "it_1797004455577002",
+   "name": "Aliens Eye",
+   "url": "https://github.com/arxhr007/Aliens_eye"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Minimal agent harness from Microsoft that gives the model one bash tool, a short prompt and self-managed context, with a meter for context, cost and time.",
+   "id": "it_1797004455577003",
+   "name": "FreeHand",
+   "url": "https://github.com/microsoft/FreeHand"
+  },
+  {
+   "cat": "ai_lists",
+   "desc": "Curated list of free AI models, APIs and tools you can use without paying, kept as a single browsable reference of no-cost options for builders.",
+   "id": "it_1797004455577004",
+   "name": "Awesome Free Models",
+   "url": "https://github.com/12britz/awesome-free-models"
+  },
+  {
+   "cat": "edu_int",
+   "desc": "Synced table of online assessment questions by company for 2026 and 2027 hiring, each tagged with format, difficulty, level, role and last-reported month.",
+   "id": "it_1797004455577005",
+   "name": "Tech OA Questions",
+   "url": "https://github.com/kevin-2023-code/Tech-OA-Questions"
+  },
+  {
+   "cat": "auto_parse",
+   "desc": "Single-binary Firecrawl on your own machine: clean Markdown, an MCP server for your agent and the Firecrawl API on localhost, with no cloud account needed.",
+   "id": "it_1797004455577006",
+   "name": "Firecrawl Local",
+   "url": "https://github.com/firecrawl/firecrawl#firecrawl-local"
+  },
+  {
+   "cat": "net_hw",
+   "desc": "Real-time PC power monitor showing watts per app and per component, with electricity cost and carbon footprint tracking on Windows, Linux and macOS.",
+   "id": "it_1797004455577007",
+   "name": "WattSeal",
+   "url": "https://github.com/Daminoup88/WattSeal"
+  },
+  {
+   "cat": "devices_android",
+   "desc": "Lightweight LXC-like container runtime for Android and Linux that runs full Linux distributions natively without a performance penalty, with Docker, namespaces and KernelSU support.",
+   "id": "it_1797004455577008",
+   "name": "Droidspaces",
+   "url": "https://github.com/ravindu644/Droidspaces-OSS"
+  },
+  {
+   "cat": "auto_acc",
+   "desc": "Sync client that keeps local folders mirrored to Google Drive automatically on Linux and Windows, built in Go with a Tauri desktop app and a small footprint.",
+   "id": "it_1797004455577009",
+   "name": "Synca",
+   "url": "https://github.com/bryanrafaelbueno/Synca"
+  },
+  {
+   "cat": "edu_res",
+   "desc": "AI-powered news digest that turns Twitter and RSS feeds into structured summaries shown in a web dashboard, so you can skim the day without opening a dozen tabs.",
+   "id": "it_1797004455577010",
+   "name": "ClawFeed",
+   "url": "https://github.com/kevinho/clawfeed"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Autonomous security agent pairing a local Ollama model with a Kali Linux Docker sandbox and a Textual TUI to automate pentesting and bug bounty reconnaissance offline.",
+   "id": "it_1797004455577011",
+   "name": "AIRecon",
+   "url": "https://github.com/pikpikcu/airecon"
+  },
+  {
+   "cat": "ai_voice",
+   "desc": "Clones your voice locally and reads any text in 60+ languages, or dubs videos into another language in your own voice, with Whisper and TTS running offline on your computer.",
+   "id": "it_1797004455577012",
+   "name": "MimVox",
+   "url": "https://github.com/tarpetos/mimvox"
+  },
+  {
+   "cat": "ai_api",
+   "desc": "OpenAI developer demo that exposes MCP servers as a read-only filesystem via FUSE or virtio-fs, so resources open in normal Unix tools and each tool runs as a shell command.",
+   "id": "it_1797004455577013",
+   "name": "mcpfs",
+   "url": "https://github.com/openai/mcpfs"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Place to create with coding agents: a shared workspace for Claude Code, Codex CLI and terminal agents where people and multiple agents work in the same project together.",
+   "id": "it_1797004455577014",
+   "name": "Collaborator",
+   "url": "https://github.com/collabs-inc/collab-public"
+  },
+  {
+   "cat": "ai_lists",
+   "desc": "Gallery of what people build with Claude: browse artifacts, try them in the browser and clone them as a starting point for your own project.",
+   "id": "it_1797004455577015",
+   "name": "Claude Explore",
+   "url": "https://claude.ai/explore"
   }
  ]
 }

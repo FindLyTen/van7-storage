@@ -4,6 +4,7 @@
 "items": [
 {"id":"it_178982395593116","name":"SpeakoFlow","url":"https://github.com/AbhishekBarali/SpeakoFlow","desc":"Offline voice dictation for Windows, macOS and Linux with an AI assistant that cleans up and rewrites your speech.","cat":"edu"},
 {"id":"it_1794671930221496877","name":"arXiv","url":"https://arxiv.org","desc":"Open preprint server for physics, mathematics, computer science and related fields.","cat":"edu_res"},
+{"id":"it_1797004455577010","name":"ClawFeed","url":"https://github.com/kevinho/clawfeed","desc":"AI-powered news digest that turns Twitter and RSS feeds into structured summaries shown in a web dashboard, so you can skim the day without opening a dozen tabs.","cat":"edu_res"},
 {"id":"it_1794698839498295372","name":"CliffsNotes","url":"https://www.cliffsnotes.com","desc":"Study guides and book summaries written by teachers for exam preparation and revision.","cat":"edu_res"},
 {"id":"it_1793401277210028","name":"Consensus","url":"https://consensus.app/","desc":"AI academic search engine for finding and analyzing peer reviewed scientific papers","cat":"edu_res"},
 {"id":"it_1794671930221496874","name":"Crossref","url":"https://www.crossref.org","desc":"Open scholarly infrastructure providing DOIs and metadata for research publications.","cat":"edu_res"},
@@ -12,6 +13,7 @@
 {"id":"it_1793399126323066","name":"DevDocs","url":"https://devdocs.io/","desc":"Fast searchable interface combining API documentation for many languages and frameworks in one place; free, MIT.","cat":"edu_res"},
 {"id":131,"name":"Elicit","url":"https://elicit.org","desc":"AI research assistant that finds relevant papers, extracts findings into tables and helps synthesise evidence for reviews.","cat":"edu_res"},
 {"id":"it_1792238286044","name":"Horizon","url":"https://github.com/Thysrael/Horizon","desc":"Python news radar: HN, RSS, Reddit, Telegram, X, GitHub, OpenBB to dedupes, LLM scores/filters, daily EN/CN briefings (Pages, email, Slack/Discord/Feishu, MCP). OpenAI/Gemini/DeepSeek/Ollama. uv+Docker. MIT.","cat":"edu_res"},
+{"id":"it_1797004455577000","name":"Literati","url":"https://literati.ai/","desc":"Free IDE for writing papers in LaTeX: live compilation as you type, MCP for agents, searchable citations with real BibTeX and real-time collaboration.","cat":"edu_res"},
 {"id":"it_17899062503624","name":"Matplotlib","url":"https://matplotlib.org/","desc":"Classic Python library for 2D plots and visualization: full control over rendering, the basis of seaborn and others.","cat":"edu_res"},
 {"id":"it_1793399126323065","name":"MDN Web Docs","url":"https://developer.mozilla.org/","desc":"Mozilla reference for web standards: HTML, CSS, JavaScript, HTTP with browser compat tables; free.","cat":"edu_res"},
 {"id":"it_17899062503625","name":"NumPy","url":"https://numpy.org/","desc":"The core of scientific Python: fast N-dimensional arrays, linear algebra, vectorized computation — the foundation of pandas/sklearn/PyTorch.","cat":"edu_res"},
@@ -58,6 +60,7 @@
 {"id":85,"name":"Sobes Tech","url":"https://sobes.tech/","desc":"AI assistant for technical interviews and live coding: suggests answers in real time inside Zoom, Google Meet and code editors.","cat":"edu_int"},
 {"id":"it_1791895568005","name":"Talkaside","url":"https://app.talkaside.workers.dev/","desc":"Paid Windows 10/11 app: live call translation + answer hints (interview, language practice, general modes). Bring own speech/AI providers; no bot joins. 5-day demo per computer.","cat":"edu_int"},
 {"id":"it_17897407730304","name":"Team Blind","url":"https://www.teamblind.com/","desc":"An anonymous community of IT people: salaries, interviews, interview experience, company culture, layoff chats.","cat":"edu_int"},
+{"id":"it_1797004455577005","name":"Tech OA Questions","url":"https://github.com/kevin-2023-code/Tech-OA-Questions","desc":"Synced table of online assessment questions by company for 2026 and 2027 hiring, each tagged with format, difficulty, level, role and last-reported month.","cat":"edu_int"},
 {"id":"it_1791310598953","name":"Apache Doris","url":"https://github.com/apache/doris","desc":"Real-time MPP analytical DBMS: sub-second queries on billions of rows, joins, ANSI SQL, for dashboards and ad-hoc analytics.","cat":"edu_arch"},
 {"id":126,"name":"Archive.org","url":"https://archive.org","desc":"Internet Archive: the Wayback Machine of billions of saved web pages, plus public domain books, audio, video and software.","cat":"edu_arch"},
 {"id":376,"name":"Common Crawl","url":"https://commoncrawl.org/","desc":"Open repository of petabytes of crawled web pages and derived datasets for research, training and analysis.","cat":"edu_arch"},
