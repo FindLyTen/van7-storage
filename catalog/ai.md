@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 813**
+**Items in this section: 814**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
@@ -19,7 +19,7 @@
 - [Collections](#collections) (41)
 - [Local Models](#local-models) (59)
 - [Routers & Gateways](#routers--gateways) (24)
-- [Skills](#skills) (105)
+- [Skills](#skills) (106)
 - [Voice & Transcription](#voice--transcription) (29)
 - [Other](#other) (1)
 
@@ -841,6 +841,7 @@
 - [Vibe Prompts](https://vibeprompts.dev/) - UI prompt library for vibe coders: 286 ready-to-paste Tailwind CSS layout prompts in 15 categories (auth, pricing, bento, nav, CTA, hero, stats); copy, paste into any agent; free web library.
 - [VibeSkills](https://github.com/foryourhealth111-pixel/Vibe-Skills) - General-purpose agent skill that discovers, routes and orchestrates local Skills across multi-step tasks: confirms the requirement, plans (L/XL), assigns Skills, verifies delivery; Apache-2.0.
 - [Video ShotCraft](https://github.com/Vincentwei1021/video-shotcraft) - An AI skill for Claude Code and Codex: cinematic product videos on Remotion; 152 shot recipe cards, 209 motion previews, a ready production-grade template.
+- [Web Quality Skills](https://github.com/addyosmani/web-quality-skills) - Agent Skills by Addy Osmani for web quality audits: Lighthouse and Core Web Vitals, performance traces, WCAG accessibility, SEO and best practices for any stack.
 - [YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill) - Eleven Claude skills for running a YouTube channel: scripts from 21 hook formulas with scored hook, title and thumbnail pairing lint, edit decision list, retention reader, Shorts cutter; MIT.
 - [YouTube Skills](https://github.com/ZeroPointRepo/youtube-skills) - 12 skills for AI agents for YouTube: video transcripts with timestamps, search, channels, playlists — via TranscriptAPI without yt-dlp. Works with Claude Code, OpenClaw, Hermes and any Agent Skills runtime.
 ↑ [back to top](#)

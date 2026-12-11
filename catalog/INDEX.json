@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2998,
+ "items_total": 2999,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 813,
+   "count": 814,
    "subsections": [
     {
      "id": "ai_memory",
@@ -73,7 +73,7 @@
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 105
+     "count": 106
     },
     {
      "id": "ai_voice",

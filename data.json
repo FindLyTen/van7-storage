@@ -21963,6 +21963,13 @@
    "id": "it_1797012885562004",
    "name": "Find Skills",
    "url": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Agent Skills by Addy Osmani for web quality audits: Lighthouse and Core Web Vitals, performance traces, WCAG accessibility, SEO and best practices for any stack.",
+   "id": "it_1797013806202000",
+   "name": "Web Quality Skills",
+   "url": "https://github.com/addyosmani/web-quality-skills"
   }
  ]
 }
