@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 79**
+**Items in this section: 80**
 
 ## Contents
-- [Android](#android) (49)
+- [Android](#android) (50)
 - [Emulators](#emulators) (12)
 - [Operating Systems](#operating-systems) (11)
 - [Virtual Machines](#virtual-machines) (7)
@@ -30,6 +30,7 @@
 - [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) - FOSS file manager, view of internal storage and SD card, no ads or internet permission; continuation of Simple File Manager; GPL-3.0.
 - [Fossify Music Player](https://github.com/FossifyOrg/Music-Player) - FOSS music player, no ads or internet permission; continuation of Simple Music Player; GPL-3.0.
 - [HeliBoard](https://github.com/Helium314/HeliBoard) - Fork of OpenBoard with more layouts, gestures and optional autocomplete; privacy-conscious, no network; Android, GPL-3.0; on F-Droid.
+- [homedroid](https://github.com/xmas-fernandes/homedroid) - Turns an old Android phone into a no-root home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a dashboard.
 - [IVPN](https://www.ivpn.net/) - Privacy-focused VPN: WireGuard, multihop, no-logs audited; paid with free trial; open-source apps.
 - [Joplin](https://github.com/laurent22/joplin) - Open-source notes and to-do app with Markdown, E2EE sync via Nextcloud/Dropbox/Joplin Cloud; desktop, mobile, CLI; AGPL-3.0.
 - [K-9 Mail](https://k9mail.app/) - Open-source Android email client over IMAP/POP, now the base of Thunderbird for Android; GPL-2.0+.
