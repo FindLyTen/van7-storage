@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **2,993 tools** across **122 categories** for AI agents and automation.
+Public catalog of **2,998 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-2993-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-2998-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,13 +33,13 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 811 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 813 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 154 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 327 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 328 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 87 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
 | 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 134 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
 | 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 223 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
-| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 79 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
+| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 80 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 54 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 340 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 227 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
@@ -48,20 +48,15 @@ Raw URLs to fetch:
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 98 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 109 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 158 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
-| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 41 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
+| 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 42 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (175) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (154) · [Pentest / Hacking](catalog/hack.md#pentest) (146) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (104) · [Skills / AI & Agents](catalog/ai.md#skills) (103) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (68) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (175) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (154) · [Pentest / Hacking](catalog/hack.md#pentest) (146) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Trading / Business](catalog/biz.md#trading) (105) · [Skills / AI & Agents](catalog/ai.md#skills) (105) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (68) · [Monitoring / Infrastructure](catalog/infra.md#monitoring) (62)
 
 ## Recently added
 
-- [Argus (LLM cluster)](https://github.com/slopmaster1884/Project-argus) - Runs large LLMs on weak hardware by splitting model layers across GPU, CPU and old Android phones over USB or Wi-Fi, no root, fully offline with an OpenAI-compatible API.
-- [Aliens Eye](https://github.com/arxhr007/Aliens_eye) - AI-powered OSINT engine that maps an identity across 7700+ social networks and sites, with CLI, Termux support and an MCP server for agent workflows.
-- [FreeHand](https://github.com/microsoft/FreeHand) - Minimal agent harness from Microsoft that gives the model one bash tool, a short prompt and self-managed context, with a meter for context, cost and time.
-- [Awesome Free Models](https://github.com/12britz/awesome-free-models) - Curated list of free AI models, APIs and tools you can use without paying, kept as a single browsable reference of no-cost options for builders.
-- [Tech OA Questions](https://github.com/kevin-2023-code/Tech-OA-Questions) - Synced table of online assessment questions by company for 2026 and 2027 hiring, each tagged with format, difficulty, level, role and last-reported month.
 - [Firecrawl Local](https://github.com/firecrawl/firecrawl#firecrawl-local) - Single-binary Firecrawl on your own machine: clean Markdown, an MCP server for your agent and the Firecrawl API on localhost, with no cloud account needed.
 - [WattSeal](https://github.com/Daminoup88/WattSeal) - Real-time PC power monitor showing watts per app and per component, with electricity cost and carbon footprint tracking on Windows, Linux and macOS.
 - [Droidspaces](https://github.com/ravindu644/Droidspaces-OSS) - Lightweight LXC-like container runtime for Android and Linux that runs full Linux distributions natively without a performance penalty, with Docker, namespaces and KernelSU support.
@@ -72,6 +67,11 @@ Raw URLs to fetch:
 - [mcpfs](https://github.com/openai/mcpfs) - OpenAI developer demo that exposes MCP servers as a read-only filesystem via FUSE or virtio-fs, so resources open in normal Unix tools and each tool runs as a shell command.
 - [Collaborator](https://github.com/collabs-inc/collab-public) - Place to create with coding agents: a shared workspace for Claude Code, Codex CLI and terminal agents where people and multiple agents work in the same project together.
 - [Claude Explore](https://claude.ai/explore) - Gallery of what people build with Claude: browse artifacts, try them in the browser and clone them as a starting point for your own project.
+- [CrapFixer](https://github.com/builtbybel/Crapfixer) - One-click Windows 11 cleanup that removes preinstalled junk apps, turns off the ads and data collection Windows leaves behind, and undoes almost any change.
+- [London Strategic Edge Terminal](https://londonstrategicedge.com/terminal/) - Free trading terminal with professional charting tools, market intelligence and machine learning analysis in the browser, without a paid subscription.
+- [homedroid](https://github.com/xmas-fernandes/homedroid) - Turns an old Android phone into a no-root home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a dashboard.
+- [Skills CLI](https://github.com/vercel-labs/skills) - Package manager for the open agent skills ecosystem: npx skills search and find skills by keyword, install them from GitHub into your agent and update them in place.
+- [Find Skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) - Agent skill that teaches your assistant when and how to search the skills registry, so it finds and offers an installable skill instead of writing tools from scratch.
 
 ## How to read an entry
 

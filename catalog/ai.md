@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 811**
+**Items in this section: 813**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
@@ -19,7 +19,7 @@
 - [Collections](#collections) (41)
 - [Local Models](#local-models) (59)
 - [Routers & Gateways](#routers--gateways) (24)
-- [Skills](#skills) (103)
+- [Skills](#skills) (105)
 - [Voice & Transcription](#voice--transcription) (29)
 - [Other](#other) (1)
 
@@ -778,6 +778,7 @@
 - [editonny](https://github.com/soumatheusgomes/editonny) - Video editing skill for Claude Code and Codex: cut pauses and mistakes, add captions, fix audio, reframe, turn speech into motion scenes - all local transcription and rendering; MIT.
 - [Facebook Skills](https://github.com/sergebulaev/facebook-skills) - Claude Code and Codex skills for Facebook Pages: write short and story posts, extract hooks, draft replies and plan a week of content; approve before publishing.
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract plus MCP server for Claude Code, Cursor and Codex; cut, captions, reframe, loudness, exports.
+- [Find Skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) - Agent skill that teaches your assistant when and how to search the skills registry, so it finds and offers an installable skill instead of writing tools from scratch.
 - [gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) - A skill for generating B-roll in the style of halftone collages: three-stage approval, animation assembled from the first/last frame via Gemini Omni Flash.
 - [GEO SEO Claude](https://github.com/zubair-trabzada/geo-seo-claude) - Claude Code skill for GEO/SEO auditing of a site for AI search: citability, AI crawlers, llms.txt, brand mentions, schema, PDF reports for clients.
 - [GSAP Skills](https://github.com/greensock/gsap-skills) - skills for AI agents on GSAP: professional web animations from a text description
@@ -821,6 +822,7 @@
 - [Security Guidance](https://code.claude.com/docs/en/security-guidance) - makes Claude check its own code for vulnerabilities while writing it and fix the problems in the same session
 - [Skill Issue](https://skill-issue.in/) - Ranked library of agent skills (SKILL.md files) curated by actual usage with per-domain stats; filter by design, frontend, backend, motion graphics and more; account only for favorites.
 - [SkillDeck](https://github.com/crossoverJie/SkillDeck) - Native macOS SwiftUI app for managing AI coding-agent skills: browse skills.sh and ClawHub, import from GitHub, symlink into 15 agents and edit SKILL.md with live preview.
+- [Skills CLI](https://github.com/vercel-labs/skills) - Package manager for the open agent skills ecosystem: npx skills search and find skills by keyword, install them from GitHub into your agent and update them in place.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills that detects malicious patterns, prompt injection and data exfiltration.
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) - 14 agent skills for social research via ScrapeCreators API: outlier posts, comment mining, transcripts, competitor teardown, ad libraries, trends, influencers; npx skills add; MIT.
 - [Social Media Skills](https://github.com/charlie947/social-media-skills) - 17 markdown skills for Codex/Claude: LinkedIn profile/posts, post scoring, niche research, content planning, Reel/YouTube thumbnails, carousels/infographics. Plugin/skill/zipped install. MIT.

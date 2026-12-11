@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 2993,
+ "items_total": 2998,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 811,
+   "count": 813,
    "subsections": [
     {
      "id": "ai_memory",
@@ -73,7 +73,7 @@
     {
      "id": "ai_skills",
      "name": "Skills",
-     "count": 103
+     "count": 105
     },
     {
      "id": "ai_voice",
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 327,
+   "count": 328,
    "subsections": [
     {
      "id": "biz_crm",
@@ -180,7 +180,7 @@
     {
      "id": "biz_trade",
      "name": "Trading",
-     "count": 104
+     "count": 105
     }
    ],
    "json": "catalog/biz.json",
@@ -324,12 +324,12 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 79,
+   "count": 80,
    "subsections": [
     {
      "id": "devices_android",
      "name": "Android",
-     "count": 49
+     "count": 50
     },
     {
      "id": "devices_emu",
@@ -673,7 +673,7 @@
    "id": "win",
    "name": "Windows",
    "emoji": "🪟",
-   "count": 41,
+   "count": 42,
    "subsections": [
     {
      "id": "win_act",
@@ -688,7 +688,7 @@
     {
      "id": "win_tune",
      "name": "Tuning",
-     "count": 16
+     "count": 17
     }
    ],
    "json": "catalog/win.json",

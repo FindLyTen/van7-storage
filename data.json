@@ -21928,6 +21928,41 @@
    "id": "it_1797004455577015",
    "name": "Claude Explore",
    "url": "https://claude.ai/explore"
+  },
+  {
+   "cat": "win_tune",
+   "desc": "One-click Windows 11 cleanup that removes preinstalled junk apps, turns off the ads and data collection Windows leaves behind, and undoes almost any change.",
+   "id": "it_1797012885562000",
+   "name": "CrapFixer",
+   "url": "https://github.com/builtbybel/Crapfixer"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Free trading terminal with professional charting tools, market intelligence and machine learning analysis in the browser, without a paid subscription.",
+   "id": "it_1797012885562001",
+   "name": "London Strategic Edge Terminal",
+   "url": "https://londonstrategicedge.com/terminal/"
+  },
+  {
+   "cat": "devices_android",
+   "desc": "Turns an old Android phone into a no-root home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a dashboard.",
+   "id": "it_1797012885562002",
+   "name": "homedroid",
+   "url": "https://github.com/xmas-fernandes/homedroid"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Package manager for the open agent skills ecosystem: npx skills search and find skills by keyword, install them from GitHub into your agent and update them in place.",
+   "id": "it_1797012885562003",
+   "name": "Skills CLI",
+   "url": "https://github.com/vercel-labs/skills"
+  },
+  {
+   "cat": "ai_skills",
+   "desc": "Agent skill that teaches your assistant when and how to search the skills registry, so it finds and offers an installable skill instead of writing tools from scratch.",
+   "id": "it_1797012885562004",
+   "name": "Find Skills",
+   "url": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills"
   }
  ]
 }

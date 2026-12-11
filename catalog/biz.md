@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 327**
+**Items in this section: 328**
 
 ## Contents
 - [CRM](#crm) (16)
@@ -16,7 +16,7 @@
 - [Shops](#shops) (10)
 - [Startup Funds](#startup-funds) (11)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (104)
+- [Trading](#trading) (105)
 - [Other](#other) (6)
 
 ## CRM
@@ -313,6 +313,7 @@
 - [Kraken API](https://docs.kraken.com/api/) - Official Kraken REST and WebSocket API docs for market data, trading and funding.
 - [Kronos](https://github.com/shiyu-coder/Kronos) - Foundation model for financial market data: forecasts price series and volatility from candlestick history.
 - [Link CLI](https://github.com/stripe/link-cli) - Link CLI: lets agents request one-time or recurring payment credentials from a Link wallet without exposing card details; virtual cards, Stripe SPT; npm; MIT.
+- [London Strategic Edge Terminal](https://londonstrategicedge.com/terminal/) - Free trading terminal with professional charting tools, market intelligence and machine learning analysis in the browser, without a paid subscription.
 - [LuxAlgo](https://www.luxalgo.com/) - Trading indicators and strategies for TradingView and other platforms; paid subscription, own broker required.
 - [Machine Learning for Trading](https://github.com/stefan-jansen/machine-learning-for-trading) - Book code, 3rd edition: build, backtest and deploy ML trading strategies from data sourcing to live execution; 27 chapters, 9 case studies; Python, pandas, scikit-learn, PyTorch; MIT.
 - [Market Monkey Terminal](https://mmt.gg) - Browser terminal with aggregated order flow, footprint charts, liquidation maps and community indicators across 20+ exchanges.

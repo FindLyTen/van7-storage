@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md) ←
 
-**Items in this section: 41**
+**Items in this section: 42**
 
 ## Contents
 - [Activators](#activators) (2)
 - [Cleanup & Files](#cleanup--files) (12)
-- [Tuning](#tuning) (16)
+- [Tuning](#tuning) (17)
 - [Other](#other) (11)
 
 ## Activators
@@ -36,6 +36,7 @@
 - [4DDiG Data Recovery](https://4ddig.tenorshare.com) - Recovers deleted, formatted or lost files from Windows and macOS disks, USB drives, memory cards and SSDs with preview before restore.
 - [AppControl](https://www.appcontrol.com) - Windows system monitor that keeps long-term history of CPU, memory, disk, temperature and GPU load and controls what runs on the PC.
 - [AutoCopy](https://github.com/MartyFiles/AutoCopy) - Automatically copies any text you select to the clipboard, so Ctrl+C is never needed when collecting snippets and quotes.
+- [CrapFixer](https://github.com/builtbybel/Crapfixer) - One-click Windows 11 cleanup that removes preinstalled junk apps, turns off the ads and data collection Windows leaves behind, and undoes almost any change.
 - [Google App](https://search.google/google-app/desktop) - Google's Windows desktop app: a keyboard shortcut opens AI Mode, Lens and screen sharing, and searches apps and files on your PC.
 - [NabyScape](https://github.com/BillyNabil/nabyscape) - Customisable desktop island for Windows with music controls, focus timer, live lyrics and a built-in AI companion.
 - [OO ShutUp10](https://www.oo-software.com/en/shutup10) - Windows antispy tool; disables telemetry and tracking, desktop.
