@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 143**
+**Items in this section: 144**
 
 ## Contents
-- [3D](#3d) (12)
+- [3D](#3d) (13)
 - [Animations](#animations) (16)
 - [Fonts](#fonts) (15)
 - [Icons](#icons) (14)
@@ -26,6 +26,7 @@
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Community MCP plugin to control Blender 3D with any LLM: modeling, materials, assets, AI model generation. Not affiliated with Blender Foundation.
 - [Pacdora](https://www.pacdora.com/) - Library of packaging mockups and dielines: design 3D boxes, bottles and pouches and export realistic product renders.
 - [Sand3D](https://sandflow.ai/sand3d/) - 3D library of 100K open-source objects written as code (Sand3D); dataset on Hugging Face, GitHub library, meshes for Blender, three.js and glTF.
+- [Sculta](https://github.com/wrong-nebula/sculta) - Pure-Rust headless 3D modeling engine for AI agents (CLI, WASM, MCP): manifold CSG booleans and a declarative pipe language in a ~1.7MB binary, exporting GLB/STEP/3MF - a compact Blender alternative.
 - [Spline Design](https://spline.design/) - Browser-based 3D design tool: model, animate and texture scenes with real-time collaboration and AI agents, then export for the web.
 - [three.js](https://github.com/mrdoob/three.js) - JavaScript 3D library for WebGL/WebGPU rendering, supporting AR/VR, canvas, SVG, and WebAudio in browsers.
 - [TRELLIS](https://github.com/microsoft/TRELLIS) - Microsoft's model and code for generating 3D assets from text or images.

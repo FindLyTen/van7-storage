@@ -23139,6 +23139,13 @@
    "id": "it_1797099833581000144",
    "name": "ray.so",
    "url": "https://ray.so/"
+  },
+  {
+   "cat": "design_3d",
+   "desc": "Pure-Rust headless 3D modeling engine for AI agents (CLI, WASM, MCP): manifold CSG booleans and a declarative pipe language in a ~1.7MB binary, exporting GLB/STEP/3MF - a compact Blender alternative.",
+   "id": "it_1797105915357000000",
+   "name": "Sculta",
+   "url": "https://github.com/wrong-nebula/sculta"
   }
  ]
 }

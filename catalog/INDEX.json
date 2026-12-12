@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 3166,
+ "items_total": 3167,
  "categories_total": 122,
  "sections": [
   {
@@ -232,12 +232,12 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 143,
+   "count": 144,
    "subsections": [
     {
      "id": "design_3d",
      "name": "3D",
-     "count": 12
+     "count": 13
     },
     {
      "id": "design_anim",
