@@ -21991,6 +21991,13 @@
    "id": "it_1797090917919000",
    "name": "Dexter-1",
    "url": "https://github.com/Steelman-Labs/dexter"
+  },
+  {
+   "cat": "edu_res",
+   "desc": "Hugging Face Daily Papers: trending AI research papers curated daily, weekly and monthly by AK and the community, with upvotes, discussions and an optional email digest of trending papers.",
+   "id": "it_1797092689980000",
+   "name": "Hugging Face Papers",
+   "url": "https://huggingface.co/papers"
   }
  ]
 }

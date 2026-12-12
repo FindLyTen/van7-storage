@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **3,002 tools** across **122 categories** for AI agents and automation.
+Public catalog of **3,003 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-3002-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-3003-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -43,7 +43,7 @@ Raw URLs to fetch:
 | 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 54 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
 | 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 340 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 227 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
-| 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 116 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
+| 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 117 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 98 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
 | 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 109 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
@@ -57,7 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [ClawFeed](https://github.com/kevinho/clawfeed) - AI-powered news digest that turns Twitter and RSS feeds into structured summaries shown in a web dashboard, so you can skim the day without opening a dozen tabs.
 - [AIRecon](https://github.com/pikpikcu/airecon) - Autonomous security agent pairing a local Ollama model with a Kali Linux Docker sandbox and a Textual TUI to automate pentesting and bug bounty reconnaissance offline.
 - [MimVox](https://github.com/tarpetos/mimvox) - Clones your voice locally and reads any text in 60+ languages, or dubs videos into another language in your own voice, with Whisper and TTS running offline on your computer.
 - [mcpfs](https://github.com/openai/mcpfs) - OpenAI developer demo that exposes MCP servers as a read-only filesystem via FUSE or virtio-fs, so resources open in normal Unix tools and each tool runs as a shell command.
@@ -72,6 +71,7 @@ Raw URLs to fetch:
 - [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - Detection rules, hunting queries, IOCs and randomized cloud decoys for AI agent attack frameworks (ARTEX, PentAGI, HexStrike, Strix and more): KQL, Sigma, Suricata, Zeek, YARA and STIX 2.1.
 - [treg (OpenRouter for Tools)](https://github.com/superdesigndev/treg) - OpenRouter for agent tools: one base URL and token to call thousands of pay-per-call endpoints (SEO, social, enrichment, scraping, media) plus team keys, skills and CLIs via CLI and MCP.
 - [Dexter-1](https://github.com/Steelman-Labs/dexter) - Dexter-1: Steelman Labs 0.8B vision-language-action model for computer use; server, macOS client and Claude Code/Codex/Pi plugins drive mouse move, clicks, drag and scroll in any GUI.
+- [Hugging Face Papers](https://huggingface.co/papers) - Hugging Face Daily Papers: trending AI research papers curated daily, weekly and monthly by AK and the community, with upvotes, discussions and an optional email digest of trending papers.
 
 ## How to read an entry
 

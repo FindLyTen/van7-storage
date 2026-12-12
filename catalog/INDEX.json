@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 3002,
+ "items_total": 3003,
  "categories_total": 122,
  "sections": [
   {
@@ -468,7 +468,7 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 116,
+   "count": 117,
    "subsections": [
     {
      "id": "edu_lists",
@@ -498,7 +498,7 @@
     {
      "id": "edu_res",
      "name": "Research",
-     "count": 29
+     "count": 30
     }
    ],
    "json": "catalog/edu.json",

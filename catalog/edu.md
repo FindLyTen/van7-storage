@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 116**
+**Items in this section: 117**
 
 ## Contents
 - [Collections](#collections) (10)
@@ -12,7 +12,7 @@
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (16)
 - [Libraries](#libraries) (13)
-- [Research](#research) (29)
+- [Research](#research) (30)
 - [Other](#other) (1)
 
 ## Collections
@@ -127,6 +127,7 @@
 - [DevDocs](https://devdocs.io/) - Fast searchable interface combining API documentation for many languages and frameworks in one place; free, MIT.
 - [Elicit](https://elicit.org) - AI research assistant that finds relevant papers, extracts findings into tables and helps synthesise evidence for reviews.
 - [Horizon](https://github.com/Thysrael/Horizon) - Python news radar: HN, RSS, Reddit, Telegram, X, GitHub, OpenBB to dedupes, LLM scores/filters, daily EN/CN briefings (Pages, email, Slack/Discord/Feishu, MCP). OpenAI/Gemini/DeepSeek/Ollama. uv+Docker. MIT.
+- [Hugging Face Papers](https://huggingface.co/papers) - Hugging Face Daily Papers: trending AI research papers curated daily, weekly and monthly by AK and the community, with upvotes, discussions and an optional email digest of trending papers.
 - [Literati](https://literati.ai/) - Free IDE for writing papers in LaTeX: live compilation as you type, MCP for agents, searchable citations with real BibTeX and real-time collaboration.
 - [Matplotlib](https://matplotlib.org/) - Classic Python library for 2D plots and visualization: full control over rendering, the basis of seaborn and others.
 - [MDN Web Docs](https://developer.mozilla.org/) - Mozilla reference for web standards: HTML, CSS, JavaScript, HTTP with browser compat tables; free.
