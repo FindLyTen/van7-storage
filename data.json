@@ -21984,6 +21984,13 @@
    "id": "it_1797086808690000",
    "name": "treg (OpenRouter for Tools)",
    "url": "https://github.com/superdesigndev/treg"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Dexter-1: Steelman Labs 0.8B vision-language-action model for computer use; server, macOS client and Claude Code/Codex/Pi plugins drive mouse move, clicks, drag and scroll in any GUI.",
+   "id": "it_1797090917919000",
+   "name": "Dexter-1",
+   "url": "https://github.com/Steelman-Labs/dexter"
   }
  ]
 }

@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 816**
+**Items in this section: 817**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
@@ -17,7 +17,7 @@
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (38)
 - [Collections](#collections) (41)
-- [Local Models](#local-models) (59)
+- [Local Models](#local-models) (60)
 - [Routers & Gateways](#routers--gateways) (25)
 - [Skills](#skills) (106)
 - [Voice & Transcription](#voice--transcription) (29)
@@ -663,6 +663,7 @@
 - [Clef (Cloudflare)](https://huggingface.co/Cloudflare/clef) - 27B multimodal decision model (Cloudflare): reads state (text/JSON/images/video) + question schema, outputs option probabilities in one pass. No free text/parsing. Apache-2.0, Clef-Flash variant.
 - [Colibri](https://github.com/JustVugg/colibri) - this is a program that lets you run a gigantic AI model (744 billion parameters, normally requiring a server costing millions) on an ordinary laptop with 25 GB of memory.
 - [DeepSeek](https://www.deepseek.com/) - DeepSeek's official site for its models and AI assistant, with chat and developer resources.
+- [Dexter-1](https://github.com/Steelman-Labs/dexter) - Dexter-1: Steelman Labs 0.8B vision-language-action model for computer use; server, macOS client and Claude Code/Codex/Pi plugins drive mouse move, clicks, drag and scroll in any GUI.
 - [EmbeddingGemma 2 Typed Decisions](https://huggingface.co/mrm8488/embeddinggemma-2-ft-typed-decision) - EmbeddingGemma 2 fine-tune for typed decisions: given workflow state and a question schema returns calibrated choice, score or bool answers for agent traces, tickets and alerts; Apache-2.0.
 - [ExLlamaV2](https://github.com/turboderp-org/exllamav2) - Fast inference library for running LLMs locally on consumer GPUs using EXL2 quantisation, with very high throughput.
 - [FreeToken](https://github.com/FlashML-org/FreeToken) - An edge-native engine for running giant MoE models (290B+, DeepSeek-V4-Flash, Qwen3.6) on home hardware: dynamically balances GPU+CPU+RAM, no quantization. Qwen 35B runs at ~39 tok/s on a laptop RTX 4060.

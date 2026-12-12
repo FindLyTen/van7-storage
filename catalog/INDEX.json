@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 3001,
+ "items_total": 3002,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 816,
+   "count": 817,
    "subsections": [
     {
      "id": "ai_memory",
@@ -63,7 +63,7 @@
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 59
+     "count": 60
     },
     {
      "id": "ai_router",

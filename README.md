@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **3,001 tools** across **122 categories** for AI agents and automation.
+Public catalog of **3,002 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-3001-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-3002-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,7 +33,7 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 816 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 817 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 154 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
 | 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 328 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
 | 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 87 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
@@ -57,7 +57,6 @@ Raw URLs to fetch:
 
 ## Recently added
 
-- [Synca](https://github.com/bryanrafaelbueno/Synca) - Sync client that keeps local folders mirrored to Google Drive automatically on Linux and Windows, built in Go with a Tauri desktop app and a small footprint.
 - [ClawFeed](https://github.com/kevinho/clawfeed) - AI-powered news digest that turns Twitter and RSS feeds into structured summaries shown in a web dashboard, so you can skim the day without opening a dozen tabs.
 - [AIRecon](https://github.com/pikpikcu/airecon) - Autonomous security agent pairing a local Ollama model with a Kali Linux Docker sandbox and a Textual TUI to automate pentesting and bug bounty reconnaissance offline.
 - [MimVox](https://github.com/tarpetos/mimvox) - Clones your voice locally and reads any text in 60+ languages, or dubs videos into another language in your own voice, with Whisper and TTS running offline on your computer.
@@ -72,6 +71,7 @@ Raw URLs to fetch:
 - [Web Quality Skills](https://github.com/addyosmani/web-quality-skills) - Agent Skills by Addy Osmani for web quality audits: Lighthouse and Core Web Vitals, performance traces, WCAG accessibility, SEO and best practices for any stack.
 - [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - Detection rules, hunting queries, IOCs and randomized cloud decoys for AI agent attack frameworks (ARTEX, PentAGI, HexStrike, Strix and more): KQL, Sigma, Suricata, Zeek, YARA and STIX 2.1.
 - [treg (OpenRouter for Tools)](https://github.com/superdesigndev/treg) - OpenRouter for agent tools: one base URL and token to call thousands of pay-per-call endpoints (SEO, social, enrichment, scraping, media) plus team keys, skills and CLIs via CLI and MCP.
+- [Dexter-1](https://github.com/Steelman-Labs/dexter) - Dexter-1: Steelman Labs 0.8B vision-language-action model for computer use; server, macOS client and Claude Code/Codex/Pi plugins drive mouse move, clicks, drag and scroll in any GUI.
 
 ## How to read an entry
 
