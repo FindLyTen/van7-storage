@@ -2,9 +2,9 @@
 
 ![Catalog banner](assets/banner.svg)
 
-Public catalog of **3,110 tools** across **122 categories** for AI agents and automation.
+Public catalog of **3,166 tools** across **122 categories** for AI agents and automation.
 
-![Items](https://img.shields.io/badge/items-3110-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
+![Items](https://img.shields.io/badge/items-3166-blue) ![Categories](https://img.shields.io/badge/categories-122-green) ![No login](https://img.shields.io/badge/no%20login-needed-brightgreen) ![AI-readable](https://img.shields.io/badge/AI--readable-JSON-blue)
 
 Catalog data: CC0-1.0.
 
@@ -33,45 +33,45 @@ Raw URLs to fetch:
 
 | Section | About | Items | Subsections | Human page | Machine file |
 |---|---|---:|---:|---|---|
-| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 817 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
+| 🤖 [AI & Agents](catalog/ai.md) | AI models, agents, APIs, MCP servers and agentic toolkits. | 818 | 14 | [catalog/ai.md](catalog/ai.md) | [catalog/ai.json](catalog/ai.json) |
 | ⚙️ [Automation](catalog/auto.md) | Automation, browsers, self-hosted tools and scraping. | 154 | 6 | [catalog/auto.md](catalog/auto.md) | [catalog/auto.json](catalog/auto.json) |
-| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 329 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
-| 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 87 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
-| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 134 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
-| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 223 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
-| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 80 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
-| 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 54 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
-| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 340 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
+| 💼 [Business](catalog/biz.md) | Business, crypto, payments, trading, marketing and jobs. | 331 | 10 | [catalog/biz.md](catalog/biz.md) | [catalog/biz.json](catalog/biz.json) |
+| 💬 [Communications](catalog/chat.md) | Messengers, clients, mailing, bots and temporary email. | 90 | 6 | [catalog/chat.md](catalog/chat.md) | [catalog/chat.json](catalog/chat.json) |
+| 🎨 [Design](catalog/design.md) | 3D, animations, fonts, icons, maps and UI tools. | 143 | 7 | [catalog/design.md](catalog/design.md) | [catalog/design.json](catalog/design.json) |
+| 💻 [Development](catalog/dev.md) | Development tools, APIs, editors, package managers and terminals. | 241 | 7 | [catalog/dev.md](catalog/dev.md) | [catalog/dev.json](catalog/dev.json) |
+| 📱 [Devices](catalog/devices.md) | Android, emulators, operating systems and VMs. | 81 | 4 | [catalog/devices.md](catalog/devices.md) | [catalog/devices.json](catalog/devices.json) |
+| 🎮 [Games](catalog/games.md) | Game claimers, libraries, mods and servers. | 59 | 4 | [catalog/games.md](catalog/games.md) | [catalog/games.json](catalog/games.json) |
+| 🛡️ [Hacking](catalog/hack.md) | Security, penetration testing and defensive tools. | 353 | 6 | [catalog/hack.md](catalog/hack.md) | [catalog/hack.json](catalog/hack.json) |
 | 🖥️ [Infrastructure](catalog/infra.md) | Cloud, databases, hosting, monitoring and VPS tools. | 227 | 6 | [catalog/infra.md](catalog/infra.md) | [catalog/infra.json](catalog/infra.json) |
 | 📚 [Knowledge](catalog/edu.md) | Knowledge, courses, research, libraries and collections. | 223 | 6 | [catalog/edu.md](catalog/edu.md) | [catalog/edu.json](catalog/edu.json) |
 | 🌍 [Life](catalog/life.md) | Moldova, sports and travel tools. | 35 | 3 | [catalog/life.md](catalog/life.md) | [catalog/life.json](catalog/life.json) |
 | 🎬 [Media](catalog/media.md) | Images, OCR, video editing, compression and downloads. | 98 | 5 | [catalog/media.md](catalog/media.md) | [catalog/media.json](catalog/media.json) |
-| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 109 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
+| 📡 [Networks & Hardware](catalog/net.md) | Networks, hardware monitoring, remote access and Wi-Fi tools. | 113 | 4 | [catalog/net.md](catalog/net.md) | [catalog/net.json](catalog/net.json) |
 | 🕵️ [OSINT](catalog/osint.md) | Open-source intelligence and reconnaissance tools. | 158 | 12 | [catalog/osint.md](catalog/osint.md) | [catalog/osint.json](catalog/osint.json) |
 | 🪟 [Windows](catalog/win.md) | Windows activators, cleanup and tuning tools. | 42 | 3 | [catalog/win.md](catalog/win.md) | [catalog/win.json](catalog/win.json) |
 
 
 ## Top subcategories
 
-[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (175) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (154) · [Pentest / Hacking](catalog/hack.md#pentest) (146) · [Courses / Knowledge](catalog/edu.md#courses) (132) · [Defense / Hacking](catalog/hack.md#defense) (124) · [Skills / AI & Agents](catalog/ai.md#skills) (106) · [Trading / Business](catalog/biz.md#trading) (105) · [Developer Tools / Development](catalog/dev.md#developer-tools) (93) · [Editors / Development](catalog/dev.md#editors) (70) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (68)
+[AI Agents / AI & Agents](catalog/ai.md#ai-agents) (175) · [API & MCP / AI & Agents](catalog/ai.md#api--mcp) (154) · [Pentest / Hacking](catalog/hack.md#pentest) (153) · [Courses / Knowledge](catalog/edu.md#courses) (132) · [Defense / Hacking](catalog/hack.md#defense) (129) · [Skills / AI & Agents](catalog/ai.md#skills) (106) · [Trading / Business](catalog/biz.md#trading) (105) · [Developer Tools / Development](catalog/dev.md#developer-tools) (104) · [Editors / Development](catalog/dev.md#editors) (72) · [Cloud / Infrastructure](catalog/infra.md#cloud) (69) · [Traffic & Firewall / Networks & Hardware](catalog/net.md#traffic--firewall) (68) · [Marketing & SEO / Business](catalog/biz.md#marketing--seo) (68)
 
 ## Recently added
 
-- [NVIDIA Deep Learning Institute](https://www.nvidia.com/en-us/training/self-paced-courses/) - NVIDIA Deep Learning Institute: free short courses from NVIDIA on agentic AI, robotics and Omniverse, 1 to 4 hours each; the GPU company's own training.
-- [Practical Deep Learning for Coders](https://course.fast.ai/) - A free course designed for people with some coding experience, who want to learn how to apply deep learning and machine learning to practical problems.
-- [VisuAlgo](https://visualgo.net/en/sorting) - VisuAlgo: algorithms run step by step visually - sorting, graphs, trees and more - with your own input; built by a professor at NUS.
-- [Learn Git Branching](https://learngitbranching.js.org/) - Learn Git Branching: interactive levels like a game where you type real git commands and watch the commit tree change live; finally makes branching click.
-- [TensorFlow Playground](https://playground.tensorflow.org/) - TensorFlow Playground: add neurons, change the learning rate and watch a real neural network learn in your browser; by Google, you literally cannot break it.
-- [CNN Explainer](https://poloclub.github.io/cnn-explainer/) - An interactive visualization system designed to help non-experts learn about Convolutional Neural Networks (CNNs).
-- [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) - An interactive visualization tool showing you how transformer models work in large language models (LLM) like GPT.
-- [The Missing Semester](https://missing.csail.mit.edu/) - Master powerful tools that will make you a more productive computer scientist and programmer.
-- [Full Stack Open](https://fullstackopen.com/en/) - Open online course on JavaScript based modern web development by University of Helsinki and Houston Inc.
-- [NeetCode](https://neetcode.io/) - Practice coding interviews with structured courses, AI-assisted assessments, head-to-head Versus mode, and 1,000+ problems.
-- [LLM Visualization](https://bbycroft.net/llm) - LLM Visualization: a 3D, step-by-step walkthrough of a real GPT - watch every layer turn text into the next word; LLMs finally make sense.
-- [CodeCrafters](https://codecrafters.io/) - Build Redis, Git, SQLite, and more from scratch. Advanced programming challenges used by engineers at Google, OpenAI, and Vercel.
-- [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - Generative AI for Beginners: Microsoft's free 21-lesson GitHub course on building with generative AI, from prompts to responsible AI apps.
-- [Anthropic Courses](https://github.com/anthropics/courses) - Anthropic Courses: Anthropic's own educational course notebooks on prompt engineering, tool use, RAG and building with the Claude API, runnable on GitHub.
-- [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step - rasbt/LLMs-from-scratch.
+- [Expo](https://expo.dev/) - Develop, validate, deploy and monitor iOS, Android, and web apps from one codebase. Expo gives your team and its agents the infrastructure to ship apps to production.
+- [Dark Reader](https://darkreader.org/) - Dark Reader: free open-source extension that enables dark mode on every website; easier on your eyes for late-night coding, with per-site controls.
+- [React Developer Tools](https://react.dev/learn/react-developer-tools) - React Developer Tools: inspect React component trees, props and state live in the browser; essential once you start building with React.
+- [discord.js Guide](https://discordjs.guide/) - discord.js Guide: free step-by-step guide to building a Discord bot in JavaScript, from creating the app and token to slash commands and components.
+- [discord.py](https://discordpy.readthedocs.io/en/stable/) - discord.py is a modern, easy to use, feature-rich, and async ready API wrapper for Discord.
+- [Pycord](https://docs.pycord.dev/) - Pycord is a modern, easy to use, feature-rich, and async ready API wrapper for Discord. Features: Modern Pythonic API using async/ await syntax, Sane rate limit handling that prevents 429s, Command.
+- [Logical Increments](https://www.logicalincrements.com/) - Compare PC parts by budget, from $300 to $5000+. Updated build recommendations with current prices for every tier.
+- [PassMark CPU Benchmarks](https://www.cpubenchmark.net/) - PassMark Software - CPU Benchmarks - Over 1 million CPUs and 3,000,000 models benchmarked and compared in graph form, updated daily!.
+- [PassMark GPU Benchmarks](https://www.videocardbenchmark.net/) - Video Card Benchmarks - Over 1 Million Video Cards and 1200 Models Benchmarked and compared graphically - Updated with new system benchmarks daily!.
+- [iFixit](https://www.ifixit.com/) - iFixit is a global community of people helping each other repair things. Let's fix the world, one device at a time. Troubleshoot with experts in the Answers forum-and build your own how-to guides to.
+- [Tally](https://tally.so/) - The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed.
+- [Formspree](https://formspree.io/) - Formspree is a form backend, API, and email service for HTML & JavaScript forms. It's the simplest way to embed custom forms on your static website.
+- [EmailJS](https://www.emailjs.com/) - Send email directly from your code - no server side code required. Add static or dynamic attachments, dynamic parameters, captcha code and more. Start with our free tier!.
+- [MockUPhone](https://mockuphone.com/) - MockUPhone is a free tool that helps you wrap app screenshots in different mobile devices. Support iPhone mockup, iPad mockup, Android mockup and TV mockup.
+- [ray.so](https://ray.so/) - Turn your code into beautiful images. Choose from a range of syntax colors, hide or show the background, and toggle between a dark and light window.
 
 ## How to read an entry
 

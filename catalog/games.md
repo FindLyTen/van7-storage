@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) ← | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 54**
+**Items in this section: 59**
 
 ## Contents
 - [Claimers](#claimers) (13)
-- [Libraries](#libraries) (8)
+- [Libraries](#libraries) (13)
 - [Mods](#mods) (14)
 - [Servers](#servers) (12)
 - [Other](#other) (7)
@@ -30,7 +30,12 @@
 ↑ [back to top](#)
 
 ## Libraries
+- [GDevelop](https://gdevelop.io/) - GDevelop is a free, fast, easy, open-source game engine. Learn 2D, 3D or multiplayer game development with our tutorials. Publish everywhere: iOS, Android, Steam... Use AI to learn and build faster.
+- [Godot Engine](https://godotengine.org/) - Godot Engine: free open-source game engine with a step-by-step tutorial that builds a complete little 2D game; your first real engine.
 - [IGDB](https://www.igdb.com) - Video game database and API: covers, release data, genres, platforms and ratings for building game catalogues.
+- [KAPLAY](https://kaplayjs.com/) - KAPLAY.js is a JavaScript and TypeScript HTML5 game engine library that makes it easy and fun to create games. Is the successor of Kaboom.js.
+- [Kenney Assets](https://kenney.nl/) - Kenney: thousands of free game assets - characters, tiles, sounds and UI packs for 2D and 3D projects; use them in anything, no art skills needed.
+- [Love2D](https://love2d.org/) - LOVE (Love2D): free open-source framework for making 2D games in Lua, used in loads of game jams and real indie games.
 - [Ludusavi](https://github.com/mtkennerly/ludusavi) - Game save backup: finds saves of thousands of games (Steam/GOG/emulators) and syncs them to the cloud.
 - [MobyGames](https://www.mobygames.com) - Database and wiki of video games with credits, release data, screenshots and platform info.
 - [Odyc.js](https://odyc.dev/) - Small JavaScript library for creating video games without programming experience.

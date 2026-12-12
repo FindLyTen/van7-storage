@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 329**
+**Items in this section: 331**
 
 ## Contents
-- [CRM](#crm) (16)
+- [CRM](#crm) (18)
 - [Crypto & Wallets](#crypto--wallets) (54)
 - [Jobs](#jobs) (20)
 - [Marketing & SEO](#marketing--seo) (68)
@@ -27,6 +27,7 @@
 - [Deskcomm CRM](https://github.com/melgarafael/DeskcommCRM) - Lightweight self-hosted CRM: customers, deals, communications — for small businesses.
 - [DocuSign Developer](https://developers.docusign.com) - DocuSign developer portal: eSignature REST API, SDKs and webhook integration guides.
 - [Ever Gauzy](https://github.com/ever-co/ever-gauzy) - Open-source ERP/CRM: projects, HR, billing, inventory; a single platform for business.
+- [Formspree](https://formspree.io/) - Formspree is a form backend, API, and email service for HTML & JavaScript forms. It's the simplest way to embed custom forms on your static website.
 - [GoHighLevel](https://www.gohighlevel.com/) - All-in-one sales and marketing platform that agencies can white-label and resell to clients.
 - [Gr8r Studio](https://github.com/gr8rstudio/gr8r-studio) - Self-hosted project management workspace: dashboard, inbox, tasks, projects with board/list/table/calendar/timeline, members, teams; plain JS + Vite; license not stated.
 - [HubSpot](https://www.hubspot.com/) - Customer platform combining CRM with marketing, sales and support hubs, automation and reporting in one suite with a free tier.
@@ -35,6 +36,7 @@
 - [Plane](https://plane.so) - Open-source project and issue tracker with cycles, modules and a self-hosted option.
 - [Salesforce Developer Edition](https://developer.salesforce.com/signup) - Free Salesforce developer environment for building and testing CRM apps with sample data and APIs.
 - [SignuDoc](https://github.com/NYLLON-SOFTWARE/signudoc) - Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.
+- [Tally](https://tally.so/) - The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed.
 - [Twenty](https://twenty.com/) - Open-source CRM for modern teams with a customizable data model, layouts, automations, permissions, workflow engine and AI chat assistant, extendable with code. Self-hostable or hosted.
 ↑ [back to top](#)
 

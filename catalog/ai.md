@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 817**
+**Items in this section: 818**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
@@ -21,7 +21,7 @@
 - [Routers & Gateways](#routers--gateways) (25)
 - [Skills](#skills) (106)
 - [Voice & Transcription](#voice--transcription) (29)
-- [Other](#other) (1)
+- [Other](#other) (2)
 
 ## Agent Memory
 - [Agent Memory](https://github.com/rohitg00/agentmemory) - Persistent memory layer for AI coding agents that saves and recalls project context across sessions, benchmark-driven.
@@ -882,5 +882,6 @@
 ↑ [back to top](#)
 
 ## Other
+- [Gamma](https://gamma.app/) - Gamma is your free-to-use AI design partner for creating effortless presentations, websites, and more. No coding or design skills required.
 - [NotebookLM](https://notebooklm.google.com) - Google's AI research notebook: ground notes and audio overviews in your own sources and files; built on Gemini models.
 ↑ [back to top](#)

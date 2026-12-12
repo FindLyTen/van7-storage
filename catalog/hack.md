@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 340**
+**Items in this section: 353**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
-- [Defense](#defense) (124)
-- [Pentest](#pentest) (146)
+- [Defense](#defense) (129)
+- [Pentest](#pentest) (153)
 - [Phishing](#phishing) (10)
-- [Tools](#tools) (34)
+- [Tools](#tools) (35)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -36,6 +36,7 @@
 
 ## Defense
 - [1Password](https://1password.com) - Password and secrets manager for teams with CLI, SSH agent and developer integrations.
+- [2FA Directory](https://2fa.directory/) - List of sites with two factor auth support which includes SMS, email, phone calls, hardware, and software.
 - [AIDE](https://aide.github.io/) - Advanced Intrusion Detection Environment: file and directory integrity checker via db of hashes; free, GPL.
 - [Anchore](https://anchore.com) - Software supply chain security platform: scans container images and SBOMs for vulnerabilities and policy violations.
 - [Anchore Engine](https://github.com/anchore/anchore-engine) - Service scanning container images against vulnerability and policy checks; free, Apache-2.0; successor Anchore Enterprise.
@@ -47,6 +48,7 @@
 - [auditd](https://github.com/linux-audit/audit-userspace) - Linux audit system userspace: syscall and file-access auditing to log files; free, GPL/LGPL.
 - [Autopsy](https://www.autopsy.com/) - Digital forensics platform GUI for The Sleuth Kit: timeline, keyword search, file analysis; free, Apache-2.0.
 - [Bandit](https://bandit.readthedocs.io/) - PyCQA static analyzer finding common security issues in Python code; free, Apache-2.0.
+- [Blue Team Labs Online](https://blueteamlabs.online/) - Blue Team Labs Online - A gamified platform for cyber defenders to test and showcase their skills.
 - [BPF-LSM](https://kernel.org/doc/html/latest/bpf/prog_lsm.html) - Attaching eBPF programs to Linux security module hooks for custom policy; free, GPL.
 - [Bubblewrap](https://github.com/containers/bubblewrap) - Low-overhead sandboxing tool using Linux user namespaces, used by Flatpak; free, LGPL.
 - [bulk_extractor](https://github.com/simsong/bulk_extractor) - Forensic extractor scanning disk images/PCAP for emails, URLs, credit cards without filesystem; free, GPL.
@@ -66,6 +68,7 @@
 - [CrowdSec](https://www.crowdsec.net/) - Collaborative IPS: behavior detection with agent plus community blocklist; free plus paid tiers.
 - [CryFS](https://www.cryfs.org/) - Encrypted filesystem for cloud folders: chunks, hides file sizes and directory structure; free, BSD.
 - [Curiefense](https://www.curiefense.io/) - Open-source WAF integrated with Envoy: policies, rate limiting, bot defense; free, Apache-2.0.
+- [CyberDefenders](https://cyberdefenders.org/) - Upskill and benchmark SOC teams with real-world cyber range labs and hands-on blue team training.
 - [DenyHosts](https://denyhosts.sourceforge.net/) - Python tool blocking SSH brute-force IPs via /etc/hosts.deny from log parsing; free, GPL.
 - [DFTimewolf](https://github.com/log2timeline/dftimewolf) - Google framework to coordinate multi-host forensic workflows: collect, process and export evidence with Timesketch; free, Apache-2.0.
 - [dm-crypt](https://gitlab.com/cryptsetup/cryptsetup/) - Linux kernel device-mapper crypto target: transparent block or disk encryption via LUKS/cryptsetup; free, GPL.
@@ -94,6 +97,7 @@
 - [KeePassXC](https://keepassxc.org/) - Cross-platform KeePass client: encrypted database, browser integration, TOTP; free, GPL-3.0.
 - [kube-bench](https://github.com/aquasecurity/kube-bench) - Checks whether Kubernetes is deployed according to CIS benchmark best practices, with automated jobs and JSON reports.
 - [Landlock](https://landlock.io/) - Unprivileged sandboxing LSM: processes self-restrict filesystem and network access; in-kernel; free, GPL.
+- [LetsDefend](https://letsdefend.io/) - Online soc analyst and incident response training platform for blue team members.
 - [Linux Malware Detect](https://www.rfxn.com/projects/linux-malware-detect/) - Malware scanner for Linux hosts: signature-based detection from threat data, inotify monitoring; free, GPL-like.
 - [LMD](https://github.com/rfxn/linux-malware-detect) - Linux malware detector that scans files with MD5, hex pattern, YARA and ClamAV engines and quarantines hits.
 - [logwatch](https://sourceforge.net/projects/logwatch/) - Perl log analyzer sending daily summaries of system logs by mail; free, GPL-like.
@@ -101,6 +105,7 @@
 - [MinerSearch](https://github.com/BlendLog/MinerSearch) - Windows utility that finds and kills silent crypto miners, checking running processes, scheduler tasks and known miner signatures.
 - [MISP](https://www.misp-project.org) - Open-source threat intelligence platform for sharing indicators, correlations and reports between organisations.
 - [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) - Web application firewall engine (v2 Apache, v3 lib) with SecRules; trustwave->OWASP; free, Apache-2.0.
+- [Mozilla Monitor](https://monitor.mozilla.org/) - Mozilla Monitor: free breach checker from Mozilla - see if your email turned up in known data breaches and get clear steps to fix exposed accounts.
 - [Nessus](https://www.tenable.com/products/nessus) - Tenable vulnerability scanner: 100k+ plugins, config audits; free Essentials for home, paid Pro.
 - [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) - Network forensic analysis tool parsing PCAP: files, credentials, sessions, OS fingerprint; free community plus paid pro.
 - [Nexpose](https://www.rapid7.com/products/nexpose/) - Rapid7 vulnerability management: scan, prioritize with risk scores; paid, free community time-limited.
@@ -189,6 +194,8 @@
 - [Corsy](https://github.com/s0md3v/Corsy) - CORS misconfiguration scanner that tests endpoints for permissive Access-Control policies and reports exploitable setups.
 - [CrackMapExec](https://github.com/byt3bl33d3r/CrackMapExec) - Swiss army knife for pentesting Windows networks: SMB, WinRM, LDAP and MSSQL spraying, command execution and credential dumping.
 - [CRLFuzz](https://github.com/dwisiswant0/crlfuzz) - Fast Go scanner for CRLF injection vulnerabilities, testing URL parameters and headers for response splitting.
+- [CryptoHack](https://cryptohack.org/) - A free, fun platform to learn about cryptography through solving challenges and cracking insecure code. Can you reach the top of the leaderboard?.
+- [CTFtime](https://ctftime.org/) - Capture The Flag, CTF teams, CTF ratings, CTF archive, CTF writeups.
 - [CyLab Academy (picoCTF)](https://cylabacademy.org/) - Carnegie Mellon CyLab cybersecurity academy; free capture-the-flag and training content (picoCTF moved here).
 - [dalfox](https://github.com/hahwul/dalfox) - Open-source XSS scanner and utility built for automation: parameter analysis, DOM-based detection and verification of findings.
 - [Decepticon](https://github.com/BitterSecurity/Decepticon) - autonomous AI agent for professional red team that goes through the full attack chain on its own
@@ -211,6 +218,9 @@
 - [GraphRunner](https://github.com/dafthack/GraphRunner) - Post-exploitation toolset for interacting with the Microsoft Graph API during Azure and Microsoft 365 assessments.
 - [Greenbone GVM](https://github.com/greenbone/openvas-scanner) - Open-source vulnerability scanner and manager with a huge feed of network tests, part of the Greenbone Community Edition.
 - [GTFOBins](https://gtfobins.org) - Curated list of Unix binaries that can bypass local security restrictions, useful for escaping shells and escalating privileges.
+- [Hack The Box Academy](https://academy.hackthebox.com/) - Master cybersecurity with guided and interactive cybersecurity training courses and certifications (created by real hackers and professionals from the field).
+- [Hacker101](https://www.hacker101.com/) - Hacker101 is a free class for web security. Whether you're a programmer with an interest in bug bounties or a seasoned security professional, Hacker101 has something to teach you.
+- [Hacksplaining](https://www.hacksplaining.com/) - Exploit real attacks in your browser, then learn the fix. 45+ free secure coding lessons covering the OWASP Top 10 and GenAI-era threats.
 - [HackTricks](https://github.com/HackTricks-wiki/hacktricks) - Wiki of offensive security tricks and techniques from CTFs and real engagements: privesc, pivoting, AD, cloud and web exploitation.
 - [hakrawler](https://github.com/hakluke/hakrawler) - Simple, fast Go web crawler for quickly discovering endpoints, links, forms and JavaScript assets in a web application.
 - [Havoc](https://github.com/HavocFramework/Havoc) - Modern post-exploitation C2 framework with a Qt team server, Demon agent, sleep obfuscation and in-memory .NET execution.
@@ -246,6 +256,7 @@
 - [Nuclei](https://github.com/projectdiscovery/nuclei) - Template-based vulnerability scanner from ProjectDiscovery: thousands of ready-made templates (CVE, panels, exposure) + your own in YAML. Fast, accurate, CLI.
 - [Nuclei Templates](https://github.com/projectdiscovery/nuclei-templates) - Community-curated library of YAML templates for the Nuclei engine, covering CVEs, misconfigurations, panels and default credentials.
 - [Objection](https://github.com/sensepost/objection) - Runtime mobile exploration toolkit powered by Frida: bypass SSL pinning, dump storage and inspect app internals on a device.
+- [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) - OverTheWire Bandit: beginner wargame played on a real Linux server shell; level 0 teaches the terminal basics needed to play other wargames.
 - [OverTheWire Wargames](https://overthewire.org/wargames/) - Free wargames for learning security concepts and command-line skills; OSINT and pentest training.
 - [OWASP ZAP](https://www.zaproxy.org/) - OWASP open-source web app security scanner and proxy for finding vulnerabilities, for authorized testing; free, Apache-2.0.
 - [Pacu](https://github.com/RhinoSecurityLabs/pacu) - AWS exploitation framework with modules for enumeration, privilege escalation, persistence and data exfiltration in cloud accounts.
@@ -258,6 +269,7 @@
 - [Pentest Agent](https://github.com/0xSojalSec/PentestAgent) - AI pentest assistant: plain-language task ("check this server") triggers Nmap, Metasploit, SQLMap etc., outputs report.
 - [PentestCode](https://github.com/s0ld13rr/pentestcode) - Autonomous pentest agent in the terminal: multi-agent attack chain with nmap, SMB/LDAP enumeration, AS-REP roast, spraying, post-exploit, engagement state, 20+ LLM providers; fork of OpenCode; MIT.
 - [PingCastle](https://github.com/netwrix/pingcastle) - Active Directory security assessment tool that scores risk, maps trusts and privilege paths and reports quick hardening wins.
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security) - The Web Security Academy is a free online training center for web application security, brought to you by PortSwigger. Create an account to get started.
 - [PowerView](https://github.com/PowerShellMafia/PowerSploit) - PowerSploit post-exploitation framework with PowerShell recon, privilege escalation and persistence modules for Windows and AD.
 - [PrintSpoofer](https://github.com/itm4n/PrintSpoofer) - Abuses impersonation privileges through the printer bug to escalate from service accounts to SYSTEM on Windows.
 - [pwn.college](https://pwn.college/) - a platform for learning pentesting and binary exploitation from ASU: theory + hands-on labs
@@ -333,6 +345,7 @@
 - [CFF Explorer](https://ntcore.com/explorer-suite) - Suite for editing PE files: inspect and modify headers, imports, resources and .NET metadata of Windows executables.
 - [ConfuserEx](https://github.com/mkaring/ConfuserEx) - Open-source protector and obfuscator for .NET applications, used to test how well a tool resists reverse engineering.
 - [Cutter](https://github.com/rizinorg/cutter) - Free reverse engineering platform built on rizin with a Qt GUI, decompiler, debugger and graph view for binaries.
+- [CyberChef](https://gchq.github.io/CyberChef/) - CyberChef: GCHQ's cyber Swiss army knife - decode, encrypt and analyze data with hundreds of operations running entirely in your browser; no server involved.
 - [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Identifies file types, packers, compilers and protectors of executables on Windows, Linux and macOS with signatures.
 - [dnSpy](https://github.com/dnSpy/dnSpy) - .NET debugger and assembly editor for decompiling, editing and debugging .NET binaries without source code.
 - [EMBA](https://github.com/e-m-b-a/emba) - Firmware security analyzer that unpacks images, detects binaries and checks for weak configurations and known vulnerabilities.
