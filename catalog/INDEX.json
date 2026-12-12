@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 3000,
+ "items_total": 3001,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 815,
+   "count": 816,
    "subsections": [
     {
      "id": "ai_memory",
@@ -68,7 +68,7 @@
     {
      "id": "ai_router",
      "name": "Routers & Gateways",
-     "count": 24
+     "count": 25
     },
     {
      "id": "ai_skills",

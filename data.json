@@ -21977,6 +21977,13 @@
    "id": "it_1797081546594000",
    "name": "Agentic Attack Detections",
    "url": "https://github.com/ThreatDefence/agentic-attack-detections"
+  },
+  {
+   "cat": "ai_router",
+   "desc": "OpenRouter for agent tools: one base URL and token to call thousands of pay-per-call endpoints (SEO, social, enrichment, scraping, media) plus team keys, skills and CLIs via CLI and MCP.",
+   "id": "it_1797086808690000",
+   "name": "treg (OpenRouter for Tools)",
+   "url": "https://github.com/superdesigndev/treg"
   }
  ]
 }
