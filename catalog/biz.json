@@ -245,6 +245,7 @@
 {"id":"it_1794698792932225416","name":"Contra","url":"https://contra.com","desc":"Professional network for independent work; freelance hiring platform.","cat":"biz_jobs"},
 {"id":"it_1794698792932225409","name":"Dice","url":"https://dice.com","desc":"Tech-focused job board with IT and engineering openings, salary estimates and career resources.","cat":"biz_jobs"},
 {"id":"it_1794698792932225403","name":"Fiverr","url":"https://www.fiverr.com","desc":"Freelance services marketplace; fixed-price gigs, web platform.","cat":"biz_jobs"},
+{"id":"it_1797099833581000034","name":"Forage","url":"https://forage.com/","desc":"Forage: free virtual job simulations from companies like BCG, Goldman Sachs, Tata, Siemens and Bloomberg, each finishing with a certificate for your CV.","cat":"biz_jobs"},
 {"id":"it_1794698792932225406","name":"Glassdoor","url":"https://www.glassdoor.com","desc":"Employer reviews and job listings; salaries and interviews, web.","cat":"biz_jobs"},
 {"id":"it_1794698792932225400","name":"Indeed","url":"https://www.indeed.com","desc":"Job search aggregator; employer and candidate job postings, web.","cat":"biz_jobs"},
 {"id":"it_1794698792932225411","name":"Jooble","url":"https://jooble.org","desc":"Job search engine that aggregates postings from thousands of sites by title, location and salary.","cat":"biz_jobs"},
