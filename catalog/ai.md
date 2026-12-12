@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 815**
+**Items in this section: 816**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
@@ -18,7 +18,7 @@
 - [CLI Tools](#cli-tools) (38)
 - [Collections](#collections) (41)
 - [Local Models](#local-models) (59)
-- [Routers & Gateways](#routers--gateways) (24)
+- [Routers & Gateways](#routers--gateways) (25)
 - [Skills](#skills) (106)
 - [Voice & Transcription](#voice--transcription) (29)
 - [Other](#other) (1)
@@ -733,6 +733,7 @@
 - [OpenRouter](https://openrouter.ai/) - Unified API and web chat for 500+ models from 80+ providers: automatic routing and fallbacks, per-model pricing, data policies, ranked models; REST API with own key, paid per token.
 - [OrcaRouter](https://orcarouter.ai) - One AI gateway for adaptive LLM routing and governance: 200+ models, zero token markup, privacy-first inference; API key.
 - [Respan](https://www.respan.ai) - Open-source AI gateway to route, monitor and evaluate every agent run; observability, traces and red-teaming through one API.
+- [treg (OpenRouter for Tools)](https://github.com/superdesigndev/treg) - OpenRouter for agent tools: one base URL and token to call thousands of pay-per-call endpoints (SEO, social, enrichment, scraping, media) plus team keys, skills and CLIs via CLI and MCP.
 - [UnoRouter](https://unorouter.com) - One key for 233+ AI models through a single OpenAI-compatible API; chat, agents and coding clients; free and paid models.
 - [ZenMux](https://zenmux.ai/platform/management) - Unified API gateway for 100+ AI models from many providers; OpenAI/Anthropic/Vertex-compatible base URL, one API key after signup, paid plans.
 - [Zro](https://zro.moonmath.ai) - Private, zero-retention inference endpoint for coding agents; OpenAI-compatible API, multi-region, open-source serving stack.
