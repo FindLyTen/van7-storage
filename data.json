@@ -22747,6 +22747,398 @@
    "id": "it_1797099833581000162",
    "name": "LLMs-from-scratch",
    "url": "https://github.com/rasbt/LLMs-from-scratch"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "OverTheWire Bandit: beginner wargame played on a real Linux server shell; level 0 teaches the terminal basics needed to play other wargames.",
+   "id": "it_1797099833581000037",
+   "name": "OverTheWire Bandit",
+   "url": "https://overthewire.org/wargames/bandit/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "The Web Security Academy is a free online training center for web application security, brought to you by PortSwigger. Create an account to get started.",
+   "id": "it_1797099833581000038",
+   "name": "PortSwigger Web Security Academy",
+   "url": "https://portswigger.net/web-security"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Hacker101 is a free class for web security. Whether you're a programmer with an interest in bug bounties or a seasoned security professional, Hacker101 has something to teach you.",
+   "id": "it_1797099833581000039",
+   "name": "Hacker101",
+   "url": "https://www.hacker101.com/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Exploit real attacks in your browser, then learn the fix. 45+ free secure coding lessons covering the OWASP Top 10 and GenAI-era threats.",
+   "id": "it_1797099833581000040",
+   "name": "Hacksplaining",
+   "url": "https://www.hacksplaining.com/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "A free, fun platform to learn about cryptography through solving challenges and cracking insecure code. Can you reach the top of the leaderboard?.",
+   "id": "it_1797099833581000041",
+   "name": "CryptoHack",
+   "url": "https://cryptohack.org/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Master cybersecurity with guided and interactive cybersecurity training courses and certifications (created by real hackers and professionals from the field).",
+   "id": "it_1797099833581000042",
+   "name": "Hack The Box Academy",
+   "url": "https://academy.hackthebox.com/"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Blue Team Labs Online - A gamified platform for cyber defenders to test and showcase their skills.",
+   "id": "it_1797099833581000043",
+   "name": "Blue Team Labs Online",
+   "url": "https://blueteamlabs.online/"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Upskill and benchmark SOC teams with real-world cyber range labs and hands-on blue team training.",
+   "id": "it_1797099833581000044",
+   "name": "CyberDefenders",
+   "url": "https://cyberdefenders.org/"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Online soc analyst and incident response training platform for blue team members.",
+   "id": "it_1797099833581000045",
+   "name": "LetsDefend",
+   "url": "https://letsdefend.io/"
+  },
+  {
+   "cat": "hack_pentest",
+   "desc": "Capture The Flag, CTF teams, CTF ratings, CTF archive, CTF writeups.",
+   "id": "it_1797099833581000046",
+   "name": "CTFtime",
+   "url": "https://ctftime.org/"
+  },
+  {
+   "cat": "hack_tools",
+   "desc": "CyberChef: GCHQ's cyber Swiss army knife - decode, encrypt and analyze data with hundreds of operations running entirely in your browser; no server involved.",
+   "id": "it_1797099833581000047",
+   "name": "CyberChef",
+   "url": "https://gchq.github.io/CyberChef/"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "Mozilla Monitor: free breach checker from Mozilla - see if your email turned up in known data breaches and get clear steps to fix exposed accounts.",
+   "id": "it_1797099833581000048",
+   "name": "Mozilla Monitor",
+   "url": "https://monitor.mozilla.org/"
+  },
+  {
+   "cat": "hack_def",
+   "desc": "List of sites with two factor auth support which includes SMS, email, phone calls, hardware, and software.",
+   "id": "it_1797099833581000049",
+   "name": "2FA Directory",
+   "url": "https://2fa.directory/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "JSFiddle: write HTML, CSS and JavaScript and see the result instantly in your browser; free code playground with nothing to install.",
+   "id": "it_1797099833581000078",
+   "name": "JSFiddle",
+   "url": "https://jsfiddle.net/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "The Playground lets you write TypeScript or JavaScript online in a safe and sharable way.",
+   "id": "it_1797099833581000079",
+   "name": "TypeScript Playground",
+   "url": "https://www.typescriptlang.org/play/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Rust Playground: run Rust code in your browser with one click - the easiest way to try Rust, with stable, beta and nightly channels.",
+   "id": "it_1797099833581000080",
+   "name": "Rust Playground",
+   "url": "https://play.rust-lang.org/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Build, test, debug and convert regex with live matches, railroad diagrams, explanations and AI assistance. Supports JavaScript, Python, Java, PCRE2 and more.",
+   "id": "it_1797099833581000081",
+   "name": "regex101",
+   "url": "https://regex101.com/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Compiler Explorer is an interactive online compiler which shows the assembly output of compiled C++, Rust, Go (and many more) code.",
+   "id": "it_1797099833581000082",
+   "name": "Compiler Explorer",
+   "url": "https://godbolt.org/"
+  },
+  {
+   "cat": "ai",
+   "desc": "Gamma is your free-to-use AI design partner for creating effortless presentations, websites, and more. No coding or design skills required.",
+   "id": "it_1797099833581000085",
+   "name": "Gamma",
+   "url": "https://gamma.app/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Napkin AI: paste your text and it turns into diagrams and visuals automatically; the free plan gives you 500 AI credits a week for revision visuals.",
+   "id": "it_1797099833581000086",
+   "name": "Napkin AI",
+   "url": "https://www.napkin.ai/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Use readme.so's markdown editor and templates to easily create a ReadMe for your projects.",
+   "id": "it_1797099833581000090",
+   "name": "readme.so",
+   "url": "https://readme.so/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Shields.io: make the neat little badges on pro GitHub projects - build status, coverage and hundreds of service badges, consistent and legible.",
+   "id": "it_1797099833581000091",
+   "name": "Shields.io",
+   "url": "https://shields.io/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Carbon: turn your code into beautiful images to share; tweak fonts, themes and backgrounds in the browser, perfect for posts and portfolio pages.",
+   "id": "it_1797099833581000092",
+   "name": "Carbon",
+   "url": "https://carbon.now.sh/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Generate or browse beautiful color combinations for your designs.",
+   "id": "it_1797099833581000097",
+   "name": "Coolors",
+   "url": "https://coolors.co/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Open-source illustrations for any idea you can imagine and create. Build beautiful websites, products and applications with your color, for free.",
+   "id": "it_1797099833581000098",
+   "name": "unDraw",
+   "url": "https://undraw.co/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Wireframe.cc is an innovative low-fidelity wireframing tool. Designers create and share better wireframes with a set of powerful, intuitive tools.",
+   "id": "it_1797099833581000099",
+   "name": "wireframe.cc",
+   "url": "https://wireframe.cc/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "A library of 170 user interface and persuasive design patterns. Learn when, why and how to use each pattern, with real-world examples.",
+   "id": "it_1797099833581000100",
+   "name": "UI Patterns",
+   "url": "https://ui-patterns.com/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Discover the newest hand-picked color palettes of Color Hunt. Get color inspiration for your design and art projects.",
+   "id": "it_1797099833581000101",
+   "name": "Color Hunt",
+   "url": "https://colorhunt.co/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Browse trending color palettes, discover curated color combinations and themes, and find inspiration for branding, social media, web, and more.",
+   "id": "it_1797099833581000102",
+   "name": "Adobe Color",
+   "url": "https://color.adobe.com/"
+  },
+  {
+   "cat": "dev_api",
+   "desc": "Open-Meteo: open-source weather API with free access for non-commercial use; forecasts and historical weather back to 1940 for any location, no API key required.",
+   "id": "it_1797099833581000103",
+   "name": "Open-Meteo",
+   "url": "https://open-meteo.com/"
+  },
+  {
+   "cat": "dev_api",
+   "desc": "PokeAPI: every Pokemon, move and type in one free REST API, no key needed; perfect data source for your first Pokedex project.",
+   "id": "it_1797099833581000104",
+   "name": "PokeAPI",
+   "url": "https://pokeapi.co/"
+  },
+  {
+   "cat": "dev_api",
+   "desc": "Open Library is an open, editable library catalog, building towards a web page for every book ever published. Read, borrow, and discover more than 3M books for free.",
+   "id": "it_1797099833581000105",
+   "name": "Open Library API",
+   "url": "https://openlibrary.org/developers/api"
+  },
+  {
+   "cat": "dev_api",
+   "desc": "REST Countries is a country data API: 250+ countries, 90+ fields each, with 99.995% uptime.",
+   "id": "it_1797099833581000106",
+   "name": "REST Countries",
+   "url": "https://restcountries.com/"
+  },
+  {
+   "cat": "dev_api",
+   "desc": "NASA Open APIs: real space photos and data straight from NASA, including the Astronomy Picture of the Day; free demo key, works in minutes.",
+   "id": "it_1797099833581000107",
+   "name": "NASA Open APIs",
+   "url": "https://api.nasa.gov/"
+  },
+  {
+   "cat": "games_lib",
+   "desc": "GDevelop is a free, fast, easy, open-source game engine. Learn 2D, 3D or multiplayer game development with our tutorials. Publish everywhere: iOS, Android, Steam... Use AI to learn and build faster.",
+   "id": "it_1797099833581000115",
+   "name": "GDevelop",
+   "url": "https://gdevelop.io/"
+  },
+  {
+   "cat": "games_lib",
+   "desc": "Godot Engine: free open-source game engine with a step-by-step tutorial that builds a complete little 2D game; your first real engine.",
+   "id": "it_1797099833581000116",
+   "name": "Godot Engine",
+   "url": "https://godotengine.org/"
+  },
+  {
+   "cat": "games_lib",
+   "desc": "Kenney: thousands of free game assets - characters, tiles, sounds and UI packs for 2D and 3D projects; use them in anything, no art skills needed.",
+   "id": "it_1797099833581000117",
+   "name": "Kenney Assets",
+   "url": "https://kenney.nl/"
+  },
+  {
+   "cat": "games_lib",
+   "desc": "KAPLAY.js is a JavaScript and TypeScript HTML5 game engine library that makes it easy and fun to create games. Is the successor of Kaboom.js.",
+   "id": "it_1797099833581000119",
+   "name": "KAPLAY",
+   "url": "https://kaplayjs.com/"
+  },
+  {
+   "cat": "games_lib",
+   "desc": "LOVE (Love2D): free open-source framework for making 2D games in Lua, used in loads of game jams and real indie games.",
+   "id": "it_1797099833581000120",
+   "name": "Love2D",
+   "url": "https://love2d.org/"
+  },
+  {
+   "cat": "devices_os",
+   "desc": "Flash OS images to SD cards and USB drives safely and easily with Etcher by Balena. Free, open source and available for Windows, macOS and Linux.",
+   "id": "it_1797099833581000121",
+   "name": "balenaEtcher",
+   "url": "https://etcher.io"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "React Native documentation: learn the basics of building iOS and Android apps with React and JavaScript, with live examples you can edit in the page.",
+   "id": "it_1797099833581000128",
+   "name": "React Native",
+   "url": "https://reactnative.dev/"
+  },
+  {
+   "cat": "dev_edit",
+   "desc": "Develop, validate, deploy and monitor iOS, Android, and web apps from one codebase. Expo gives your team and its agents the infrastructure to ship apps to production.",
+   "id": "it_1797099833581000129",
+   "name": "Expo",
+   "url": "https://expo.dev/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Dark Reader: free open-source extension that enables dark mode on every website; easier on your eyes for late-night coding, with per-site controls.",
+   "id": "it_1797099833581000131",
+   "name": "Dark Reader",
+   "url": "https://darkreader.org/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "React Developer Tools: inspect React component trees, props and state live in the browser; essential once you start building with React.",
+   "id": "it_1797099833581000132",
+   "name": "React Developer Tools",
+   "url": "https://react.dev/learn/react-developer-tools"
+  },
+  {
+   "cat": "chat_bots",
+   "desc": "discord.js Guide: free step-by-step guide to building a Discord bot in JavaScript, from creating the app and token to slash commands and components.",
+   "id": "it_1797099833581000133",
+   "name": "discord.js Guide",
+   "url": "https://discordjs.guide/"
+  },
+  {
+   "cat": "chat_bots",
+   "desc": "discord.py is a modern, easy to use, feature-rich, and async ready API wrapper for Discord.",
+   "id": "it_1797099833581000134",
+   "name": "discord.py",
+   "url": "https://discordpy.readthedocs.io/en/stable/"
+  },
+  {
+   "cat": "chat_bots",
+   "desc": "Pycord is a modern, easy to use, feature-rich, and async ready API wrapper for Discord. Features: Modern Pythonic API using async/ await syntax, Sane rate limit handling that prevents 429s, Command.",
+   "id": "it_1797099833581000135",
+   "name": "Pycord",
+   "url": "https://docs.pycord.dev/"
+  },
+  {
+   "cat": "net_hw",
+   "desc": "Compare PC parts by budget, from $300 to $5000+. Updated build recommendations with current prices for every tier.",
+   "id": "it_1797099833581000136",
+   "name": "Logical Increments",
+   "url": "https://www.logicalincrements.com/"
+  },
+  {
+   "cat": "net_hw",
+   "desc": "PassMark Software - CPU Benchmarks - Over 1 million CPUs and 3,000,000 models benchmarked and compared in graph form, updated daily!.",
+   "id": "it_1797099833581000137",
+   "name": "PassMark CPU Benchmarks",
+   "url": "https://www.cpubenchmark.net/"
+  },
+  {
+   "cat": "net_hw",
+   "desc": "Video Card Benchmarks - Over 1 Million Video Cards and 1200 Models Benchmarked and compared graphically - Updated with new system benchmarks daily!.",
+   "id": "it_1797099833581000138",
+   "name": "PassMark GPU Benchmarks",
+   "url": "https://www.videocardbenchmark.net/"
+  },
+  {
+   "cat": "net_hw",
+   "desc": "iFixit is a global community of people helping each other repair things. Let's fix the world, one device at a time. Troubleshoot with experts in the Answers forum-and build your own how-to guides to.",
+   "id": "it_1797099833581000139",
+   "name": "iFixit",
+   "url": "https://www.ifixit.com/"
+  },
+  {
+   "cat": "biz_crm",
+   "desc": "The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed.",
+   "id": "it_1797099833581000140",
+   "name": "Tally",
+   "url": "https://tally.so/"
+  },
+  {
+   "cat": "biz_crm",
+   "desc": "Formspree is a form backend, API, and email service for HTML & JavaScript forms. It's the simplest way to embed custom forms on your static website.",
+   "id": "it_1797099833581000141",
+   "name": "Formspree",
+   "url": "https://formspree.io/"
+  },
+  {
+   "cat": "dev_tools",
+   "desc": "Send email directly from your code - no server side code required. Add static or dynamic attachments, dynamic parameters, captcha code and more. Start with our free tier!.",
+   "id": "it_1797099833581000142",
+   "name": "EmailJS",
+   "url": "https://www.emailjs.com/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "MockUPhone is a free tool that helps you wrap app screenshots in different mobile devices. Support iPhone mockup, iPad mockup, Android mockup and TV mockup.",
+   "id": "it_1797099833581000143",
+   "name": "MockUPhone",
+   "url": "https://mockuphone.com/"
+  },
+  {
+   "cat": "design_tools",
+   "desc": "Turn your code into beautiful images. Choose from a range of syntax colors, hide or show the background, and toggle between a dark and light window.",
+   "id": "it_1797099833581000144",
+   "name": "ray.so",
+   "url": "https://ray.so/"
   }
  ]
 }

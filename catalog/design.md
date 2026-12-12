@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) ← | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 134**
+**Items in this section: 143**
 
 ## Contents
 - [3D](#3d) (12)
@@ -12,7 +12,7 @@
 - [Fonts](#fonts) (15)
 - [Icons](#icons) (14)
 - [Maps](#maps) (7)
-- [Tools](#tools) (24)
+- [Tools](#tools) (33)
 - [UI Libraries](#ui-libraries) (42)
 - [Other](#other) (4)
 
@@ -96,11 +96,14 @@
 ↑ [back to top](#)
 
 ## Tools
+- [Adobe Color](https://color.adobe.com/) - Browse trending color palettes, discover curated color combinations and themes, and find inspiration for branding, social media, web, and more.
 - [Adobe Express](https://www.adobe.com/express/) - Adobe Express design tool with templates for graphics, social posts, photos, and short videos; free tier.
 - [Adobe Leonardo](https://github.com/adobe/leonardo) - Adobe's open-source tool for generating accessible color palettes from a target contrast ratio; web app plus JS API for designers and design systems.
 - [ArtCraft](https://getartcraft.com/apps) - Creative studio: 13 free Rust apps (image, vector, video, raw, PDF, motion, layout, UI, word, audio, presentations, CAD, sheets). Local, no Electron; CLI/JSON/MCP; 12 to WASM. Permissive; some alpha.
 - [Baked AI Brand Kit](https://baked.design/ai-brand-kit/) - Paste your website and get a brand kit AI understands: colors, fonts, logo and voice as DESIGN.md, BRAND.md, SKILL.md for Claude, ChatGPT, Cursor; free, no sign up.
 - [Canva AI](https://www.canva.com/) - Design suite with AI features: Magic Design generation, background remover, AI image and text tools; free tier.
+- [Color Hunt](https://colorhunt.co/) - Discover the newest hand-picked color palettes of Color Hunt. Get color inspiration for your design and art projects.
+- [Coolors](https://coolors.co/) - Generate or browse beautiful color combinations for your designs.
 - [Designs AI](https://designs.ai/) - Suite of AI design agents that produce logos, banners, videos and copy from a single brief, choosing models per task.
 - [Figma](https://www.figma.com) - Collaborative design and prototyping platform with a REST API and dev mode handoff.
 - [Freepik AI Art Generator](https://www.freepik.com/ai) - Freepik's AI tools: image and video generation plus stock/design integration; free tier with limits, paid plans.
@@ -110,16 +113,22 @@
 - [Microsoft Designer](https://designer.microsoft.com/) - Microsoft Designer: AI posters, social posts and images with DALL-E output, editing and templates; free web app.
 - [MiniMax Design](https://design.minimax.io/) - An AI-native creative platform (desktop): a multi-agent pipeline from brief to finished video: script, storyboard, video, voiceover and editing on one canvas by parallel agents.
 - [Mobbin](https://mobbin.com/) - Library of mobile and web app screenshots for UI/UX design research and inspiration.
+- [MockUPhone](https://mockuphone.com/) - MockUPhone is a free tool that helps you wrap app screenshots in different mobile devices. Support iPhone mockup, iPad mockup, Android mockup and TV mockup.
 - [Modulify Templates](https://modulify.ai/templates) - Free production-ready website templates built with Modulify: preview any design and clone it into your dashboard to start a project in minutes; saas, travel, portfolio and more.
+- [Napkin AI](https://www.napkin.ai/) - Napkin AI: paste your text and it turns into diagrams and visuals automatically; the free plan gives you 500 AI credits a week for revision visuals.
 - [Open Design](https://github.com/nexu-io/open-design) - Open-source, local-first AI design workspace for prototypes, dashboards, motion and websites, with collaborative editing.
 - [pixelfx](https://github.com/patch-gg/pixelfx) - pixelfx: 244 pixel art effects and animations as code, with sprite-sheet export and a Claude Code skill to create new effects. MIT.
 - [Pixlr AI](https://pixlr.com/) - Online photo editor (Pixlr, Populate Media) with AI generation, AI background removal, filters; free tier in browser.
+- [ray.so](https://ray.so/) - Turn your code into beautiful images. Choose from a range of syntax colors, hide or show the background, and toggle between a dark and light window.
 - [Recent.design](https://recent.design) - Design inspiration gallery: websites, app screenshots, OG images, app icons, branding and motion, plus jobs and tools sections; free.
 - [Recraft AI](https://www.recraft.ai/) - AI design generator for designers: vector and raster images, brand styles, mockups; free plan with daily credits.
 - [Refero Design](https://styles.refero.design/) - Library of millions of real product UI screenshots with AI-readable DESIGN.md files to compare colours, type and spacing.
 - [ScreenCoder](https://github.com/leigest519/ScreenCoder) - Turns any UI screenshot into clean editable HTML/CSS: fast, accurate, with full control over the result.
 - [The Internet Designs](https://theinternetdesigns.com) - Curated UI design inspiration from X and Pinterest: landing pages, interfaces, motion, branding, typography and product design; free.
+- [UI Patterns](https://ui-patterns.com/) - A library of 170 user interface and persuasive design patterns. Learn when, why and how to use each pattern, with real-world examples.
+- [unDraw](https://undraw.co/) - Open-source illustrations for any idea you can imagine and create. Build beautiful websites, products and applications with your color, for free.
 - [Webstudio](https://webstudio.is/) - Open-source visual website builder: full CSS control, headless CMS (Ghost/Strapi/Notion/Airtable), auto WebP/AVIF, CLI/MCP. Publish to Webstudio Cloud or export/self-host (Pages, Netlify, Vercel).
+- [wireframe.cc](https://wireframe.cc/) - Wireframe.cc is an innovative low-fidelity wireframing tool. Designers create and share better wireframes with a set of powerful, intuitive tools.
 ↑ [back to top](#)
 
 ## UI Libraries

@@ -322,6 +322,7 @@
 {"id":"it_17902579808788","name":"Deskcomm CRM","url":"https://github.com/melgarafael/DeskcommCRM","desc":"Lightweight self-hosted CRM: customers, deals, communications — for small businesses.","cat":"biz_crm"},
 {"id":"it_1794671930221496683","name":"DocuSign Developer","url":"https://developers.docusign.com","desc":"DocuSign developer portal: eSignature REST API, SDKs and webhook integration guides.","cat":"biz_crm"},
 {"id":"it_178982395593111","name":"Ever Gauzy","url":"https://github.com/ever-co/ever-gauzy","desc":"Open-source ERP/CRM: projects, HR, billing, inventory; a single platform for business.","cat":"biz_crm"},
+{"id":"it_1797099833581000141","name":"Formspree","url":"https://formspree.io/","desc":"Formspree is a form backend, API, and email service for HTML & JavaScript forms. It's the simplest way to embed custom forms on your static website.","cat":"biz_crm"},
 {"id":"it_1793401277210061","name":"GoHighLevel","url":"https://www.gohighlevel.com/","desc":"All-in-one sales and marketing platform that agencies can white-label and resell to clients.","cat":"biz_crm"},
 {"id":"it_179268501308535","name":"Gr8r Studio","url":"https://github.com/gr8rstudio/gr8r-studio","desc":"Self-hosted project management workspace: dashboard, inbox, tasks, projects with board/list/table/calendar/timeline, members, teams; plain JS + Vite; license not stated.","cat":"biz_crm"},
 {"id":"it_17951857560406","name":"HubSpot","url":"https://www.hubspot.com/","desc":"Customer platform combining CRM with marketing, sales and support hubs, automation and reporting in one suite with a free tier.","cat":"biz_crm"},
@@ -330,6 +331,7 @@
 {"id":"it_1794671930221496685","name":"Plane","url":"https://plane.so","desc":"Open-source project and issue tracker with cycles, modules and a self-hosted option.","cat":"biz_crm"},
 {"id":"it_1793733331825079834","name":"Salesforce Developer Edition","url":"https://developer.salesforce.com/signup","desc":"Free Salesforce developer environment for building and testing CRM apps with sample data and APIs.","cat":"biz_crm"},
 {"id":"it_1795473679536000","name":"SignuDoc","url":"https://github.com/NYLLON-SOFTWARE/signudoc","desc":"Open-source e-signature platform you deploy to your own Vercel account: upload PDFs, place fields, send signing links, keep sealed copies with audit certificates.","cat":"biz_crm"},
+{"id":"it_1797099833581000140","name":"Tally","url":"https://tally.so/","desc":"The simplest way to create beautiful, professional forms in seconds. Unlimited forms, unlimited submissions, forever free. Just start typing - no coding needed.","cat":"biz_crm"},
 {"id":"it_1791895568050","name":"Twenty","url":"https://twenty.com/","desc":"Open-source CRM for modern teams with a customizable data model, layouts, automations, permissions, workflow engine and AI chat assistant, extendable with code. Self-hostable or hosted.","cat":"biz_crm"}
 ]
 }

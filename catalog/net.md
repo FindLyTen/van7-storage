@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) ← | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 109**
+**Items in this section: 113**
 
 ## Contents
-- [Hardware Monitoring](#hardware-monitoring) (13)
+- [Hardware Monitoring](#hardware-monitoring) (17)
 - [Remote Access](#remote-access) (12)
 - [Traffic & Firewall](#traffic--firewall) (68)
 - [Wi-Fi](#wi-fi) (15)
@@ -19,10 +19,14 @@
 - [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html) - Windows utility that reports detailed CPU, motherboard, memory and benchmark information.
 - [Glances](https://github.com/nicolargo/glances) - Cross-platform system monitor in Python: CPU/RAM/disks/network/processes/Docker in one TUI, web UI, API and export to StatsD/CSV; like top, for all OSes.
 - [GPU-Z](https://www.techpowerup.com/gpuz) - Lightweight Windows tool showing GPU model, clocks, temperatures, sensors and BIOS details.
+- [iFixit](https://www.ifixit.com/) - iFixit is a global community of people helping each other repair things. Let's fix the world, one device at a time. Troubleshoot with experts in the Answers forum-and build your own how-to guides to.
 - [Libre Hardware Monitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) - Free hardware monitoring for Windows: real-time temperatures, fan speeds, voltages, load and clock speeds with graphs.
+- [Logical Increments](https://www.logicalincrements.com/) - Compare PC parts by budget, from $300 to $5000+. Updated build recommendations with current prices for every tier.
 - [Netscanner](https://github.com/Chleba/netscanner) - A network scanner and diagnostic tool in the terminal with a modern TUI: ARP scan, ping, packet analysis, OUI lookup, Wi-Fi diagnostics. Rust.
 - [NtWarden](https://github.com/mrT4ntr4/NtWarden) - program for Windows that shows what is really going on inside the system "under the hood": which processes are running, which drivers are loaded, which network connections are open, etc.
 - [OpenHardwareMonitor](https://github.com/HardwareMonitor/OpenHardwareMonitor) - free open-source program for Windows. Shows the temperature of the processor, graphics card, hard drives, fan speeds and voltages in real time
+- [PassMark CPU Benchmarks](https://www.cpubenchmark.net/) - PassMark Software - CPU Benchmarks - Over 1 million CPUs and 3,000,000 models benchmarked and compared in graph form, updated daily!.
+- [PassMark GPU Benchmarks](https://www.videocardbenchmark.net/) - Video Card Benchmarks - Over 1 Million Video Cards and 1200 Models Benchmarked and compared graphically - Updated with new system benchmarks daily!.
 - [SigDigger](https://github.com/BatchDrake/SigDigger) - digital analyzer with a graphical interface, designed for analyzing and decoding unknown radio signals
 - [System Informer](https://github.com/winsiderss/systeminformer) - powerful task manager for Windows. Shows processes, network connections, CPU/memory load in much more detail than the standard task manager. Useful for finding suspicious processes
 - [Ubertooth](https://greatscottgadgets.com/ubertoothone/) - Open-source 2.4 GHz Bluetooth/ISM development platform for experimentation and sniffing; Great Scott Gadgets; hardware purchase.

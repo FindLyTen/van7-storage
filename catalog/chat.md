@@ -4,10 +4,10 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) ← | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 87**
+**Items in this section: 90**
 
 ## Contents
-- [Bots & API](#bots--api) (11)
+- [Bots & API](#bots--api) (14)
 - [Clients](#clients) (26)
 - [Mailing](#mailing) (10)
 - [Messengers](#messengers) (13)
@@ -21,9 +21,12 @@
 - [Botpress](https://botpress.com) - Chatbot builder platform; visual flow builder, web and self-hosted.
 - [Chatbase](https://www.chatbase.co) - Platform for building customer-facing AI agents that answer support and sales questions from your own content.
 - [Dialogflow](https://cloud.google.com/dialogflow) - Google Cloud platform for building conversational agents with intents, entities and Gemini-powered flows.
+- [discord.js Guide](https://discordjs.guide/) - discord.js Guide: free step-by-step guide to building a Discord bot in JavaScript, from creating the app and token to slash commands and components.
+- [discord.py](https://discordpy.readthedocs.io/en/stable/) - discord.py is a modern, easy to use, feature-rich, and async ready API wrapper for Discord.
 - [Landbot](https://landbot.io) - AI agent and chatbot builder for WhatsApp and web; web platform.
 - [ManyChat](https://manychat.com) - Chatbot builder for WhatsApp, Instagram and Messenger; web platform.
 - [OpenWA](https://github.com/rmyndharis/OpenWA) - Free self-hosted WhatsApp API gateway: deploy on your own server for full WhatsApp control without paid services or vendor lock-in.
+- [Pycord](https://docs.pycord.dev/) - Pycord is a modern, easy to use, feature-rich, and async ready API wrapper for Discord. Features: Modern Pythonic API using async/ await syntax, Sane rate limit handling that prevents 429s, Command.
 - [Rasa](https://rasa.com) - Open-source framework for conversational AI: train NLU models, define dialogue flows and deploy assistants on your own infrastructure.
 - [tiktok to youtube bot](https://github.com/Magerko/tiktok-to-youtube-bot) - Telegram bot that watches specified TikTok accounts and, when new videos appear, can automatically repost them to YouTube
 - [Wiso Tracker](https://t.co/xxB3ElFC6Q) - Telegram bot that tracks crypto wallets and tokens, sending alerts about transactions and price moves.

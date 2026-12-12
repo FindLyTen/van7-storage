@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 3110,
+ "items_total": 3166,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 817,
+   "count": 818,
    "subsections": [
     {
      "id": "ai_memory",
@@ -130,12 +130,12 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 329,
+   "count": 331,
    "subsections": [
     {
      "id": "biz_crm",
      "name": "CRM",
-     "count": 16
+     "count": 18
     },
     {
      "id": "biz_crypto",
@@ -191,12 +191,12 @@
    "id": "chat",
    "name": "Communications",
    "emoji": "💬",
-   "count": 87,
+   "count": 90,
    "subsections": [
     {
      "id": "chat_bots",
      "name": "Bots & API",
-     "count": 11
+     "count": 14
     },
     {
      "id": "chat_clients",
@@ -232,7 +232,7 @@
    "id": "design",
    "name": "Design",
    "emoji": "🎨",
-   "count": 134,
+   "count": 143,
    "subsections": [
     {
      "id": "design_3d",
@@ -262,7 +262,7 @@
     {
      "id": "design_tools",
      "name": "Tools",
-     "count": 24
+     "count": 33
     },
     {
      "id": "design_ui",
@@ -278,12 +278,12 @@
    "id": "dev",
    "name": "Development",
    "emoji": "💻",
-   "count": 223,
+   "count": 241,
    "subsections": [
     {
      "id": "dev_api",
      "name": "API Catalogs",
-     "count": 8
+     "count": 13
     },
     {
      "id": "dev_backup",
@@ -293,12 +293,12 @@
     {
      "id": "dev_tools",
      "name": "Developer Tools",
-     "count": 93
+     "count": 104
     },
     {
      "id": "dev_edit",
      "name": "Editors",
-     "count": 70
+     "count": 72
     },
     {
      "id": "dev_pkg",
@@ -324,7 +324,7 @@
    "id": "devices",
    "name": "Devices",
    "emoji": "📱",
-   "count": 80,
+   "count": 81,
    "subsections": [
     {
      "id": "devices_android",
@@ -339,7 +339,7 @@
     {
      "id": "devices_os",
      "name": "Operating Systems",
-     "count": 11
+     "count": 12
     },
     {
      "id": "devices_vm",
@@ -355,7 +355,7 @@
    "id": "games",
    "name": "Games",
    "emoji": "🎮",
-   "count": 54,
+   "count": 59,
    "subsections": [
     {
      "id": "games_claim",
@@ -365,7 +365,7 @@
     {
      "id": "games_lib",
      "name": "Libraries",
-     "count": 8
+     "count": 13
     },
     {
      "id": "games_mods",
@@ -386,7 +386,7 @@
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 340,
+   "count": 353,
    "subsections": [
     {
      "id": "hack_brute",
@@ -401,12 +401,12 @@
     {
      "id": "hack_def",
      "name": "Defense",
-     "count": 124
+     "count": 129
     },
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 146
+     "count": 153
     },
     {
      "id": "hack_phish",
@@ -416,7 +416,7 @@
     {
      "id": "hack_tools",
      "name": "Tools",
-     "count": 34
+     "count": 35
     }
    ],
    "json": "catalog/hack.json",
@@ -571,12 +571,12 @@
    "id": "net",
    "name": "Networks & Hardware",
    "emoji": "📡",
-   "count": 109,
+   "count": 113,
    "subsections": [
     {
      "id": "net_hw",
      "name": "Hardware Monitoring",
-     "count": 13
+     "count": 17
     },
     {
      "id": "net_remote",

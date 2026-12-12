@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) ← | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 80**
+**Items in this section: 81**
 
 ## Contents
 - [Android](#android) (50)
 - [Emulators](#emulators) (12)
-- [Operating Systems](#operating-systems) (11)
+- [Operating Systems](#operating-systems) (12)
 - [Virtual Machines](#virtual-machines) (7)
 
 ## Android
@@ -82,6 +82,7 @@
 
 ## Operating Systems
 - [Arch Linux](https://archlinux.org) - Rolling-release Linux distribution for experienced users with minimal base and full control over the system.
+- [balenaEtcher](https://etcher.io) - Flash OS images to SD cards and USB drives safely and easily with Etcher by Balena. Free, open source and available for Windows, macOS and Linux.
 - [Debian](https://www.debian.org) - Universal free operating system built by volunteers, stable and available for many architectures.
 - [Fedora](https://fedoraproject.org) - Community Linux distribution sponsored by Red Hat, shipping recent open-source technology first.
 - [Gentoo](https://www.gentoo.org/) - Source-based Linux distribution where every package is compiled locally with your own USE flags, giving fine control over what ends up in the system.
