@@ -1,7 +1,7 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 3003,
+ "items_total": 3110,
  "categories_total": 122,
  "sections": [
   {
@@ -130,7 +130,7 @@
    "id": "biz",
    "name": "Business",
    "emoji": "💼",
-   "count": 328,
+   "count": 329,
    "subsections": [
     {
      "id": "biz_crm",
@@ -145,7 +145,7 @@
     {
      "id": "biz_jobs",
      "name": "Jobs",
-     "count": 19
+     "count": 20
     },
     {
      "id": "biz_mkt",
@@ -468,17 +468,17 @@
    "id": "edu",
    "name": "Knowledge",
    "emoji": "📚",
-   "count": 117,
+   "count": 223,
    "subsections": [
     {
      "id": "edu_lists",
      "name": "Collections",
-     "count": 10
+     "count": 14
     },
     {
      "id": "edu_courses",
      "name": "Courses",
-     "count": 41
+     "count": 132
     },
     {
      "id": "edu_arch",
@@ -488,12 +488,12 @@
     {
      "id": "edu_int",
      "name": "Interviews",
-     "count": 16
+     "count": 19
     },
     {
      "id": "edu_lib",
      "name": "Libraries",
-     "count": 13
+     "count": 21
     },
     {
      "id": "edu_res",

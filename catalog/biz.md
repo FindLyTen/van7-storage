@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 328**
+**Items in this section: 329**
 
 ## Contents
 - [CRM](#crm) (16)
 - [Crypto & Wallets](#crypto--wallets) (54)
-- [Jobs](#jobs) (19)
+- [Jobs](#jobs) (20)
 - [Marketing & SEO](#marketing--seo) (68)
 - [Payments](#payments) (20)
 - [Real Estate](#real-estate) (8)
@@ -100,6 +100,7 @@
 - [Contra](https://contra.com) - Professional network for independent work; freelance hiring platform.
 - [Dice](https://dice.com) - Tech-focused job board with IT and engineering openings, salary estimates and career resources.
 - [Fiverr](https://www.fiverr.com) - Freelance services marketplace; fixed-price gigs, web platform.
+- [Forage](https://forage.com/) - Forage: free virtual job simulations from companies like BCG, Goldman Sachs, Tata, Siemens and Bloomberg, each finishing with a certificate for your CV.
 - [Glassdoor](https://www.glassdoor.com) - Employer reviews and job listings; salaries and interviews, web.
 - [Indeed](https://www.indeed.com) - Job search aggregator; employer and candidate job postings, web.
 - [Jooble](https://jooble.org) - Job search engine that aggregates postings from thousands of sites by title, location and salary.

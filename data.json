@@ -21998,6 +21998,755 @@
    "id": "it_1797092689980000",
    "name": "Hugging Face Papers",
    "url": "https://huggingface.co/papers"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Anthropic Academy course on running long, hands-off Claude Code sessions you can trust: steer, configure, automate and verify; 9 lessons in about 1 hour.",
+   "id": "it_1797099833581000000",
+   "name": "Claude Code in Action",
+   "url": "https://anthropic.skilljar.com/claude-code-in-action"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Kaggle Learn: free micro-courses on practical data skills - Python, pandas, ML, SQL and visualization - with hands-on exercises in the browser and free certificates.",
+   "id": "it_1797099833581000001",
+   "name": "Kaggle Learn",
+   "url": "https://www.kaggle.com/learn"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "AWS Certified AI Practitioner: validates knowledge of AI, ML and generative AI concepts on AWS; the only paid exam here, but official AWS prep is free and hiring managers recognize it.",
+   "id": "it_1797099833581000002",
+   "name": "AWS Certified AI Practitioner",
+   "url": "https://aws.amazon.com/certification/certified-ai-practitioner/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Hugging Face's free AI Agents course: build agents with smolagents, LlamaIndex and LangGraph, finish a real certification project; both certificates are free.",
+   "id": "it_1797099833581000003",
+   "name": "Hugging Face AI Agents Course",
+   "url": "https://huggingface.co/learn/agents-course/unit0/introduction"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "This course explores the concepts and algorithms at the foundation of modern artificial intelligence, diving into the ideas that give rise to technologies.",
+   "id": "it_1797099833581000004",
+   "name": "Harvard CS50 AI with Python",
+   "url": "https://cs50.harvard.edu/ai/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Stanford CS229: broad introduction to machine learning and statistical pattern recognition, Andrew Ng's legendary course; lecture videos are free on YouTube.",
+   "id": "it_1797099833581000005",
+   "name": "Stanford CS229 Machine Learning",
+   "url": "https://cs229.stanford.edu/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "UC Berkeley CS61B: data structures built from scratch in Java - lists, hash maps, trees and graphs; lectures, homeworks and projects are all on the public course site.",
+   "id": "it_1797099833581000006",
+   "name": "Berkeley CS61B",
+   "url": "https://cs61b.org/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "This is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art of programming, for concentrators and.",
+   "id": "it_1797099833581000007",
+   "name": "Harvard CS50x",
+   "url": "https://cs50.harvard.edu/x/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Stanford CS144 Introduction to Computer Networking: rebuild the internet in C++ - a byte stream, TCP sender and receiver, then an IP router; lab handouts are public for anyone.",
+   "id": "it_1797099833581000008",
+   "name": "Stanford CS144",
+   "url": "https://cs144.github.io/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "MIT 6.1810: write real kernel code in xv6 - system calls, page tables, copy-on-write fork and a network driver; lectures and labs are public, famously brutal.",
+   "id": "it_1797099833581000009",
+   "name": "MIT 6.1810 Operating System Engineering",
+   "url": "https://pdos.csail.mit.edu/6.1810/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "The Odin Project empowers aspiring web developers to learn together for free.",
+   "id": "it_1797099833581000010",
+   "name": "The Odin Project",
+   "url": "https://www.theodinproject.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all - microsoft/ML-For-Beginners.",
+   "id": "it_1797099833581000011",
+   "name": "Microsoft ML for Beginners",
+   "url": "https://github.com/microsoft/ml-for-beginners"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "An introduction to cybersecurity for technical and non-technical audiences alike. Learn how to secure your accounts, data, systems, and software against.",
+   "id": "it_1797099833581000012",
+   "name": "CS50 Cybersecurity",
+   "url": "https://cs50.harvard.edu/cybersecurity/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "This is CS50's introduction to databases using a language called SQL. Learn how to create, read, update, and delete data with relational databases, which.",
+   "id": "it_1797099833581000013",
+   "name": "Harvard CS50 SQL",
+   "url": "https://cs50.harvard.edu/sql/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Stanford CS106B: C++ programming course right after intro coding - recursion, data structures and Big-O; slides and assignments are online.",
+   "id": "it_1797099833581000014",
+   "name": "Stanford CS106B",
+   "url": "https://web.stanford.edu/class/cs106b/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "This subject offers an interactive introduction to discrete mathematics oriented toward computer science and engineering. The subject coverage divides roughly into thirds: 1. Fundamental concepts of.",
+   "id": "it_1797099833581000015",
+   "name": "MIT 6.042J Mathematics for CS",
+   "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "This course is an introduction to mathematical modeling of computational problems, as well as common algorithms, algorithmic paradigms, and data structures used to solve these problems. It emphasizes.",
+   "id": "it_1797099833581000016",
+   "name": "MIT 6.006 Introduction to Algorithms",
+   "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "This is Carnegie Mellon University's best course on the design and implementation of database management systems. We will go through through data models (relational, document, key/value), storage.",
+   "id": "it_1797099833581000017",
+   "name": "CMU 15-445 Database Systems",
+   "url": "https://15445.courses.cs.cmu.edu/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "MIT 6.S191: MIT's fast introduction to deep learning as a bootcamp - lectures and code labs are online, so you can binge it in a few days.",
+   "id": "it_1797099833581000018",
+   "name": "MIT 6.S191 Introduction to Deep Learning",
+   "url": "https://introtodeeplearning.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "UC Berkeley CS188 Introduction to AI: search, probabilistic reasoning and machine learning foundations, taught with Pac-Man projects; course materials are public online.",
+   "id": "it_1797099833581000019",
+   "name": "Berkeley CS188 AI",
+   "url": "https://inst.eecs.berkeley.edu/~cs188/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Stanford CS224N: how computers understand language, from word vectors to transformers and LLMs; the lecture videos are free online.",
+   "id": "it_1797099833581000020",
+   "name": "Stanford CS224N NLP with Deep Learning",
+   "url": "https://web.stanford.edu/class/cs224n/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "CMU 11-785 Deep Learning: Carnegie Mellon's full deep learning course with tough homeworks where you implement Adam, dropout and LayerNorm yourself.",
+   "id": "it_1797099833581000021",
+   "name": "CMU 11-785 Deep Learning",
+   "url": "https://deeplearning.cs.cmu.edu/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Stanford CS234: reinforcement learning - how AI learns by trial and error, from MDPs to deep RL; lectures and assignments are public online.",
+   "id": "it_1797099833581000022",
+   "name": "Stanford CS234 Reinforcement Learning",
+   "url": "https://cs234.stanford.edu/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "An introduction to programming using a language called Python. Learn how to read and write code as well as how to test and \"debug\" it. Designed for students.",
+   "id": "it_1797099833581000023",
+   "name": "Harvard CS50 Python",
+   "url": "https://cs50.harvard.edu/python/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Learn more about MinnaLearn's and the University of Helsinki's AI course - no programming or complicated math required.",
+   "id": "it_1797099833581000024",
+   "name": "Elements of AI",
+   "url": "https://www.elementsofai.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Harvard Stat110 Probability: the maths behind data, AI and every prediction, based on Joe Blitzstein's famous Stat 110; lectures and problem sets free online.",
+   "id": "it_1797099833581000025",
+   "name": "Harvard Stat110 Probability",
+   "url": "https://projects.iq.harvard.edu/stat110/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "This is a basic subject on matrix theory and linear algebra. Emphasis is given to topics that will be useful in other disciplines, including systems of equations, vector spaces, determinants.",
+   "id": "it_1797099833581000026",
+   "name": "MIT 18.06 Linear Algebra",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Microsoft Learn: free official learning paths and modules on AI, Azure and coding from Microsoft, with badges and trophies for your profile; all free.",
+   "id": "it_1797099833581000027",
+   "name": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "AWS Skill Builder: Amazon's free cloud training with 1,000+ lessons, labs and learning paths, starting with Cloud Practitioner Essentials; official route to AWS certifications.",
+   "id": "it_1797099833581000028",
+   "name": "AWS Skill Builder",
+   "url": "https://skillbuilder.aws/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Google Skills: Google's own cloud and AI training platform - learn with hands-on labs and embedded Google Cloud projects, earn skill badges and certificates.",
+   "id": "it_1797099833581000029",
+   "name": "Google Skills",
+   "url": "https://www.skills.google/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Build in-demand skills in AI, cybersecurity, data, and more. Whether you're starting your career or pivoting to something new, IBM SkillsBuild offers 100% free learning from a global leader in.",
+   "id": "it_1797099833581000030",
+   "name": "IBM SkillsBuild",
+   "url": "https://skillsbuild.org/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Google Skillshop: free official Google certifications and courses for Google Ads, Google Analytics and the Marketing Platform, with guided exam prep paths.",
+   "id": "it_1797099833581000031",
+   "name": "Google Skillshop",
+   "url": "https://skillshop.exceedlms.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "HubSpot Academy: completely free certifications in social media, digital marketing, content and sales; most courses take 3 to 8 hours to finish.",
+   "id": "it_1797099833581000032",
+   "name": "HubSpot Academy",
+   "url": "https://academy.hubspot.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Salesforce Trailhead: learn Salesforce and AI with hands-on practice in real environments; 100% free, with badges and trails for your profile.",
+   "id": "it_1797099833581000033",
+   "name": "Salesforce Trailhead",
+   "url": "https://trailhead.salesforce.com/"
+  },
+  {
+   "cat": "biz_jobs",
+   "desc": "Forage: free virtual job simulations from companies like BCG, Goldman Sachs, Tata, Siemens and Bloomberg, each finishing with a certificate for your CV.",
+   "id": "it_1797099833581000034",
+   "name": "Forage",
+   "url": "https://forage.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "GitHub Skills: short interactive courses that run inside GitHub itself - Git, GitHub Pages, Actions and more - with automated checks as you learn.",
+   "id": "it_1797099833581000035",
+   "name": "GitHub Skills",
+   "url": "https://skills.github.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Advent of Code: a new coding puzzle every day in December, in any language and at any level; every past year is free to play, mark your calendar.",
+   "id": "it_1797099833581000036",
+   "name": "Advent of Code",
+   "url": "https://adventofcode.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Cisco Packet Tracer is computer networking simulation software for teaching and learning networking, IoT, and cybersecurity skills in a virtual lab.",
+   "id": "it_1797099833581000050",
+   "name": "Cisco Packet Tracer",
+   "url": "https://www.netacad.com/cisco-packet-tracer"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Beej's Guide to Network Programming: famous free guide to programming with sockets in C - how the internet actually talks, in code.",
+   "id": "it_1797099833581000051",
+   "name": "Beej's Guide to Network Programming",
+   "url": "https://beej.us/guide/bgnet/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Learn, practice and get world-class mentoring in over 50 languages. 100% free.",
+   "id": "it_1797099833581000052",
+   "name": "Exercism",
+   "url": "https://exercism.org/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "A coding practice website for all programming levels - Join a community of over 3 million developers and improve your coding skills in over 55 programming languages!.",
+   "id": "it_1797099833581000053",
+   "name": "Codewars",
+   "url": "https://www.codewars.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Practice on real frontend and full-stack projects from professional designs and product specs, then get an AI code review and community feedback. Free to start.",
+   "id": "it_1797099833581000054",
+   "name": "Frontend Mentor",
+   "url": "https://www.frontendmentor.io/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Project Euler: hundreds of maths and programming puzzles that get seriously hard, solved by writing code in any language; for math fans and big brains.",
+   "id": "it_1797099833581000055",
+   "name": "Project Euler",
+   "url": "https://projecteuler.net/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Compete in fun CSS games and challenges. Recreate target images in the shortest CSS code possible - daily CSS practice, real-time CSS battles, and shape/layout challenges. Free to play.",
+   "id": "it_1797099833581000056",
+   "name": "CSSBattle",
+   "url": "https://cssbattle.dev/"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Eloquent JavaScript: the classic JavaScript book, now in its 4th edition, free to read online with code you can run right in the page.",
+   "id": "it_1797099833581000057",
+   "name": "Eloquent JavaScript",
+   "url": "https://eloquentjavascript.net/"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Automate the Boring Stuff with Python: learn Python by automating real tasks - files, spreadsheets, email and PDFs; free to read on the website.",
+   "id": "it_1797099833581000058",
+   "name": "Automate the Boring Stuff",
+   "url": "https://automatetheboringstuff.com/"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Think Python, 2nd edition: an introduction to Python programming for beginners. Free PDF and HTML, with translations; the third edition is now available.",
+   "id": "it_1797099833581000059",
+   "name": "Think Python",
+   "url": "https://greenteapress.com/wp/think-python-2e/"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Pro Git: the official book about Git, free on git-scm.com - branches, merges and undoing mistakes explained properly; every dev needs it.",
+   "id": "it_1797099833581000060",
+   "name": "Pro Git Book",
+   "url": "https://git-scm.com/book/en/v2"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Crafting Interpreters: build your own programming language from scratch step by step; the book is free to read online in four formats.",
+   "id": "it_1797099833581000061",
+   "name": "Crafting Interpreters",
+   "url": "https://craftinginterpreters.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "SQLBolt provides a set of interactive lessons and exercises to help you learn SQL.",
+   "id": "it_1797099833581000062",
+   "name": "SQLBolt",
+   "url": "https://sqlbolt.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "SQLZoo: learn SQL step by step with tutorials and exercises on real data like countries and World Cup games; a classic that runs entirely in the browser.",
+   "id": "it_1797099833581000063",
+   "name": "SQLZoo",
+   "url": "https://sqlzoo.net/wiki/SQL_Tutorial"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Welcome to PostgreSQL Exercises! This site was born when I noticed that there's a load of material out there to help people learn about SQL, but not a great deal to make it easy to learn by doing.",
+   "id": "it_1797099833581000064",
+   "name": "PostgreSQL Exercises",
+   "url": "https://pgexercises.com/"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Modern JavaScript Tutorial: simple, but detailed explanations with examples and tasks, including: closures, document and events, object oriented programming and more.",
+   "id": "it_1797099833581000065",
+   "name": "javascript.info",
+   "url": "https://javascript.info/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Learn the basics of Git through this comprehensive Git training. Branching, pull requests, merging and more are covered in the Atlassian Git tutorial.",
+   "id": "it_1797099833581000066",
+   "name": "Atlassian Git Tutorials",
+   "url": "https://www.atlassian.com/git/tutorials"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Algorithm Visualizer is an interactive online platform that visualizes algorithms from code.",
+   "id": "it_1797099833581000067",
+   "name": "Algorithm Visualizer",
+   "url": "https://algorithm-visualizer.org/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "University of San Francisco algorithm visualizations: animated data structures and algorithms - stacks, trees, heaps, hashing, sorting and graphs.",
+   "id": "it_1797099833581000068",
+   "name": "USFCA Algorithm Visualizations",
+   "url": "https://www.cs.usfca.edu/~galles/visualization/Algorithms.html"
+  },
+  {
+   "cat": "edu_int",
+   "desc": "Big-O Cheat Sheet: time and space complexity of every common algorithm and data structure in one chart; interview revision in five minutes.",
+   "id": "it_1797099833581000069",
+   "name": "Big-O Cheat Sheet",
+   "url": "https://www.bigocheatsheet.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "The Algorithms: the largest open-source algorithm library on GitHub, implementations in 30+ languages; see real code for any classic algorithm.",
+   "id": "it_1797099833581000070",
+   "name": "The Algorithms",
+   "url": "https://github.com/TheAlgorithms/Python"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "CP-Algorithms: deep free explanations of competitive programming algorithms - graphs, strings, data structures - ad-free and volunteer-run.",
+   "id": "it_1797099833581000071",
+   "name": "CP-Algorithms",
+   "url": "https://cp-algorithms.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "CMU 15-112: Carnegie Mellon's fast-paced introduction to programming and computer science assuming no prior experience; course page and materials are public.",
+   "id": "it_1797099833581000072",
+   "name": "CMU 15-112",
+   "url": "https://www.cs.cmu.edu/~112/"
+  },
+  {
+   "cat": "edu_lists",
+   "desc": "All the resources you need to give yourself a world class computer science education.",
+   "id": "it_1797099833581000073",
+   "name": "Teach Yourself CS",
+   "url": "https://teachyourselfcs.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Nand2Tetris: build a whole computer from basic logic gates, all the way up to running Tetris; free and open source project-based course.",
+   "id": "it_1797099833581000074",
+   "name": "Nand2Tetris",
+   "url": "https://www.nand2tetris.org/"
+  },
+  {
+   "cat": "edu_lists",
+   "desc": "Project-Based Learning: curated list of project-based tutorials sorted by language - learn by building real projects in Python, JavaScript and more.",
+   "id": "it_1797099833581000075",
+   "name": "Project-Based Learning",
+   "url": "https://github.com/practical-tutorials/project-based-learning"
+  },
+  {
+   "cat": "edu_lists",
+   "desc": "App Ideas: collection of application ideas sorted from beginner to advanced, each with user stories to follow; never run out of project ideas.",
+   "id": "it_1797099833581000076",
+   "name": "App Ideas",
+   "url": "https://github.com/florinpop17/app-ideas"
+  },
+  {
+   "cat": "edu_lists",
+   "desc": "Awesome for Beginners: list of beginner-friendly open-source projects with good first issues; your first real contribution goes straight on your CV.",
+   "id": "it_1797099833581000077",
+   "name": "Awesome for Beginners",
+   "url": "https://github.com/MunGell/awesome-for-beginners"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "OpenVim: interactive Vim tutorial in your browser - learn the keys step by step with guided exercises, nothing to install.",
+   "id": "it_1797099833581000083",
+   "name": "OpenVim",
+   "url": "https://openvim.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "VimGolf: edit text in the fewest keystrokes possible and compare your score with Vim pros; a competitive way to build Vim muscle memory.",
+   "id": "it_1797099833581000084",
+   "name": "VimGolf",
+   "url": "https://www.vimgolf.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "BetterExplained teaches math the intuitive way: clear, visual lessons on imaginary numbers, exponents, calculus, trigonometry and more, with an Aha! moment before the details.",
+   "id": "it_1797099833581000087",
+   "name": "BetterExplained",
+   "url": "https://betterexplained.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Seeing Theory: Brown University's visual introduction to probability and statistics, in six chapters of interactive charts you can actually play with.",
+   "id": "it_1797099833581000088",
+   "name": "Seeing Theory",
+   "url": "https://seeing-theory.brown.edu/"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Mathematics for Machine Learning: the real textbook behind ML - linear algebra, analytic geometry, calculus and probability, with a free PDF from the authors.",
+   "id": "it_1797099833581000089",
+   "name": "Mathematics for Machine Learning",
+   "url": "https://mml-book.github.io/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Learn Prompting is the largest and most comprehensive course in prompt engineering available on the internet, with over 60 content modules, translated into 9 languages, and a thriving community.",
+   "id": "it_1797099833581000093",
+   "name": "Learn Prompting",
+   "url": "https://learnprompting.org/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Prompting Guide: comprehensive free guide to prompt engineering techniques, from basics to advanced methods, each with worked examples.",
+   "id": "it_1797099833581000094",
+   "name": "Prompting Guide",
+   "url": "https://www.promptingguide.ai/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Learn the fundamentals of prompt engineering for ChatGPT. Learn effective prompting, and how to use LLMs for summarizing, inferring, transforming, and expanding.",
+   "id": "it_1797099833581000095",
+   "name": "DeepLearning.AI ChatGPT Prompt Engineering",
+   "url": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Anthropic's interactive prompt engineering tutorial: free step-by-step lessons on GitHub, with a playground in each lesson to test your own prompts.",
+   "id": "it_1797099833581000096",
+   "name": "Anthropic Prompt Engineering Interactive Tutorial",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/interactive-tutorial"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Tinkercad is a free, easy-to-use app for 3D design, electronics, and coding.",
+   "id": "it_1797099833581000108",
+   "name": "Tinkercad",
+   "url": "https://www.tinkercad.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "This is an electronic circuit simulator. When the applet starts up you will see an animated schematic of a simple LRC circuit. The green color indicates positive voltage. The gray color indicates.",
+   "id": "it_1797099833581000109",
+   "name": "Falstad Circuit Simulator",
+   "url": "https://www.falstad.com/circuit/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "IoT and Embedded System Simulator: ESP32, STM32, Arduino, Raspberry Pi Pico, displays, sensors, motors and WiFi simulation.",
+   "id": "it_1797099833581000110",
+   "name": "Wokwi",
+   "url": "https://wokwi.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Raspberry Pi Projects: over 200 free step-by-step projects from the Raspberry Pi Foundation - games, music, space and robots for young creators.",
+   "id": "it_1797099833581000111",
+   "name": "Raspberry Pi Projects",
+   "url": "https://projects.raspberrypi.org/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Quirk is an open-source drag-and-drop quantum circuit simulator for exploring and understanding small quantum circuits.",
+   "id": "it_1797099833581000112",
+   "name": "Quirk",
+   "url": "https://algassert.com/quirk"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Virtual Lab is a free, browser-based optical table for learning and teaching quantum physics.",
+   "id": "it_1797099833581000113",
+   "name": "Quantum Flytrap",
+   "url": "https://quantumflytrap.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Kickstart your quantum learning journey with a selection of courses designed to help you learn the basics or explore more focused topics.",
+   "id": "it_1797099833581000114",
+   "name": "IBM Quantum Learning",
+   "url": "https://quantum.cloud.ibm.com/learning"
+  },
+  {
+   "cat": "edu_lib",
+   "desc": "Game Programming Patterns: free online book on how real games are structured - the game loop, spatial partitions, object pools and more.",
+   "id": "it_1797099833581000118",
+   "name": "Game Programming Patterns",
+   "url": "https://gameprogrammingpatterns.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Killercoda: real Linux and Kubernetes machines in your browser; the free plan lets you use all free scenarios as often as you like, no setup needed.",
+   "id": "it_1797099833581000122",
+   "name": "Killercoda",
+   "url": "https://killercoda.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "SadServers: LeetCode for Linux - fix broken servers in real troubleshooting scenarios in the browser; try it free, no sign-up required.",
+   "id": "it_1797099833581000123",
+   "name": "SadServers",
+   "url": "https://sadservers.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "HashiCorp Terraform tutorials: free official tutorials for building cloud infrastructure as code, from your first config to modules and state.",
+   "id": "it_1797099833581000124",
+   "name": "HashiCorp Terraform Tutorials",
+   "url": "https://developer.hashicorp.com/terraform/tutorials"
+  },
+  {
+   "cat": "edu_int",
+   "desc": "DevOps Exercises: huge free GitHub repo of questions and exercises on Linux, networking, cloud, Kubernetes and Terraform; interview prep gold.",
+   "id": "it_1797099833581000125",
+   "name": "DevOps Exercises",
+   "url": "https://github.com/bregman-arie/devops-exercises"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Train a computer to recognize your own images, sounds, & poses. A fast, easy way to create machine learning models for your sites, apps, and more - no expertise or coding required.",
+   "id": "it_1797099833581000126",
+   "name": "Teachable Machine",
+   "url": "https://teachablemachine.withgoogle.com/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "MIT App Inventor: build real phone apps with blocks in the browser, free from MIT; test your app on your own phone, no coding experience needed.",
+   "id": "it_1797099833581000127",
+   "name": "MIT App Inventor",
+   "url": "https://appinventor.mit.edu/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Learn the basics of building Android apps with Jetpack Compose, the recommended UI toolkit for building Android apps.",
+   "id": "it_1797099833581000130",
+   "name": "Android Basics with Compose",
+   "url": "https://developer.android.com/courses/android-basics-compose/course"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Google's Machine Learning Crash Course: intro to ML with animated videos, interactive visualizations and hands-on exercises; used by millions since 2018.",
+   "id": "it_1797099833581000145",
+   "name": "Machine Learning Crash Course",
+   "url": "https://developers.google.com/machine-learning/crash-course"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Hugging Face LLM Course: free course from Hugging Face on transformers, tokenizers, fine-tuning and how LLMs actually work, chapter by chapter, with no ads.",
+   "id": "it_1797099833581000146",
+   "name": "Hugging Face LLM Course",
+   "url": "https://huggingface.co/learn/llm-course/chapter1/1"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "AI Agents for Beginners: Microsoft's free 18-lesson, 11-week GitHub course on building AI agents - tool use, agentic RAG, planning and multi-agent systems.",
+   "id": "it_1797099833581000147",
+   "name": "AI Agents for Beginners",
+   "url": "https://github.com/microsoft/ai-agents-for-beginners"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "NVIDIA Deep Learning Institute: free short courses from NVIDIA on agentic AI, robotics and Omniverse, 1 to 4 hours each; the GPU company's own training.",
+   "id": "it_1797099833581000148",
+   "name": "NVIDIA Deep Learning Institute",
+   "url": "https://www.nvidia.com/en-us/training/self-paced-courses/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "A free course designed for people with some coding experience, who want to learn how to apply deep learning and machine learning to practical problems.",
+   "id": "it_1797099833581000149",
+   "name": "Practical Deep Learning for Coders",
+   "url": "https://course.fast.ai/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "VisuAlgo: algorithms run step by step visually - sorting, graphs, trees and more - with your own input; built by a professor at NUS.",
+   "id": "it_1797099833581000150",
+   "name": "VisuAlgo",
+   "url": "https://visualgo.net/en/sorting"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Learn Git Branching: interactive levels like a game where you type real git commands and watch the commit tree change live; finally makes branching click.",
+   "id": "it_1797099833581000151",
+   "name": "Learn Git Branching",
+   "url": "https://learngitbranching.js.org/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "TensorFlow Playground: add neurons, change the learning rate and watch a real neural network learn in your browser; by Google, you literally cannot break it.",
+   "id": "it_1797099833581000152",
+   "name": "TensorFlow Playground",
+   "url": "https://playground.tensorflow.org/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "An interactive visualization system designed to help non-experts learn about Convolutional Neural Networks (CNNs).",
+   "id": "it_1797099833581000153",
+   "name": "CNN Explainer",
+   "url": "https://poloclub.github.io/cnn-explainer/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "An interactive visualization tool showing you how transformer models work in large language models (LLM) like GPT.",
+   "id": "it_1797099833581000154",
+   "name": "Transformer Explainer",
+   "url": "https://poloclub.github.io/transformer-explainer/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Master powerful tools that will make you a more productive computer scientist and programmer.",
+   "id": "it_1797099833581000155",
+   "name": "The Missing Semester",
+   "url": "https://missing.csail.mit.edu/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Open online course on JavaScript based modern web development by University of Helsinki and Houston Inc.",
+   "id": "it_1797099833581000156",
+   "name": "Full Stack Open",
+   "url": "https://fullstackopen.com/en/"
+  },
+  {
+   "cat": "edu_int",
+   "desc": "Practice coding interviews with structured courses, AI-assisted assessments, head-to-head Versus mode, and 1,000+ problems.",
+   "id": "it_1797099833581000157",
+   "name": "NeetCode",
+   "url": "https://neetcode.io/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "LLM Visualization: a 3D, step-by-step walkthrough of a real GPT - watch every layer turn text into the next word; LLMs finally make sense.",
+   "id": "it_1797099833581000158",
+   "name": "LLM Visualization",
+   "url": "https://bbycroft.net/llm"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Build Redis, Git, SQLite, and more from scratch. Advanced programming challenges used by engineers at Google, OpenAI, and Vercel.",
+   "id": "it_1797099833581000159",
+   "name": "CodeCrafters",
+   "url": "https://codecrafters.io/"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Generative AI for Beginners: Microsoft's free 21-lesson GitHub course on building with generative AI, from prompts to responsible AI apps.",
+   "id": "it_1797099833581000160",
+   "name": "Generative AI for Beginners",
+   "url": "https://github.com/microsoft/generative-ai-for-beginners"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Anthropic Courses: Anthropic's own educational course notebooks on prompt engineering, tool use, RAG and building with the Claude API, runnable on GitHub.",
+   "id": "it_1797099833581000161",
+   "name": "Anthropic Courses",
+   "url": "https://github.com/anthropics/courses"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step - rasbt/LLMs-from-scratch.",
+   "id": "it_1797099833581000162",
+   "name": "LLMs-from-scratch",
+   "url": "https://github.com/rasbt/LLMs-from-scratch"
   }
  ]
 }
