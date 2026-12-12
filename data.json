@@ -21970,6 +21970,13 @@
    "id": "it_1797013806202000",
    "name": "Web Quality Skills",
    "url": "https://github.com/addyosmani/web-quality-skills"
+  },
+  {
+   "cat": "ai_security",
+   "desc": "Detection rules, hunting queries, IOCs and randomized cloud decoys for AI agent attack frameworks (ARTEX, PentAGI, HexStrike, Strix and more): KQL, Sigma, Suricata, Zeek, YARA and STIX 2.1.",
+   "id": "it_1797081546594000",
+   "name": "Agentic Attack Detections",
+   "url": "https://github.com/ThreatDefence/agentic-attack-detections"
   }
  ]
 }
