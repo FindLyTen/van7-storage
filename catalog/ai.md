@@ -4,14 +4,14 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 814**
+**Items in this section: 815**
 
 ## Contents
 - [Agent Memory](#agent-memory) (56)
 - [AI Agents](#ai-agents) (175)
 - [AI Images](#ai-images) (35)
 - [AI Search](#ai-search) (22)
-- [AI Security](#ai-security) (19)
+- [AI Security](#ai-security) (20)
 - [AI Video](#ai-video) (45)
 - [API & MCP](#api--mcp) (154)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
@@ -324,6 +324,7 @@
 ↑ [back to top](#)
 
 ## AI Security
+- [Agentic Attack Detections](https://github.com/ThreatDefence/agentic-attack-detections) - Detection rules, hunting queries, IOCs and randomized cloud decoys for AI agent attack frameworks (ARTEX, PentAGI, HexStrike, Strix and more): KQL, Sigma, Suricata, Zeek, YARA and STIX 2.1.
 - [AI-Infra-Guard](https://github.com/tencent/AI-Infra-Guard) - Full-stack AI red teaming platform scanning AI ecosystems and evaluating LLM jailbreaks.
 - [AWS Bedrock Guardrails](https://aws.amazon.com/bedrock/guardrails/) - Configurable guardrails for generative AI on AWS: harmful content filters, denied topics, word filters, PII redaction and contextual grounding checks.
 - [Azure AI Content Safety](https://azure.microsoft.com/en-us/products/ai-services/ai-content-safety) - Azure service detecting offensive, violent or inappropriate text and images, with prompt shield for jailbreak attempts and groundedness detection.
