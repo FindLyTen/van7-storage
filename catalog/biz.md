@@ -4,7 +4,7 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) ← | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 331**
+**Items in this section: 332**
 
 ## Contents
 - [CRM](#crm) (18)
@@ -16,7 +16,7 @@
 - [Shops](#shops) (10)
 - [Startup Funds](#startup-funds) (11)
 - [Tenders & Procurement](#tenders--procurement) (11)
-- [Trading](#trading) (105)
+- [Trading](#trading) (106)
 - [Other](#other) (6)
 
 ## CRM
@@ -278,6 +278,7 @@
 - [AP2](https://github.com/google-agentic-commerce/AP2) - Agent Payments Protocol: open spec plus Python SDK and samples for secure AI-agent payments with verifiable credentials and mandates; Google ADK demos; Apache-2.0.
 - [Aperture (L402)](https://github.com/lightninglabs/aperture) - L402 reverse proxy: sells HTTP API access per request over Lightning, with macaroon tokens and optional MPP payment scheme; Go binary or Docker; MIT.
 - [ATAS](https://atas.net/) - Volume analysis and order flow trading platform for futures, cryptocurrency and stocks
+- [Awesome ChatGPT Trading](https://github.com/51bodila/awesome-chatgpt-trading) - Learn quant trading from zero or trade now with AI agents: 44 strategies, backtests, 100 ChatGPT prompts and a bull-vs-bear committee, with paper and live trading on Alpaca via ChatGPT or Codex.
 - [backtrader](https://github.com/mementum/backtrader) - Python backtesting framework for trading strategies; open source, supports brokers and data feeds.
 - [Binance API](https://developers.binance.com) - Official Binance developer center: spot, futures and wallet REST/WebSocket APIs and testnet.
 - [Bookmap](https://bookmap.com/en) - Trading platform visualizing market liquidity and the order book in real time

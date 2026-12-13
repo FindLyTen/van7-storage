@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) ← | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 223**
+**Items in this section: 224**
 
 ## Contents
 - [Collections](#collections) (14)
-- [Courses](#courses) (132)
+- [Courses](#courses) (133)
 - [Data Archives](#data-archives) (6)
 - [Interviews](#interviews) (19)
 - [Libraries](#libraries) (21)
@@ -129,6 +129,7 @@
 - [Oh My Git!](https://github.com/git-learning-game/oh-my-git) - Interactive Git learning game: play cards to run real Git commands and see the repository graph change, for beginners and teams.
 - [Open Culture](https://www.openculture.com/freeonlinecourses) - giant catalog of educational programs from Harvard, MIT, Oxford and other elite universities
 - [OpenVim](https://openvim.com/) - OpenVim: interactive Vim tutorial in your browser - learn the keys step by step with guided exercises, nothing to install.
+- [Oracle Agentic AI Foundations Associate](https://mylearn.oracle.com/ou/learning-path/become-an-oracle-agentic-ai-foundations-associate/163239) - Oracle learning path for the Agentic AI Foundations Associate certification: agentic AI fundamentals, LangChain and OpenAI Agents SDK, MCP, multi-agent systems, guardrails and OCI AI Agents.
 - [OSSU Computer Science](https://github.com/ossu/computer-science) - Free self taught computer science curriculum using online courses from leading universities
 - [PostgreSQL Exercises](https://pgexercises.com/) - Welcome to PostgreSQL Exercises! This site was born when I noticed that there's a load of material out there to help people learn about SQL, but not a great deal to make it easy to learn by doing.
 - [PostNauka](https://postnauka.org/) - Russian-language lectures and articles by scientists: science, society, philosophy

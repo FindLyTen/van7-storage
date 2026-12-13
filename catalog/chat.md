@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) ← | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 90**
+**Items in this section: 91**
 
 ## Contents
 - [Bots & API](#bots--api) (14)
-- [Clients](#clients) (26)
+- [Clients](#clients) (27)
 - [Mailing](#mailing) (10)
 - [Messengers](#messengers) (13)
 - [Temporary Email](#temporary-email) (12)
@@ -48,6 +48,7 @@
 - [Mailflare for macOS](https://github.com/hieunc229/mailflare-macos) - Fast native macOS mail app for self-hosted Mailflare servers plus Gmail, Outlook, iCloud, Yahoo and more: offline, rich text, AI writer, templates, unsubscribe; Swift; AGPL-3.0.
 - [Microsoft Teams](https://teams.microsoft.com) - Team collaboration hub with chat, meetings, channels and Office integration inside Microsoft 365.
 - [Profanity](https://profanity-im.github.io/) - Console-based XMPP client for the terminal with OMEMO encryption, vim-like key bindings and plugins in C and Python, built for people who live in tmux.
+- [RustCord](https://github.com/VRonGitHub/RustCord) - Lightweight native Discord client for Windows, Linux and macOS written in Rust: egui/OpenGL UI in one small program, no Electron or browser engine - a fast unofficial alternative to the official app.
 - [SimpleX](https://simplex.chat) - Private messenger without any user IDs: connect by invitation link, with end-to-end encryption and no metadata.
 - [Skype](https://www.skype.com) - Video and voice calling service now delivered through Microsoft Teams for personal and business calls.
 - [Slack](https://slack.com) - Team chat and productivity platform; workspace messaging, app.

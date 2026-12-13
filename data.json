@@ -23146,6 +23146,27 @@
    "id": "it_1797105915357000000",
    "name": "Sculta",
    "url": "https://github.com/wrong-nebula/sculta"
+  },
+  {
+   "cat": "chat_clients",
+   "desc": "Lightweight native Discord client for Windows, Linux and macOS written in Rust: egui/OpenGL UI in one small program, no Electron or browser engine - a fast unofficial alternative to the official app.",
+   "id": "it_1797183320220000000",
+   "name": "RustCord",
+   "url": "https://github.com/VRonGitHub/RustCord"
+  },
+  {
+   "cat": "edu_courses",
+   "desc": "Oracle learning path for the Agentic AI Foundations Associate certification: agentic AI fundamentals, LangChain and OpenAI Agents SDK, MCP, multi-agent systems, guardrails and OCI AI Agents.",
+   "id": "it_1797183320220000001",
+   "name": "Oracle Agentic AI Foundations Associate",
+   "url": "https://mylearn.oracle.com/ou/learning-path/become-an-oracle-agentic-ai-foundations-associate/163239"
+  },
+  {
+   "cat": "biz_trade",
+   "desc": "Learn quant trading from zero or trade now with AI agents: 44 strategies, backtests, 100 ChatGPT prompts and a bull-vs-bear committee, with paper and live trading on Alpaca via ChatGPT or Codex.",
+   "id": "it_1797183320220000002",
+   "name": "Awesome ChatGPT Trading",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading"
   }
  ]
 }
