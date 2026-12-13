@@ -20979,10 +20979,10 @@
   },
   {
    "cat": "osint_nick",
-   "desc": "Searches a username across hundreds of social networks, forums and dating sites and shows where the account exists.",
+   "desc": "Username, email and phone OSINT with integrated premium data. Some username checks need no account; full access requires an account and premium data is paid.",
    "id": "it_1795192154209061",
    "name": "UserSearch",
-   "url": "https://usersearch.org/"
+   "url": "https://usersearch.com/"
   },
   {
    "cat": "osint_phone",
