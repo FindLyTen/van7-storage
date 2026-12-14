@@ -9,9 +9,9 @@ description: `oss` (open source, open weights or self-hostable), `free` (usable 
 account or card) or `freemium` (a free tier exists next to paid plans). Entries without a tag
 are not listed — the catalog does not know their price, and guessing would be worse than saying so.
 
-**Items: 994** — free 41 · oss 817 · freemium 136
+**Items: 996** — free 42 · oss 817 · freemium 137
 
-## 🤖 AI & Agents (307)
+## 🤖 AI & Agents (309)
 - [9router](https://github.com/decolua/9router) `oss` - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
 - [ADK Python](https://github.com/google/adk-python) `oss` - Google Agent Development Kit for Python: code-first framework to build, evaluate and deploy AI agents and multi-agent workflows with tools and MCP; pip install google-adk; Apache-2.0.
 - [Agency Agents](https://github.com/msitarzewski/agency-agents) `oss` - Collection of role-based AI agents for Claude Code: frontend, marketing, QA and other specialists as ready-to-install markdown subagents; desktop app for macOS, Linux, Windows; MIT.
@@ -107,6 +107,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [Flowise](https://github.com/FlowiseAI/Flowise) `oss` - Low-code visual builder for AI agents and chatflows: drag-and-drop LLM chains, tools, RAG and API endpoints; npm or Docker; Apache-2.0; repo archived.
 - [Free Coding Models](https://github.com/vava-nessa/free-coding-models) `freemium` - A CLI tool: finds, benchmarks and installs 170+ free coding LLMs from 15+ providers in real time; a free replacement for paid APIs for agents.
 - [free-pi](https://freepi.ai/) `oss` - Free AI coding agent CLI for the terminal: Pi harness, daily free allowance funded by terminal ads, several hosted models; npx free-pi-cli; TypeScript; MIT.
+- [Freebuff](https://freebuff.ai/) `free` - Freebuff: one free AI for everything — chat, a coding agent (Buffy) and website building on any device, marketed as free to use without limits.
 - [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) `oss` - Self-hosted router aggregating 34 free LLM providers and 635 free model endpoints behind one OpenAI-compatible API; encrypted keys, failover, per-key quota tracking
 - [g-search + fetcher](https://github.com/jae-jae/g-search-mcp) `free` - API-key-free Google search + JS-rendered page fetch pair: lightweight, no browser needed; free, no key; well-regarded community.
 - [Gamma](https://gamma.app/) `free` - Gamma is your free-to-use AI design partner for creating effortless presentations, websites, and more. No coding or design skills required.
@@ -203,6 +204,7 @@ are not listed — the catalog does not know their price, and guessing would be 
 - [new-api](https://github.com/QuantumNous/new-api) `oss` - Open-source self-hosted LLM gateway with OpenAI/Claude/Gemini-compatible APIs, model routing, accounts and billing; one panel for many providers
 - [NightCafe Studio](https://creator.nightcafe.studio/) `freemium` - AI art generator community app (SD/FLUX/DALL-E models): styles, prints, daily free credits.
 - [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) `oss` - Self-hosted MCP server for the Notion API: read and edit pages, query databases, keyword search. No longer actively maintained; Notion recommends hosted Remote Notion MCP.
+- [NVIDIA Build (NIM)](https://build.nvidia.com/) `freemium` - NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications, with free credits for developers to try the endpoints.
 - [NVIDIA Dynamo-Triton](https://developer.nvidia.com/dynamo-triton) `oss` - NVIDIA's open-source inference server for deploying models from many frameworks on GPU and CPU.
 - [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) `oss` - Teams-first multi-agent orchestration layer for Claude Code: agent teams, hooks, slash commands and workflow automations installed as plugins; MIT.
 - [Ollama](https://ollama.com/) `oss` - Model runner for local and cloud LLMs: 257 models (21 cloud) with tools, thinking, vision, embedding support; ollama pull and run, local REST API, one binary; Go; MIT.

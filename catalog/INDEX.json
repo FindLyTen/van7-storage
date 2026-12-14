@@ -1,14 +1,14 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 3162,
+ "items_total": 3170,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 814,
+   "count": 822,
    "subsections": [
     {
      "id": "ai_memory",
@@ -18,7 +18,7 @@
     {
      "id": "ai_agents",
      "name": "AI Agents",
-     "count": 175
+     "count": 177
     },
     {
      "id": "ai_image",
@@ -63,12 +63,12 @@
     {
      "id": "ai_local",
      "name": "Local Models",
-     "count": 60
+     "count": 62
     },
     {
      "id": "ai_router",
      "name": "Routers & Gateways",
-     "count": 23
+     "count": 27
     },
     {
      "id": "ai_skills",

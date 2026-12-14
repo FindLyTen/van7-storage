@@ -1,11 +1,11 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "count": 994,
+ "count": 996,
  "by_tag": {
-  "free": 41,
+  "free": 42,
   "oss": 817,
-  "freemium": 136
+  "freemium": 137
  },
  "items": [
   {
@@ -2754,6 +2754,15 @@
    "checked": "2026-12-14"
   },
   {
+   "id": "it_1973724412082400001",
+   "name": "Freebuff",
+   "url": "https://freebuff.ai/",
+   "desc": "Freebuff: one free AI for everything — chat, a coding agent (Buffy) and website building on any device, marketed as free to use without limits.",
+   "cat": "ai_agents",
+   "free": "free",
+   "checked": "2026-12-14"
+  },
+  {
    "id": "it_1794671930221496863",
    "name": "FreeCAD",
    "url": "https://www.freecad.org",
@@ -5422,6 +5431,15 @@
    "desc": "Push notifications to phone via self-hosted ntfy: pairs with Healthchecks; free, self-hostable; community, active.",
    "cat": "infra_mon",
    "free": "oss",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "it_17939144453272",
+   "name": "NVIDIA Build (NIM)",
+   "url": "https://build.nvidia.com/",
+   "desc": "NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications, with free credits for developers to try the endpoints.",
+   "cat": "ai_api",
+   "free": "freemium",
    "checked": "2026-12-14"
   },
   {

@@ -15338,11 +15338,12 @@
   },
   {
    "cat": "ai_api",
-   "desc": "NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications.",
+   "desc": "NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications, with free credits for developers to try the endpoints.",
    "id": "it_17939144453272",
    "name": "NVIDIA Build (NIM)",
    "url": "https://build.nvidia.com/",
-   "checked": "2026-12-14"
+   "checked": "2026-12-14",
+   "free": "freemium"
   },
   {
    "cat": "biz_jobs",
@@ -21198,10 +21199,10 @@
   },
   {
    "cat": "ai_api",
-   "desc": "Nous Research portal for open AI models and agents (Hermes); open-source model access, research and training platform.",
+   "desc": "Nous Portal — one account for Hermes Agent, the Inference API and Hermes Cloud: hundreds of models and tools, free to start.",
    "id": "it_1794752816702663966",
    "name": "Nous Portal",
-   "url": "https://nousresearch.com",
+   "url": "https://portal.nousresearch.com/",
    "checked": "2026-12-14"
   },
   {
@@ -27141,6 +27142,71 @@
    "id": "it_1797183320220000002",
    "name": "Awesome ChatGPT Trading",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "Le Chat, Mistral's assistant for chat, writing and agents with its own frontier models.",
+   "id": "it_1973724412082300000",
+   "name": "Le Chat (Mistral)",
+   "url": "https://chat.mistral.ai/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_local",
+   "desc": "DeepSeek's chat app: the DeepSeek assistant with search, code and file modes in the browser.",
+   "id": "it_1973724412082300001",
+   "name": "DeepSeek Chat",
+   "url": "https://chat.deepseek.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Manus: an autonomous agent that completes multi-step tasks in a cloud browser and reports the result.",
+   "id": "it_1973724412082300002",
+   "name": "Manus",
+   "url": "https://manus.im/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_router",
+   "desc": "WusRouter — free AI model gateway: access free models and integrate them into your apps through one endpoint.",
+   "id": "it_1973724412082300003",
+   "name": "WusRouter",
+   "url": "https://wusrouter.com/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_router",
+   "desc": "Infron: AI inference for growing businesses — partner pricing, service tiers and custom inference with 24/7 engineering support.",
+   "id": "it_1973724412082300004",
+   "name": "Infron",
+   "url": "https://infron.ai/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_router",
+   "desc": "LLM7.io: one OpenAI-compatible endpoint for many models, positioned on prices below direct provider billing.",
+   "id": "it_1973724412082300005",
+   "name": "LLM7.io",
+   "url": "https://llm7.io/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_router",
+   "desc": "Numes: a marketplace of frontier and specialized models in one place — pay by card or Bitcoin, or sell your own capacity as a provider.",
+   "id": "it_1973724412082400000",
+   "name": "Numes",
+   "url": "https://numes.ai/",
+   "checked": "2026-12-14"
+  },
+  {
+   "cat": "ai_agents",
+   "desc": "Freebuff: one free AI for everything — chat, a coding agent (Buffy) and website building on any device, marketed as free to use without limits.",
+   "id": "it_1973724412082400001",
+   "name": "Freebuff",
+   "url": "https://freebuff.ai/",
+   "free": "free",
    "checked": "2026-12-14"
   }
  ]

@@ -4,11 +4,11 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 814**
+**Items in this section: 822**
 
 ## Contents
 - [Agent Memory](#agent-memory) (55)
-- [AI Agents](#ai-agents) (175)
+- [AI Agents](#ai-agents) (177)
 - [AI Images](#ai-images) (35)
 - [AI Search](#ai-search) (22)
 - [AI Security](#ai-security) (20)
@@ -17,8 +17,8 @@
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (38)
 - [Collections](#collections) (41)
-- [Local Models](#local-models) (60)
-- [Routers & Gateways](#routers--gateways) (23)
+- [Local Models](#local-models) (62)
+- [Routers & Gateways](#routers--gateways) (27)
 - [Skills](#skills) (106)
 - [Voice & Transcription](#voice--transcription) (29)
 - [Other](#other) (2)
@@ -144,6 +144,7 @@
 - [flow](https://github.com/Facets-cloud/flow) - Local CLI that turns isolated Claude Code or Codex sessions into a continuous working relationship: named work, session briefs, dated notes and a mailbox; SQLite and markdown in ~/.flow.
 - [Flowise](https://github.com/FlowiseAI/Flowise) - Low-code visual builder for AI agents and chatflows: drag-and-drop LLM chains, tools, RAG and API endpoints; npm or Docker; Apache-2.0; repo archived.
 - [Free DeepSeek API](https://github.com/ForgetMeAI/FreeDeepseekAPI) - Free DeepSeek API workaround: mimics browser login to DeepSeek site, exposes chat as API key for use in tools like Claude Code.
+- [Freebuff](https://freebuff.ai/) - Freebuff: one free AI for everything — chat, a coding agent (Buffy) and website building on any device, marketed as free to use without limits.
 - [FreeHand](https://github.com/microsoft/FreeHand) - Minimal agent harness from Microsoft that gives the model one bash tool, a short prompt and self-managed context, with a meter for context, cost and time.
 - [gnhf](https://github.com/kunchenguid/gnhf) - orchestrator that runs a coding agent (Claude Code, Codex, etc.) in an endless loop of "small step → commit → next step" while you sleep
 - [Google AX](https://github.com/google/ax) - Google framework for AI-oriented CLI tools: property tests, LLM evaluation, fast iteration on CLI agents.
@@ -175,6 +176,7 @@
 - [Looper](https://github.com/nexu-io/looper) - Autonomous AI dev team for GitHub and Forgejo repos: planner, reviewer, fixer and worker loops that plan, review, fix and ship pull requests.
 - [Lovable](https://lovable.dev/) - AI full-stack app builder: prompt to React web apps with GitHub sync and database; free tier plus paid plans.
 - [MagesticAI](https://github.com/dataseeek/MagesticAI) - web platform (a fork of the Aperant project) for managing several AI agents through a browser
+- [Manus](https://manus.im/) - Manus: an autonomous agent that completes multi-step tasks in a cloud browser and reports the result.
 - [Mastra](https://mastra.ai/) - TypeScript AI framework for agents with memory, tools, MCP, and observability.
 - [MateClaw](https://github.com/mateaix/mateclaw) - an AI agent for Clawdh/Cloudflare: automation through natural language
 - [Meetily](https://github.com/Zackriya-Solutions/meetily) - This is an AI secretary for meetings, but a private one: it listens to the conversation, recognizes speech and makes notes right on your computer; nothing flies off to the cloud, unlike Zoom-like services.
@@ -495,8 +497,8 @@
 - [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) - Official Neon MCP server: create projects and branches, run SQL and inspect schema on Neon Postgres.
 - [new-api](https://github.com/QuantumNous/new-api) - Open-source self-hosted LLM gateway with OpenAI/Claude/Gemini-compatible APIs, model routing, accounts and billing; one panel for many providers
 - [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) - Self-hosted MCP server for the Notion API: read and edit pages, query databases, keyword search. No longer actively maintained; Notion recommends hosted Remote Notion MCP.
-- [Nous Portal](https://nousresearch.com) - Nous Research portal for open AI models and agents (Hermes); open-source model access, research and training platform.
-- [NVIDIA Build (NIM)](https://build.nvidia.com/) - NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications.
+- [Nous Portal](https://portal.nousresearch.com/) - Nous Portal — one account for Hermes Agent, the Inference API and Hermes Cloud: hundreds of models and tools, free to start.
+- [NVIDIA Build (NIM)](https://build.nvidia.com/) - NVIDIA API catalog (NIM): free inference endpoints and agentic skills for building AI applications, with free credits for developers to try the endpoints.
 - [OpenCode Zen](https://opencode.ai/zen) - Curated model set for coding agents from the OpenCode team: models tested and benchmarked for agent use, transparent per-request pricing with zero markup, monthly spend limits; proprietary SaaS.
 - [Outlines](https://github.com/dottxt-ai/outlines) - Structured generation for language models: constrain output with regex, JSON schema and grammars so the model can only produce valid values.
 - [Oxylabs Web API MCP](https://github.com/oxylabs/web-api-mcp) - Oxylabs Web API MCP server: search, scrape to Markdown/JSON/screenshot, async polling, target scrapers, token-aware output; Python 3.10+, self-host; MIT.
@@ -661,6 +663,7 @@
 - [Clef (Cloudflare)](https://huggingface.co/Cloudflare/clef) - 27B multimodal decision model (Cloudflare): reads state (text/JSON/images/video) + question schema, outputs option probabilities in one pass. No free text/parsing. Apache-2.0, Clef-Flash variant.
 - [Colibri](https://github.com/JustVugg/colibri) - this is a program that lets you run a gigantic AI model (744 billion parameters, normally requiring a server costing millions) on an ordinary laptop with 25 GB of memory.
 - [DeepSeek](https://www.deepseek.com/) - DeepSeek's official site for its models and AI assistant, with chat and developer resources.
+- [DeepSeek Chat](https://chat.deepseek.com/) - DeepSeek's chat app: the DeepSeek assistant with search, code and file modes in the browser.
 - [Dexter-1](https://github.com/Steelman-Labs/dexter) - Dexter-1: Steelman Labs 0.8B vision-language-action model for computer use; server, macOS client and Claude Code/Codex/Pi plugins drive mouse move, clicks, drag and scroll in any GUI.
 - [EmbeddingGemma 2 Typed Decisions](https://huggingface.co/mrm8488/embeddinggemma-2-ft-typed-decision) - EmbeddingGemma 2 fine-tune for typed decisions: given workflow state and a question schema returns calibrated choice, score or bool answers for agent traces, tickets and alerts; Apache-2.0.
 - [ExLlamaV2](https://github.com/turboderp-org/exllamav2) - Fast inference library for running LLMs locally on consumer GPUs using EXL2 quantisation, with very high throughput.
@@ -676,6 +679,7 @@
 - [Kimi K3](https://github.com/MoonshotAI/Kimi-K3) - Moonshot AI's open frontier model presented as a GitHub repository with weights, technical report and inference instructions.
 - [Kimi K3 in C](https://github.com/FareedKhan-dev/kimi-k3-in-c) - Implementation of the Kimi K3 LLM in pure C: weight parser, inference, tokenizer — learn how LLMs work inside without frameworks.
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - Single-file GGUF inference app with a KoboldAI web UI: zero install, runs LLMs, image and speech models on CPU or GPU.
+- [Le Chat (Mistral)](https://chat.mistral.ai/) - Le Chat, Mistral's assistant for chat, writing and agents with its own frontier models.
 - [LeRobot](https://github.com/huggingface/lerobot) - End-to-end learning for real-world robotics: datasets, pretrained policies, simulation environments and hardware integrations to make robot AI accessible.
 - [Llama 4](https://dev.meta.ai/llama/models/llama-4) - Meta's official Llama 4 page: natively multimodal models for text and image understanding, with download and deployment links.
 - [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) - Unified tool to fine-tune and serve many open LLMs and VLMs from a web UI or CLI.
@@ -719,8 +723,11 @@
 - [Gemini Web2API Go](https://github.com/zexadev/gemini-web2api-go) - Self-hosted proxy turning the free Gemini web app into an OpenAI-compatible API and native Gemini endpoint, with MCP tools; no API key; cookie and proxy pools, admin dashboard; Go.
 - [Groq](https://groq.com/) - Inference cloud with very fast token generation on custom LPUs and OpenAI-compatible APIs for open models.
 - [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) - Self-hosted gateway: one OpenAI Responses-compatible API for Codex, Claude Code, OpenCode and 26 agent harnesses; sessions, streaming, files; Docker; Apache-2.0.
+- [Infron](https://infron.ai/) - Infron: AI inference for growing businesses — partner pricing, service tiers and custom inference with 24/7 engineering support.
 - [kenari](https://kenari.id) - LLM gateway: one API key for hundreds of models with automatic provider fallback; OpenAI/Anthropic-compatible, BYOK and prepaid balance.
+- [LLM7.io](https://llm7.io/) - LLM7.io: one OpenAI-compatible endpoint for many models, positioned on prices below direct provider billing.
 - [Muse2API](https://github.com/www222fff/muse2api) - Unofficial OpenAI-compatible gateway to muse.ai: drives the muse.ai web app via browser automation (CDP) with an account-cookie pool; against muse.ai ToS; MIT.
+- [Numes](https://numes.ai/) - Numes: a marketplace of frontier and specialized models in one place — pay by card or Bitcoin, or sell your own capacity as a provider.
 - [OminiBridge](https://github.com/AsymAlwali/OminiBridge) - Ultra-lightweight open-source proxy abstraction layer unifying AI models and live search behind one API/SDK for humans and autonomous agents; SSRF-safe; TypeScript and Python; MIT.
 - [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - Free open-source (MIT) AI gateway: one OpenAI-compatible endpoint, 505 providers (76 with free access), quota-aware fallback, caching and token compression.
 - [OmniRoute (ChrisCompton)](https://github.com/ChrisCompton/omniroute) - Fork of cheaper-inference/OmniRoute: AI gateway for multi-provider LLMs with OpenAI-compatible endpoint, routing, load balancing, retries, caching and observability.
@@ -732,6 +739,7 @@
 - [Respan](https://www.respan.ai) - Open-source AI gateway to route, monitor and evaluate every agent run; observability, traces and red-teaming through one API.
 - [treg (OpenRouter for Tools)](https://github.com/superdesigndev/treg) - OpenRouter for agent tools: one base URL and token to call thousands of pay-per-call endpoints (SEO, social, enrichment, scraping, media) plus team keys, skills and CLIs via CLI and MCP.
 - [UnoRouter](https://unorouter.com) - One key for 233+ AI models through a single OpenAI-compatible API; chat, agents and coding clients; free and paid models.
+- [WusRouter](https://wusrouter.com/) - WusRouter — free AI model gateway: access free models and integrate them into your apps through one endpoint.
 - [ZenMux](https://zenmux.ai/platform/management) - Unified API gateway for 100+ AI models from many providers; OpenAI/Anthropic/Vertex-compatible base URL, one API key after signup, paid plans.
 - [Zro](https://zro.moonmath.ai) - Private, zero-retention inference endpoint for coding agents; OpenAI-compatible API, multi-region, open-source serving stack.
 ↑ [back to top](#)
