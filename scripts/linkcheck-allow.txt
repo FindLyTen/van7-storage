@@ -1,0 +1,10 @@
+# Hosts that answer 404 to datacenter IPs (GitHub Actions runners) while
+# serving 200 to real browsers. Verified manually 2026-12-14: HEAD=404,
+# GET=200 from a residential connection for every host below.
+# Entries are downgraded from "dead" to "allowed" in the report — still
+# printed every week, so remove a line when the site stops doing this.
+wolframalpha.com
+algorithm-visualizer.org
+kaggle.com
+hoshutuda.md
+intelx.io

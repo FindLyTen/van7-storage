@@ -14,6 +14,12 @@ github.com URLs are checked through the GitHub API when GITHUB_TOKEN (or
 GH_TOKEN) is set: that verifies sub-paths such as /tree/main/src/slack, which
 a plain HTTP request happily answers with 200 even after the folder is gone.
 
+A 404 on HEAD is retried with GET — several large sites answer 404 to HEAD
+and 200 to a browser. Hosts in scripts/linkcheck-allow.txt are downgraded
+from `dead` to `allowed` (still printed): they serve 404 to datacenter IPs
+while being alive for real users, which the weekly CI run cannot tell apart
+from a truly dead link without a human-verified exception.
+
 Exit code 1 when at least one dead link is found, so CI can fail on it.
 """
 from __future__ import annotations
@@ -26,6 +32,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -105,8 +112,8 @@ def classify(url: str, timeout: float) -> tuple[str, int]:
                 return "ok", resp.status
         except urllib.error.HTTPError as exc:
             code = exc.code
-            if method == "HEAD" and code in (400, 403, 405, 406, 501):
-                continue  # HEAD is often rejected; retry with GET
+            if method == "HEAD" and (code in (400, 403, 405, 406, 501) or code in DEAD_CODES):
+                continue  # HEAD is often rejected or answered 404; retry with GET
             if code in DEAD_CODES:
                 return "dead", code
             if code in (401, 403, 429):
@@ -117,6 +124,23 @@ def classify(url: str, timeout: float) -> tuple[str, int]:
             if method == "HEAD":
                 continue
     return last
+
+
+def load_allowlist() -> set[str]:
+    path = Path(__file__).resolve().parent / "linkcheck-allow.txt"
+    if not path.exists():
+        return set()
+    hosts = set()
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#"):
+            hosts.add(line.lower())
+    return hosts
+
+
+def host_allowed(url: str, allow: set[str]) -> bool:
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
+    return any(host == h or host.endswith("." + h) for h in allow)
 
 
 def main() -> int:
@@ -132,19 +156,22 @@ def main() -> int:
     if args.section:
         items = [it for it in items if it["cat"].startswith(args.section)]
 
+    allow = load_allowlist()
     report = []
     with cf.ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(classify, it["url"], args.timeout): it for it in items}
         for fut in cf.as_completed(futures):
             it = futures[fut]
             status, code = fut.result()
+            if status == "dead" and host_allowed(it["url"], allow):
+                status = "allowed"
             report.append({"id": it["id"], "name": it["name"], "url": it["url"], "cat": it["cat"], "status": status, "code": code})
 
     report.sort(key=lambda r: (r["status"], r["cat"], r["name"].lower()))
     counts = collections.Counter(r["status"] for r in report)
     print(f"checked {len(report)} urls: " + ", ".join(f"{k}={v}" for k, v in counts.most_common()))
 
-    for status in ("dead", "bad-url", "error", "blocked"):
+    for status in ("dead", "bad-url", "allowed", "error", "blocked"):
         rows = [r for r in report if r["status"] == status]
         if not rows:
             continue
