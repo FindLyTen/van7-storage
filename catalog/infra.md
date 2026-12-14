@@ -50,8 +50,8 @@
 - [Docker](https://www.docker.com/) - Container platform: build, ship and run containers locally and on registries; free Docker Engine, paid plans.
 - [DriveBase](https://github.com/drivebase/drivebase) - Cloud-agnostic file manager for people and teams using several storage providers: browse, search and move files between clouds.
 - [Fastly](https://www.fastly.com) - Edge cloud platform for content delivery, caching, image optimisation and web application security.
-- [Flux](https://github.com/fluxcd/flux2) - GitOps continuous delivery for Kubernetes: reconciles cluster state from Git and OCI artifacts with automatic drift correction.
 - [Flux CD](https://fluxcd.io) - GitOps toolkit that keeps Kubernetes clusters in sync with Git and OCI artifacts.
+- [Flux CD (fluxcd)](https://github.com/fluxcd/flux2) - GitOps continuous delivery for Kubernetes: reconciles cluster state from Git and OCI artifacts with automatic drift correction.
 - [GMI Cloud](https://gmicloud.ai) - AI cloud for GPU compute, inference and agents on NVIDIA infrastructure
 - [Google Cloud Free](https://cloud.google.com/free) - Google Cloud free trial and always-free tier with credits and limited usage of core products.
 - [Google Cloud SDK](https://cloud.google.com/sdk) - CLI tools and libraries for Google Cloud (gcloud, gsutil, bq); free tool, GCP usage costs apply.

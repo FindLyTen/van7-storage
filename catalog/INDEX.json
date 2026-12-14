@@ -1,19 +1,19 @@
 {
  "generated_by": "scripts/build_views.py",
  "source": "data.json",
- "items_total": 3170,
+ "items_total": 3162,
  "categories_total": 122,
  "sections": [
   {
    "id": "ai",
    "name": "AI & Agents",
    "emoji": "🤖",
-   "count": 818,
+   "count": 814,
    "subsections": [
     {
      "id": "ai_memory",
      "name": "Agent Memory",
-     "count": 56
+     "count": 55
     },
     {
      "id": "ai_agents",
@@ -38,7 +38,7 @@
     {
      "id": "ai_video",
      "name": "AI Video",
-     "count": 45
+     "count": 44
     },
     {
      "id": "ai_api",
@@ -68,7 +68,7 @@
     {
      "id": "ai_router",
      "name": "Routers & Gateways",
-     "count": 25
+     "count": 23
     },
     {
      "id": "ai_skills",
@@ -83,18 +83,18 @@
    ],
    "json": "catalog/ai.json",
    "md": "catalog/ai.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/ai.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/ai.json"
   },
   {
    "id": "auto",
    "name": "Automation",
    "emoji": "⚙️",
-   "count": 154,
+   "count": 152,
    "subsections": [
     {
      "id": "auto_acc",
      "name": "Accounts & Mail",
-     "count": 7
+     "count": 6
     },
     {
      "id": "auto_browser",
@@ -104,7 +104,7 @@
     {
      "id": "auto_pc",
      "name": "PC Control",
-     "count": 10
+     "count": 9
     },
     {
      "id": "auto_parse",
@@ -124,7 +124,7 @@
    ],
    "json": "catalog/auto.json",
    "md": "catalog/auto.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/auto.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/auto.json"
   },
   {
    "id": "biz",
@@ -185,7 +185,7 @@
    ],
    "json": "catalog/biz.json",
    "md": "catalog/biz.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/biz.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/biz.json"
   },
   {
    "id": "chat",
@@ -226,7 +226,7 @@
    ],
    "json": "catalog/chat.json",
    "md": "catalog/chat.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/chat.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/chat.json"
   },
   {
    "id": "design",
@@ -272,7 +272,7 @@
    ],
    "json": "catalog/design.json",
    "md": "catalog/design.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/design.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/design.json"
   },
   {
    "id": "dev",
@@ -318,7 +318,7 @@
    ],
    "json": "catalog/dev.json",
    "md": "catalog/dev.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/dev.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/dev.json"
   },
   {
    "id": "devices",
@@ -349,7 +349,7 @@
    ],
    "json": "catalog/devices.json",
    "md": "catalog/devices.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/devices.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/devices.json"
   },
   {
    "id": "games",
@@ -380,13 +380,13 @@
    ],
    "json": "catalog/games.json",
    "md": "catalog/games.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/games.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/games.json"
   },
   {
    "id": "hack",
    "name": "Hacking",
    "emoji": "🛡️",
-   "count": 353,
+   "count": 351,
    "subsections": [
     {
      "id": "hack_brute",
@@ -406,7 +406,7 @@
     {
      "id": "hack_pentest",
      "name": "Pentest",
-     "count": 153
+     "count": 152
     },
     {
      "id": "hack_phish",
@@ -416,12 +416,12 @@
     {
      "id": "hack_tools",
      "name": "Tools",
-     "count": 35
+     "count": 34
     }
    ],
    "json": "catalog/hack.json",
    "md": "catalog/hack.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/hack.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/hack.json"
   },
   {
    "id": "infra",
@@ -462,7 +462,7 @@
    ],
    "json": "catalog/infra.json",
    "md": "catalog/infra.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/infra.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/infra.json"
   },
   {
    "id": "edu",
@@ -503,7 +503,7 @@
    ],
    "json": "catalog/edu.json",
    "md": "catalog/edu.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/edu.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/edu.json"
   },
   {
    "id": "life",
@@ -529,7 +529,7 @@
    ],
    "json": "catalog/life.json",
    "md": "catalog/life.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/life.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/life.json"
   },
   {
    "id": "media",
@@ -565,7 +565,7 @@
    ],
    "json": "catalog/media.json",
    "md": "catalog/media.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/media.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/media.json"
   },
   {
    "id": "net",
@@ -596,7 +596,7 @@
    ],
    "json": "catalog/net.json",
    "md": "catalog/net.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/net.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/net.json"
   },
   {
    "id": "osint",
@@ -667,7 +667,7 @@
    ],
    "json": "catalog/osint.json",
    "md": "catalog/osint.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/osint.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/osint.json"
   },
   {
    "id": "win",
@@ -693,7 +693,7 @@
    ],
    "json": "catalog/win.json",
    "md": "catalog/win.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7_storage/main/catalog/win.json"
+   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/win.json"
   }
  ]
 }

@@ -4,21 +4,21 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) ← | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 818**
+**Items in this section: 814**
 
 ## Contents
-- [Agent Memory](#agent-memory) (56)
+- [Agent Memory](#agent-memory) (55)
 - [AI Agents](#ai-agents) (175)
 - [AI Images](#ai-images) (35)
 - [AI Search](#ai-search) (22)
 - [AI Security](#ai-security) (20)
-- [AI Video](#ai-video) (45)
+- [AI Video](#ai-video) (44)
 - [API & MCP](#api--mcp) (154)
 - [Avatars & Deepfakes](#avatars--deepfakes) (10)
 - [CLI Tools](#cli-tools) (38)
 - [Collections](#collections) (41)
 - [Local Models](#local-models) (60)
-- [Routers & Gateways](#routers--gateways) (25)
+- [Routers & Gateways](#routers--gateways) (23)
 - [Skills](#skills) (106)
 - [Voice & Transcription](#voice--transcription) (29)
 - [Other](#other) (2)
@@ -74,7 +74,6 @@
 - [Unstructured](https://github.com/Unstructured-IO/unstructured) - Open-source toolkit that turns messy documents such as PDF, DOCX, HTML and images into clean structured data for RAG and LLM pipelines.
 - [Utopia](https://github.com/deeplethe/utopia) - Open-source enterprise world model: bitemporal knowledge graph, ontologies, RAG, MCP, agentic search. Rust+Postgres, self-host, works offline/air-gapped.
 - [Vald](https://github.com/vdaas/vald) - Highly scalable distributed vector search engine on Kubernetes: automatic indexing, multiple replicas and billion-scale approximate nearest neighbor search.
-- [Vector Flow](https://github.com/currentslab/vectorflow) - Open-source vector database and search engine for embeddings: simple API, disk-based indexes and support for large-scale semantic search.
 - [Vespa](https://vespa.ai/) - Search and AI platform that combines vector search, lexical search and ranking in one engine, with real-time updates at scale.
 - [Voyage AI](https://www.voyageai.com/) - Embedding and reranking models API for search, retrieval, and RAG applications.
 - [Weaviate](https://weaviate.io/) - Open-source AI-native vector database with hybrid search, built-in modules, and a GraphQL API.
@@ -126,7 +125,7 @@
 - [CowAgent](https://github.com/zhayujie/CowAgent) - Open-source personal AI assistant and agent harness: plans tasks, runs tools and skills, self-evolves with memory and knowledge; multi-agent, multi-model, multi-channel; MIT.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous AI agents in crews: role-based collaboration, tasks, tools, flows and hierarchical processes; Python; MIT.
 - [Cua AI](https://cua.ai/) - powerful Computer Use agent that can work with applications almost like a real user
-- [CyberStrikeAI](https://github.com/Ed1s0nZ/CyberStrikeAI) - AI-native cybersecurity platform written in Go: governed execution of security operations with evidence capture and memory.
+- [CyberStrikeAI](https://github.com/Sycun/CyberStrikeAI) - AI-native cybersecurity platform in Go: governed execution of security operations with evidence capture and memory; maintained fork, upstream repo removed.
 - [Dataroom](https://dataroom.hanxiao.io/) - autonomous AI researcher that assembles a structured folder of data on any topic you give it
 - [Deep Agents](https://github.com/langchain-ai/deepagents) - LangChain framework for deep agents: planning, memory, long-running tasks.
 - [DeepChecks](https://deepchecks.com/) - Testing and validation suite for ML and LLM systems: dozens of built-in checks for data integrity, model performance and RAG pipelines, in notebooks and CI.
@@ -272,7 +271,7 @@
 - [Diffusers](https://github.com/huggingface/diffusers) - Hugging Face library for state-of-the-art diffusion models: image, video and audio generation in PyTorch with pipelines, schedulers and training tools for thousands of checkpoints; Apache-2.0.
 - [Dream by Wombo](https://dream.ai/) - AI art generator app (Wombo): style-prompted images on web, iOS and Android; free to use with premium options.
 - [fal.ai](https://fal.ai) - Serverless inference platform with APIs for image, video and audio generative models.
-- [FLUX](https://github.com/black-forest-labs/flux) - Official inference repository for the FLUX.1 image models: text-to-image and editing weights with reference code for running them locally.
+- [FLUX.1 (Black Forest Labs)](https://github.com/black-forest-labs/flux) - Official inference repository for the FLUX.1 image models: text-to-image and editing weights with reference code for running them locally.
 - [Fooocus](https://github.com/lllyasviel/Fooocus) - Simplified Stable Diffusion interface that hides the settings: focus on the prompt and get high quality images with sensible defaults.
 - [Gods Eye View](https://github.com/bilawalsidhu/gods-eye-view) - Generation of a "top-down view" (satellite-style) of maps/locations from a description; AI art for OSINT and design.
 - [Google Gemini Image Generation](https://gemini.google.com/) - Google Gemini's image generation (Nano Banana family): prompt-based editing and upscaling; free Google account tier.
@@ -378,7 +377,6 @@
 - [Melies Cinematic Bible](https://melies.co/cinematic-techniques) - Reference library of 424 cinematography techniques in 13 categories (camera, lighting, lenses, editing); each has definition, film grammar, examples, AI shot prompt for Melies.
 - [MiniMax](https://www.minimax.io/) - AI platform with language, video and speech foundation models including the Hailuo video model
 - [MiniMax H3](https://github.com/MiniMax-AI/MiniMax-H3) - An omni-modal generative system from MiniMax: understands text+images+video+audio, generates video up to 2K/15 sec with native stereo sound. Comes with 9 skills for prompts and styles.
-- [Mochi](https://github.com/genmoai/mochi) - Genmo open-source text-to-video model: 1B-parameter asymmetric diffusion transformer focused on motion quality, runs on consumer GPUs with LoRA fine-tuning; Apache-2.0.
 - [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) - Generates HD short videos in one click from a topic or keyword: script, voiceover, subtitles, footage and music; a ready clip for TikTok/Shorts/Reels.
 - [Open-Sora](https://github.com/hpcaitech/Open-Sora) - Open-source video production model: text-to-video generation up to 1080p with training and inference pipeline, model weights and datasets; Python; Apache-2.0.
 - [OpenCreator](https://github.com/krillinai/OpenCreator) - Open-source AI creator workspace (ex-KrillinAI): video translation and dubbing, image and video generation, TTS, scripts, agent chat, Skills, MCP, local runtime; TypeScript; Apache-2.0.
@@ -447,7 +445,6 @@
 - [Google Analytics MCP](https://github.com/googleanalytics/google-analytics-mcp) - Official Google Analytics MCP: ask questions about site traffic, visitors, sources, events; read-only; Google Cloud OAuth; official Google, active 2026.
 - [Google Marketing Stack MCP](https://github.com/generalist-club/google-marketing-stack-mcp) - GA4 + Search Console + Sheets + Tag Manager + PageSpeed in ONE server, 44 tools, browser OAuth; free community project; verify at gate.
 - [Google MCP Servers](https://github.com/google/mcp) - Google's official list of managed and open-source Model Context Protocol servers, with deployment guidance and examples.
-- [Google PageSpeed MCP](https://github.com/GoogleChromeLabs/pagespeed-mcp) - Core Web Vitals / speed checks MCP for websites: free, no key; community.
 - [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) - Comprehensive Google Workspace MCP server: control Gmail, Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search and Drive from AI agents; CLI included; MIT.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - Official Grafana MCP server: search dashboards, query Prometheus/Loki and read incidents from an agent.
 - [Grep by Vercel](https://mcp.grep.app) - Regex search across 1M+ public GitHub repos via MCP remote server: instant real-world code examples for any library or pattern; free, no key; Vercel-maintained.
@@ -503,6 +500,7 @@
 - [OpenCode Zen](https://opencode.ai/zen) - Curated model set for coding agents from the OpenCode team: models tested and benchmarked for agent use, transparent per-request pricing with zero markup, monthly spend limits; proprietary SaaS.
 - [Outlines](https://github.com/dottxt-ai/outlines) - Structured generation for language models: constrain output with regex, JSON schema and grammars so the model can only produce valid values.
 - [Oxylabs Web API MCP](https://github.com/oxylabs/web-api-mcp) - Oxylabs Web API MCP server: search, scrape to Markdown/JSON/screenshot, async polling, target scrapers, token-aware output; Python 3.10+, self-host; MIT.
+- [PageSpeed Insights MCP](https://github.com/ruslanlap/pagespeed-insights-mcp) - MCP server for Google PageSpeed Insights and Chrome UX Report APIs: Core Web Vitals and speed checks from Claude, Cursor or any MCP client; Apache-2.0.
 - [Perplexity API](https://docs.perplexity.ai/) - Perplexity API platform: Search, Agent, Embeddings and research APIs with real-time web grounding for your own applications.
 - [Phone Harness MCP](https://github.com/phone-harness/mcp) - Phone Harness MCP: MCP server to control cloud iPhones and Android emulators: screen, tap, type, swipe, launch apps; OAuth sign-in, paid devices.
 - [pi-anyrouter](https://github.com/xifan2333/pi-anyrouter) - Pi provider extension adapting requests to client-specific shapes accepted by Any_router Claude Code and Codex Responses Lite routes
@@ -524,7 +522,7 @@
 - [Search Console MCP (Suganthan)](https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP) - Search Console MCP with 29 SEO tools: quick wins, content decay, CTR benchmarks, image audit; free, Google OAuth; very active (v2.5, Aug 2026).
 - [Semgrep MCP](https://github.com/semgrep/mcp) - Security scanning MCP for code diffs: finds vulnerabilities in PRs and local changes; freemium with free tier; official Semgrep, active.
 - [Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Official reference MCP server for step-by-step reasoning scaffold: structured thinking tool for agents; free, no key; maintained by MCP team.
-- [Slack MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/slack) - MCP server that lets an agent read channels, post messages and search Slack history through the Slack API.
+- [Slack MCP Server (korotovsky)](https://github.com/korotovsky/slack-mcp-server) - MCP server for Slack that needs no extra permissions: channels, DMs, group DMs, apps and smart history fetching; MIT.
 - [Snowflake MCP Server](https://github.com/Snowflake-Labs/mcp) - Official Snowflake MCP server: query warehouses, inspect schemas and call Cortex AI functions.
 - [Snyk Studio MCP](https://github.com/snyk/studio-mcp) - Snyk MCP server that adds Snyk security scanning (code, deps, IaC, containers, secrets) to MCP-enabled AI tools.
 - [Square MCP Server](https://github.com/square/square-mcp-server) - Official Square MCP server to manage payments, orders, catalog and customers from an agent.
@@ -713,8 +711,7 @@
 ↑ [back to top](#)
 
 ## Routers & Gateways
-- [9router](https://9router.com/) - AI gateway: one API key for dozens of models (GPT, Claude, Gemini)
-- [9router](https://github.com/decolua/9router) - Self-hosted router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint, 40+ providers, subscription-cheap-free fallback tiers.
+- [9router](https://github.com/decolua/9router) - Self-hosted MIT router for coding CLIs (Claude Code, Codex, Cursor, Cline, Copilot): one OpenAI-compatible endpoint over 40+ providers with automatic fallback to cheap or free tiers.
 - [APInexGate Reseller](https://apinex.bond/resell) - Open-source AI API gateway and reseller storefront: branded API platform from one upstream key, billing, subscriptions, vouchers, admin panel; web.
 - [claude-code-router](https://github.com/musistudio/claude-code-router) - Local control plane routing Claude Code and other AI agents across models and providers; route by task, fuse tools, stay free
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Proxy for AI providers with caching, rate limits, retries, logging and cost analytics.
@@ -725,8 +722,7 @@
 - [kenari](https://kenari.id) - LLM gateway: one API key for hundreds of models with automatic provider fallback; OpenAI/Anthropic-compatible, BYOK and prepaid balance.
 - [Muse2API](https://github.com/www222fff/muse2api) - Unofficial OpenAI-compatible gateway to muse.ai: drives the muse.ai web app via browser automation (CDP) with an account-cookie pool; against muse.ai ToS; MIT.
 - [OminiBridge](https://github.com/AsymAlwali/OminiBridge) - Ultra-lightweight open-source proxy abstraction layer unifying AI models and live search behind one API/SDK for humans and autonomous agents; SSRF-safe; TypeScript and Python; MIT.
-- [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - free AI gateway with a single connection point that unifies 160+ AI model providers and can automatically switch between them when limits run out
-- [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - Self-hosted MIT AI gateway: one endpoint, 375 providers (150+ free), 1400+ models; FREE_TIERS.md documents free tiers and dead ones
+- [OmniRoute](https://github.com/cheaper-inference/OmniRoute) - Free open-source (MIT) AI gateway: one OpenAI-compatible endpoint, 505 providers (76 with free access), quota-aware fallback, caching and token compression.
 - [OmniRoute (ChrisCompton)](https://github.com/ChrisCompton/omniroute) - Fork of cheaper-inference/OmniRoute: AI gateway for multi-provider LLMs with OpenAI-compatible endpoint, routing, load balancing, retries, caching and observability.
 - [Open Higgsfield AI](https://github.com/Anil-matcha/Open-Higgsfield-AI) - Open platform for video and image generation (a Higgsfield clone)
 - [OpenCodex](https://github.com/lidge-jun/opencodex) - A universal proxy provider for OpenAI Codex and Claude Code: connect any LLM (Claude, Gemini, Grok, DeepSeek, Ollama) to Codex CLI/App/SDK and Claude Code.

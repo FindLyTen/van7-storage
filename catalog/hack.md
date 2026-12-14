@@ -4,15 +4,15 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) ← | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 353**
+**Items in this section: 351**
 
 ## Contents
 - [Brute Force](#brute-force) (11)
 - [DDoS](#ddos) (2)
 - [Defense](#defense) (129)
-- [Pentest](#pentest) (153)
+- [Pentest](#pentest) (152)
 - [Phishing](#phishing) (10)
-- [Tools](#tools) (35)
+- [Tools](#tools) (34)
 - [Other](#other) (13)
 
 ## Brute Force
@@ -180,7 +180,6 @@
 - [Bettercap](https://www.bettercap.org/) - Swiss-army network attacks and monitoring framework: MITM, spoofing, WiFi/Bluetooth recon, HTTP proxy; for authorized testing; free, GPL.
 - [BloodHound](https://github.com/specterops/bloodhound) - Graph analysis of an Active Directory domain: collects relationships between users/groups/hosts and finds hidden escalation paths to domain admin. SpecterOps.
 - [Burp Suite (PortSwigger)](https://portswigger.net/burp) - Official Burp Suite (PortSwigger): standard web app security toolkit. Free Community for manual testing, Pro with Scanner for pentesters, DAST for automated CI scanning.
-- [Burp Suite Professional](https://github.com/xiv3r/Burpsuite-Professional) - The main proxy for web pentesting: intercepting and replaying requests, vulnerability scanner, Intruder fuzzer, extensions via the BApp Store.
 - [cdncheck](https://github.com/projectdiscovery/cdncheck) - Detects whether an IP or domain sits behind a CDN or WAF and identifies the technology, so scans target real origin hosts.
 - [Certipy](https://github.com/ly4k/Certipy) - Enumerates and abuses Active Directory Certificate Services: finds vulnerable templates and escalates through certificate requests.
 - [Chisel](https://github.com/jpillora/chisel) - Fast TCP and UDP tunnel over HTTP with a client and server pair, used for pivoting into segmented networks through proxies.
@@ -338,7 +337,6 @@
 ## Tools
 - [AFL++](https://github.com/AFLplusplus/AFLplusplus) - State-of-the-art coverage-guided fuzzer with QEMU and Unicorn modes, custom mutators and persistent mode for fast bug hunting.
 - [Aperi'Solve](https://www.aperisolve.com/) - Free online steganography analyzer: layer and bit-plane extraction plus zsteg, steghide, binwalk, exiftool, foremost and outguess on PNG, JPG, GIF, BMP, TIFF, WebP.
-- [APK Reverse](https://github.com/newliver666/apk-reverse) - Tool for reverse engineering Android apps: APK unpacking, decompilation, code and resource analysis.
 - [Binwalk](https://github.com/refirmlabs/binwalk) - A firmware analysis tool: finds embedded file systems, signatures and images inside binaries. A classic of firmware reversing, now in Rust.
 - [Bytecode Viewer](https://github.com/Konloch/bytecode-viewer) - Java and Android reverse engineering suite with decompilers, bytecode editor, debugger and malware analysis tools.
 - [Capstone](https://www.capstone-engine.org) - Disassembly framework that turns machine code into readable instructions for many architectures, used in RE tools.

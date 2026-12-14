@@ -1,6 +1,6 @@
 ---
 name: Suggest a tool
-about: Propose a new tool or service for the van7_storage public catalog
+about: Propose a new tool or service for the van7-storage public catalog
 title: "[Suggest] <tool name>"
 labels: suggestion
 assignees: ""
@@ -16,7 +16,7 @@ assignees: ""
 <homepage or repo URL>
 
 ## One-line description
-<English, factual, ≤200 chars, no marketing>
+<English, factual, ≤240 chars, no marketing>
 
 ## Why it belongs
 <short reason>

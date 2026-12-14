@@ -4,12 +4,12 @@
 
 [↑ README](../README.md) | [🤖 AI & Agents](ai.md) | [⚙️ Automation](auto.md) ← | [💼 Business](biz.md) | [💬 Communications](chat.md) | [🎨 Design](design.md) | [💻 Development](dev.md) | [📱 Devices](devices.md) | [🎮 Games](games.md) | [🛡️ Hacking](hack.md) | [🖥️ Infrastructure](infra.md) | [📚 Knowledge](edu.md) | [🌍 Life](life.md) | [🎬 Media](media.md) | [📡 Networks & Hardware](net.md) | [🕵️ OSINT](osint.md) | [🪟 Windows](win.md)
 
-**Items in this section: 154**
+**Items in this section: 152**
 
 ## Contents
-- [Accounts & Mail](#accounts--mail) (7)
+- [Accounts & Mail](#accounts--mail) (6)
 - [Browser](#browser) (33)
-- [PC Control](#pc-control) (10)
+- [PC Control](#pc-control) (9)
 - [Scraping](#scraping) (34)
 - [Self-hosted Tools](#self-hosted-tools) (59)
 - [Smart Home](#smart-home) (3)
@@ -17,7 +17,6 @@
 
 ## Accounts & Mail
 - [Auto Gmail Creator](https://github.com/ai-to-ai/Auto-Gmail-Creator) - Selenium bot that creates Gmail accounts in bulk, useful for automation testing of signup flows rather than personal use.
-- [Gmail Account Creator](https://github.com/ShadowHackrs/gmail-account-creator) - Automation script that creates Google accounts in bulk, useful for testing signup and onboarding flows.
 - [Grok Register](https://github.com/xinxinshuhao-create/grok-register) - Automatic registration of x.ai (Grok) accounts: SSO extraction, OAuth Device Flow and an account auto-replenishment daemon.
 - [HStora](https://hstora.com/) - Digital-goods marketplace: social media accounts, software keys, gift cards, subscriptions and AI accounts from verified sellers with secure checkout and buyer protection.
 - [Proton Mail](https://proton.me/mail) - Encrypted email service by Proton: end-to-end encryption on web/iOS/Android, paid plans add custom domains and storage.
@@ -67,7 +66,6 @@
 - [Listary](https://www.listary.com) - Windows file search and app launcher that finds files and folders instantly from any window.
 - [Muxin](https://github.com/LumaryLabsLLC/muxin) - Hub for all your machines: agent sessions, live desktops, file/clipboard sync, GitHub, self-hosted runners, health; MCP server for agents; GPUI app; Apache-2.0.
 - [Open Interprener](https://github.com/OpenInterpreter/open-interpreter) - Local coding agent for open models such as Kimi and GLM that executes code and shell commands on your own computer.
-- [Pocket Paw](https://github.com/pocketpaw/pocketpaw) - Self-hosted personal AI assistant with a desktop installer and a multi-agent command centre, running on your own hardware.
 - [PowerToys](https://github.com/microsoft/PowerToys) - Microsoft's set of Windows utilities: window layouts, launcher, colour picker, OCR and bulk rename.
 - [Screen Pipe](https://github.com/screenpipe/screenpipe) - Continuous screen recording with AI search across everything seen
 - [ShareX](https://getsharex.com) - Open-source Windows tool for screenshots, screen recording, annotation and one-click sharing.

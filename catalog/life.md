@@ -17,7 +17,7 @@
 - [Around.md](https://around.md/) - Guide to 600+ places in Chisinau and Moldova: restaurants, cafes, spas, parks and wineries with an AI helper.
 - [BosforTur](https://bosfortur.md/index.html) - Moldovan tourism portal with holiday offers and resort information for travellers from Moldova.
 - [Family Tur](https://familytur.md/) - Moldovan travel agency for family holidays in Bulgaria, Turkey, Greece and Montenegro, with online hotel booking.
-- [Hochu Tuda](https://hoshutuda.md/main) - Moldovan travel agency selling package tours, tickets and destination trips with online booking.
+- [Hochu Tuda](https://hoshutuda.md/) - Moldovan travel agency selling package tours, tickets and destination trips with online booking.
 - [Libra.md](https://libra.md/ro/) - Moldova service comparison: car inspection stations, mortgages, internet providers and insurance offers side by side.
 - [Moldova.org](https://www.moldova.org) - Information portal about Moldova: news, culture, travel and practical guides for visitors and locals.
 - [NeleaTur](https://neleatur.md/ru) - Moldovan tour operator specialising in bus excursions around Europe and holiday packages with guides.
