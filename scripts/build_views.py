@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data.json"
 CATALOG = ROOT / "catalog"
-RAW_BASE = "https://raw.githubusercontent.com/FindLyTen/van7-storage/main"
+RAW_BASE = "https://raw.githubusercontent.com/Van7Group/van7-storage/main"
 
 # Field order used inside section JSON items (data.json itself stays key-sorted).
 ITEM_FIELDS = ("id", "name", "url", "desc", "cat", "free", "checked")

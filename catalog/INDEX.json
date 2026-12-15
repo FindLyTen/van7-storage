@@ -83,7 +83,7 @@
    ],
    "json": "catalog/ai.json",
    "md": "catalog/ai.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/ai.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/ai.json"
   },
   {
    "id": "auto",
@@ -124,7 +124,7 @@
    ],
    "json": "catalog/auto.json",
    "md": "catalog/auto.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/auto.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/auto.json"
   },
   {
    "id": "biz",
@@ -185,7 +185,7 @@
    ],
    "json": "catalog/biz.json",
    "md": "catalog/biz.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/biz.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/biz.json"
   },
   {
    "id": "chat",
@@ -226,7 +226,7 @@
    ],
    "json": "catalog/chat.json",
    "md": "catalog/chat.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/chat.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/chat.json"
   },
   {
    "id": "design",
@@ -272,7 +272,7 @@
    ],
    "json": "catalog/design.json",
    "md": "catalog/design.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/design.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/design.json"
   },
   {
    "id": "dev",
@@ -318,7 +318,7 @@
    ],
    "json": "catalog/dev.json",
    "md": "catalog/dev.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/dev.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/dev.json"
   },
   {
    "id": "devices",
@@ -349,7 +349,7 @@
    ],
    "json": "catalog/devices.json",
    "md": "catalog/devices.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/devices.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/devices.json"
   },
   {
    "id": "games",
@@ -380,7 +380,7 @@
    ],
    "json": "catalog/games.json",
    "md": "catalog/games.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/games.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/games.json"
   },
   {
    "id": "hack",
@@ -421,7 +421,7 @@
    ],
    "json": "catalog/hack.json",
    "md": "catalog/hack.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/hack.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/hack.json"
   },
   {
    "id": "infra",
@@ -462,7 +462,7 @@
    ],
    "json": "catalog/infra.json",
    "md": "catalog/infra.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/infra.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/infra.json"
   },
   {
    "id": "edu",
@@ -503,7 +503,7 @@
    ],
    "json": "catalog/edu.json",
    "md": "catalog/edu.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/edu.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/edu.json"
   },
   {
    "id": "life",
@@ -529,7 +529,7 @@
    ],
    "json": "catalog/life.json",
    "md": "catalog/life.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/life.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/life.json"
   },
   {
    "id": "media",
@@ -565,7 +565,7 @@
    ],
    "json": "catalog/media.json",
    "md": "catalog/media.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/media.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/media.json"
   },
   {
    "id": "net",
@@ -596,7 +596,7 @@
    ],
    "json": "catalog/net.json",
    "md": "catalog/net.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/net.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/net.json"
   },
   {
    "id": "osint",
@@ -667,7 +667,7 @@
    ],
    "json": "catalog/osint.json",
    "md": "catalog/osint.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/osint.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/osint.json"
   },
   {
    "id": "win",
@@ -693,7 +693,7 @@
    ],
    "json": "catalog/win.json",
    "md": "catalog/win.md",
-   "raw": "https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/win.json"
+   "raw": "https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/win.json"
   }
  ]
 }

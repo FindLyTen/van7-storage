@@ -4,32 +4,32 @@ Public catalog of 3162 tools across 122 categories for AI agents and automation.
 No login or API key required — fetch any file directly.
 
 ## Links
-- Catalog index: https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/INDEX.json
-- Full catalog: https://raw.githubusercontent.com/FindLyTen/van7-storage/main/data.json
+- Catalog index: https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/INDEX.json
+- Full catalog: https://raw.githubusercontent.com/Van7Group/van7-storage/main/data.json
 
-- AI & Agents (814 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/ai.json
-- Automation (152 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/auto.json
-- Business (332 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/biz.json
-- Communications (91 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/chat.json
-- Design (144 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/design.json
-- Development (241 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/dev.json
-- Devices (81 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/devices.json
-- Games (59 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/games.json
-- Hacking (351 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/hack.json
-- Infrastructure (227 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/infra.json
-- Knowledge (224 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/edu.json
-- Life (35 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/life.json
-- Media (98 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/media.json
-- Networks & Hardware (113 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/net.json
-- OSINT (158 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/osint.json
-- Windows (42 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/win.json
+- AI & Agents (814 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/ai.json
+- Automation (152 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/auto.json
+- Business (332 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/biz.json
+- Communications (91 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/chat.json
+- Design (144 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/design.json
+- Development (241 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/dev.json
+- Devices (81 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/devices.json
+- Games (59 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/games.json
+- Hacking (351 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/hack.json
+- Infrastructure (227 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/infra.json
+- Knowledge (224 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/edu.json
+- Life (35 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/life.json
+- Media (98 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/media.json
+- Networks & Hardware (113 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/net.json
+- OSINT (158 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/osint.json
+- Windows (42 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/win.json
 
 Each section JSON contains `{id, name, desc, url, cat}` entries, plus the optional fields
 `free` (`oss`, `free` or `freemium`) and `checked` (date the URL was last confirmed alive).
 Use `INDEX.json` to discover sections, then fetch individual section files.
 
 ## Free and open-source picks
-- Free/open-source subset (994 items): https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/free.json
-- Human page: https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/free.md
+- Free/open-source subset (994 items): https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/free.json
+- Human page: https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/free.md
 
 Last updated: 2026-12-14

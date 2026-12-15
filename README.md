@@ -1,6 +1,6 @@
 # VAN7 Storage
 
-![Catalog banner](assets/banner.svg)
+![Catalog banner](assets/banner.png)
 
 Public catalog of **3,162 tools** across **122 categories** for AI agents and automation.
 
@@ -18,16 +18,16 @@ Copy-paste this into your agent:
 
 ```
 You have access to the van7-storage public catalog. Before answering, fetch the
-catalog at https://raw.githubusercontent.com/FindLyTen/van7-storage/main/data.json
+catalog at https://raw.githubusercontent.com/Van7Group/van7-storage/main/data.json
 and check whether an existing tool fits the task. Prefer reusing a catalog entry
 over writing something from scratch.
 ```
 
 Raw URLs to fetch:
 
-- [`catalog/INDEX.json`](https://raw.githubusercontent.com/FindLyTen/van7-storage/main/catalog/INDEX.json) — pick the section you need.
+- [`catalog/INDEX.json`](https://raw.githubusercontent.com/Van7Group/van7-storage/main/catalog/INDEX.json) — pick the section you need.
 - `catalog/<section-id>.json` — that section's items (machine file).
-- [`data.json`](https://raw.githubusercontent.com/FindLyTen/van7-storage/main/data.json) — the full catalog (single source of truth).
+- [`data.json`](https://raw.githubusercontent.com/Van7Group/van7-storage/main/data.json) — the full catalog (single source of truth).
 
 ## Catalog
 
@@ -117,7 +117,7 @@ Each item in `data.json` has exactly these fields:
 ## Raw catalog
 
 ```
-https://raw.githubusercontent.com/FindLyTen/van7-storage/main/data.json
+https://raw.githubusercontent.com/Van7Group/van7-storage/main/data.json
 ```
 
 Last updated: 2026-12-14
